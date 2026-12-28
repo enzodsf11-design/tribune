@@ -1,0 +1,2913 @@
+n,id,name,aliases,country,c1,c2,venues,national,games
+0,lyon,Lyon,Olympique Lyonnais|OL,FR,#ffffff,#d8232a,:stade-de-gerland 20160109:groupama-stadium,0,1587
+1,marseille,Marseille,Olympique de Marseille|Olympique Marseille|OM,FR,#ffffff,#2faee0,:orange-velodrome,0,1469
+2,paris-sg,Paris SG,Paris Saint-Germain|Paris Saint-Germain FC|PSG,FR,#0b2a5b,#da291c,:parc-des-princes,0,1631
+3,st-etienne,Saint-Étienne,AS Saint-Étienne|ASSE|Saint-Etienne|Les Verts,FR,#00934a,#ffffff,:stade-geoffroy-guichard,0,1342
+4,monaco,Monaco,AS Monaco|AS Monaco FC|ASM,FR,#e2001a,#ffffff,:stade-louis-ii,0,1508
+5,lille,Lille,Lille OSC|LOSC|LOSC Lille,FR,#e01e13,#20325f,:stade-grimonprez-jooris 20040715:stadium-lille-metropole 20120815:decathlon-arena-pierre-mauroy,0,1496
+6,nice,Nice,OGC Nice|OGCN,FR,#000000,#d50e24,:stade-du-ray 20130922:allianz-riviera,0,1339
+7,bordeaux,Bordeaux,Girondins Bordeaux|Girondins de Bordeaux|FCGB,FR,#1b2a57,#ffffff,:stade-chaban-delmas 20150520:matmut-atlantique,0,1382
+8,rennes,Rennes,Stade Rennais|Stade Rennais FC 1901|Stade Rennais FC|SRFC,FR,#e13327,#000000,:roazhon-park,0,1386
+9,nantes,Nantes,FC Nantes|FCN,FR,#fcd405,#00853e,:stade-de-la-beaujoire,0,1365
+10,lens,Lens,RC Lens|Racing Club de Lens|RCL,FR,#fff200,#e2001a,:stade-bollaert-delelis,0,1390
+11,strasbourg,Strasbourg,RC Strasbourg|RC Strasbourg Alsace|RCSA,FR,#0095da,#ffffff,:stade-de-la-meinau,0,1117
+12,montpellier,Montpellier,Montpellier HSC|MHSC,FR,#1c2c5b,#f15a22,:stade-de-la-mosson,0,1310
+13,toulouse,Toulouse,Toulouse FC|TFC,FR,#5b2a86,#ffffff,:stadium-de-toulouse,0,1226
+14,auxerre,Auxerre,AJ Auxerre|AJA,FR,#ffffff,#0a4ea2,:stade-de-l-abbe-deschamps,0,1408
+15,metz,Metz,FC Metz,FR,#6e1f3a,#ffffff,:stade-saint-symphorien,0,1255
+16,lorient,Lorient,FC Lorient,FR,#f58113,#000000,:stade-du-moustoir,0,1214
+17,sochaux,Sochaux,FC Sochaux,FR,#ffd500,#003a70,:stade-auguste-bonal,0,1187
+18,bastia,Bastia,SC Bastia|SCB,FR,#1d4aa0,#ffffff,:stade-armand-cesari,0,1072
+19,caen,Caen,SM Caen|Stade Malherbe Caen,FR,#0a2a66,#e2001a,:stade-michel-d-ornano,0,1225
+20,guingamp,Guingamp,EA Guingamp|En Avant Guingamp,FR,#d9001b,#000000,:stade-du-roudourou,0,1206
+21,nancy,Nancy,AS Nancy Lorraine|ASNL,FR,#ffffff,#c8102e,:stade-marcel-picot,0,1067
+22,troyes,Troyes,ES Troyes AC|ESTAC Troyes|ESTAC,FR,#0056a7,#ffffff,:stade-de-l-aube,0,1177
+23,reims,Reims,Stade de Reims|SDR,FR,#d50032,#ffffff,:stade-auguste-delaune,0,859
+24,le-havre,Le Havre,Le Havre AC|Havre AC|HAC,FR,#7ab8e6,#14284b,:stade-jules-deschaseaux 20120712:stade-oceane,0,1284
+25,angers,Angers,Angers SCO|SCO,FR,#000000,#ffffff,:stade-raymond-kopa,0,940
+26,valenciennes,Valenciennes,Valenciennes FC|VAFC,FR,#c8102e,#ffffff,:stade-nungesser 20110726:stade-du-hainaut,0,755
+27,ajaccio,AC Ajaccio,AC Ajaccio|ACA,FR,#d6001c,#ffffff,:stade-michel-moretti,0,1045
+28,brest,Brest,Stade Brestois 29|Stade Brestois|SB29,FR,#e2001a,#ffffff,:stade-francis-le-ble,0,898
+29,le-mans,Le Mans,Le Mans FC|MUC 72,FR,#c8102e,#f9c300,:stade-leon-bollee 20110125:stade-marie-marvingt,0,791
+30,dijon,Dijon,Dijon FCO|DFCO,FR,#d6001c,#ffffff,:stade-gaston-gerard,0,760
+31,cannes,Cannes,AS Cannes,FR,#d6001c,#ffffff,:stade-pierre-de-coubertin,0,344
+32,sedan,Sedan,CS Sedan,FR,#d9281e,#0a7d3c,:stade-emile-albeau 20001001:stade-louis-dugauguez,0,607
+33,evian-thonon-gaillard,Évian TG,Évian Thonon Gaillard|ETG,FR,#e6007e,#89cff0,:parc-des-sports-d-annecy,0,246
+34,annecy,Annecy,FC Annecy,FR,#d6001c,#ffffff,:parc-des-sports-d-annecy,0,161
+35,martigues,Martigues,FC Martigues,FR,#e2001a,#ffd500,:stade-francis-turcan,0,328
+36,clermont,Clermont,Clermont Foot 63|Clermont Foot,FR,#b5121b,#1b3f8b,:stade-gabriel-montpied,0,883
+37,nimes,Nîmes,Nîmes Olympique,FR,#c8102e,#ffffff,:stade-des-costieres 20221226:stade-des-antonins,0,759
+38,amiens,Amiens,Amiens SC,FR,#ffffff,#000000,:stade-moulonguet 19990724:stade-de-la-licorne,0,921
+39,grenoble,Grenoble,Grenoble Foot 38|GF38,FR,#004b93,#ffffff,:stade-lesdiguieres 20080215:stade-des-alpes,0,712
+40,istres,Istres,FC Istres,FR,#4b2e83,#ffffff,:stade-parsemain,0,435
+41,gueugnon,Gueugnon,FC Gueugnon,FR,#ffd500,#0a4ea2,:stade-jean-laville,0,517
+42,boulogne,Boulogne,US Boulogne|USBCO,FR,#d6001c,#000000,:stade-de-la-liberation,0,269
+43,arles,Arles-Avignon,AC Arles-Avignon,FR,#6cace4,#ffd500,:parc-des-sports-d-avignon,0,233
+44,ajaccio-gfco,Gazélec Ajaccio,Gazélec FC Ajaccio|Gazélec Ajaccio,FR,#d6001c,#0a4ea2,:stade-ange-casanova,0,255
+45,chateauroux,Châteauroux,LB Châteauroux|Berrichonne,FR,#d6001c,#0a4ea2,:stade-gaston-petit,0,907
+46,red-star,Red Star,Red Star FC|Red Star 93,FR,#0a6b3b,#ffffff,:stade-bauer,0,328
+47,paris-fc,Paris FC,PFC,FR,#13294b,#6cace4,:stade-charlety 20250815:stade-jean-bouin,0,419
+48,laval,Laval,Stade Lavallois,FR,#f58113,#000000,:stade-francis-le-basser,0,876
+49,niort,Niort,Chamois Niortais,FR,#0a4ea2,#ffffff,:stade-rene-gaillard,0,867
+50,creteil,Créteil,US Créteil-Lusitanos,FR,#0a4ea2,#ffffff,:stade-dominique-duvauchelle,0,438
+51,orleans,Orléans,US Orléans,FR,#ffd500,#d6001c,:stade-de-la-source,0,198
+52,dunkerque,Dunkerque,USL Dunkerque,FR,#0a4ea2,#ffffff,:stade-marcel-tribut,0,205
+53,rodez,Rodez,Rodez AF,FR,#d6001c,#ffd500,:stade-paul-lignon,0,270
+54,pau-fc,Pau FC,Pau,FR,#ffd500,#0a4ea2,:nouste-camp,0,237
+55,quevilly-rouen,Quevilly-Rouen,US Quevilly-Rouen|QRM,FR,#ffd500,#000000,:stade-robert-diochon,0,191
+56,rouen,Rouen,FC Rouen,FR,#d6001c,#ffffff,:stade-robert-diochon,0,53
+57,bourg-peronnas,Bourg-Péronnas,FC Bourg-Péronnas|Bourg-en-Bresse,FR,#0a4ea2,#ffffff,:stade-marcel-verchere,0,138
+58,beziers,Béziers,AS Béziers,FR,#d6001c,#0a4ea2,:stade-de-sauclieres,0,38
+59,tours,Tours,Tours FC,FR,#7ab8e6,#000000,:stade-de-la-vallee-du-cher,0,436
+60,beauvais,Beauvais,AS Beauvais,FR,#d6001c,#ffffff,:stade-pierre-brisson,0,255
+61,besancon,Besançon,Besançon RC,FR,#d6001c,#0a4ea2,:stade-leo-lagrange,0,49
+62,epinal,Épinal,SAS Épinal,FR,#ffd500,#0a4ea2,:stade-de-la-colombiere,0,63
+63,mulhouse,Mulhouse,FC Mulhouse,FR,#d6001c,#ffffff,:stade-de-l-ill,0,101
+64,sete,Sète,FC Sète,FR,#0a7d3c,#ffffff,:stade-louis-michel,0,47
+65,toulon,Toulon,SC Toulon,FR,#0a4ea2,#ffd500,:stade-mayol,0,93
+66,valence,Valence,ASOA Valence,FR,#d6001c,#0a4ea2,:stade-georges-pompidou,0,252
+67,vannes,Vannes,Vannes OC,FR,#000000,#ffffff,:stade-de-la-rabine,0,141
+68,louhans-cuis,Louhans-Cuiseaux,Louhans-Cuiseaux,FR,#d6001c,#ffd500,:stade-du-bram,0,139
+69,st-brieuc,Saint-Brieuc,Stade Briochin,FR,#ffd500,#0a4ea2,:stade-fred-aubert,0,58
+70,chambly,Chambly,FC Chambly,FR,#d6001c,#0a4ea2,:stade-pierre-brisson,0,84
+71,arsenal,Arsenal,,EN,#db0007,#ffffff,:highbury 20060720:emirates-stadium,0,1829
+72,aston-villa,Aston Villa,,EN,#670e36,#95bfe5,:villa-park,0,1575
+73,barnsley,Barnsley,,EN,#d71920,#ffffff,:oakwell,0,1142
+74,birmingham,Birmingham,Birmingham City,EN,#0000ff,#ffffff,:st-andrew-s,0,1589
+75,blackburn,Blackburn,Blackburn Rovers,EN,#009ee0,#ffffff,:ewood-park,0,1602
+76,blackpool,Blackpool,,EN,#f68712,#ffffff,:bloomfield-road,0,562
+77,bolton,Bolton,Bolton Wanderers,EN,#ffffff,#263c7e,:burnden-park 19970901:toughsheet-stadium,0,1278
+78,bournemouth,Bournemouth,AFC Bournemouth,EN,#da291c,#000000,:vitality-stadium,0,678
+79,bradford,Bradford,Bradford City,EN,#8c1d40,#fdb913,:valley-parade,0,476
+80,brentford,Brentford,,EN,#e30613,#ffffff,:gtech-community-stadium,0,671
+81,brighton,Brighton,Brighton & Hove Albion,EN,#0057b8,#ffffff,:amex-stadium,0,926
+82,burnley,Burnley,,EN,#6c1d45,#99d6ea,:turf-moor,0,1353
+83,cardiff,Cardiff,Cardiff City,EN,#0070b5,#ffffff,:cardiff-city-stadium,0,1168
+84,charlton,Charlton,Charlton Athletic,EN,#d4021d,#ffffff,:the-valley,0,1130
+85,chelsea,Chelsea,,EN,#034694,#ffffff,:stamford-bridge,0,1817
+86,coventry,Coventry,Coventry City,EN,#59cbe8,#ffffff,:highfield-road 20050801:coventry-building-society-arena,0,1292
+87,crystal-palace,Crystal Palace,,EN,#1b458f,#c4122e,:selhurst-park,0,1594
+88,derby,Derby,Derby County,EN,#ffffff,#000000,:baseball-ground 19970718:pride-park,0,1559
+89,everton,Everton,,EN,#003399,#ffffff,:goodison-park 20250801:hill-dickinson-stadium,0,1520
+90,fulham,Fulham,,EN,#ffffff,#000000,:craven-cottage 20020801:loftus-road 20040701:craven-cottage,0,1340
+91,huddersfield,Huddersfield,Huddersfield Town,EN,#0e63ad,#ffffff,:accu-stadium,0,936
+92,hull,Hull,Hull City|Hull City AFC,EN,#f5a12d,#000000,:mkm-stadium,0,1030
+93,ipswich,Ipswich,Ipswich Town,EN,#3a64a3,#ffffff,:portman-road,0,1496
+94,leeds,Leeds,Leeds United,EN,#ffffff,#1d428a,:elland-road,0,1518
+95,leicester,Leicester,Leicester City,EN,#003090,#fdbe11,:filbert-street 20020723:king-power-stadium,0,1550
+96,liverpool,Liverpool,,EN,#c8102e,#f6eb61,:anfield,0,1801
+97,luton,Luton,Luton Town,EN,#f78f1e,#002d62,:kenilworth-road,0,636
+98,man-city,Manchester City,Manchester City,EN,#6cabdd,#ffffff,:maine-road 20030801:etihad-stadium,0,1694
+99,man-united,Manchester United,Manchester United,EN,#da291c,#000000,:old-trafford,0,1862
+100,middlesbrough,Middlesbrough,,EN,#e21a23,#ffffff,:ayresome-park 19950801:riverside-stadium,0,1668
+101,newcastle,Newcastle,Newcastle United,EN,#241f20,#ffffff,:st-james-park,0,1605
+102,norwich,Norwich,Norwich City,EN,#fff200,#00a650,:carrow-road,0,1603
+103,nott-m-forest,Nottingham Forest,Nottingham Forest,EN,#dd0000,#ffffff,:city-ground,0,1519
+104,oldham,Oldham,Oldham Athletic,EN,#004a99,#ffffff,:boundary-park,0,303
+105,portsmouth,Portsmouth,,EN,#001489,#ffffff,:fratton-park,0,1105
+106,qpr,QPR,Queens Park Rangers,EN,#1d5ba4,#ffffff,:loftus-road,0,1505
+107,reading,Reading,,EN,#004494,#ffffff,:select-car-leasing-stadium,0,1276
+108,sheffield-united,Sheffield United,,EN,#ee2737,#000000,:bramall-lane,0,1436
+109,sheffield-weds,Sheffield Wednesday,Sheffield Wednesday,EN,#0066b3,#ffffff,:hillsborough,0,1350
+110,southampton,Southampton,,EN,#d71920,#ffffff,:the-dell 20010801:st-mary-s-stadium,0,1495
+111,stoke,Stoke,Stoke City,EN,#e03a3e,#ffffff,:bet365-stadium,0,1453
+112,sunderland,Sunderland,Sunderland AFC,EN,#eb172b,#ffffff,:roker-park 19970730:stadium-of-light,0,1394
+113,swansea,Swansea,Swansea City,EN,#ffffff,#000000,:swansea-com-stadium,0,947
+114,swindon,Swindon,Swindon Town,EN,#dc161b,#ffffff,:county-ground,0,386
+115,tottenham,Tottenham,Tottenham Hotspur|Spurs,EN,#ffffff,#132257,:white-hart-lane 20170701:wembley 20190403:tottenham-hotspur-stadium,0,1707
+116,watford,Watford,,EN,#fbee23,#ed2127,:vicarage-road,0,1552
+117,west-brom,West Bromwich,West Bromwich Albion,EN,#122f67,#ffffff,:the-hawthorns,0,1604
+118,west-ham,West Ham,West Ham United,EN,#7a263a,#1bb1e7,:boleyn-ground 20160720:london-stadium,0,1568
+119,wigan,Wigan,Wigan Athletic,EN,#1d59af,#ffffff,:brick-community-stadium,0,796
+120,wimbledon,Wimbledon,,EN,#0a3f86,#ffd500,:selhurst-park,0,598
+121,wolves,Wolverhampton,Wolverhampton Wanderers,EN,#fdb913,#231f20,:molineux,0,1596
+122,real-madrid,Real Madrid,,ES,#ffffff,#febe10,:santiago-bernabeu 20200601:estadio-alfredo-di-stefano 20210901:santiago-bernabeu,0,1776
+123,barcelona,Barcelone,FC Barcelona|Barça,ES,#a50044,#004d98,:camp-nou 20230801:stade-olympique-de-montjuic 20250912:estadi-johan-cruyff 20250927:stade-olympique-de-montjuic 20251120:camp-nou,0,1808
+124,ath-madrid,Atlético Madrid,Atlético Madrid|Club Atlético de Madrid|Atlético,ES,#cb3524,#ffffff,:vicente-calderon 20170910:metropolitano,0,1686
+125,ath-bilbao,Athletic Bilbao,Athletic Club|Athletic Bilbao,ES,#ee2523,#ffffff,:san-mames-ancien 20130910:san-mames,0,1556
+126,sevilla,Séville,Sevilla FC|Séville,ES,#ffffff,#d41e26,:ramon-sanchez-pizjuan,0,1662
+127,betis,Betis,Real Betis|Real Betis Balompié,ES,#00954c,#ffffff,:benito-villamarin 20250801:la-cartuja,0,1461
+128,valencia,Valence CF,Valencia CF|Valence CF,ES,#ffffff,#000000,:mestalla,0,1645
+129,villarreal,Villarreal,Villareal,ES,#ffe667,#005187,:estadio-de-la-ceramica,0,1500
+130,sociedad,Real Sociedad,Real Sociedad|Real Sociedad de Fútbol,ES,#0067b1,#ffffff,:anoeta,0,1455
+131,celta,Celta Vigo,RC Celta|RC Celta de Vigo|Celta Vigo,ES,#8ac3ee,#ffffff,:balaidos,0,1482
+132,la-coruna,La Corogne,Deportivo La Coruña|RC Deportivo La Coruña,ES,#0067b1,#ffffff,:riazor,0,1353
+133,espanol,Espanyol,Espanyol Barcelona|RCD Espanyol de Barcelona|Espanyol,ES,#007fc8,#ffffff,:estadi-de-sarria 19970701:stade-olympique-de-montjuic 20090801:rcde-stadium,0,1415
+134,getafe,Getafe,,ES,#005999,#ffffff,:coliseum,0,1155
+135,girona,Girona,,ES,#cd2534,#ffffff,:montilivi,0,775
+136,mallorca,Majorque,RCD Mallorca|Majorque,ES,#e20613,#000000,:lluis-sitjar 19990701:son-moix,0,1245
+137,osasuna,Osasuna,CA Osasuna,ES,#d91a21,#0a346f,:el-sadar,0,1346
+138,vallecano,Rayo Vallecano,Rayo Vallecano|Rayo Vallecano de Madrid,ES,#ffffff,#e53027,:vallecas,0,1223
+139,alaves,Alavés,CD Alavés|Deportivo Alavés,ES,#0761af,#ffffff,:mendizorrotza,0,1140
+140,las-palmas,Las Palmas,UD Las Palmas,ES,#ffe400,#0055a4,:estadio-gran-canaria,0,1191
+141,leganes,Leganés,CD Leganés,ES,#0055a4,#ffffff,:butarque,0,860
+142,levante,Levante,Levante UD,ES,#b4053f,#005ca5,:ciutat-de-valencia,0,1271
+143,valladolid,Valladolid,Real Valladolid|Real Valladolid CF,ES,#5b2482,#ffffff,:jose-zorrilla,0,1386
+144,zaragoza,Saragosse,Real Zaragoza,ES,#ffffff,#004b9d,:la-romareda,0,1412
+145,oviedo,Oviedo,Real Oviedo,ES,#0045a7,#ffffff,:carlos-tartiere-ancien 20000917:carlos-tartiere,0,878
+146,santander,Racing Santander,Real Racing Club de Santander|Racing Santander,ES,#ffffff,#009a44,:el-sardinero,0,1135
+147,sp-gijon,Sporting Gijón,Sporting Gijón,ES,#e2001a,#ffffff,:el-molinon,0,1399
+148,malaga,Málaga,Málaga CF,ES,#0a7bc1,#ffffff,:la-rosaleda,0,1192
+149,granada,Grenade,Granada CF,ES,#c31632,#ffffff,:los-carmenes,0,687
+150,almeria,Almería,UD Almería,ES,#ee1119,#ffffff,:power-horse-stadium,0,1065
+151,cadiz,Cadix,Cádiz CF,ES,#fdc902,#0045a7,:nuevo-mirandilla,0,698
+152,eibar,Eibar,SD Eibar,ES,#a5003c,#00418b,:ipurua,0,1061
+153,elche,Elche,Elche CF,ES,#ffffff,#05642c,:martinez-valero,0,1193
+154,huesca,Huesca,SD Huesca,ES,#00427a,#a5003c,:el-alcoraz,0,691
+155,cordoba,Cordoue,Córdoba CF,ES,#00a650,#ffffff,:el-arcangel,0,879
+156,tenerife,Tenerife,CD Tenerife,ES,#ffffff,#0045a7,:heliodoro-rodriguez-lopez,0,1287
+157,albacete,Albacete,,ES,#ffffff,#d6001c,:carlos-belmonte,0,1186
+158,numancia,Numancia,,ES,#c8102e,#0045a7,:los-pajaritos,0,984
+159,murcia,Murcia,Real Murcia,ES,#c8102e,#ffffff,:la-condomina 20061011:nueva-condomina,0,570
+160,recreativo,Recreativo,Recreativo Huelva,ES,#0045a7,#ffffff,:nuevo-colombino,0,732
+161,xerez,Xerez,,ES,#0045a7,#ffffff,:chapin,0,565
+162,hercules,Hércules,Hércules,ES,#0045a7,#ffffff,:jose-rico-perez,0,527
+163,gimnastic,Gimnàstic,,ES,#8b1a2b,#ffffff,:nou-estadi,0,542
+164,salamanca,Salamanca,,ES,#ffffff,#000000,:el-helmantico,0,629
+165,compostela,Compostela,,ES,#0a5fb4,#ffffff,:san-lazaro,0,338
+166,juventus,Juventus,Juventus FC|Juve,IT,#ffffff,#000000,:stadio-delle-alpi 20060701:stade-olympique-grande-torino 20110908:allianz-stadium,0,1562
+167,milan,AC Milan,AC Milan,IT,#fb090b,#000000,:san-siro,0,1525
+168,inter,Inter Milan,FC Internazionale Milano|Inter Milan,IT,#0068a8,#000000,:san-siro,0,1537
+169,napoli,Naples,SSC Napoli|Naples,IT,#12a0d7,#ffffff,:stade-diego-maradona,0,1356
+170,roma,AS Rome,AS Roma|AS Rome,IT,#8e1f2f,#f0bc42,:stadio-olimpico,0,1512
+171,lazio,Lazio,Lazio Roma|SS Lazio,IT,#87d8f7,#ffffff,:stadio-olimpico,0,1476
+172,atalanta,Atalanta,Atalanta BC,IT,#1e71b8,#000000,:new-balance-arena,0,1320
+173,fiorentina,Fiorentina,ACF Fiorentina,IT,#482e92,#ffffff,:artemio-franchi,0,1347
+174,bologna,Bologne,Bologna FC|Bologna FC 1909,IT,#a21c26,#1a2f48,:renato-dall-ara,0,1202
+175,torino,Torino,Torino FC,IT,#8a1e03,#ffffff,:stadio-delle-alpi 20060701:stade-olympique-grande-torino,0,1282
+176,udinese,Udinese,Udinese Calcio,IT,#ffffff,#000000,:bluenergy-stadium,0,1290
+177,genoa,Genoa,Genoa CFC,IT,#a80c1f,#002147,:luigi-ferraris,0,1194
+178,sampdoria,Sampdoria,UC Sampdoria,IT,#1b5497,#ffffff,:luigi-ferraris,0,1268
+179,verona,Hellas Vérone,Hellas Verona,IT,#003976,#ffde00,:marcantonio-bentegodi,0,1007
+180,chievo,Chievo,Chievo Verona,IT,#ffe300,#1d428a,:marcantonio-bentegodi,0,914
+181,cagliari,Cagliari,Cagliari Calcio,IT,#a71f31,#0d2240,:sant-elia 20170901:unipol-domus,0,1290
+182,parma,Parme,Parma Calcio 1913|Parma FC,IT,#ffffff,#1b4094,:ennio-tardini,0,1275
+183,lecce,Lecce,US Lecce,IT,#ffd700,#d3141a,:via-del-mare,0,938
+184,empoli,Empoli,Empoli FC,IT,#00579c,#ffffff,:carlo-castellani,0,1121
+185,sassuolo,Sassuolo,Sassuolo Calcio|US Sassuolo Calcio,IT,#00a752,#000000,:mapei-stadium,0,752
+186,monza,Monza,AC Monza,IT,#e2001a,#ffffff,:u-power-stadium,0,420
+187,como,Como,Como 1907,IT,#0b4da2,#ffffff,:giuseppe-sinigaglia,0,388
+188,venezia,Venezia,Venezia FC,IT,#f58113,#0a5c36,:pier-luigi-penzo,0,696
+189,pisa,Pisa,AC Pisa 1909,IT,#0a2a66,#000000,:arena-garibaldi,0,392
+190,cremonese,Cremonese,US Cremonese,IT,#e2001a,#8d8d8d,:giovanni-zini,0,530
+191,salernitana,Salernitana,US Salernitana 1919,IT,#7a1b2d,#ffffff,:arechi,0,792
+192,spezia,Spezia,Spezia Calcio,IT,#ffffff,#000000,:alberto-picco,0,653
+193,benevento,Benevento,Benevento Calcio,IT,#ffd500,#d6001c,:ciro-vigorito,0,275
+194,brescia,Brescia,Brescia Calcio,IT,#0a4ea2,#ffffff,:mario-rigamonti,0,1135
+195,spal,Spal,SPAL 2013 Ferrara,IT,#7ab8e6,#ffffff,:paolo-mazza,0,270
+196,frosinone,Frosinone,Frosinone Calcio,IT,#ffd500,#0a4ea2,:matusa 20170920:benito-stirpe,0,729
+197,crotone,Crotone,FC Crotone,IT,#0a4ea2,#d6001c,:ezio-scida,0,723
+198,palermo,Palermo,US Palermo,IT,#eaa1b7,#000000,:renzo-barbera,0,883
+199,catania,Catania,Calcio Catania,IT,#7ab8e6,#d6001c,:angelo-massimino,0,514
+200,cesena,Cesena,AC Cesena,IT,#ffffff,#000000,:dino-manuzzi,0,692
+201,carpi,Carpi,Carpi FC,IT,#ffffff,#d6001c,:alberto-braglia,0,247
+202,modena,Modena,,IT,#ffd500,#0a4ea2,:alberto-braglia,0,767
+203,livorno,Livorno,AS Livorno,IT,#7a1b2d,#ffffff,:armando-picchi,0,646
+204,pescara,Pescara,Delfino Pescara,IT,#7ab8e6,#ffffff,:stadio-adriatico,0,815
+205,siena,Siena,,IT,#ffffff,#000000,:artemio-franchi-sienne,0,536
+206,bari,Bari,,IT,#ffffff,#d6001c,:san-nicola,0,1063
+207,reggina,Reggina,,IT,#7a1b2d,#ffffff,:oreste-granillo,0,980
+208,messina,Messina,,IT,#ffd500,#d6001c,:san-filippo,0,278
+209,perugia,Perugia,,IT,#d6001c,#ffffff,:renato-curi,0,662
+210,piacenza,Piacenza,,IT,#d6001c,#ffffff,:leonardo-garilli,0,650
+211,vicenza,Vicenza,,IT,#d6001c,#ffffff,:romeo-menti,0,874
+212,ascoli,Ascoli,,IT,#ffffff,#000000,:cino-e-lillo-del-duca,0,680
+213,foggia,Foggia,,IT,#d6001c,#000000,:pino-zaccheria,0,184
+214,padova,Padova,,IT,#ffffff,#d6001c,:euganeo,0,390
+215,novara,Novara,,IT,#0a4ea2,#ffffff,:silvio-piola,0,295
+216,treviso,Treviso,,IT,#7ab8e6,#ffffff,:omobono-tenni,0,404
+217,bayern-munich,Bayern Munich,FC Bayern München|Bayern München,DE,#dc052d,#ffffff,:olympiastadion-munich 20050530:allianz-arena,0,1654
+218,dortmund,Dortmund,Borussia Dortmund|BVB,DE,#fde100,#000000,:signal-iduna-park,0,1520
+219,schalke-04,Schalke 04,FC Schalke 04,DE,#004d9d,#ffffff,:parkstadion 20010801:veltins-arena,0,1429
+220,leverkusen,Leverkusen,Bayer 04 Leverkusen|Bayer Leverkusen,DE,#e32221,#000000,:bayarena,0,1515
+221,ein-frankfurt,Eintracht Francfort,Eintracht Frankfurt|Francfort,DE,#000000,#e1000f,:deutsche-bank-park,0,1362
+222,rb-leipzig,RB Leipzig,,DE,#ffffff,#dd0741,:red-bull-arena,0,562
+223,leipzig,VfB Leipzig,VfB Leipzig,DE,#0a4ea2,#ffd500,:zentralstadion,0,178
+224,m-gladbach,Mönchengladbach,M'Gladbach|Borussia Mönchengladbach|Bor. Mönchengladbach,DE,#ffffff,#000000,:bokelbergstadion 20040730:borussia-park,0,1297
+225,stuttgart,Stuttgart,VfB Stuttgart,DE,#ffffff,#e32219,:mhparena,0,1386
+226,werder-bremen,Werder Brême,SV Werder Bremen|Brême,DE,#1d9053,#ffffff,:weserstadion,0,1401
+227,hamburg,Hambourg,Hamburger SV|HSV|Hambourg,DE,#ffffff,#0a3f86,:volksparkstadion,0,1343
+228,st-pauli,St. Pauli,FC St. Pauli|FC St. Pauli 1910,DE,#624839,#ffffff,:millerntor-stadion,0,1049
+229,hertha,Hertha,Hertha BSC,DE,#005ca9,#ffffff,:olympiastadion-berlin,0,1280
+230,union-berlin,Union Berlin,1. FC Union Berlin,DE,#eb1923,#ffffff,:an-der-alten-forsterei,0,793
+231,fc-koln,Cologne,1. FC Köln|Cologne,DE,#ffffff,#ed1c24,:rheinenergiestadion,0,1255
+232,freiburg,Fribourg,SC Freiburg|Fribourg,DE,#000000,#e2001a,:dreisamstadion 20211007:europa-park-stadion,0,1283
+233,mainz,Mayence,1. FSV Mainz 05|Mayence,DE,#c3141e,#ffffff,:bruchwegstadion 20110701:mewa-arena,0,1248
+234,hoffenheim,Hoffenheim,1899 Hoffenheim|TSG 1899 Hoffenheim,DE,#1961b5,#ffffff,:carl-benz-stadion 20090124:prezero-arena,0,767
+235,wolfsburg,Wolfsburg,VfL Wolfsburg,DE,#65b32e,#ffffff,:vfl-stadion-am-elsterweg 20021213:volkswagen-arena,0,1307
+236,augsburg,Augsbourg,FC Augsburg,DE,#ffffff,#ba3733,:wwk-arena,0,766
+237,bochum,Bochum,VfL Bochum 1848,DE,#005ca9,#ffffff,:vonovia-ruhrstadion,0,1208
+238,heidenheim,Heidenheim,1. FC Heidenheim 1846,DE,#e2001a,#003b79,:voith-arena,0,448
+239,darmstadt,Darmstadt,SV Darmstadt 98,DE,#004e9f,#ffffff,:merck-stadion-am-bollenfalltor,0,437
+240,holstein-kiel,Holstein Kiel,,DE,#005da8,#ffffff,:holstein-stadion,0,338
+241,bielefeld,Bielefeld,Arminia Bielefeld,DE,#004e95,#000000,:schucoarena,0,951
+242,dusseldorf,Düsseldorf,Fortuna Dusseldorf|Fortuna Düsseldorf,DE,#da0b15,#ffffff,:rheinstadion 20040901:merkur-spiel-arena,0,797
+243,greuther-furth,Greuther Fürth,SpVgg Greuther Fürth|SpVgg Greuther Fürth 1903,DE,#ffffff,#00994c,:sportpark-ronhof,0,1046
+244,hannover,Hanovre,Hannover 96|Hanovre,DE,#1a1a1a,#0a8f4d,:heinz-von-heiden-arena,0,1150
+245,ingolstadt,Ingolstadt,FC Ingolstadt 04,DE,#d6001c,#000000,:audi-sportpark,0,396
+246,kaiserslautern,Kaiserslautern,1. FC Kaiserslautern,DE,#e2001a,#ffffff,:fritz-walter-stadion,0,1107
+247,nurnberg,Nuremberg,1. FC Nürnberg,DE,#8f1a2d,#ffffff,:max-morlock-stadion,0,1164
+248,paderborn,Paderborn,SC Paderborn 07,DE,#0a4ea2,#000000,:home-deluxe-arena,0,691
+249,elversberg,Elversberg,SV 07 Elversberg,DE,#000000,#ffffff,:ursapharm-arena,0,148
+250,braunschweig,Braunschweig,Eintracht Braunschweig,DE,#ffe500,#0a4ea2,:eintracht-stadion,0,545
+251,munich-1860,Munich 1860,1860 Munich,DE,#6cace4,#ffffff,:olympiastadion-munich,0,820
+252,karlsruhe,Karlsruhe,,DE,#0a4ea2,#ffffff,:wildparkstadion,0,1092
+253,cottbus,Cottbus,Energie Cottbus,DE,#e2001a,#ffffff,:stadion-der-freundschaft,0,626
+254,duisburg,Duisburg,MSV Duisburg,DE,#0a4ea2,#ffffff,:schauinsland-reisen-arena,0,859
+255,hansa-rostock,Hansa Rostock,,DE,#0a7bc1,#ffffff,:ostseestadion,0,773
+256,aachen,Aachen,Alemannia Aachen,DE,#ffe500,#000000,:tivoli-ancien 20090812:tivoli,0,489
+257,dresden,Dresden,Dynamo Dresden,DE,#ffe500,#000000,:rudolf-harbig-stadion,0,478
+258,uerdingen,Uerdingen,,DE,#0a4ea2,#d6001c,:grotenburg-stadion,0,208
+259,ulm,Ulm,,DE,#000000,#ffffff,:donaustadion,0,102
+260,unterhaching,Unterhaching,,DE,#d6001c,#0a4ea2,:sportpark-unterhaching,0,416
+261,benfica,Benfica,SL Benfica|Sport Lisboa e Benfica,PT,#e2001a,#ffffff,:estadio-da-luz,0,1387
+262,porto,Porto,FC Porto,PT,#00428c,#ffffff,:estadio-das-antas 20031116:estadio-do-dragao,0,1397
+263,sp-lisbon,Sporting,Sporting CP|Sporting Clube de Portugal|Sporting,PT,#008057,#ffffff,:jose-alvalade,0,1336
+264,sp-braga,Braga,Sporting Braga|Sporting Clube de Braga|Braga,PT,#e2001a,#ffffff,:1-de-maio 20031230:estadio-municipal-de-braga,0,1281
+265,guimaraes,Guimarães,Vitória Guimarães,PT,#ffffff,#000000,:dom-afonso-henriques,0,1134
+266,boavista,Boavista,Boavista FC,PT,#000000,#ffffff,:estadio-do-bessa,0,902
+267,gil-vicente,Gil Vicente,Gil Vicente FC,PT,#e2001a,#0a4ea2,:cidade-de-barcelos,0,740
+268,famalicao,Famalicão,FC Famalicão,PT,#0a4ea2,#ffffff,:municipal-de-famalicao,0,272
+269,moreirense,Moreirense,Moreirense FC,PT,#0a7d3c,#ffffff,:comendador-joaquim-de-almeida-freitas,0,540
+270,rio-ave,Rio Ave,Rio Ave FC,PT,#0a7d3c,#ffffff,:estadio-dos-arcos,0,843
+271,estoril,Estoril,GD Estoril|GD Estoril Praia,PT,#ffe500,#0a4ea2,:antonio-coimbra-da-mota,0,450
+272,arouca,Arouca,FC Arouca,PT,#ffe500,#0a4ea2,:municipal-de-arouca,0,342
+273,maritimo,Marítimo,CS Marítimo,PT,#0a7d3c,#e2001a,:estadio-dos-barreiros,0,1024
+274,nacional,Nacional,CD Nacional,PT,#000000,#ffffff,:estadio-da-madeira,0,668
+275,setubal,Setúbal,Vitória Setúbal,PT,#0a7d3c,#ffffff,:estadio-do-bonfim,0,758
+276,portimonense,Portimonense,Portimonense SC,PT,#000000,#ffffff,:municipal-de-portimao,0,268
+277,pacos-ferreira,Paços de Ferreira,Paços de Ferreira,PT,#ffe500,#0a7d3c,:capital-do-movel,0,700
+278,santa-clara,Santa Clara,CD Santa Clara,PT,#e2001a,#ffffff,:estadio-de-sao-miguel,0,390
+279,belenenses,Belenenses,Belenenses SAD,PT,#0a4ea2,#ffffff,:estadio-do-restelo 20180701:estadio-nacional,0,810
+280,vizela,Vizela,FC Vizela,PT,#0a4ea2,#ffffff,:estadio-do-vizela,0,102
+281,chaves,Chaves,GD Chaves|Desp. Chaves,PT,#0a4ea2,#e2001a,:municipal-eng-manuel-branco-teixeira,0,340
+282,tondela,Tondela,CD Tondela,PT,#ffe500,#0a7d3c,:joao-cardoso,0,272
+283,farense,Farense,SC Farense,PT,#000000,#ffffff,:sao-luis,0,376
+284,aves,Aves,CD Aves|AVS,PT,#e2001a,#ffffff,:estadio-do-cd-das-aves,0,234
+285,estrela,Estrela,CF Estrela da Amadora|Est Amadora,PT,#0a7d3c,#e2001a,:jose-gomes,0,532
+286,academica,Académica,Académica,PT,#000000,#ffffff,:cidade-de-coimbra,0,518
+287,leiria,Leiria,União de Leiria,PT,#ffffff,#e2001a,:dr-magalhaes-pessoa,0,548
+288,ajax,Ajax,AFC Ajax,NL,#ffffff,#d2122e,:de-meer 19960801:johan-cruyff-arena,0,1461
+289,psv-eindhoven,PSV,PSV,NL,#ed1c24,#ffffff,:philips-stadion,0,1448
+290,feyenoord,Feyenoord,Feyenoord Rotterdam,NL,#e2001a,#ffffff,:de-kuip,0,1338
+291,az-alkmaar,AZ Alkmaar,AZ,NL,#e2001a,#ffffff,:alkmaarderhout 20060801:afas-stadion,0,1206
+292,utrecht,Utrecht,FC Utrecht,NL,#e2001a,#ffffff,:galgenwaard,0,1195
+293,twente,Twente,FC Twente|FC Twente '65,NL,#e2001a,#ffffff,:de-grolsch-veste,0,1224
+294,groningen,Groningue,FC Groningen,NL,#0a7d3c,#ffffff,:oosterpark 20060113:euroborg,0,1070
+295,heerenveen,Heerenveen,SC Heerenveen|sc Heerenveen,NL,#0a4ea2,#ffffff,:abe-lenstra-stadion,0,1224
+296,vitesse,Vitesse,SBV Vitesse,NL,#ffe500,#000000,:monnikenhuize 19980325:gelredome,0,1106
+297,nijmegen,NEC Nimègue,NEC|NEC Nijmegen,NL,#e2001a,#0a7d3c,:goffertstadion,0,964
+298,sparta-rotterdam,Sparta Rotterdam,Sparta,NL,#e2001a,#ffffff,:het-kasteel,0,808
+299,willem-ii,Willem II,Willem II Tilburg,NL,#e2001a,#0a4ea2,:koning-willem-ii-stadion,0,1000
+300,zwolle,PEC Zwolle,PEC Zwolle,NL,#0a4ea2,#ffffff,:mac-park-stadion,0,538
+301,for-sittard,Fortuna Sittard,Fortuna Sittard,NL,#ffe500,#0a7d3c,:fortuna-sittard-stadion,0,540
+302,go-ahead-eagles,Go Ahead Eagles,,NL,#e2001a,#ffe500,:de-adelaarshorst,0,412
+303,heracles,Heracles,Heracles Almelo,NL,#000000,#ffffff,:asito-stadion,0,742
+304,den-haag,ADO La Haye,ADO Den Haag,NL,#ffe500,#0a7d3c,:zuiderpark 20070728:bingoal-stadion,0,608
+305,nac-breda,NAC Breda,,NL,#ffe500,#000000,:rat-verlegh-stadion,0,862
+306,excelsior,Excelsior,SBV Excelsior,NL,#e2001a,#000000,:van-donge-de-roo-stadion,0,476
+307,volendam,Volendam,FC Volendam,NL,#f58113,#ffffff,:kras-stadion,0,340
+308,almere-city,Almere City,Almere City FC,NL,#e2001a,#000000,:yanmar-stadion,0,68
+309,waalwijk,Waalwijk,RKC Waalwijk,NL,#ffe500,#0a4ea2,:mandemakers-stadion,0,812
+310,anderlecht,Anderlecht,RSC Anderlecht,BE,#4b2e83,#ffffff,:lotto-park,0,1292
+311,club-brugge,Club Bruges,Club Brugge KV|Bruges,BE,#0078bf,#000000,:stade-jan-breydel,0,1299
+312,cercle-brugge,Cercle Bruges,Cercle Bruges,BE,#0a7d3c,#000000,:stade-jan-breydel,0,736
+313,standard,Standard de Liège,Standard Liège|Standard de Liège,BE,#e2001a,#ffffff,:stade-de-sclessin,0,1159
+314,genk,Genk,KRC Genk,BE,#0a4ea2,#ffffff,:cegeka-arena,0,1126
+315,gent,La Gantoise,KAA Gent|La Gantoise,BE,#0a4ea2,#ffffff,:jules-ottenstadion 20130717:planet-group-arena,0,1194
+316,antwerp,Antwerp,Royal Antwerp FC,BE,#e2001a,#ffffff,:bosuilstadion,0,598
+317,st-gilloise,Union Saint-Gilloise,Union Saint-Gilloise|Royale Union Saint-Gilloise,BE,#ffe500,#0a4ea2,:stade-joseph-marien,0,222
+318,charleroi,Charleroi,Sporting Charleroi,BE,#000000,#ffffff,:stade-du-pays-de-charleroi,0,1000
+319,mechelen,Malines,KV Mechelen|Malines,BE,#ffe500,#e2001a,:afas-stadion-achter-de-kazerne,0,757
+320,westerlo,Westerlo,KVC Westerlo,BE,#ffe500,#0a4ea2,:het-kuipje,0,737
+321,oud-heverlee-leuven,OH Louvain,OH Louvain,BE,#ffffff,#e2001a,:den-dreef,0,332
+322,st-truiden,Saint-Trond,Sint-Truidense VV|Saint-Trond,BE,#ffe500,#0a4ea2,:stayen,0,885
+323,kortrijk,Courtrai,KV Kortrijk|Courtrai,BE,#e2001a,#ffffff,:guldensporenstadion,0,569
+324,mouscron,Mouscron,Mouscron-Peruwelz|Royal Excel Mouscron,BE,#e2001a,#ffffff,:le-canonnier,0,653
+325,louvieroise,La Louvière,RAAL La Louviére|RAAL La Louvière,BE,#0a7d3c,#ffffff,:easi-arena,0,232
+326,waregem,Zulte Waregem,SV Zulte Waregem,BE,#e2001a,#0a7d3c,:elindus-arena,0,657
+327,eupen,Eupen,KAS Eupen,BE,#000000,#ffffff,:stade-du-kehrweg,0,287
+328,seraing,Seraing,,BE,#e2001a,#000000,:stade-du-pairay,0,102
+329,celtic,Celtic,Celtic FC,SC,#018749,#ffffff,:celtic-park,0,1477
+330,rangers,Rangers,Rangers FC,SC,#1b458f,#ffffff,:ibrox,0,1300
+331,galatasaray,Galatasaray,,TR,#a90432,#fdb912,:rams-park,0,1360
+332,fenerbahce,Fenerbahçe,,TR,#002d72,#ffed00,:sukru-saracoglu,0,1328
+333,besiktas,Beşiktaş,,TR,#000000,#ffffff,:tupras-stadyumu,0,1313
+334,trabzonspor,Trabzonspor,,TR,#7a1b2d,#6cace4,:papara-park,0,1224
+335,olympiakos-piraeus,Olympiakos,Olympiakos|Olympiacos|PAE Olympiakos SFP,GR,#e2001a,#ffffff,:stade-karaiskaki,0,1311
+336,paok-saloniki,PAOK,PAOK,GR,#000000,#ffffff,:stade-de-toumba,0,1220
+337,aek-athen,AEK Athènes,AEK Athènes,GR,#ffe500,#000000,:stade-olympique-d-athenes 20220930:agia-sophia-stadium,0,262
+338,fc-basel-1893,FC Bâle,FC Basel|Bâle,CH,#e2001a,#0a4ea2,:parc-saint-jacques,0,1389
+339,bsc-young-boys,Young Boys,Young Boys,CH,#ffe500,#000000,:wankdorf,0,1163
+340,servette-fc,Servette FC,Servette,CH,#8f1a2d,#ffffff,:stade-de-geneve,0,741
+341,fc-zurich,FC Zürich,Zurich,CH,#ffffff,#0a4ea2,:letzigrund,0,1198
+342,rb-salzburg,RB Salzbourg,FC Red Bull Salzburg|Red Bull Salzburg|Salzbourg,AT,#ffffff,#e2001a,:red-bull-arena-salzbourg,0,1365
+343,sk-sturm-graz,Sturm Graz,Sturm Graz,AT,#000000,#ffffff,:merkur-arena,0,1268
+344,rapid-wien,Rapid Wien,SK Rapid Wien,AT,#0a7d3c,#ffffff,:allianz-stadion,0,36
+345,sparta-praha,Sparta Prague,AC Sparta Praha|Sparta Prague,CZ,#8f1a2d,#ffe500,:epet-arena,0,254
+346,slavia-praha,Slavia Prague,SK Slavia Praha|Slavia Prague,CZ,#e2001a,#ffffff,:fortuna-arena,0,230
+347,viktoria-plzen,Viktoria Plzeň,,CZ,#0a4ea2,#e2001a,:doosan-arena,0,156
+348,dinamo-zagreb,Dinamo Zagreb,GNK Dinamo Zagreb,HR,#0a4ea2,#ffffff,:stade-maksimir,0,292
+349,crvena-zvezda,Étoile rouge,FK Crvena Zvezda|Étoile rouge de Belgrade,RS,#e2001a,#ffffff,:stade-rajko-mitic,0,204
+350,fc-kobenhavn,Copenhague,Copenhague,DK,#ffffff,#0a4ea2,:parken,0,271
+351,malmo-ff,Malmö FF,,SE,#6cace4,#ffffff,:eleda-stadion,0,159
+352,fk-bodo-glimt,Bodø/Glimt,Bodø/Glimt,NO,#ffe500,#000000,:aspmyra,0,104
+353,ferencvarosi-tc,Ferencváros,Ferencváros,HU,#0a7d3c,#ffffff,:groupama-arena,0,163
+354,legia-warszawa,Legia Varsovie,Legia Varsovie,PL,#0a7d3c,#ffffff,:stade-de-l-armee-polonaise,0,210
+355,fc-sion,FC Sion,Sion,CH,#e2001a,#ffffff,:stade-de-tourbillon,0,990
+356,fc-lausanne-sport,FC Lausanne-Sport,Lausanne-Sport|Lausanne|Lausanne Sports|Lausanne Sport,CH,#0a4ea2,#ffffff,:stade-olympique-de-la-pontaise 20201129:stade-de-la-tuiliere,0,682
+357,fc-luzern,FC Luzern,Luzern|Lucerne,CH,#0a4ea2,#ffffff,:swissporarena,0,1069
+358,fc-st-gallen,FC St. Gallen,St Gallen|Sankt Gallen|FC St Gallen|Saint-Gall,CH,#0a7d3c,#ffffff,:kybunpark,0,1096
+359,fc-lugano,FC Lugano,Lugano,CH,#111111,#ffffff,:stadio-cornaredo,0,670
+360,grasshopper,Grasshopper,Grasshoppers|Grasshopper Club Zürich|Grasshopper Zurich|Grasshoppers Zurich|Grasshopper Club,CH,#0a4ea2,#ffffff,:letzigrund,0,1182
+361,fc-thun,FC Thun,Thun|Thoune,CH,#e2001a,#ffffff,:stockhorn-arena,0,652
+362,neuchatel-xamax,Neuchâtel Xamax,Xamax|Neuchatel Xamax|Xamax Neuchâtel,CH,#e2001a,#111111,:stade-de-la-maladiere,0,0
+363,dinamo-kiev,Dynamo Kiev,Dynamo Kyiv|Dynamo Kiev|Dinamo Kyiv|Dynamo Kyjiw,UA,#0a4ea2,#ffffff,:stade-olympique-de-kiev,0,314
+364,shakhtar-donetsk,Shakhtar Donetsk,FK Shakhtar Donetsk|Shaktar Donetsk|Shakhtar,UA,#f58113,#111111,,0,271
+365,zenit-st-petersburg,Zenit St. Petersburg,Zenit|Zenit St Petersburg|Zenit Petersburg|Zenit Saint Petersburg,RU,#0a7bc1,#ffffff,:stade-petrovski 20170422:gazprom-arena,0,189
+366,spartak-moskva,Spartak Moskva,Spartak Moscow|Spartak Moskau,RU,#e2001a,#ffffff,:stade-loujniki 20140905:lukoil-arena,0,182
+367,cska-moskva,CSKA Moskva,CSKA Moscow|CSKA Moskau,RU,#e2001a,#0a4ea2,,0,158
+368,lokomotiv-moskva,Lokomotiv Moskva,Lokomotiv Moscow|Lokomotiv Moskau,RU,#0a7d3c,#e2001a,:rzd-arena,0,128
+369,rosenborg-bk,Rosenborg BK,Rosenborg|Rosenborg Trondheim,NO,#ffffff,#111111,:lerkendal-stadion,0,263
+370,molde-fk,Molde FK,Molde,NO,#0a4ea2,#ffffff,:aker-stadion,0,145
+371,sk-brann,SK Brann,Brann|Brann Bergen,NO,#e2001a,#ffffff,:brann-stadion,0,64
+372,brondby-if,Brøndby IF,Brondby|Brondby IF|Bröndby,DK,#ffd500,#0a4ea2,:brondby-stadion,0,164
+373,fc-midtjylland,FC Midtjylland,Midtjylland,DK,#111111,#e2001a,:mch-arena,0,133
+374,if-elfsborg,IF Elfsborg,Elfsborg|Elfsborg Boras,SE,#ffd500,#111111,:boras-arena,0,102
+375,ifk-goteborg,IFK Göteborg,Göteborg|IFK Goteborg|Goteborg,SE,#0a4ea2,#ffffff,:ullevi,0,77
+376,aik-solna,AIK Solna,AIK|AIK Stockholm,SE,#111111,#ffd500,:rasunda 20130201:strawberry-arena,0,104
+377,lech-poznan,Lech Poznań,Lech Poznan,PL,#0a4ea2,#ffffff,:enea-stadion,0,125
+378,wisla-krakow,Wisła Kraków,Wisla Krakow|Wisla Kraków,PL,#e2001a,#ffffff,:stade-henryk-reyman,0,94
+379,partizan,Partizan,Partizan Belgrade|Partizan Beograd|Partizan Belgrad,RS,#111111,#ffffff,:stadion-partizana,0,234
+380,hajduk-split,Hajduk Split,,HR,#ffffff,#0a4ea2,:stade-de-poljud,0,134
+381,hnk-rijeka,HNK Rijeka,Rijeka,HR,#ffffff,#0a4ea2,:stadion-rujevica,0,104
+382,fcsb,FCSB,Steaua Bucureşti|FC Steaua Bucureşti|Steaua Bucharest|Steaua Bukarest|Steaua Bucuresti|Fcsb,RO,#e2001a,#0a4ea2,,0,285
+383,cfr-cluj,CFR Cluj,Cfr Cluj,RO,#7a1b2d,#ffffff,:stade-dr-constantin-radulescu,0,128
+384,pfc-ludogorets-razgrad,PFC Ludogorets Razgrad,Ludogorets|Ludogorets Razgrad,BG,#0a7d3c,#ffffff,:huvepharma-arena,0,171
+385,austria-wien,Austria Wien,FK Austria Wien|Austria Vienna,AT,#4b2e83,#ffffff,:generali-arena,0,1302
+386,lask,LASK,Lask Linz|LASK Linz,AT,#111111,#ffffff,,0,737
+387,qarabag-fk,Qarabağ FK,Qarabag|Qarabag Agdam|Qarabağ Ağdam FK|Karabakh Agdam|FK Qarabag,AZ,#111111,#ffffff,:stade-tofiq-bahramov,0,202
+388,apoel-nikosia,APOEL Nikosia,APOEL|APOEL Nicosia|Apoel Nicosia,CY,#ffd500,#0a4ea2,:neo-gsp,0,201
+389,omonia-nikosia,Omonia Nikosia,Omonia|Omonia Nicosia|AC Omonia,CY,#0a7d3c,#ffffff,:neo-gsp,0,136
+390,panathinaikos,Panathinaikos,,GR,#0a7d3c,#ffffff,:stade-apostolos-nikolaidis,0,1236
+391,aris-saloniki,Aris Saloniki,Aris|Aris Thessaloniki,GR,#ffd500,#111111,:stade-kleanthis-vikelidis,0,881
+392,istanbul-basaksehir,İstanbul Başakşehir,Istanbul Basaksehir|Basaksehir|Istanbul Bb,TR,#f58113,#0a2a66,:stade-fatih-terim,0,143
+393,slovan-bratislava,Slovan Bratislava,ŠK Slovan Bratislava,SK,#7ab8e6,#ffffff,:narodny-futbalovy-stadion,0,176
+394,hjk-helsinki,HJK Helsinki,HJK,FI,#0a4ea2,#ffffff,:bolt-arena,0,177
+395,fc-bourgoin-jallieu,FC Bourgoin-Jallieu,Bourgoin|Bourgoin-Jallieu|FCBJ,FR,#0a4ea2,#d6001c,:stade-pierre-rajon,0,8
+396,bristol-city,Bristol City,,EN,#e2001a,#ffffff,:ashton-gate,0,1093
+397,doncaster,Doncaster,,EN,#0a4ea2,#ffffff,:keepmoat-stadium,0,329
+398,millwall,Millwall,,EN,#0a2a66,#ffffff,:the-den,0,1202
+399,peterboro,Peterboro,Peterborough United,EN,#0a4ea2,#ffffff,:london-road-stadium,0,362
+400,livingston-fc,Livingston FC,Livingston,SC,#0a4ea2,#ffffff,:almondvale-stadium,0,450
+401,inverness-ct,Inverness CT,Inverness C|Inverness,SC,#0a4ea2,#ffffff,:caledonian-stadium,0,456
+402,dundee-fc,Dundee FC,Dundee,SC,#0a2a66,#ffffff,:dens-park,0,643
+403,dunfermline,Dunfermline,Dunfermline Athletic,SC,#0a4ea2,#ffffff,:east-end-park,0,416
+404,hibernian-fc,Hibernian FC,Hibernian,SC,#0a7d3c,#ffffff,:easter-road,0,1084
+405,falkirk-fc,Falkirk FC,Falkirk,SC,#0a4ea2,#ffffff,:falkirk-stadium,0,297
+406,motherwell-fc,Motherwell FC,Motherwell,SC,#ffb81c,#7a1b2d,:fir-park,0,1224
+407,partick-thistle,Partick Thistle,Partick,SC,#0a4ea2,#ffffff,:firhill-stadium,0,342
+408,st-johnstone-fc,St. Johnstone FC,St Johnstone,SC,#0a4ea2,#ffffff,:mcdiarmid-park,0,809
+409,hamilton-academical,Hamilton Academical,Hamilton,SC,#0a4ea2,#ffffff,:new-douglas-park,0,375
+410,aberdeen-fc,Aberdeen FC,Aberdeen,SC,#e2001a,#ffffff,:pittodrie-stadium,0,1266
+411,kilmarnock-fc,Kilmarnock FC,Kilmarnock,SC,#0a4ea2,#ffffff,:rugby-park,0,1178
+412,st-mirren-fc,St. Mirren FC,St Mirren,SC,#0a4ea2,#ffffff,:st-mirren-park,0,678
+413,dundee-united,Dundee United,Dundee Utd,SC,#f58113,#111111,:tannadice-park,0,995
+414,heart-of-midlothian,Heart of Midlothian,Hearts,SC,#7a1b2d,#ffffff,:tynecastle-stadium,0,1175
+415,ross-county-fc,Ross County FC,Ross County,SC,#0a4ea2,#ffffff,:victoria-park,0,451
+416,charleville,Charleville,,FR,#0a4ea2,#ffffff,,0,42
+417,perpignan,Perpignan,,FR,#0a7d3c,#ffffff,,0,43
+418,wasquehal,Wasquehal,,FR,#6cace4,#ffffff,,0,232
+419,libourne,Libourne,,FR,#f58113,#ffffff,,0,79
+420,ca-bastia,CA Bastia,,FR,#0a4ea2,#ffffff,,0,45
+421,concarneau,Concarneau,,FR,#6cace4,#ffffff,,0,55
+422,logrones,Logrones,,ES,#4b2e83,#ffffff,,0,311
+423,lerida,Lerida,,ES,#f58113,#ffffff,,0,38
+424,merida,Merida,,ES,#f58113,#ffffff,,0,202
+425,extremadura,Extremadura,,ES,#7a1b2d,#ffffff,,0,346
+426,ancona,Ancona,,IT,#4b2e83,#ffffff,,0,270
+427,wattenscheid,Wattenscheid,,DE,#ffd500,#ffffff,,0,185
+428,beira-mar,Beira Mar,,PT,#6cace4,#ffffff,,0,360
+429,salgueiros,Salgueiros,,PT,#ffd500,#ffffff,,0,272
+430,tirsense,Tirsense,,PT,#0a7d3c,#ffffff,,0,68
+431,madeira,Madeira,,PT,#c8102e,#ffffff,,0,34
+432,campomaior,Campomaior,,PT,#111111,#ffffff,,0,34
+433,felgueiras,Felgueiras,,PT,#6cace4,#ffffff,,0,34
+434,leca,Leca,,PT,#0a4ea2,#ffffff,,0,102
+435,espinho,Espinho,,PT,#ffd500,#ffffff,,0,34
+436,campomaiorense,Campomaiorense,,PT,#4b2e83,#ffffff,,0,136
+437,varzim,Varzim,,PT,#0a7d3c,#ffffff,,0,102
+438,alverca,Alverca,,PT,#c8102e,#ffffff,,0,238
+439,penafiel,Penafiel,,PT,#f58113,#ffffff,,0,102
+440,naval,Naval,,PT,#ffd500,#ffffff,,0,184
+441,leixoes,Leixoes,,PT,#111111,#ffffff,,0,94
+442,trofense,Trofense,,PT,#7a1b2d,#ffffff,,0,30
+443,olhanense,Olhanense,,PT,#4b2e83,#ffffff,,0,150
+444,feirense,Feirense,,PT,#7a1b2d,#ffffff,,0,132
+445,uniao-madeira,Uniao Madeira,,PT,#f58113,#ffffff,,0,34
+446,casa-pia,Casa Pia,,PT,#f58113,#ffffff,,0,170
+447,academico-de-viseu-fc,Académico de Viseu FC,,PT,#4b2e83,#ffffff,,0,34
+448,roda-jc,Roda JC,,NL,#6cace4,#ffffff,,0,578
+449,mvv-maastricht,MVV Maastricht,,NL,#f58113,#ffffff,,0,170
+450,cambuur,Cambuur,,NL,#0a7d3c,#ffffff,,0,272
+451,vvv-venlo,VVV Venlo,,NL,#6cace4,#ffffff,,0,332
+452,dordrecht,Dordrecht,,NL,#0a7d3c,#ffffff,,0,68
+453,graafschap,Graafschap,,NL,#0a7d3c,#ffffff,,0,510
+454,den-bosch,Den Bosch,,NL,#6cace4,#ffffff,,0,102
+455,roosendaal,Roosendaal,,NL,#f58113,#ffffff,,0,170
+456,roda,Roda,,NL,#f58113,#ffffff,,0,238
+457,fc-emmen,FC Emmen,,NL,#6cace4,#ffffff,,0,128
+458,telstar-1963,Telstar 1963,,NL,#f58113,#ffffff,,0,68
+459,sc-cambuur-leeuwarden,SC Cambuur-Leeuwarden,,NL,#111111,#ffffff,,0,34
+460,aalst,Aalst,,BE,#c8102e,#ffffff,,0,238
+461,lierse,Lierse,,BE,#c8102e,#ffffff,,0,584
+462,harelbeke,Harelbeke,,BE,#7a1b2d,#ffffff,,0,204
+463,molenbeek,Molenbeek,,BE,#111111,#ffffff,,0,136
+464,beveren,Beveren,,BE,#f58113,#ffffff,,0,372
+465,lommel,Lommel,,BE,#6cace4,#ffffff,,0,212
+466,germinal,Germinal,,BE,#111111,#ffffff,,0,592
+467,lokeren,Lokeren,,BE,#0a4ea2,#ffffff,,0,708
+468,oostende,Oostende,,BE,#c8102e,#ffffff,,0,387
+469,geel,Geel,,BE,#f58113,#ffffff,,0,34
+470,bergen,Bergen,,BE,#c8102e,#ffffff,,0,292
+471,heusden-zolder,Heusden Zolder,,BE,#6cace4,#ffffff,,0,34
+472,fc-brussels,FC Brussels,,BE,#7a1b2d,#ffffff,,0,136
+473,roeselare,Roeselare,,BE,#f58113,#ffffff,,0,164
+474,dender,Dender,,BE,#0a4ea2,#ffffff,,0,68
+475,tubize,Tubize,,BE,#0a4ea2,#ffffff,,0,34
+476,waasland-beveren,Waasland-Beveren,,BE,#c8102e,#ffffff,,0,273
+477,sporting-lokeren,Sporting Lokeren,,BE,#0a7d3c,#ffffff,,0,62
+478,k-beerschot-va,K Beerschot VA,,BE,#111111,#ffffff,,0,70
+479,beerschot-va,Beerschot VA,,BE,#7a1b2d,#ffffff,,0,34
+480,rwd-molenbeek,RWD Molenbeek,,BE,#6cace4,#ffffff,,0,36
+481,fcv-dender-eh,FCV Dender EH,,BE,#0a4ea2,#ffffff,,0,70
+482,tranmere,Tranmere,,EN,#f58113,#ffffff,,0,516
+483,grimsby,Grimsby,,EN,#ffd500,#ffffff,,0,518
+484,notts-county,Notts County,,EN,#7a1b2d,#ffffff,,0,204
+485,oxford,Oxford,,EN,#0a7d3c,#ffffff,,0,419
+486,southend,Southend,,EN,#f58113,#ffffff,,0,322
+487,port-vale,Port Vale,,EN,#4b2e83,#ffffff,,0,385
+488,stockport,Stockport,,EN,#c8102e,#ffffff,,0,322
+489,bury,Bury,,EN,#f58113,#ffffff,,0,173
+490,crewe,Crewe,,EN,#7a1b2d,#ffffff,,0,482
+491,walsall,Walsall,,EN,#111111,#ffffff,,0,301
+492,gillingham,Gillingham,,EN,#f58113,#ffffff,,0,358
+493,preston,Preston,,EN,#7a1b2d,#ffffff,,0,1189
+494,rotherham,Rotherham,,EN,#111111,#ffffff,,0,606
+495,plymouth,Plymouth,,EN,#4b2e83,#ffffff,,0,467
+496,colchester,Colchester,,EN,#7a1b2d,#ffffff,,0,182
+497,scunthorpe,Scunthorpe,,EN,#7a1b2d,#ffffff,,0,225
+498,yeovil,Yeovil,,EN,#0a7d3c,#ffffff,,0,114
+499,milton-keynes-dons,Milton Keynes Dons,,EN,#111111,#ffffff,,0,144
+500,burton,Burton,,EN,#6cace4,#ffffff,,0,166
+501,wycombe,Wycombe,,EN,#f58113,#ffffff,,0,160
+502,wrexham-afc,Wrexham AFC,,EN,#111111,#ffffff,,0,165
+503,lincoln-city-fc,Lincoln City FC,,EN,#111111,#ffffff,,0,135
+504,orense,Orense,,ES,#111111,#ffffff,,0,80
+505,lleida,Lleida,,ES,#ffd500,#ffffff,,0,290
+506,barcelona-b,Barcelona B,,ES,#c8102e,#ffffff,,0,332
+507,ath-madrid-b,Ath Madrid B,,ES,#4b2e83,#ffffff,,0,164
+508,real-madrid-b,Real Madrid B,,ES,#7a1b2d,#ffffff,,0,206
+509,badajoz,Badajoz,,ES,#6cace4,#ffffff,,0,304
+510,toledo,Toledo,,ES,#0a4ea2,#ffffff,,0,175
+511,ecija,Ecija,,ES,#6cace4,#ffffff,,0,38
+512,jaen,Jaen,,ES,#111111,#ffffff,,0,184
+513,mallorca-b,Mallorca B,,ES,#0a4ea2,#ffffff,,0,42
+514,ourense,Ourense,,ES,#4b2e83,#ffffff,,0,48
+515,ferrol,Ferrol,,ES,#7a1b2d,#ffffff,,0,294
+516,u-las-palmas,U.Las Palmas,,ES,#111111,#ffffff,,0,42
+517,poli-ejido,Poli Ejido,,ES,#4b2e83,#ffffff,,0,294
+518,burgos,Burgos,,ES,#4b2e83,#ffffff,,0,274
+519,terrassa,Terrassa,,ES,#4b2e83,#ffffff,,0,136
+520,malaga-b,Malaga B,,ES,#7a1b2d,#ffffff,,0,126
+521,ciudad-de-murcia,Ciudad de Murcia,,ES,#111111,#ffffff,,0,175
+522,algeciras,Algeciras,,ES,#0a7d3c,#ffffff,,0,53
+523,pontevedra,Pontevedra,,ES,#0a7d3c,#ffffff,,0,54
+524,lorca,Lorca,,ES,#0a4ea2,#ffffff,,0,131
+525,castellon,Castellon,,ES,#4b2e83,#ffffff,,0,354
+526,ponferradina,Ponferradina,,ES,#4b2e83,#ffffff,,0,444
+527,vecindario,Vecindario,,ES,#c8102e,#ffffff,,0,45
+528,granada-74,Granada 74,,ES,#ffd500,#ffffff,,0,44
+529,sevilla-b,Sevilla B,,ES,#4b2e83,#ffffff,,0,168
+530,alicante,Alicante,,ES,#0a4ea2,#ffffff,,0,50
+531,cartagena,Cartagena,,ES,#4b2e83,#ffffff,,0,360
+532,real-union,Real Union,,ES,#f58113,#ffffff,,0,63
+533,villarreal-b,Villarreal B,,ES,#4b2e83,#ffffff,,0,210
+534,alcorcon,Alcorcon,,ES,#ffd500,#ffffff,,0,546
+535,alcoyano,Alcoyano,,ES,#4b2e83,#ffffff,,0,67
+536,guadalajara,Guadalajara,,ES,#f58113,#ffffff,,0,89
+537,sabadell,Sabadell,,ES,#0a7d3c,#ffffff,,0,210
+538,mirandes,Mirandes,,ES,#c8102e,#ffffff,,0,545
+539,lugo,Lugo,,ES,#0a4ea2,#ffffff,,0,483
+540,llagostera,Llagostera,,ES,#0a7d3c,#ffffff,,0,84
+541,ath-bilbao-b,Ath Bilbao B,,ES,#7a1b2d,#ffffff,,0,42
+542,reus-deportiu,Reus Deportiu,,ES,#f58113,#ffffff,,0,135
+543,ucam-murcia,UCAM Murcia,,ES,#c8102e,#ffffff,,0,57
+544,leonesa,Leonesa,,ES,#ffd500,#ffffff,,0,42
+545,rayo-majadahonda,Rayo Majadahonda,,ES,#4b2e83,#ffffff,,0,53
+546,fuenlabrada,Fuenlabrada,,ES,#0a7d3c,#ffffff,,0,140
+547,ibiza,Ibiza,,ES,#4b2e83,#ffffff,,0,102
+548,sociedad-b,Sociedad B,,ES,#0a4ea2,#ffffff,,0,84
+549,amorebieta,Amorebieta,,ES,#f58113,#ffffff,,0,98
+550,andorra,Andorra,,ES,#0a7d3c,#ffffff,,0,135
+551,eldense,Eldense,,ES,#0a4ea2,#ffffff,,0,93
+552,racing-ferrol,Racing Ferrol,,ES,#111111,#ffffff,,0,63
+553,cultural-leonesa,Cultural Leonesa,,ES,#4b2e83,#ffffff,,0,73
+554,ad-ceuta-fc,AD Ceuta FC,,ES,#0a7d3c,#ffffff,,0,55
+555,lucchese,Lucchese,,IT,#7a1b2d,#ffffff,,0,76
+556,ravenna,Ravenna,,IT,#4b2e83,#ffffff,,0,194
+557,c-sangro,C. Sangro,,IT,#c8102e,#ffffff,,0,38
+558,f-andria,F. Andria,,IT,#111111,#ffffff,,0,76
+559,cosenza,Cosenza,,IT,#0a4ea2,#ffffff,,0,454
+560,ternana,Ternana,,IT,#c8102e,#ffffff,,0,686
+561,alzano,Alzano,,IT,#6cace4,#ffffff,,0,38
+562,savoia,Savoia,,IT,#7a1b2d,#ffffff,,0,38
+563,fermana,Fermana,,IT,#ffd500,#ffffff,,0,38
+564,pistoiese,Pistoiese,,IT,#7a1b2d,#ffffff,,0,114
+565,cittadella,Cittadella,,IT,#111111,#ffffff,,0,733
+566,triestina,Triestina,,IT,#c8102e,#ffffff,,0,378
+567,albinoleffe,Albinoleffe,,IT,#ffd500,#ffffff,,0,382
+568,avellino,Avellino,,IT,#ffd500,#ffffff,,0,423
+569,arezzo,Arezzo,,IT,#f58113,#ffffff,,0,126
+570,catanzaro,Catanzaro,,IT,#f58113,#ffffff,,0,201
+571,mantova,Mantova,,IT,#4b2e83,#ffffff,,0,286
+572,rimini,Rimini,,IT,#c8102e,#ffffff,,0,168
+573,grosseto,Grosseto,,IT,#0a7d3c,#ffffff,,0,252
+574,gallipoli,Gallipoli,,IT,#4b2e83,#ffffff,,0,42
+575,portogruaro,Portogruaro,,IT,#0a7d3c,#ffffff,,0,42
+576,varese,Varese,,IT,#111111,#ffffff,,0,212
+577,juve-stabia,Juve Stabia,,IT,#c8102e,#ffffff,,0,243
+578,gubbio,Gubbio,,IT,#6cace4,#ffffff,,0,42
+579,nocerina,Nocerina,,IT,#0a7d3c,#ffffff,,0,42
+580,virtus-lanciano,Virtus Lanciano,,IT,#0a4ea2,#ffffff,,0,170
+581,pro-vercelli,Pro Vercelli,,IT,#6cace4,#ffffff,,0,210
+582,latina-calcio,Latina Calcio,,IT,#c8102e,#ffffff,,0,172
+583,trapani-calcio,Trapani Calcio,,IT,#c8102e,#ffffff,,0,210
+584,virtus-entella,Virtus Entella,,IT,#4b2e83,#ffffff,,0,286
+585,ascoli-picchio-fc,Ascoli Picchio FC,,IT,#111111,#ffffff,,0,128
+586,pordenone-calcio,Pordenone Calcio,,IT,#6cace4,#ffffff,,0,116
+587,l-r-vicenza-virtus,L.R. Vicenza Virtus,,IT,#7a1b2d,#ffffff,,0,38
+588,ac-reggiana-1919,AC Reggiana 1919,,IT,#ffd500,#ffffff,,0,114
+589,alessandria,Alessandria,,IT,#0a4ea2,#ffffff,,0,38
+590,sudtirol,Sudtirol,,IT,#0a4ea2,#ffffff,,0,152
+591,feralpisalo,FeralpiSalo,,IT,#f58113,#ffffff,,0,38
+592,lecco,Lecco,,IT,#111111,#ffffff,,0,38
+593,carrarese-calcio,Carrarese Calcio,,IT,#4b2e83,#ffffff,,0,76
+594,chemnitz,Chemnitz,,DE,#4b2e83,#ffffff,,0,174
+595,wuppertaler,Wuppertaler,,DE,#6cace4,#ffffff,,0,47
+596,cz-jena,CZ Jena,,DE,#0a4ea2,#ffffff,,0,208
+597,homburg,Homburg,,DE,#0a4ea2,#ffffff,,0,87
+598,mannheim,Mannheim,,DE,#f58113,#ffffff,,0,276
+599,f-koln,F Koln,,DE,#0a4ea2,#ffffff,,0,242
+600,meppen,Meppen,,DE,#7a1b2d,#ffffff,,0,190
+601,rw-essen,RW Essen,,DE,#0a7d3c,#ffffff,,0,38
+602,saarbrucken,Saarbrucken,,DE,#111111,#ffffff,,0,243
+603,stuttgarter-k,Stuttgarter K,,DE,#ffd500,#ffffff,,0,208
+604,tb-berlin,TB Berlin,,DE,#0a4ea2,#ffffff,,0,106
+605,zwickau,Zwickau,,DE,#4b2e83,#ffffff,,0,136
+606,fsv-frankfurt,FSV Frankfurt,,DE,#c8102e,#ffffff,,0,52
+607,lubeck,Lubeck,,DE,#111111,#ffffff,,0,164
+608,essen,Essen,,DE,#4b2e83,#ffffff,,0,102
+609,gutersloh,Gutersloh,,DE,#111111,#ffffff,,0,107
+610,oldenburg,Oldenburg,,DE,#7a1b2d,#ffffff,,0,40
+611,oberhausen,Oberhausen,,DE,#6cace4,#ffffff,,0,340
+612,offenbach,Offenbach,,DE,#6cace4,#ffffff,,0,136
+613,ahlen,Ahlen,,DE,#6cace4,#ffffff,,0,272
+614,osnabruck,Osnabruck,,DE,#0a7d3c,#ffffff,,0,306
+615,reutlingen,Reutlingen,,DE,#6cace4,#ffffff,,0,112
+616,babelsberg,Babelsberg,,DE,#111111,#ffffff,,0,49
+617,schweinfurt,Schweinfurt,,DE,#6cace4,#ffffff,,0,40
+618,ein-trier,Ein Trier,,DE,#0a7d3c,#ffffff,,0,102
+619,burghausen,Burghausen,,DE,#0a7d3c,#ffffff,,0,170
+620,erzgebirge-aue,Erzgebirge Aue,,DE,#0a4ea2,#ffffff,,0,574
+621,regensburg,Regensburg,,DE,#111111,#ffffff,,0,272
+622,erfurt,Erfurt,,DE,#c8102e,#ffffff,,0,34
+623,siegen,Siegen,,DE,#0a7d3c,#ffffff,,0,34
+624,koblenz,Koblenz,,DE,#c8102e,#ffffff,,0,136
+625,wehen,Wehen,,DE,#ffd500,#ffffff,,0,136
+626,frankfurt-fsv,Frankfurt FSV,,DE,#0a4ea2,#ffffff,,0,272
+627,aalen,Aalen,,DE,#4b2e83,#ffffff,,0,102
+628,sandhausen,Sandhausen,,DE,#111111,#ffffff,,0,403
+629,wurzburger-kickers,Wurzburger Kickers,,DE,#4b2e83,#ffffff,,0,77
+630,magdeburg,Magdeburg,,DE,#f58113,#ffffff,,0,196
+631,jahn-regensburg,Jahn Regensburg,,DE,#f58113,#ffffff,,0,60
+632,preu-en-munster,Preußen Münster,,DE,#6cace4,#ffffff,,0,81
+633,ssv-ulm-1846,SSV Ulm 1846,,DE,#4b2e83,#ffffff,,0,57
+634,raith-rvs,Raith Rvs,,SC,#c8102e,#ffffff,,0,72
+635,gretna,Gretna,,SC,#7a1b2d,#ffffff,,0,40
+636,zeytinburnu,Zeytinburnu,,TR,#ffd500,#ffffff,,0,68
+637,ad-demirspor,Ad. Demirspor,,TR,#ffd500,#ffffff,,0,146
+638,antalya,Antalya,,TR,#f58113,#ffffff,,0,34
+639,ankaragucu,Ankaragucu,,TR,#7a1b2d,#ffffff,,0,792
+640,gaziantepspor,Gaziantepspor,,TR,#7a1b2d,#ffffff,,0,800
+641,bursaspor,Bursaspor,,TR,#4b2e83,#ffffff,,0,804
+642,p-ofisi,P. Ofisi,,TR,#111111,#ffffff,,0,34
+643,denizlispor,Denizlispor,,TR,#0a7d3c,#ffffff,,0,558
+644,genclerbirligi,Genclerbirligi,,TR,#ffd500,#ffffff,,0,940
+645,kocaelispor,Kocaelispor,,TR,#6cace4,#ffffff,,0,388
+646,samsunspor,Samsunspor,,TR,#f58113,#ffffff,,0,562
+647,altay,Altay,,TR,#f58113,#ffffff,,0,276
+648,vanspor,Vanspor,,TR,#c8102e,#ffffff,,0,170
+649,kayseri,Kayseri,,TR,#0a7d3c,#ffffff,,0,102
+650,istanbulspor,Istanbulspor,,TR,#111111,#ffffff,,0,422
+651,eskisehirspor,Eskisehirspor,,TR,#0a7d3c,#ffffff,,0,308
+652,karsiyaka,Karsiyaka,,TR,#0a7d3c,#ffffff,,0,34
+653,antalyaspor,Antalyaspor,,TR,#0a7d3c,#ffffff,,0,878
+654,dardanelspor,Dardanelspor,,TR,#111111,#ffffff,,0,102
+655,sariyer,Sariyer,,TR,#ffd500,#ffffff,,0,34
+656,sekerspor,Sekerspor,,TR,#f58113,#ffffff,,0,34
+657,karabukspor,Karabukspor,,TR,#111111,#ffffff,,0,310
+658,adanaspor,Adanaspor,,TR,#111111,#ffffff,,0,204
+659,erzurum,Erzurum,,TR,#0a7d3c,#ffffff,,0,34
+660,sakaryaspor,Sakaryaspor,,TR,#6cace4,#ffffff,,0,102
+661,erzurumspor,Erzurumspor,,TR,#6cace4,#ffffff,,0,68
+662,goztep,Goztep,,TR,#4b2e83,#ffffff,,0,282
+663,yozgatspor,Yozgatspor,,TR,#c8102e,#ffffff,,0,68
+664,rizespor,Rizespor,,TR,#7a1b2d,#ffffff,,0,560
+665,siirt-jet-pa,Siirt Jet-PA,,TR,#6cace4,#ffffff,,0,34
+666,diyarbakirspor,Diyarbakirspor,,TR,#c8102e,#ffffff,,0,202
+667,malatyaspor,Malatyaspor,,TR,#c8102e,#ffffff,,0,172
+668,elazigspor,Elazigspor,,TR,#f58113,#ffffff,,0,136
+669,konyaspor,Konyaspor,,TR,#f58113,#ffffff,,0,714
+670,a-sebatspor,A. Sebatspor,,TR,#f58113,#ffffff,,0,68
+671,kayserispor,Kayserispor,,TR,#0a4ea2,#ffffff,,0,740
+672,ankaraspor,Ankaraspor,,TR,#7a1b2d,#ffffff,,0,170
+673,erciyesspor,Erciyesspor,,TR,#ffd500,#ffffff,,0,140
+674,sivasspor,Sivasspor,,TR,#0a4ea2,#ffffff,,0,692
+675,manisaspor,Manisaspor,,TR,#f58113,#ffffff,,0,202
+676,buyuksehyr,Buyuksehyr,,TR,#0a4ea2,#ffffff,,0,558
+677,kasimpasa,Kasimpasa,,TR,#c8102e,#ffffff,,0,594
+678,oftasspor,Oftasspor,,TR,#0a7d3c,#ffffff,,0,34
+679,hacettepespor,Hacettepespor,,TR,#0a4ea2,#ffffff,,0,34
+680,bucaspor,Bucaspor,,TR,#111111,#ffffff,,0,34
+681,mersin-idman-yurdu,Mersin Idman Yurdu,,TR,#ffd500,#ffffff,,0,136
+682,orduspor,Orduspor,,TR,#0a4ea2,#ffffff,,0,68
+683,akhisar-belediyespor,Akhisar Belediyespor,,TR,#111111,#ffffff,,0,244
+684,balikesirspor,Balikesirspor,,TR,#c8102e,#ffffff,,0,34
+685,osmanlispor,Osmanlispor,,TR,#ffd500,#ffffff,,0,118
+686,alanyaspor,Alanyaspor,,TR,#0a4ea2,#ffffff,,0,359
+687,yeni-malatyaspor,Yeni Malatyaspor,,TR,#c8102e,#ffffff,,0,184
+688,erzurum-bb,Erzurum BB,,TR,#7a1b2d,#ffffff,,0,74
+689,gaziantep,Gaziantep,,TR,#0a4ea2,#ffffff,,0,256
+690,karagumruk,Karagumruk,,TR,#4b2e83,#ffffff,,0,152
+691,hatayspor,Hatayspor,,TR,#6cace4,#ffffff,,0,188
+692,giresunspor,Giresunspor,,TR,#ffd500,#ffffff,,0,74
+693,umraniyespor,Umraniyespor,,TR,#c8102e,#ffffff,,0,36
+694,pendikspor,Pendikspor,,TR,#ffd500,#ffffff,,0,38
+695,goztepe,Göztepe,,TR,#ffd500,#ffffff,,0,70
+696,adana-demirspor,Adana Demirspor,,TR,#f58113,#ffffff,,0,42
+697,eyupspor,Eyüpspor,,TR,#c8102e,#ffffff,,0,70
+698,caykur-rizespor,Çaykur Rizespor,,TR,#c8102e,#ffffff,,0,70
+699,bodrum-fk,Bodrum FK,,TR,#6cace4,#ffffff,,0,36
+700,fatih-karagumruk,Fatih Karagümrük,,TR,#0a4ea2,#ffffff,,0,34
+701,aek,AEK,,GR,#c8102e,#ffffff,,0,860
+702,athinaikos,Athinaikos,,GR,#ffd500,#ffffff,,0,166
+703,apollon,Apollon,,GR,#c8102e,#ffffff,,0,334
+704,doxa,Doxa,,GR,#ffd500,#ffffff,,0,34
+705,edessaikos,Edessaikos,,GR,#ffd500,#ffffff,,0,102
+706,levadiakos,Levadiakos,,GR,#6cace4,#ffffff,,0,497
+707,ethnikos,Ethnikos,,GR,#4b2e83,#ffffff,,0,68
+708,ofi,OFI,,GR,#ffd500,#ffffff,,0,621
+709,iraklis,Iraklis,,GR,#f58113,#ffffff,,0,522
+710,ionikos,Ionikos,,GR,#7a1b2d,#ffffff,,0,476
+711,larisa,Larisa,,GR,#ffd500,#ffffff,,0,374
+712,kavala,Kavala,,GR,#111111,#ffffff,,0,230
+713,xanthi,Xanthi,,GR,#7a1b2d,#ffffff,,0,821
+714,panionios,Panionios,,GR,#0a7d3c,#ffffff,,0,747
+715,kalamata,Kalamata,,GR,#0a7d3c,#ffffff,,0,168
+716,paniliakos,Paniliakos,,GR,#ffd500,#ffffff,,0,230
+717,panahaiki,Panahaiki,,GR,#0a4ea2,#ffffff,,0,222
+718,kastoria,Kastoria,,GR,#6cace4,#ffffff,,0,34
+719,veroia,Veroia,,GR,#4b2e83,#ffffff,,0,102
+720,ethnikos-piraeus,Ethnikos Piraeus,,GR,#f58113,#ffffff,,0,68
+721,proodeytiki,Proodeytiki,,GR,#111111,#ffffff,,0,102
+722,ethnikos-asteras,Ethnikos Asteras,,GR,#111111,#ffffff,,0,68
+723,eleysina,Eleysina,,GR,#ffd500,#ffffff,,0,34
+724,trikala,Trikala,,GR,#7a1b2d,#ffffff,,0,34
+725,eth-asteras,Eth Asteras,,GR,#0a7d3c,#ffffff,,0,56
+726,yiannina,Yiannina,,GR,#7a1b2d,#ffffff,,0,30
+727,akratitos,Akratitos,,GR,#6cace4,#ffffff,,0,116
+728,egaleo,Egaleo,,GR,#ffd500,#ffffff,,0,176
+729,kalithea,Kalithea,,GR,#c8102e,#ffffff,,0,120
+730,proodeftiki,Proodeftiki,,GR,#7a1b2d,#ffffff,,0,60
+731,giannina,Giannina,,GR,#c8102e,#ffffff,,0,413
+732,chalkidona,Chalkidona,,GR,#111111,#ffffff,,0,60
+733,ergotelis,Ergotelis,,GR,#6cace4,#ffffff,,0,278
+734,kalamaria,Kalamaria,,GR,#ffd500,#ffffff,,0,120
+735,kerkyra,Kerkyra,,GR,#0a4ea2,#ffffff,,0,244
+736,atromitos,Atromitos,,GR,#ffd500,#ffffff,,0,639
+737,asteras-tripolis,Asteras Tripolis,,GR,#f58113,#ffffff,,0,620
+738,veria,Veria,,GR,#ffd500,#ffffff,,0,188
+739,panthrakikos,Panthrakikos,,GR,#0a7d3c,#ffffff,,0,188
+740,panserraikos,Panserraikos,,GR,#0a4ea2,#ffffff,,0,155
+741,thrasyvoulos,Thrasyvoulos,,GR,#ffd500,#ffffff,,0,30
+742,olympiakos-volou,Olympiakos Volou,,GR,#0a4ea2,#ffffff,,0,30
+743,panetolikos,Panetolikos,,GR,#0a4ea2,#ffffff,,0,445
+744,doxa-dramas,Doxa Dramas,,GR,#111111,#ffffff,,0,30
+745,platanias,Platanias,,GR,#c8102e,#ffffff,,0,188
+746,kallonis,Kallonis,,GR,#f58113,#ffffff,,0,98
+747,niki-volos,Niki Volos,,GR,#111111,#ffffff,,0,33
+748,lamia,Lamia,,GR,#f58113,#ffffff,,0,264
+749,pas-giannina,PAS Giannina,,GR,#c8102e,#ffffff,,0,34
+750,apollon-smyrnis,Apollon Smyrnis,,GR,#f58113,#ffffff,,0,32
+751,ae-larissa,AE Lárissa,,GR,#4b2e83,#ffffff,,0,66
+752,panionios-gss,Panionios GSS,,GR,#7a1b2d,#ffffff,,0,54
+753,ofi-heraklion,OFI Heraklion,,GR,#6cace4,#ffffff,,0,88
+754,ofi-crete,OFI Crete,,GR,#111111,#ffffff,,0,168
+755,volos-nfc,Volos NFC,,GR,#0a7d3c,#ffffff,,0,230
+756,kifisia,Kifisia,,GR,#111111,#ffffff,,0,33
+757,gs-kallithea,GS Kallithea,,GR,#4b2e83,#ffffff,,0,36
+758,ae-kifisias,AE Kifisias,,GR,#f58113,#ffffff,,0,26
+759,otelul-galati,Oţelul Galaţi,,,#0a7d3c,#ffffff,,0,6
+760,bate-borisov,BATE Borisov,,,#4b2e83,#ffffff,,0,24
+761,fc-nordsj-lland,FC Nordsjælland,,,#0a7d3c,#ffffff,,0,40
+762,nk-maribor,NK Maribor,,,#6cace4,#ffffff,,0,188
+763,fk-astana,FK Astana,,,#ffd500,#ffffff,,0,117
+764,maccabi-tel-aviv,Maccabi Tel Aviv,,,#7a1b2d,#ffffff,,0,198
+765,fk-rostov,FK Rostov,,,#0a4ea2,#ffffff,,0,25
+766,fk-krasnodar,FK Krasnodar,,,#7a1b2d,#ffffff,,0,72
+767,cska-sofia,CSKA Sofia,,,#111111,#ffffff,,0,135
+768,dundalk-fc,Dundalk FC,,,#0a7d3c,#ffffff,,0,59
+769,hapoel-be-er-sheva,Hapoel Be'er Sheva,,,#f58113,#ffffff,,0,91
+770,zorya-lugansk,Zorya Lugansk,,,#6cace4,#ffffff,,0,18
+771,wolfsberger-ac,Wolfsberger AC,,,#ffd500,#ffffff,,0,477
+772,slovan-liberec,Slovan Liberec,,,#111111,#ffffff,,0,109
+773,fc-sheriff,FC Sheriff,,,#111111,#ffffff,,0,179
+774,fc-alashkert,FC Alashkert,,,#c8102e,#ffffff,,0,42
+775,fc-flora,FC Flora,,,#7a1b2d,#ffffff,,0,91
+776,anorthosis-famagusta,Anorthosis Famagusta,,,#c8102e,#ffffff,,0,6
+777,randers-fc,Randers FC,,,#0a7d3c,#ffffff,,0,34
+778,fk-jablonec,FK Jablonec,,,#7a1b2d,#ffffff,,0,39
+779,maccabi-haifa,Maccabi Haifa,,,#111111,#ffffff,,0,154
+780,lincoln-red-imps,Lincoln Red Imps,,,#0a4ea2,#ffffff,,0,58
+781,ns-mura,NŠ Mura,,,#7a1b2d,#ffffff,,0,6
+782,fk-kairat,FK Kairat,,,#f58113,#ffffff,,0,73
+783,fk-rfs,FK RFS,,,#111111,#ffffff,,0,30
+784,silkeborg-if,Silkeborg IF,,,#6cace4,#ffffff,,0,46
+785,1-fc-slovacko,1. FC Slovácko,,,#111111,#ffffff,,0,20
+786,fc-vaduz,FC Vaduz,,,#111111,#ffffff,,0,284
+787,apollon-limassol,Apollon Limassol,,,#ffd500,#ffffff,,0,6
+788,sk-dnipro-1,SK Dnipro-1,,,#ffd500,#ffffff,,0,20
+789,shamrock-rovers,Shamrock Rovers,,,#c8102e,#ffffff,,0,92
+790,djurgardens-if,Djurgårdens IF,,,#c8102e,#ffffff,,0,70
+791,kf-ballkani,KF Ballkani,,,#6cace4,#ffffff,,0,38
+792,fk-zalgiris,FK Žalgiris,,,#0a4ea2,#ffffff,,0,107
+793,pyunik-fc,Pyunik FC,,,#111111,#ffffff,,0,94
+794,aek-larnaca,AEK Larnaca,,,#0a7d3c,#ffffff,,0,82
+795,olimpija-ljubljana,Olimpija Ljubljana,,,#0a4ea2,#ffffff,,0,28
+796,ki-klaksvik,KÍ Klaksvík,,,#111111,#ffffff,,0,20
+797,brei-ablik,Breiðablik,,,#111111,#ffffff,,0,18
+798,zrinjski-mostar,Zrinjski Mostar,,,#0a7d3c,#ffffff,,0,20
+799,fk-cukaricki,FK Čukarički,,,#4b2e83,#ffffff,,0,40
+800,spartak-trnava,Spartak Trnava,,,#111111,#ffffff,,0,112
+801,tsc-backa-topola,TSC Bačka Topola,,,#7a1b2d,#ffffff,,0,16
+802,aris-limassol,Aris Limassol,,,#6cace4,#ffffff,,0,18
+803,rakow-czestochowa,Raków Częstochowa,,,#0a4ea2,#ffffff,,0,32
+804,bk-hacken,BK Häcken,,,#4b2e83,#ffffff,,0,56
+805,fk-panevezys,FK Panevėžys,,,#111111,#ffffff,,0,16
+806,hamrun-spartans,Hamrun Spartans,,,#7a1b2d,#ffffff,,0,28
+807,the-new-saints,The New Saints,,,#f58113,#ffffff,,0,95
+808,fk-decic-tuzi,FK Dečić Tuzi,,,#6cace4,#ffffff,,0,10
+809,ue-santa-coloma,UE Santa Coloma,,,#111111,#ffffff,,0,26
+810,vikingur-reykjavik,Víkingur Reykjavík,,,#f58113,#ffffff,,0,36
+811,ss-virtus,SS Virtus,,,#4b2e83,#ffffff,,0,14
+812,fk-ordabasy,FK Ordabasy,,,#4b2e83,#ffffff,,0,8
+813,cs-petrocub,CS Petrocub,,,#f58113,#ffffff,,0,18
+814,nk-celje,NK Celje,,,#0a4ea2,#ffffff,,0,60
+815,fc-struga,FC Struga,,,#7a1b2d,#ffffff,,0,14
+816,larne-fc,Larne FC,,,#6cace4,#ffffff,,0,33
+817,fc-differdange-03,FC Differdange 03,,,#0a4ea2,#ffffff,,0,52
+818,dinamo-batumi,Dinamo Batumi,,,#111111,#ffffff,,0,22
+819,dinamo-minsk,Dinamo Minsk,,,#6cace4,#ffffff,,0,132
+820,borac-banja-luka,Borac Banja Luka,,,#111111,#ffffff,,0,41
+821,egnatia-rrogozhine,Egnatia Rrogozhine,,,#c8102e,#ffffff,,0,16
+822,jagiellonia-bialystok,Jagiellonia Białystok,,,#4b2e83,#ffffff,,0,44
+823,fc-noah,FC Noah,,,#6cace4,#ffffff,,0,32
+824,fk-mlada-boleslav,FK Mladá Boleslav,,,#0a4ea2,#ffffff,,0,54
+825,paphos-fc,Paphos FC,,,#111111,#ffffff,,0,26
+826,velez-mostar,Velež Mostar,,,#6cace4,#ffffff,,0,2
+827,inter-club-d-escaldes,Inter Club d'Escaldes,,,#111111,#ffffff,,0,25
+828,fk-auda,FK Auda,,,#4b2e83,#ffffff,,0,14
+829,b36-torshavn,B36 Tórshavn,,,#4b2e83,#ffffff,,0,2
+830,fa-siauliai,FA Šiauliai,,,#0a4ea2,#ffffff,,0,2
+831,fci-levadia,FCI Levadia,,,#7a1b2d,#ffffff,,0,85
+832,kf-malisheva,KF Malisheva,,,#f58113,#ffffff,,0,6
+833,fk-buducnost-podgorica,FK Budućnost Podgorica,,,#7a1b2d,#ffffff,,0,8
+834,fk-aktobe,FK Aktobe,,,#0a7d3c,#ffffff,,0,56
+835,fk-sarajevo,FK Sarajevo,,,#0a4ea2,#ffffff,,0,74
+836,fk-liepaja,FK Liepāja,,,#0a4ea2,#ffffff,,0,22
+837,vikingur,Víkingur,,,#0a7d3c,#ffffff,,0,40
+838,fcb-magpies,FCB Magpies,,,#c8102e,#ffffff,,0,6
+839,derry-city,Derry City,,,#f58113,#ffffff,,0,38
+840,nk-bravo,NK Bravo,,,#c8102e,#ffffff,,0,8
+841,connah-s-quay-nomads,Connah's Quay Nomads,,,#ffd500,#ffffff,,0,2
+842,kf-shkendija-79,KF Shkëndija 79,,,#f58113,#ffffff,,0,10
+843,jk-tallinna-kalev,JK Tallinna Kalev,,,#f58113,#ffffff,,0,2
+844,fc-urartu,FC Urartu,,,#ffd500,#ffffff,,0,40
+845,atletic-escaldes,Atlétic Escaldes,,,#7a1b2d,#ffffff,,0,11
+846,f91-dudelange,F91 Dudelange,,,#6cace4,#ffffff,,0,96
+847,floriana-fc,Floriana FC,,,#f58113,#ffffff,,0,38
+848,sp-tre-penne,SP Tre Penne,,,#111111,#ffffff,,0,24
+849,torpedo-belaz-zhodino,Torpedo-BelAZ Zhodino,,,#ffd500,#ffffff,,0,6
+850,fc-milsami,FC Milsami,,,#111111,#ffffff,,0,48
+851,torpedo-kutaisi,Torpedo Kutaisi,,,#ffd500,#ffffff,,0,54
+852,kf-tirane,KF Tiranë,,,#0a4ea2,#ffffff,,0,2
+853,una-strassen,UNA Strassen,,,#0a7d3c,#ffffff,,0,6
+854,kuopion-ps,Kuopion PS,,,#f58113,#ffffff,,0,12
+855,vaasan-ps,Vaasan PS,,,#4b2e83,#ffffff,,0,2
+856,caernarfon-town,Caernarfon Town,,,#c8102e,#ffffff,,0,4
+857,crusaders-fc,Crusaders FC,,,#7a1b2d,#ffffff,,0,46
+858,bala-town,Bala Town,,,#ffd500,#ffffff,,0,19
+859,paide-linnameeskond,Paide Linnameeskond,,,#111111,#ffffff,,0,10
+860,fk-partizani,FK Partizani,,,#111111,#ffffff,,0,6
+861,marsaxlokk-fc,Marsaxlokk FC,,,#ffd500,#ffffff,,0,12
+862,gfk-tikvesh,GFK Tikvesh,,,#7a1b2d,#ffffff,,0,4
+863,sp-la-fiorita,SP La Fiorita,,,#6cace4,#ffffff,,0,32
+864,fk-isloch-minsk,FK Isloch Minsk,,,#4b2e83,#ffffff,,0,2
+865,shelbourne-fc,Shelbourne FC,,,#4b2e83,#ffffff,,0,44
+866,st-joseph-s-fc,St. Joseph's FC,,,#7a1b2d,#ffffff,,0,20
+867,fk-mornar,FK Mornar,,,#0a4ea2,#ffffff,,0,10
+868,dinamo-tbilisi,Dinamo Tbilisi,,,#c8102e,#ffffff,,0,122
+869,valur-reykjavik,Valur Reykjavík,,,#f58113,#ffffff,,0,36
+870,fk-vllaznia,FK Vllaznia,,,#111111,#ffffff,,0,6
+871,umf-stjarnan,UMF Stjarnan,,,#0a4ea2,#ffffff,,0,28
+872,linfield-fc,Linfield FC,,,#f58113,#ffffff,,0,95
+873,riga-fc,Riga FC,,,#7a1b2d,#ffffff,,0,50
+874,slask-wroclaw,Śląsk Wrocław,,,#ffd500,#ffffff,,0,32
+875,cliftonville-fc,Cliftonville FC,,,#111111,#ffffff,,0,42
+876,tromso-il,Tromsø IL,,,#f58113,#ffffff,,0,4
+877,sumgayit-fk,Sumgayıt FK,,,#7a1b2d,#ffffff,,0,2
+878,fehervar-fc,Fehérvár FC,,,#0a7d3c,#ffffff,,0,79
+879,ilves-tampere,Ilves Tampere,,,#c8102e,#ffffff,,0,8
+880,fk-transinvest,FK TransINVEST,,,#0a4ea2,#ffffff,,0,2
+881,sliema-wanderers,Sliema Wanderers,,,#6cace4,#ffffff,,0,38
+882,fc-iberia-1999,FC Iberia 1999,,,#f58113,#ffffff,,0,20
+883,zira-fk,Zira FK,,,#0a4ea2,#ffffff,,0,16
+884,fc-dac-1904,FC DAC 1904,,,#111111,#ffffff,,0,24
+885,fc-zimbru,FC Zimbru,,,#c8102e,#ffffff,,0,74
+886,fc-ararat-armenia,FC Ararat-Armenia,,,#ffd500,#ffffff,,0,25
+887,polissya-zhytomyr,Polissya Zhytomyr,,,#f58113,#ffffff,,0,8
+888,puskas-fc,Puskás FC,,,#4b2e83,#ffffff,,0,14
+889,progres-niedercorn,Progrès Niedercorn,,,#4b2e83,#ffffff,,0,25
+890,cherno-more-varna,Cherno More Varna,,,#0a4ea2,#ffffff,,0,20
+891,banik-ostrava,Baník Ostrava,,,#c8102e,#ffffff,,0,22
+892,kf-llapi,KF Llapi,,,#0a4ea2,#ffffff,,0,8
+893,sabah-fk,Sabah FK,,,#c8102e,#ffffff,,0,16
+894,cska-1948-sofia,CSKA 1948 Sofia,,,#c8102e,#ffffff,,0,10
+895,neman-grodno,Neman Grodno,,,#6cace4,#ffffff,,0,24
+896,nk-osijek,NK Osijek,,,#4b2e83,#ffffff,,0,53
+897,tobyl-kostanay,Tobyl Kostanay,,,#0a7d3c,#ffffff,,0,52
+898,fk-radnicki-1923,FK Radnički 1923,,,#c8102e,#ffffff,,0,4
+899,paksi-se,Paksi SE,,,#4b2e83,#ffffff,,0,14
+900,cs-universitatea-craiova,CS Universitatea Craiova,,,#f58113,#ffffff,,0,8
+901,st-patrick-s-athletic,St Patrick's Athletic,,,#111111,#ffffff,,0,66
+902,hb-torshavn,HB Tórshavn,,,#f58113,#ffffff,,0,4
+903,drita-gjilan,Drita Gjilan,,,#6cace4,#ffffff,,0,6
+904,mfk-ruzomberok,MFK Ružomberok,,,#7a1b2d,#ffffff,,0,30
+905,fc-corvinul-hunedoara,FC Corvinul Hunedoara,,,#ffd500,#ffffff,,0,6
+906,maccabi-petach-tikva,Maccabi Petach-Tikva,,,#c8102e,#ffffff,,0,23
+907,botev-plovdiv,Botev Plovdiv,,,#4b2e83,#ffffff,,0,32
+908,vojvodina,Vojvodina,,,#111111,#ffffff,,0,75
+909,kryvbas-kryvyi-rih,Kryvbas Kryvyi Rih,,,#c8102e,#ffffff,,0,4
+910,kf-drita,KF Drita,,,#111111,#ffffff,,0,32
+911,pafos-fc,Pafos FC,,,#6cace4,#ffffff,,0,25
+912,haverfordwest-county,Haverfordwest County,,,#0a7d3c,#ffffff,,0,8
+913,sjk-seinajoki,SJK Seinäjoki,,,#111111,#ffffff,,0,2
+914,kauno-zalgiris,Kauno Žalgiris,,,#111111,#ffffff,,0,16
+915,penybont-fc,Penybont FC,,,#f58113,#ffffff,,0,4
+916,rfcu-luxemburg,RFCU Luxemburg,,,#ffd500,#ffffff,,0,2
+917,dila-gori,Dila Gori,,,#c8102e,#ffffff,,0,4
+918,jk-nomme-kalju,JK Nõmme Kalju,,,#6cace4,#ffffff,,0,45
+919,bfc-daugavpils,BFC Daugavpils,,,#0a7d3c,#ffffff,,0,4
+920,birkirkara-fc,Birkirkara FC,,,#111111,#ffffff,,0,62
+921,sileks-kratovo,Sileks Kratovo,,,#f58113,#ffffff,,0,2
+922,fk-rabotnicki,FK Rabotnički,,,#ffd500,#ffffff,,0,62
+923,zeljeznicar-sarajevo,Željezničar Sarajevo,,,#7a1b2d,#ffffff,,0,2
+924,fc-koper,FC Koper,,,#ffd500,#ffffff,,0,36
+925,vardar-skopje,Vardar Skopje,,,#7a1b2d,#ffffff,,0,66
+926,fk-sutjeska,FK Sutjeska,,,#c8102e,#ffffff,,0,40
+927,dinamo-brest,Dinamo Brest,,,#ffd500,#ffffff,,0,14
+928,nsi-runavik,NSÍ Runavík,,,#0a4ea2,#ffffff,,0,2
+929,fc-hegelmann,FC Hegelmann,,,#6cace4,#ffffff,,0,4
+930,sp-tre-fiori,SP Tre Fiori,,,#6cace4,#ffffff,,0,19
+931,fc-santa-coloma,FC Santa Coloma,,,#0a4ea2,#ffffff,,0,53
+932,ka-akureyri,KA Akureyri,,,#111111,#ffffff,,0,2
+933,fc-dinamo-city,FC Dinamo City,,,#4b2e83,#ffffff,,0,26
+934,banga-gargzdai,Banga Gargždai,,,#7a1b2d,#ffffff,,0,2
+935,gyori-eto-fc,Győri ETO FC,,,#4b2e83,#ffffff,,0,28
+936,universitatea-cluj,Universitatea Cluj,,,#4b2e83,#ffffff,,0,6
+937,hibernians-fc,Hibernians FC,,,#111111,#ffffff,,0,59
+938,arda-kardzhali,Arda Kardzhali,,,#ffd500,#ffffff,,0,8
+939,araz-naxcivan-pfk,Araz-Naxçıvan PFK,,,#6cace4,#ffffff,,0,4
+940,viking-fk,Viking FK,,,#f58113,#ffffff,,0,49
+941,hammarby-if,Hammarby IF,,,#0a4ea2,#ffffff,,0,33
+942,fk-novi-pazar,FK Novi Pazar,,,#7a1b2d,#ffffff,,0,2
+943,fk-oleksandriya,FK Oleksandriya,,,#0a4ea2,#ffffff,,0,14
+944,dungannon-swifts,Dungannon Swifts,,,#f58113,#ffffff,,0,6
+945,fc-kosice,FC Košice,,,#0a4ea2,#ffffff,,0,20
+946,nk-varazdin,NK Varaždin,,,#ffd500,#ffffff,,0,36
+947,spaeri-fc,Spaeri FC,,,#ffd500,#ffffff,,0,2
+948,beitar-jerusalem,Beitar Jerusalem,,,#0a4ea2,#ffffff,,0,62
+949,fc-prishtina,FC Prishtina,,,#f58113,#ffffff,,0,20
+950,msk-zilina,MŠK Žilina,,,#f58113,#ffffff,,0,88
+951,levski-sofia,Levski Sofia,,,#4b2e83,#ffffff,,0,138
+952,fredrikstad-fk,Fredrikstad FK,,,#ffd500,#ffffff,,0,8
+953,sigma-olomouc,Sigma Olomouc,,,#4b2e83,#ffffff,,0,46
+954,skonto-fc,Skonto FC,,,#ffd500,#ffffff,,0,74
+955,olimpija,Olimpija,,,#0a4ea2,#ffffff,,0,103
+956,cwmbran-town,Cwmbran Town,,EN,#f58113,#ffffff,,0,10
+957,cork-city,Cork City,,,#ffd500,#ffffff,,0,56
+958,avenir-beggen,Avenir Beggen,,,#c8102e,#ffffff,,0,10
+959,b68,B68,,,#0a4ea2,#ffffff,,0,12
+960,fc-aarau,FC Aarau,,CH,#f58113,#ffffff,,0,687
+961,fk-ekranas,FK Ekranas,,,#4b2e83,#ffffff,,0,48
+962,partizani-tirana,Partizani Tirana,,,#111111,#ffffff,,0,55
+963,ia,ÍA,,,#f58113,#ffffff,,0,40
+964,budapest-honved,Budapest Honved,,HU,#4b2e83,#ffffff,,0,45
+965,dunakanyar-vac-fc,Dunakanyar Vac FC,,HU,#111111,#ffffff,,0,4
+966,aab,AaB,,DK,#7a1b2d,#ffffff,,0,71
+967,anorthosis,Anorthosis,,CY,#6cace4,#ffffff,,0,101
+968,widzew-lodz,Widzew Łódź,,PL,#c8102e,#ffffff,,0,25
+969,alania-vladikavkaz,Alania Vladikavkaz,,RU,#0a4ea2,#ffffff,,0,18
+970,rapid,Rapid,,AT,#0a4ea2,#ffffff,,0,1333
+971,kareda-kaunas,Kareda Kaunas,,,#0a4ea2,#ffffff,,0,6
+972,barry-town-united,Barry Town United,,EN,#7a1b2d,#ffffff,,0,24
+973,sileks,Sileks,,,#ffd500,#ffffff,,0,19
+974,lantana-tallinn,Lantana Tallinn,,,#4b2e83,#ffffff,,0,8
+975,fc-jazz-pori,FC Jazz Pori,,FI,#f58113,#ffffff,,0,16
+976,fc-tiraspol,FC Tiraspol,,,#0a7d3c,#ffffff,,0,24
+977,slavia,Slavia,,,#ffd500,#ffffff,,0,8
+978,gi-goeta,Gi Goeta,,,#ffd500,#ffffff,,0,20
+979,jeunesse-esch,Jeunesse Esch,,,#0a4ea2,#ffffff,,0,32
+980,mtk,MTK,,HU,#0a4ea2,#ffffff,,0,44
+981,neftci,Neftçi,,AZ,#0a4ea2,#ffffff,,0,79
+982,valletta-fc,Valletta FC,,,#111111,#ffffff,,0,64
+983,b36,B36,,,#c8102e,#ffffff,,0,62
+984,vllaznia-shkoder,Vllaznia Shkodër,,,#0a7d3c,#ffffff,,0,46
+985,fk-yerevan,FK Yerevan,,,#111111,#ffffff,,0,6
+986,ofk-beograd,OFK Beograd,,RS,#0a7d3c,#ffffff,,0,23
+987,ibv,ÍBV,,,#6cace4,#ffffff,,0,24
+988,pfc-litex-lovech,PFC Litex Lovech,,BG,#111111,#ffffff,,0,73
+989,halmstad,Halmstad,,SE,#f58113,#ffffff,,0,38
+990,lks-lodz,LKS Lodz,,PL,#4b2e83,#ffffff,,0,10
+991,kapaz,Kapaz,,AZ,#0a4ea2,#ffffff,,0,12
+992,ujpest,Újpest,,HU,#4b2e83,#ffffff,,0,36
+993,tirana,Tirana,,,#0a7d3c,#ffffff,,0,57
+994,fk-sloga-jugomagnat,FK Sloga Jugomagnat,,,#f58113,#ffffff,,0,12
+995,araks-ararat,Araks Ararat,,,#f58113,#ffffff,,0,8
+996,glentoran,Glentoran,,,#0a4ea2,#ffffff,,0,38
+997,hb,HB,,,#7a1b2d,#ffffff,,0,59
+998,haka,Haka,,FI,#0a4ea2,#ffffff,,0,46
+999,hapoel-haifa,Hapoel Haifa,,IL,#111111,#ffffff,,0,22
+1000,rapid-bucuresti,Rapid Bucureşti,,RO,#6cace4,#ffffff,,0,74
+1001,teplice,Teplice,,CZ,#7a1b2d,#ffffff,,0,32
+1002,ki,KÍ,,,#6cace4,#ffffff,,0,62
+1003,llansantffraid,Llansantffraid,,EN,#6cace4,#ffffff,,0,4
+1004,kr,KR,,,#6cace4,#ffffff,,0,59
+1005,nk-brotnjo,Nk Brotnjo,,,#6cace4,#ffffff,,0,6
+1006,shirak,Shirak,,,#111111,#ffffff,,0,38
+1007,bate,BATE,,,#ffd500,#ffffff,,0,179
+1008,shamkir-fk,Shamkir FK,,AZ,#7a1b2d,#ffffff,,0,10
+1009,inter-bratislava,Inter Bratislava,,SK,#ffd500,#ffffff,,0,26
+1010,helsingborgs-if,Helsingborgs If,,SE,#111111,#ffffff,,0,68
+1011,dinamo-bucuresti,Dinamo Bucureşti,,RO,#4b2e83,#ffffff,,0,82
+1012,polonia-warszawa,Polonia Warszawa,,PL,#111111,#ffffff,,0,37
+1013,hapoel-tel-aviv,Hapoel Tel Aviv,,IL,#111111,#ffffff,,0,110
+1014,dunaujvaros-fc,Dunaujvaros FC,,HU,#0a7d3c,#ffffff,,0,8
+1015,fc-wacker-innsbruck,FC Wacker Innsbruck,,AT,#f58113,#ffffff,,0,673
+1016,herfolge-bk,Herfolge Bk,,DK,#0a7d3c,#ffffff,,0,8
+1017,tsv-1860-muenchen,TSV 1860 Muenchen,,DE,#111111,#ffffff,,0,89
+1018,zeljeznicar,Željezničar,,,#0a4ea2,#ffffff,,0,57
+1019,fbk-kaunas,Fbk Kaunas,,,#c8102e,#ffffff,,0,42
+1020,vb-vagur,Vb Vagur,,,#6cace4,#ffffff,,0,2
+1021,slavia-sofia,Slavia Sofia,,BG,#7a1b2d,#ffffff,,0,16
+1022,bohemians,Bohemians,,,#111111,#ffffff,,0,44
+1023,levadia-maardu,Levadia Maardu,,,#4b2e83,#ffffff,,0,4
+1024,tampere-united,Tampere United,,FI,#ffd500,#ffffff,,0,36
+1025,portadown,Portadown,,,#111111,#ffffff,,0,24
+1026,belshina-bobruisk,Belshina Bobruisk,,,#111111,#ffffff,,0,10
+1027,fc-zhenis-astana,FC Zhenis Astana,,,#0a4ea2,#ffffff,,0,8
+1028,zalaegerszeg,Zalaegerszeg,,HU,#c8102e,#ffffff,,0,12
+1029,nk-zagreb,Nk Zagreb,,HR,#ffd500,#ffffff,,0,12
+1030,lillestroem-sk,Lillestroem SK,,NO,#7a1b2d,#ffffff,,0,38
+1031,grazer-ak,Grazer AK,,AT,#6cace4,#ffffff,,0,527
+1032,cs-grevenmacher,CS Grevenmacher,,,#0a4ea2,#ffffff,,0,26
+1033,leotar-trebinje,Leotar Trebinje,,,#f58113,#ffffff,,0,4
+1034,irtysh-pavlodar,Irtysh Pavlodar,,,#4b2e83,#ffffff,,0,18
+1035,fk-pobeda,FK Pobeda,,,#6cace4,#ffffff,,0,32
+1036,siroki-brijeg,Široki Brijeg,,,#c8102e,#ffffff,,0,56
+1037,gomel,Gomel,,,#ffd500,#ffffff,,0,24
+1038,wit-georgia,Wit Georgia,,,#f58113,#ffffff,,0,25
+1039,rhyl-fc,Rhyl FC,,EN,#ffd500,#ffffff,,0,14
+1040,nd-gorica,Nd Gorica,,,#ffd500,#ffffff,,0,52
+1041,lokomotiv-plovdiv,Lokomotiv Plovdiv,,BG,#0a4ea2,#ffffff,,0,21
+1042,fc-petrzalka-akademia,FC Petrzalka Akademia,,SK,#f58113,#ffffff,,0,44
+1043,fh,FH,,,#f58113,#ffffff,,0,70
+1044,zrinjski,Zrinjski,,,#6cace4,#ffffff,,0,86
+1045,valerenga,Vålerenga,,NO,#6cace4,#ffffff,,0,30
+1046,debrecen,Debrecen,,HU,#c8102e,#ffffff,,0,94
+1047,ks-elbasani,KS Elbasani,,,#0a4ea2,#ffffff,,0,4
+1048,fc-tvmk,FC Tvmk,,,#0a4ea2,#ffffff,,0,16
+1049,sioni-bolnisi,Sioni Bolnisi,,,#f58113,#ffffff,,0,8
+1050,fk-baku,FK Baku,,AZ,#0a7d3c,#ffffff,,0,18
+1051,mypa-kouvola,Mypa Kouvola,,FI,#f58113,#ffffff,,0,50
+1052,apollon-cy1052,Apollon,,CY,#c8102e,#ffffff,,0,96
+1053,fk-liepajas-metalurgs,FK Liepajas Metalurgs,,,#7a1b2d,#ffffff,,0,46
+1054,shakhter-soligorsk,Shakhter Soligorsk,,,#111111,#ffffff,,0,58
+1055,metalurgi-rustavi,Metalurgi Rustavi,,,#0a4ea2,#ffffff,,0,26
+1056,khazar-lankaran,Khazar Lankaran,,AZ,#4b2e83,#ffffff,,0,18
+1057,fk-ventspils,FK Ventspils,,,#0a7d3c,#ffffff,,0,81
+1058,fk-zeta,FK Zeta,,,#ffd500,#ffffff,,0,26
+1059,murata,Murata,,,#c8102e,#ffffff,,0,6
+1060,ranger-s,Ranger's,,,#6cace4,#ffffff,,0,6
+1061,domzale,Domžale,,,#0a7d3c,#ffffff,,0,54
+1062,zaglebie-lubin,Zagłębie Lubin,,PL,#4b2e83,#ffffff,,0,28
+1063,samaxi,Şamaxı,,AZ,#0a4ea2,#ffffff,,0,38
+1064,buducnost,Budućnost,,,#f58113,#ffffff,,0,64
+1065,fk-modrica,FK Modrica,,,#f58113,#ffffff,,0,8
+1066,nsi,NSÍ,,,#0a7d3c,#ffffff,,0,30
+1067,drogheda-united,Drogheda United,,,#6cace4,#ffffff,,0,14
+1068,fk-mogren-budva,FK Mogren Budva,,,#4b2e83,#ffffff,,0,12
+1069,ue-sant-julia,Ue Sant Julia,,,#111111,#ffffff,,0,34
+1070,fk-makedonija-skopje,FK Makedonija SKopje,,,#ffd500,#ffffff,,0,8
+1071,eb-streymur,EB / Streymur,,,#0a7d3c,#ffffff,,0,16
+1072,inter-turku,Inter Turku,,FI,#0a7d3c,#ffffff,,0,18
+1073,stabaek-if,Stabaek If,,NO,#4b2e83,#ffffff,,0,34
+1074,kalmar-ff,Kalmar Ff,,SE,#111111,#ffffff,,0,28
+1075,fc-timisoara,FC Timisoara,,RO,#ffd500,#ffffff,,0,16
+1076,dinamo-moskva,Dinamo Moskva,,RU,#c8102e,#ffffff,,0,51
+1077,rubin-kazan,Rubin Kazan,,RU,#4b2e83,#ffffff,,0,78
+1078,fc-unirea-valahorum-urziceni,FC Unirea Valahorum Urziceni,,RO,#0a7d3c,#ffffff,,0,14
+1079,fk-rudar-pljevlja,FK Rudar Pljevlja,,,#0a4ea2,#ffffff,,0,20
+1080,fk-renova,FK Renova,,,#0a4ea2,#ffffff,,0,17
+1081,fc-zestafoni,FC Zestafoni,,,#4b2e83,#ffffff,,0,26
+1082,dacia-chisinu,Dacia Chisinu,,,#111111,#ffffff,,0,40
+1083,bangor-city,Bangor City,,EN,#0a7d3c,#ffffff,,0,28
+1084,skenderbeu-korce,Skënderbeu Korçë,,,#f58113,#ffffff,,0,38
+1085,shkendija,Shkendija,,,#6cace4,#ffffff,,0,60
+1086,breidablik,Breidablik,,,#0a4ea2,#ffffff,,0,54
+1087,fc-vaslui,FC Vaslui,,RO,#7a1b2d,#ffffff,,0,26
+1088,odense-bk,Odense Bk,,DK,#6cace4,#ffffff,,0,81
+1089,otelul,Oţelul,,RO,#7a1b2d,#ffffff,,0,22
+1090,fc-lusitans,FC Lusitans,,,#111111,#ffffff,,0,12
+1091,ulisses-fc,Ulisses FC,,,#0a7d3c,#ffffff,,0,8
+1092,fc-shakhter-karagandy,FC Shakhter Karagandy,,,#0a4ea2,#ffffff,,0,36
+1093,ironi-kiryat-shmona,Ironi Kiryat Shmona,,IL,#ffd500,#ffffff,,0,20
+1094,ael,AEL,,CY,#7a1b2d,#ffffff,,0,30
+1095,cs-fola-esch,CS Fola Esch,,,#c8102e,#ffffff,,0,33
+1096,sligo-rovers,Sligo Rovers,,,#c8102e,#ffffff,,0,24
+1097,fc-daugava-daugavpils,FC Daugava Daugavpils,,,#0a4ea2,#ffffff,,0,8
+1098,metalist-kharkov,Metalist Kharkov,,UA,#f58113,#ffffff,,0,60
+1099,stromsgodset,Strømsgodset,,NO,#ffd500,#ffffff,,0,20
+1100,dnipro-dnipropetrovsk,Dnipro Dnipropetrovsk,,UA,#4b2e83,#ffffff,,0,97
+1101,folgore,Folgore,,,#7a1b2d,#ffffff,,0,15
+1102,trencin,Trenčín,,SK,#6cace4,#ffffff,,0,38
+1103,dila,Dila,,,#0a7d3c,#ffffff,,0,32
+1104,sjk,SJK,,FI,#c8102e,#ffffff,,0,12
+1105,norrkoping,Norrköping,,SE,#0a4ea2,#ffffff,,0,22
+1106,fk-mladost-podgorica,Fk Mladost Podgorica,,,#0a4ea2,#ffffff,,0,20
+1107,astra-giurgiu,Astra Giurgiu,,RO,#4b2e83,#ffffff,,0,40
+1108,kf-trepca89,KF Trepca89,,,#111111,#ffffff,,0,2
+1109,fc-infonet-tallinn,FC Infonet Tallinn,,,#c8102e,#ffffff,,0,4
+1110,europa,Europa,,,#c8102e,#ffffff,,0,23
+1111,fc-samtredia,FC Samtredia,,,#ffd500,#ffffff,,0,8
+1112,spartaks-jurmala,Spartaks Jurmala,,,#f58113,#ffffff,,0,14
+1113,ks-perparimi-kukes,KS Perparimi Kukes,,,#7a1b2d,#ffffff,,0,31
+1114,mariehamn,Mariehamn,,FI,#6cace4,#ffffff,,0,6
+1115,fc-viitorul-constanta,FC Viitorul Constanta,,RO,#7a1b2d,#ffffff,,0,12
+1116,suduva,Sūduva,,,#6cace4,#ffffff,,0,61
+1117,feronikeli,Feronikeli,,,#0a4ea2,#ffffff,,0,6
+1118,piast-gliwice,Piast Gliwice,,PL,#c8102e,#ffffff,,0,10
+1119,mura,Mura,,,#f58113,#ffffff,,0,23
+1120,teuta-durres,Teuta Durrës,,,#4b2e83,#ffffff,,0,33
+1121,connah-s-quay,Connah's Quay,,EN,#ffd500,#ffffff,,0,21
+1122,shkupi,Shkupi,,,#f58113,#ffffff,,0,22
+1123,rigas-fs,Rīgas FS,,,#6cace4,#ffffff,,0,56
+1124,valmiera-glass-fk-bss,Valmiera Glass FK Bss,,,#111111,#ffffff,,0,10
+1125,fcv-farul-constanta,FCV Farul Constanţa,,RO,#0a4ea2,#ffffff,,0,19
+1126,swift-hesperange,Swift Hesperange,,,#6cace4,#ffffff,,0,8
+1127,tsc,TSC,,RS,#ffd500,#ffffff,,0,19
+1128,decic,Dečić,,,#ffd500,#ffffff,,0,14
+1129,ordabasy-shymkent,Ordabasy Shymkent,,,#0a7d3c,#ffffff,,0,24
+1130,petrocub,Petrocub,,,#ffd500,#ffffff,,0,34
+1131,kups,KuPS,,FI,#0a7d3c,#ffffff,,0,43
+1132,union-luxembourg,Union Luxembourg,,,#f58113,#ffffff,,0,10
+1133,fc-kuusysi,FC Kuusysi,,FI,#7a1b2d,#ffffff,,0,4
+1134,ksv-waregem,KSV Waregem,,BE,#111111,#ffffff,,0,2
+1135,fc-admira-wacker,FC Admira Wacker,,AT,#111111,#ffffff,,0,796
+1136,oster,Öster,,SE,#111111,#ffffff,,0,14
+1137,kongsvinger-il,Kongsvinger Il,,NO,#0a7d3c,#ffffff,,0,12
+1138,gloria-bistrita,Gloria Bistrita,,RO,#f58113,#ffffff,,0,30
+1139,nd-mura-05,Nd Mura 05,,,#f58113,#ffffff,,0,18
+1140,pfc-sevastopol,PFC Sevastopol,,UA,#0a7d3c,#ffffff,,0,2
+1141,fc-ararat,FC Ararat,,,#0a7d3c,#ffffff,,0,22
+1142,turan,Turan,,AZ,#0a7d3c,#ffffff,,0,2
+1143,gornik-zabrze,Górnik Zabrze,,PL,#c8102e,#ffffff,,0,12
+1144,trelleborgs-ff,Trelleborgs Ff,,SE,#0a7d3c,#ffffff,,0,6
+1145,cardiff-mu,Cardiff MU,,EN,#ffd500,#ffffff,,0,8
+1146,gks-katowice,GKS Katowice,,PL,#0a7d3c,#ffffff,,0,10
+1147,fk-mazeikiai,FK Mazeikiai,,,#4b2e83,#ffffff,,0,2
+1148,fc-universitatea-craiova,FC Universitatea Craiova,,RO,#c8102e,#ffffff,,0,40
+1149,bekescsaba-1912-eloere-se,Bekescsaba 1912 Eloere Se,,HU,#0a7d3c,#ffffff,,0,8
+1150,rotor-volgograd,Rotor Volgograd,,RU,#0a4ea2,#ffffff,,0,22
+1151,rfc-seraing-alt,Rfc Seraing Alt,,BE,#f58113,#ffffff,,0,2
+1152,tekstilshchik-kamyshin,Tekstilshchik Kamyshin,,RU,#ffd500,#ffffff,,0,4
+1153,oerebro-sk,Oerebro SK,,SE,#0a4ea2,#ffffff,,0,16
+1154,tpv-tampere,Tpv Tampere,,FI,#111111,#ffffff,,0,2
+1155,inkaras-kaunas,Inkaras Kaunas,,,#6cace4,#ffffff,,0,10
+1156,afan-lido-fc,Afan Lido FC,,EN,#6cace4,#ffffff,,0,2
+1157,fk-jelgava,FK Jelgava,,,#111111,#ffffff,,0,24
+1158,raith-rovers,Raith Rovers,,SC,#4b2e83,#ffffff,,0,6
+1159,fc-vss-kosice,FC Vss Kosice,,SK,#ffd500,#ffffff,,0,18
+1160,neuchatel-xamax-fcs,Neuchatel Xamax FCS,,CH,#111111,#ffffff,,0,718
+1161,chornomorets,Chornomorets,,UA,#7a1b2d,#ffffff,,0,34
+1162,glenavon,Glenavon,,,#111111,#ffffff,,0,16
+1163,roda-jc-kerkrade,Roda JC Kerkrade,,NL,#6cace4,#ffffff,,0,25
+1164,eendracht-aalst,Eendracht Aalst,,BE,#6cace4,#ffffff,,0,4
+1165,b71-sandoy,B71 Sandoy,,,#0a7d3c,#ffffff,,0,2
+1166,lokomotiv-sofia,Lokomotiv Sofia,,BG,#0a7d3c,#ffffff,,0,20
+1167,fk-becej,FK Becej,,RS,#c8102e,#ffffff,,0,6
+1168,hutnik-krakow,Hutnik Krakow,,PL,#ffd500,#ffffff,,0,6
+1169,khazri-buzovna,Khazri Buzovna,,AZ,#c8102e,#ffffff,,0,2
+1170,newtown,Newtown,,EN,#0a7d3c,#ffffff,,0,14
+1171,fc-dinaburg,FC Dinaburg,,,#f58113,#ffffff,,0,34
+1172,aep-iraklis-fc,Aep Iraklis FC,,GR,#ffd500,#ffffff,,0,20
+1173,progresul-bucuresti,Progresul Bucuresti,,RO,#7a1b2d,#ffffff,,0,18
+1174,lyngby,Lyngby,,DK,#0a4ea2,#ffffff,,0,18
+1175,budapesti-vsc,Budapesti Vsc,,HU,#4b2e83,#ffffff,,0,2
+1176,torpedo-moskva,Torpedo Moskva,,RU,#7a1b2d,#ffffff,,0,20
+1177,beerschot-ac,Beerschot AC,,BE,#f58113,#ffffff,,0,14
+1178,racing-white-brussels,Racing White Brussels,,BE,#ffd500,#ffffff,,0,2
+1179,vorskla,Vorskla,,UA,#6cace4,#ffffff,,0,44
+1180,kolkheti-poti,Kolkheti Poti,,,#111111,#ffffff,,0,10
+1181,hapoel-petach-tikva,Hapoel Petach Tikva,,IL,#6cace4,#ffffff,,0,12
+1182,fc-zbrojovka-brno,FC Zbrojovka Brno,,CZ,#4b2e83,#ffffff,,0,24
+1183,tiligul-tiraspol,Tiligul Tiraspol,,,#c8102e,#ffffff,,0,12
+1184,coleraine,Coleraine,,,#c8102e,#ffffff,,0,17
+1185,odra-wodzislaw,Odra Wodzislaw,,PL,#7a1b2d,#ffffff,,0,12
+1186,neftochimik-burgas,Neftochimik Burgas,,BG,#111111,#ffffff,,0,6
+1187,ce-principat,Ce Principat,,,#c8102e,#ffffff,,0,6
+1188,vejle,Vejle,,DK,#ffd500,#ffffff,,0,6
+1189,excelsior-mouscron,Excelsior Mouscron,,BE,#ffd500,#ffffff,,0,8
+1190,agf,AGF,,DK,#ffd500,#ffffff,,0,19
+1191,arge-piteti,Arge Piteti,,RO,#c8102e,#ffffff,,0,6
+1192,vps,VPS,,FI,#c8102e,#ffffff,,0,16
+1193,sadam-tallinn,Sadam Tallinn,,,#111111,#ffffff,,0,2
+1194,finnpa-helsinki,Finnpa Helsinki,,FI,#c8102e,#ffffff,,0,2
+1195,fk-obilic,FK Obilic,,RS,#4b2e83,#ffffff,,0,10
+1196,bylis,Bylis,,,#f58113,#ffffff,,0,4
+1197,bray-wanderers,Bray Wanderers,,,#0a7d3c,#ffffff,,0,2
+1198,if-leiftur,If Leiftur,,,#0a4ea2,#ffffff,,0,12
+1199,lokomotiv-tbilisi,Lokomotiv Tbilisi,,,#111111,#ffffff,,0,16
+1200,fk-krivbas,FK Krivbas,,UA,#0a4ea2,#ffffff,,0,6
+1201,tulevik-viljandi,Tulevik Viljandi,,,#4b2e83,#ffffff,,0,6
+1202,mke-ankaraguecue,Mke Ankaraguecue,,TR,#7a1b2d,#ffffff,,0,6
+1203,fc-mondercange,FC Mondercange,,,#111111,#ffffff,,0,2
+1204,karpaty-lviv,Karpaty Lviv,,UA,#0a7d3c,#ffffff,,0,18
+1205,ionikos-nikea,Ionikos Nikea,,GR,#f58113,#ffffff,,0,2
+1206,akademisk-bk,Akademisk Bk,,DK,#0a4ea2,#ffffff,,0,10
+1207,dukla-banska-bystrica,Dukla Banska Bystrica,,SK,#0a4ea2,#ffffff,,0,12
+1208,amica-wronki,Amica Wronki,,PL,#0a4ea2,#ffffff,,0,24
+1209,oergryte-is,Oergryte Is,,SE,#0a7d3c,#ffffff,,0,16
+1210,napredak,Napredak,,RS,#0a7d3c,#ffffff,,0,4
+1211,jokerit-helsinki,Jokerit Helsinki,,FI,#6cace4,#ffffff,,0,10
+1212,budapesti-vasas,Budapesti Vasas,,HU,#4b2e83,#ffffff,,0,22
+1213,1-fk-drnovice,1 FK Drnovice,,CZ,#7a1b2d,#ffffff,,0,4
+1214,buducnost-banovici,Buducnost Banovici,,,#6cace4,#ffffff,,0,2
+1215,fk-tomori-berat,FK Tomori Berat,,,#c8102e,#ffffff,,0,2
+1216,mika-fc,Mika FC,,,#ffd500,#ffffff,,0,26
+1217,ruch-chorzow,Ruch Chorzow,,PL,#4b2e83,#ffffff,,0,30
+1218,constructorul,Constructorul,,,#0a4ea2,#ffffff,,0,2
+1219,constelacio,Constelacio,,,#4b2e83,#ffffff,,0,2
+1220,viborg,Viborg,,DK,#111111,#ffffff,,0,10
+1221,cosmos,Cosmos,,,#111111,#ffffff,,0,4
+1222,pelister,Pelister,,,#7a1b2d,#ffffff,,0,12
+1223,fk-shafa,FK Shafa,,AZ,#7a1b2d,#ffffff,,0,2
+1224,trans,Trans,,,#6cace4,#ffffff,,0,37
+1225,fc-brasov,FC Brasov,,RO,#6cace4,#ffffff,,0,4
+1226,cska-kiev,CSka Kiev,,UA,#ffd500,#ffffff,,0,6
+1227,fylkir-reykjavik,Fylkir Reykjavik,,,#0a7d3c,#ffffff,,0,14
+1228,pogon-szczecin,Pogoń Szczecin,,PL,#0a4ea2,#ffffff,,0,20
+1229,etzella-ettelbruck,Etzella Ettelbruck,,,#6cace4,#ffffff,,0,16
+1230,fk-atlantas,FK Atlantas,,,#111111,#ffffff,,0,24
+1231,fk-puchov,FK Puchov,,SK,#ffd500,#ffffff,,0,12
+1232,longford-town,Longford Town,,,#7a1b2d,#ffffff,,0,6
+1233,nistru-unisport,Nistru Unisport,,,#0a7d3c,#ffffff,,0,2
+1234,olympiakos-nikosia,Olympiakos Nikosia,,CY,#c8102e,#ffffff,,0,8
+1235,1-fk-pribram,1 FK Pribram,,CZ,#c8102e,#ffffff,,0,8
+1236,fc-kaernten,FC Kaernten,,AT,#0a7d3c,#ffffff,,0,118
+1237,odds-bk,Odds Bk,,NO,#ffd500,#ffffff,,0,24
+1238,viktoria-zizkov,Viktoria Zizkov,,CZ,#111111,#ffffff,,0,12
+1239,chernomorets-novorossisk,Chernomorets Novorossisk,,RU,#0a7d3c,#ffffff,,0,2
+1240,anzhi-makhachkala,Anzhi Makhachkala,,RU,#0a4ea2,#ffffff,,0,28
+1241,fc-encamp,FC Encamp,,,#f58113,#ffffff,,0,4
+1242,atyrau,Atyrau,,,#111111,#ffffff,,0,6
+1243,nk-primorje,NK Primorje,,,#0a7d3c,#ffffff,,0,12
+1244,zvartnots,Zvartnots,,,#6cace4,#ffffff,,0,2
+1245,fk-belasica,FK Belasica,,,#c8102e,#ffffff,,0,4
+1246,nistru-otaci,Nistru Otaci,,,#ffd500,#ffffff,,0,22
+1247,domagnano,Domagnano,,,#111111,#ffffff,,0,6
+1248,metalurg-zaporizhya,Metalurg Zaporizhya,,UA,#f58113,#ffffff,,0,8
+1249,sartid-smederevo,Sartid Smederevo,,RS,#f58113,#ffffff,,0,8
+1250,fc-senec,FC Senec,,SK,#7a1b2d,#ffffff,,0,2
+1251,fc-metalurh-donetsk,FC Metalurh Donetsk,,UA,#6cace4,#ffffff,,0,24
+1252,esbjerg-fb,Esbjerg Fb,,DK,#111111,#ffffff,,0,32
+1253,umf-grindavik,Umf Grindavik,,,#ffd500,#ffffff,,0,6
+1254,nk-kamen-ingrad-velika,Nk Kamen Ingrad Velika,,HR,#c8102e,#ffffff,,0,6
+1255,wisla-plock,Wisla Plock,,PL,#111111,#ffffff,,0,6
+1256,groclin-dyskobolia,Groclin Dyskobolia,,PL,#6cace4,#ffffff,,0,20
+1257,cementarnica-skopje,Cementarnica SKopje,,,#6cace4,#ffffff,,0,10
+1258,lyn-oslo,Lyn Oslo,,NO,#f58113,#ffffff,,0,6
+1259,raa-louvieroise,Raa Louvieroise,,BE,#c8102e,#ffffff,,0,2
+1260,hapoel-ramat-gan,Hapoel Ramat Gan,,IL,#f58113,#ffffff,,0,4
+1261,fk-illichivets,FK Illichivets,,UA,#ffd500,#ffffff,,0,10
+1262,ac-allianssi,Ac Allianssi,,FI,#4b2e83,#ffffff,,0,12
+1263,pennarossa,Pennarossa,,,#c8102e,#ffffff,,0,2
+1264,sk-austria-kaernten,Sk Austria Kaernten,,AT,#4b2e83,#ffffff,,0,258
+1265,fc-wil-1900,FC Wil 1900,,CH,#c8102e,#ffffff,,0,108
+1266,zeleznik,Zeleznik,,RS,#f58113,#ffffff,,0,2
+1267,akhmat-grozny,Akhmat Grozny,,RU,#c8102e,#ffffff,,0,4
+1268,ksk-beveren,KSK Beveren,,BE,#f58113,#ffffff,,0,12
+1269,bnei-sakhnin,Bnei Sakhnin,,IL,#0a4ea2,#ffffff,,0,8
+1270,ao-aigaleo,Ao Aigaleo,,GR,#f58113,#ffffff,,0,12
+1271,fk-baskimi,FK Baskimi,,,#0a4ea2,#ffffff,,0,4
+1272,nk-epce,Nk Epce,,,#0a7d3c,#ffffff,,0,2
+1273,partizan-minsk,Partizan Minsk,,,#111111,#ffffff,,0,14
+1274,carmarthen-town,Carmarthen Town,,EN,#111111,#ffffff,,0,10
+1275,union-titus-petange,Union Titus Petange,,,#0a4ea2,#ffffff,,0,2
+1276,keflavik-if,Keflavik If,,,#7a1b2d,#ffffff,,0,20
+1277,nk-inter-zapresic,Nk Inter Zapresic,,HR,#6cace4,#ffffff,,0,2
+1278,ashdod,Ashdod,,IL,#0a4ea2,#ffffff,,0,8
+1279,krylya-sovetov,Krylya Sovetov,,RU,#111111,#ffffff,,0,10
+1280,fc-sopron,FC Sopron,,HU,#4b2e83,#ffffff,,0,6
+1281,tromso,Tromsø,,NO,#0a7d3c,#ffffff,,0,50
+1282,ksv-roeselare,KSV Roeselare,,BE,#111111,#ffffff,,0,4
+1283,ameri-tbilisi,Ameri Tbilisi,,,#6cace4,#ffffff,,0,6
+1284,skala-if,Skala If,,,#111111,#ffffff,,0,4
+1285,ik-start,Ik Start,,NO,#c8102e,#ffffff,,0,6
+1286,hnk-orasje,HNK Orasje,,,#7a1b2d,#ffffff,,0,2
+1287,fk-karvan-evlakh,FK Karvan Evlakh,,AZ,#6cace4,#ffffff,,0,6
+1288,atvidabergs-ff,Atvidabergs Ff,,SE,#f58113,#ffffff,,0,6
+1289,ethnikos-achna,Ethnikos Achna,,CY,#c8102e,#ffffff,,0,20
+1290,bnei-yehuda-tel-aviv,Bnei Yehuda Tel Aviv,,IL,#0a7d3c,#ffffff,,0,30
+1291,sv-ried,SV Ried,,AT,#ffd500,#ffffff,,0,851
+1292,fk-hajduk-kula,FK Hajduk Kula,,RS,#ffd500,#ffffff,,0,10
+1293,sv-mattersburg,SV Mattersburg,,AT,#f58113,#ffffff,,0,539
+1294,zlate-moravce,Zlate Moravce,,SK,#0a7d3c,#ffffff,,0,4
+1295,fc-alma-ata,FC Alma Ata,,,#ffd500,#ffffff,,0,2
+1296,mkt-araz-imisli,Mkt Araz Imisli,,AZ,#ffd500,#ffffff,,0,4
+1297,slaven-koprivnica,Slaven Koprivnica,,HR,#ffd500,#ffffff,,0,54
+1298,fk-bezanija,FK Bezanija,,RS,#ffd500,#ffffff,,0,2
+1299,ks-besa,KS Besa,,,#c8102e,#ffffff,,0,10
+1300,un-kaeerjeng,Un Kaeerjeng,,,#6cace4,#ffffff,,0,8
+1301,gks-belchatow,GKS Belchatow,,PL,#f58113,#ffffff,,0,4
+1302,libertas,Libertas,,,#c8102e,#ffffff,,0,8
+1303,maccabi-netanya,Maccabi Netanya,,IL,#0a7d3c,#ffffff,,0,14
+1304,ac-bellinzona,AC Bellinzona,,CH,#ffd500,#ffffff,,0,142
+1305,rfsolimps-riga,Rfsolimps Riga,,,#0a4ea2,#ffffff,,0,2
+1306,fc-honka,FC Honka,,FI,#ffd500,#ffffff,,0,30
+1307,juvenes-dogana,Juvenes / Dogana,,,#ffd500,#ffffff,,0,8
+1308,azal-pfk-baku,AZAL PFK Baku,,AZ,#0a7d3c,#ffffff,,0,4
+1309,fk-vetra,FK Vetra,,,#7a1b2d,#ffffff,,0,21
+1310,milano-kumanovo,Milano Kumanovo,,,#6cace4,#ffffff,,0,4
+1311,borac-cacak,Borac Cacak,,RS,#0a7d3c,#ffffff,,0,6
+1312,racing-fc-union-luxemburg,Racing FC Union Luxemburg,,,#0a7d3c,#ffffff,,0,10
+1313,interblock-ljubljana,Interblock Ljubljana,,,#6cace4,#ffffff,,0,6
+1314,fk-moskva,FK Moskva,,RU,#4b2e83,#ffffff,,0,8
+1315,queen-of-the-south,Queen Of The South,,SC,#ffd500,#ffffff,,0,2
+1316,simurq-zaqatala,Simurq Zaqatala,,AZ,#c8102e,#ffffff,,0,2
+1317,fc-lahti,FC Lahti,,FI,#4b2e83,#ffffff,,0,10
+1318,okzhetpes,Okzhetpes,,,#7a1b2d,#ffffff,,0,2
+1319,rudar-velenje,Rudar Velenje,,,#0a4ea2,#ffffff,,0,18
+1320,szombathelyi-haladas,Szombathelyi Haladas,,HU,#ffd500,#ffffff,,0,4
+1321,lisburn-distillery,Lisburn Distillery,,,#7a1b2d,#ffffff,,0,6
+1322,fram-reykjavik,Fram Reykjavik,,,#0a7d3c,#ffffff,,0,6
+1323,naftan,Naftan,,,#7a1b2d,#ffffff,,0,4
+1324,ks-flamurtari-vlore,KS Flamurtari Vlore,,,#0a7d3c,#ffffff,,0,12
+1325,fk-sevojno,FK Sevojno,,RS,#ffd500,#ffffff,,0,4
+1326,petrovac,Petrovac,,,#7a1b2d,#ffffff,,0,4
+1327,fc-iskra-stali-ribnita,FC Iskra Stali Ribnita,,,#0a7d3c,#ffffff,,0,6
+1328,slavija-istocno-sarajevo,Slavija Istocno Sarajevo,,,#6cace4,#ffffff,,0,8
+1329,gandzasar-fc,Gandzasar FC,,,#4b2e83,#ffffff,,0,12
+1330,apop-kinyras,Apop Kinyras,,CY,#ffd500,#ffffff,,0,2
+1331,fk-amkar-perm,FK Amkar Perm,,RU,#6cace4,#ffffff,,0,2
+1332,laci,Laçi,,,#7a1b2d,#ffffff,,0,27
+1333,dnepr-mogilev,Dnepr Mogilev,,,#c8102e,#ffffff,,0,18
+1334,torpedo-belaz,Torpedo BelAZ,,,#f58113,#ffffff,,0,20
+1335,fc-zaria,FC Zaria,,,#111111,#ffffff,,0,12
+1336,faetano,Faetano,,,#f58113,#ffffff,,0,2
+1337,tps-turku,Tps Turku,,FI,#c8102e,#ffffff,,0,20
+1338,port-talbot-town,Port Talbot Town,,EN,#6cace4,#ffffff,,0,2
+1339,metalurg-skopje,Metalurg SKopje,,,#111111,#ffffff,,0,16
+1340,fc-nitra,FC Nitra,,SK,#0a4ea2,#ffffff,,0,8
+1341,sibenik,Šibenik,,HR,#c8102e,#ffffff,,0,4
+1342,gefle-if,Gefle If,,SE,#7a1b2d,#ffffff,,0,10
+1343,fk-tauras-taurage,FK Tauras Taurage,,,#7a1b2d,#ffffff,,0,4
+1344,fk-teteks,FK Teteks,,,#4b2e83,#ffffff,,0,6
+1345,jk-kalev-sillamae,JK Kalev Sillamae,,,#0a7d3c,#ffffff,,0,8
+1346,spartak-subotica,Spartak Subotica,,RS,#0a7d3c,#ffffff,,0,10
+1347,fk-siauliai,FK Siauliai,,,#ffd500,#ffffff,,0,4
+1348,sporting-fingal,Sporting Fingal,,,#111111,#ffffff,,0,2
+1349,cibalia-vinkovci,Cibalia Vinkovci,,HR,#0a7d3c,#ffffff,,0,12
+1350,sibir-novosibirsk,Sibir Novosibirsk,,RU,#0a4ea2,#ffffff,,0,4
+1351,beroe-stara-zagora,Beroe Stara Zagora,,BG,#4b2e83,#ffffff,,0,12
+1352,aalesunds-fk,Aalesunds FK,,NO,#7a1b2d,#ffffff,,0,14
+1353,tavriya-simferopol,Tavriya Simferopol,,UA,#4b2e83,#ffffff,,0,10
+1354,minsk,Minsk,,,#7a1b2d,#ffffff,,0,10
+1355,banga,Banga,,,#0a4ea2,#ffffff,,0,6
+1356,fk-rad-beograd,FK Rad Beograd,,RS,#6cace4,#ffffff,,0,4
+1357,neath-fc,Neath FC,,EN,#4b2e83,#ffffff,,0,2
+1358,paks,Paks,,HU,#6cace4,#ffffff,,0,20
+1359,itrottarfelag-fuglafjardhar,Itrottarfelag Fuglafjardhar,,,#7a1b2d,#ffffff,,0,6
+1360,ask-olympiakos,Ask Olympiakos,,GR,#111111,#ffffff,,0,4
+1361,gaz-metan-medias,Gaz Metan Medias,,RO,#0a7d3c,#ffffff,,0,6
+1362,gagra,Gagra,,,#7a1b2d,#ffffff,,0,4
+1363,kecskemet,Kecskemét,,HU,#0a7d3c,#ffffff,,0,4
+1364,rnk-split,Rnk Split,,HR,#0a7d3c,#ffffff,,0,12
+1365,fk-senica,FK Senica,,SK,#111111,#ffffff,,0,8
+1366,fk-jagodina,FK Jagodina,,RS,#0a4ea2,#ffffff,,0,6
+1367,jjk-jyvaskyla,Jjk Jyvaskyla,,FI,#4b2e83,#ffffff,,0,4
+1368,zhetysu,Zhetysu,,,#4b2e83,#ffffff,,0,4
+1369,cefn-druids,Cefn Druids,,EN,#7a1b2d,#ffffff,,0,4
+1370,thor-akureyri,Thor Akureyri,,,#0a7d3c,#ffffff,,0,4
+1371,fk-celik-niksic,FK Celik Niksic,,,#111111,#ffffff,,0,8
+1372,usv-eschen-mauren,Usv Eschen Mauren,,,#f58113,#ffffff,,0,2
+1373,arsenal-kiev,Arsenal Kiev,,UA,#7a1b2d,#ffffff,,0,2
+1374,ac-horsens,AC Horsens,,DK,#f58113,#ffffff,,0,4
+1375,chikhura-sachkhere,Chikhura Sachkhere,,,#7a1b2d,#ffffff,,0,22
+1376,kruoja-pakruojis,Kruoja Pakruojis,,,#6cace4,#ffffff,,0,4
+1377,fk-turnovo,FK Turnovo,,,#ffd500,#ffffff,,0,6
+1378,airbus-uk,Airbus Uk,,EN,#0a7d3c,#ffffff,,0,6
+1379,prestatyn-town,Prestatyn Town,,EN,#f58113,#ffffff,,0,4
+1380,pandurii-targu-jiu,Pandurii Targu Jiu,,RO,#0a4ea2,#ffffff,,0,14
+1381,lokomotiva-zagreb,Lokomotiva Zagreb,,HR,#0a7d3c,#ffffff,,0,15
+1382,petrolul-ploiesti,Petrolul Ploiesti,,RO,#ffd500,#ffffff,,0,12
+1383,il-hoedd,Il Hoedd,,NO,#4b2e83,#ffffff,,0,2
+1384,kuban-krasnodar,Kuban Krasnodar,,RU,#f58113,#ffffff,,0,10
+1385,fc-pasching,FC Pasching,,AT,#f58113,#ffffff,,0,2
+1386,veris-fc-singerei,Veris FC Singerei,,,#111111,#ffffff,,0,2
+1387,fk-qabala,FK Qabala,,AZ,#f58113,#ffffff,,0,42
+1388,tartu-fc-santos,Tartu FC Santos,,,#7a1b2d,#ffffff,,0,2
+1389,brommapojkarna,Brommapojkarna,,SE,#f58113,#ffffff,,0,6
+1390,haugesund,Haugesund,,NO,#111111,#ffffff,,0,14
+1391,diosgyor,Diósgyőr,,HU,#0a7d3c,#ffffff,,0,10
+1392,fk-jurmala,FK Jurmala,,,#111111,#ffffff,,0,2
+1393,aberystwyth-town,Aberystwyth Town,,EN,#6cace4,#ffffff,,0,6
+1394,fk-lovcen-cetinje,FK Lovcen Cetinje,,,#0a4ea2,#ffffff,,0,2
+1395,zorya,Zorya,,UA,#111111,#ffffff,,0,56
+1396,rovaniemi-ps,Rovaniemi Ps,,FI,#0a4ea2,#ffffff,,0,8
+1397,skn-st-poelten,SKN St Poelten,,AT,#0a7d3c,#ffffff,,0,208
+1398,zawisza-bydgoszcz,Zawisza Bydgoszcz,,PL,#ffd500,#ffffff,,0,2
+1399,sv-groedig,SV Groedig,,AT,#7a1b2d,#ffffff,,0,112
+1400,ermis-fc-aradippou,Ermis FC Aradippou,,CY,#ffd500,#ffffff,,0,2
+1401,balzan,Balzan,,,#f58113,#ffffff,,0,16
+1402,olimpik-sarajevo,Olimpik Sarajevo,,,#6cace4,#ffffff,,0,2
+1403,riteriai,Riteriai,,,#6cace4,#ffffff,,0,21
+1404,fc-saxan,FC Saxan,,,#0a4ea2,#ffffff,,0,2
+1405,botosani,Botoșani,,RO,#0a7d3c,#ffffff,,0,5
+1406,spartaki-tskhinvali,Spartaki Tskhinvali,,,#c8102e,#ffffff,,0,2
+1407,uc-dublin,Uc Dublin,,,#ffd500,#ffffff,,0,6
+1408,inverness-caledonian-thistle-fc,Inverness Caledonian Thistle FC,,SC,#f58113,#ffffff,,0,2
+1409,rheindorf-altach,Rheindorf Altach,,AT,#c8102e,#ffffff,,0,496
+1410,asa-targu-mures,Asa Targu Mures,,RO,#4b2e83,#ffffff,,0,2
+1411,spartak-myjava,Spartak Myjava,,SK,#c8102e,#ffffff,,0,2
+1412,bokelj,Bokelj,,,#0a4ea2,#ffffff,,0,2
+1413,sloboda-tuzla,Sloboda Tuzla,,,#0a4ea2,#ffffff,,0,10
+1414,llandudno-fc,Llandudno FC,,EN,#111111,#ffffff,,0,2
+1415,radnik-bijeljina,Radnik Bijeljina,,,#111111,#ffffff,,0,4
+1416,cracovia,Cracovia,,PL,#ffd500,#ffffff,,0,6
+1417,sonderjyske,SønderjyskE,,DK,#f58113,#ffffff,,0,7
+1418,politehnica-iasi,Politehnica Iași,,RO,#111111,#ffffff,,0,2
+1419,fc-dunav-ruse,FC Dunav Ruse,,BG,#f58113,#ffffff,,0,2
+1420,ballymena-united,Ballymena United,,,#111111,#ffffff,,0,8
+1421,mladost-lucani,Mladost Lučani,,RS,#7a1b2d,#ffffff,,0,2
+1422,oestersunds-fk,Oestersunds FK,,SE,#0a7d3c,#ffffff,,0,14
+1423,olimpik-donetsk,Olimpik Donetsk,,UA,#0a4ea2,#ffffff,,0,2
+1424,arka-gdynia,Arka Gdynia,,PL,#7a1b2d,#ffffff,,0,2
+1425,fc-fastav-zlin,FC Fastav Zlin,,CZ,#7a1b2d,#ffffff,,0,16
+1426,gzira-united,Gzira United,,,#4b2e83,#ffffff,,0,24
+1427,ue-engordany,Ue Engordany,,,#0a4ea2,#ffffff,,0,8
+1428,luftetari-gjirokaster,Luftetari Gjirokaster,,,#0a7d3c,#ffffff,,0,2
+1429,ilves,Ilves,,FI,#6cace4,#ffffff,,0,10
+1430,fc-stumbras,FC Stumbras,,,#6cace4,#ffffff,,0,2
+1431,sarpsborg-08,Sarpsborg 08,,NO,#7a1b2d,#ffffff,,0,14
+1432,radnicki-nis,Radnički Niš,,RS,#4b2e83,#ffffff,,0,8
+1433,fc-ufa,FC Ufa,,RU,#ffd500,#ffffff,,0,6
+1434,makedonija-gp,Makedonija Gp,,,#0a4ea2,#ffffff,,0,10
+1435,s-bail,Səbail,,AZ,#c8102e,#ffffff,,0,2
+1436,vitebsk,Vitebsk,,,#c8102e,#ffffff,,0,4
+1437,akademija-pandev,Akademija Pandev,,,#6cace4,#ffffff,,0,4
+1438,speranta-nisporeni,Speranta Nisporeni,,,#7a1b2d,#ffffff,,0,2
+1439,lechia-gdansk,Lechia Gdańsk,,PL,#4b2e83,#ffffff,,0,6
+1440,arsenal-tula,Arsenal Tula,,RU,#111111,#ffffff,,0,2
+1441,kaisar-kyzylorda,Kaisar Kyzylorda,,,#7a1b2d,#ffffff,,0,1
+1442,fc-sfintul-gheorghe,FC Sfintul Gheorghe,,,#4b2e83,#ffffff,,0,5
+1443,hartberg,Hartberg,,AT,#0a4ea2,#ffffff,,0,238
+1444,kolos-kovalivka,Kolos Kovalivka,,UA,#4b2e83,#ffffff,,0,4
+1445,fc-desna-chernihiv,FC Desna Chernihiv,,UA,#c8102e,#ffffff,,0,1
+1446,corvinul,Corvinul,,,#7a1b2d,#ffffff,,0,6
+1447,kryvbas-kr,Kryvbas KR,,UA,#111111,#ffffff,,0,4
+1448,mosta-fc,Mosta FC,,,#0a4ea2,#ffffff,,0,2
+1449,mons-calpe,Mons Calpe,,,#0a7d3c,#ffffff,,0,2
+1450,mladost-ljekopolje,Mladost Ljekopolje,,,#111111,#ffffff,,0,2
+1451,paide,Paide,,,#0a7d3c,#ffffff,,0,20
+1452,velez,Velež,,,#4b2e83,#ffffff,,0,11
+1453,sumqayit,Sumqayıt,,AZ,#4b2e83,#ffffff,,0,4
+1454,dinamo-st-petersburg,Dinamo St Petersburg,,RU,#0a7d3c,#ffffff,,0,4
+1455,sepsi,Sepsi,,RO,#0a7d3c,#ffffff,,0,12
+1456,magpies,Magpies,,,#0a4ea2,#ffffff,,0,10
+1457,iskra-danilovgrad,Iskra Danilovgrad,,,#c8102e,#ffffff,,0,2
+1458,gjilani,Gjilani,,,#c8102e,#ffffff,,0,4
+1459,sloga,Sloga,,,#0a7d3c,#ffffff,,0,4
+1460,kyzyl-zhar,Kyzyl-Zhar,,,#0a7d3c,#ffffff,,0,4
+1461,varda-se,Varda Se,,HU,#c8102e,#ffffff,,0,4
+1462,arsenal-tivat,Arsenal Tivat,,,#0a7d3c,#ffffff,,0,2
+1463,dukagjini,Dukagjini,,,#f58113,#ffffff,,0,4
+1464,ka,KA,,,#0a4ea2,#ffffff,,0,10
+1465,bohemians-1905,Bohemians 1905,,CZ,#f58113,#ffffff,,0,2
+1466,isloch,Isloch,,,#4b2e83,#ffffff,,0,2
+1467,transinvest-vilnius,Transinvest Vilnius,,,#0a7d3c,#ffffff,,0,2
+1468,polissya,Polissya,,UA,#ffd500,#ffffff,,0,8
+1469,radnicki-kragujevac,Radnički Kragujevac,,RS,#ffd500,#ffffff,,0,4
+1470,araz-naxcivan,Araz Naxçıvan,,AZ,#ffd500,#ffffff,,0,4
+1471,,,,,#ffd500,#ffffff,,0,2
+1472,jk-tervis-paernu,JK Tervis Paernu,,,#7a1b2d,#ffffff,,0,4
+1473,spartak-plovdiv,Spartak Plovdiv,,BG,#f58113,#ffffff,,0,4
+1474,vorwaerts-steyr,Vorwaerts Steyr,,AT,#6cace4,#ffffff,,0,149
+1475,naestved-bk,Naestved Bk,,DK,#6cace4,#ffffff,,0,4
+1476,nea-salamina,Nea Salamina,,CY,#0a4ea2,#ffffff,,0,12
+1477,ceahlul-piatra-neamt,Ceahlul Piatra Neamt,,RO,#7a1b2d,#ffffff,,0,19
+1478,etar-tarnovo,Etar Tarnovo,,BG,#4b2e83,#ffffff,,0,4
+1479,ton-pentre-fc,Ton Pentre FC,,EN,#7a1b2d,#ffffff,,0,4
+1480,fk-panerys-vilnius,FK Panerys Vilnius,,,#f58113,#ffffff,,0,3
+1481,fc-ataka-aura-minsk,FC Ataka Aura Minsk,,,#0a7d3c,#ffffff,,0,4
+1482,spartak-varna,Spartak Varna,,BG,#7a1b2d,#ffffff,,0,16
+1483,fk-ural,FK Ural,,RU,#0a4ea2,#ffffff,,0,6
+1484,jaro,Jaro,,FI,#6cace4,#ffffff,,0,4
+1485,fk-kamaz,FK Kamaz,,RU,#0a4ea2,#ffffff,,0,6
+1486,fk-zemun,FK Zemun,,RS,#0a7d3c,#ffffff,,0,4
+1487,conwy-borough-fc,Conwy Borough FC,,EN,#f58113,#ffffff,,0,4
+1488,hnk-segesta,Hnk Segesta,,HR,#0a4ea2,#ffffff,,0,8
+1489,sfc-opava,Sfc Opava,,CZ,#111111,#ffffff,,0,4
+1490,hrvatski-dragovoljac,Hrvatski Dragovoljac,,HR,#4b2e83,#ffffff,,0,8
+1491,ards-fc,Ards FC,,,#f58113,#ffffff,,0,4
+1492,panachaiki-ge,Panachaiki Ge,,GR,#0a4ea2,#ffffff,,0,4
+1493,proleter-zrenjanin,Proleter Zrenjanin,,RS,#4b2e83,#ffffff,,0,4
+1494,ebbw-vale-afc,Ebbw Vale Afc,,EN,#6cace4,#ffffff,,0,6
+1495,lok-nizhni-novgorod,Lok Nizhni Novgorod,,RU,#0a7d3c,#ffffff,,0,6
+1496,altay-izmir,Altay Izmir,,TR,#ffd500,#ffffff,,0,6
+1497,baltika-kaliningrad,Baltika Kaliningrad,,RU,#111111,#ffffff,,0,6
+1498,msk-rimavska-sobota,MSk Rimavska Sobota,,SK,#111111,#ffffff,,0,4
+1499,omagh-town-fc,Omagh Town FC,,,#4b2e83,#ffffff,,0,4
+1500,cs-hobscheid,CS Hobscheid,,,#7a1b2d,#ffffff,,0,6
+1501,hradec-kralove,Hradec Králové,,CZ,#111111,#ffffff,,0,6
+1502,suduroy,Suduroy,,,#0a4ea2,#ffffff,,0,2
+1503,baki-fahlasi,Baki Fahlasi,,AZ,#6cace4,#ffffff,,0,2
+1504,impuls-dilijan,Impuls Dilijan,,,#c8102e,#ffffff,,0,2
+1505,shinnik-yaroslavl,Shinnik Yaroslavl,,RU,#6cace4,#ffffff,,0,8
+1506,krc-zuid-west-vlaanderen,Krc Zuid West Vlaanderen,,BE,#c8102e,#ffffff,,0,2
+1507,estrela-amadora,Estrela Amadora,,PT,#ffd500,#ffffff,,0,2
+1508,sint-truiden,Sint-Truiden,,BE,#f58113,#ffffff,,0,8
+1509,fcm-bacu,Fcm Bacu,,RO,#f58113,#ffffff,,0,2
+1510,newry-city-fc,Newry City FC,,,#ffd500,#ffffff,,0,4
+1511,nk-jedinstvo,Nk Jedinstvo,,,#7a1b2d,#ffffff,,0,4
+1512,nk-korotan,NK Korotan,,,#6cace4,#ffffff,,0,2
+1513,austria-lustenau,Austria Lustenau,,AT,#111111,#ffffff,,0,179
+1514,fk-masalli,FK Masalli,,AZ,#ffd500,#ffffff,,0,4
+1515,tatabanya-fc,Tatabanya FC,,HU,#0a4ea2,#ffffff,,0,12
+1516,vaestra-froelunda,Vaestra Froelunda,,SE,#0a4ea2,#ffffff,,0,4
+1517,pfc-velbazhd,PFC Velbazhd,,BG,#111111,#ffffff,,0,4
+1518,chmel-blsany,Chmel Blsany,,CZ,#c8102e,#ffffff,,0,10
+1519,fk-smederevo,FK Smederevo,,RS,#f58113,#ffffff,,0,10
+1520,celik-zenica,Celik Zenica,,,#0a7d3c,#ffffff,,0,6
+1521,1fc-synot,1fc Synot,,CZ,#4b2e83,#ffffff,,0,6
+1522,marek-dupnitza,Marek Dupnitza,,BG,#0a7d3c,#ffffff,,0,14
+1523,caersws-fc,Caersws FC,,EN,#ffd500,#ffffff,,0,2
+1524,enosis,Enosis,,CY,#0a7d3c,#ffffff,,0,2
+1525,schwarz-weiss-bregenz,Schwarz Weiss Bregenz,,AT,#7a1b2d,#ffffff,,0,222
+1526,fc-kotayk,FC Kotayk,,,#7a1b2d,#ffffff,,0,2
+1527,mfk-dubnica,MFK Dubnica,,SK,#111111,#ffffff,,0,14
+1528,fc-superfund,FC Superfund,,AT,#0a4ea2,#ffffff,,0,46
+1529,akratitos-liosion,Akratitos Liosion,,GR,#ffd500,#ffffff,,0,2
+1530,victoria-rosport,Victoria Rosport,,,#4b2e83,#ffffff,,0,2
+1531,nk-drava,NK Drava,,,#7a1b2d,#ffffff,,0,2
+1532,lombard-papa-tfc,Lombard Papa Tfc,,HU,#f58113,#ffffff,,0,4
+1533,fc-kilikia,FC Kilikia,,,#4b2e83,#ffffff,,0,2
+1534,fk-grbalj-radanovici,FK Grbalj Radanovici,,,#111111,#ffffff,,0,6
+1535,fk-saturn,FK Saturn,,RU,#7a1b2d,#ffffff,,0,4
+1536,psfc-chernomorets,PSFC Chernomorets,,BG,#c8102e,#ffffff,,0,4
+1537,yverdon-sport,Yverdon Sport,,CH,#111111,#ffffff,,0,220
+1538,sc-kriens,SC Kriens,,CH,#7a1b2d,#ffffff,,0,70
+1539,fc-schaffhausen,FC Schaffhausen,,CH,#ffd500,#ffffff,,0,122
+1540,etoile-carouge-fc,Etoile Carouge FC,,CH,#c8102e,#ffffff,,0,36
+1541,sr-delemont,Sr Delemont,,CH,#111111,#ffffff,,0,84
+1542,fc-baden,FC Baden,,CH,#6cace4,#ffffff,,0,14
+1543,winterthur,Winterthur,,CH,#7a1b2d,#ffffff,,0,146
+1544,stade-lausanne,Stade Lausanne,,CH,#7a1b2d,#ffffff,,0,38
+1545,vfb-moedling,Vfb Moedling,,AT,#0a7d3c,#ffffff,,0,72
+1546,sportclub,Sportclub,,AT,#ffd500,#ffffff,,0,18
+1547,wiener-sportklub,Wiener Sportklub,,AT,#0a7d3c,#ffffff,,0,18
+1548,blau-wei-linz,Blau-Weiß Linz,,AT,#4b2e83,#ffffff,,0,143
+1549,kapfenberger-sv-1919,Kapfenberger SV 1919,,AT,#111111,#ffffff,,0,144
+1550,sc-wiener-neustadt,SC Wiener Neustadt,,AT,#6cace4,#ffffff,,0,216
+1551,wsg-tirol,WSG Tirol,,AT,#ffd500,#ffffff,,0,201
+1552,austria-klagenfurt,Austria Klagenfurt,,AT,#c8102e,#ffffff,,0,128
+1553,us-charnay,US Charnay,,FR,#7a1b2d,#ffffff,,0,1
+1554,rc-la-fleche,RC La Flèche,,FR,#ffd500,#ffffff,,0,3
+1555,nozay-os,Nozay OS,,FR,#4b2e83,#ffffff,,0,1
+1556,thouars-foot-79,Thouars Foot 79,,FR,#7a1b2d,#ffffff,,0,9
+1557,fc-pont-de-roide-vermondans,FC Pont-de-Roide Vermondans,,FR,#111111,#ffffff,,0,1
+1558,cs-blenod-et-pont-a-mousson,CS Blénod et Pont-á-Mousson,,FR,#0a7d3c,#ffffff,,0,4
+1559,olympique-saint-quentin,Olympique Saint-Quentin,,FR,#0a7d3c,#ffffff,,0,8
+1560,us-saintes,US Saintes,,FR,#ffd500,#ffffff,,0,1
+1561,gsi-pontivy,GSI Pontivy,,FR,#7a1b2d,#ffffff,,0,12
+1562,trelissac-fc,Trélissac FC,,FR,#f58113,#ffffff,,0,18
+1563,fc-saint-leu,FC Saint-Leu,,FR,#7a1b2d,#ffffff,,0,5
+1564,as-salbris,AS Salbris,,FR,#111111,#ffffff,,0,1
+1565,pacy-vallee,Pacy Vallée,,FR,#ffd500,#ffffff,,0,3
+1566,fc-saint-lo-manche,FC Saint-Lô Manche,,FR,#ffd500,#ffffff,,0,10
+1567,us-endoume,US Endoume,,FR,#0a4ea2,#ffffff,,0,2
+1568,toulouse-fontaines,Toulouse-Fontaines,,FR,#7a1b2d,#ffffff,,0,4
+1569,us-raon-l-etape,US Raon-l'Etape,,FR,#ffd500,#ffffff,,0,19
+1570,as-poissy,AS Poissy,,FR,#7a1b2d,#ffffff,,0,6
+1571,sg-marienau-forbach,SG Marienau Forbach,,FR,#f58113,#ffffff,,0,1
+1572,fcsr-haguenau,FCSR Haguenau,,FR,#0a4ea2,#ffffff,,0,10
+1573,as-saint-priest,AS Saint-Priest,,FR,#0a7d3c,#ffffff,,0,10
+1574,stade-montois,Stade Montois,,FR,#6cace4,#ffffff,,0,4
+1575,es-vitrolles,ES Vitrolles,,FR,#0a4ea2,#ffffff,,0,2
+1576,fc-saint-louis-neuweg,FC Saint-Louis Neuweg,,FR,#f58113,#ffffff,,0,6
+1577,fcm-aubervilliers,FCM Aubervilliers,,FR,#111111,#ffffff,,0,8
+1578,es-wasquehal,ES Wasquehal,,FR,#6cace4,#ffffff,,0,21
+1579,esa-brive,ESA Brive,,FR,#4b2e83,#ffffff,,0,7
+1580,ja-armentieres,JA Armentières,,FR,#7a1b2d,#ffffff,,0,4
+1581,fc-bourges,FC Bourges,,FR,#f58113,#ffffff,,0,2
+1582,la-roche-vf,La Roche VF,,FR,#4b2e83,#ffffff,,0,14
+1583,as-vitre,AS Vitré,,FR,#4b2e83,#ffffff,,0,19
+1584,as-muret,AS Muret,,FR,#4b2e83,#ffffff,,0,5
+1585,usja-carquefou,USJA Carquefou,,FR,#0a4ea2,#ffffff,,0,9
+1586,us-fecamp,US Fécamp,,FR,#111111,#ffffff,,0,2
+1587,us-avranches,US Avranches,,FR,#0a7d3c,#ffffff,,0,20
+1588,us-vervins,US Vervins,,FR,#ffd500,#ffffff,,0,1
+1589,ol-niort-st-liguaire,OL Niort St-Liguaire,,FR,#111111,#ffffff,,0,2
+1590,sc-schiltigheim,SC Schiltigheim,,FR,#ffd500,#ffffff,,0,12
+1591,afc-aurillac,AFC Aurillac,,FR,#0a4ea2,#ffffff,,0,1
+1592,la-vitreenne-fc,La Vitréenne FC,,FR,#0a7d3c,#ffffff,,0,3
+1593,fc-champagnole,FC Champagnole,,FR,#7a1b2d,#ffffff,,0,1
+1594,fc-villefranche-beaujolais,FC Villefranche Beaujolais,,FR,#111111,#ffffff,,0,14
+1595,olympique-grand-rouen,Olympique Grand Rouen,,FR,#7a1b2d,#ffffff,,0,5
+1596,es-segre-haut-anjou,ES Segré Haut-Anjou,,FR,#4b2e83,#ffffff,,0,2
+1597,marsouins-bretignollais-football,Marsouins Bretignollais Football,,FR,#4b2e83,#ffffff,,0,1
+1598,as-angouleme-charente-92,AS Angoulême Charente 92,,FR,#f58113,#ffffff,,0,7
+1599,so-chatellerault,SO Châtellerault,,FR,#6cace4,#ffffff,,0,7
+1600,fco-saint-jean-de-la-ruelle,FCO Saint-Jean-de-la-Ruelle,,FR,#f58113,#ffffff,,0,1
+1601,olympique-ales,Olympique Alès,,FR,#f58113,#ffffff,,0,11
+1602,aurillac-fca,Aurillac FCA,,FR,#f58113,#ffffff,,0,4
+1603,thionville-fc,Thionville FC,,FR,#ffd500,#ffffff,,0,1
+1604,us-vermelles,US Vermelles,,FR,#0a4ea2,#ffffff,,0,2
+1605,ufc-de-pays-dargentan,UFC de Pays dArgentan,,FR,#0a7d3c,#ffffff,,0,2
+1606,js-coulaines,JS Coulaines,,FR,#4b2e83,#ffffff,,0,4
+1607,jura-sud,Jura Sud,,FR,#6cace4,#ffffff,,0,17
+1608,blagnac-fc,Blagnac FC,,FR,#ffd500,#ffffff,,0,5
+1609,fc-chaumont,FC Chaumont,,FR,#ffd500,#ffffff,,0,3
+1610,su-dives-cabourg,SU Dives Cabourg,,FR,#6cace4,#ffffff,,0,7
+1611,vendee-fontenay,Vendée Fontenay,,FR,#7a1b2d,#ffffff,,0,12
+1612,fc-sarrebourg,FC Sarrebourg,,FR,#0a7d3c,#ffffff,,0,3
+1613,asc-monts-d-or-chasselay,ASC Monts d`Or Chasselay,,FR,#6cace4,#ffffff,,0,1
+1614,eveil-mendois-football,Éveil mendois football,,FR,#6cace4,#ffffff,,0,1
+1615,us-saint-georges,US Saint-Georges,,FR,#7a1b2d,#ffffff,,0,5
+1616,pierrots-vauban-strasbourg,Pierrots Vauban Strasbourg,,FR,#111111,#ffffff,,0,1
+1617,us-montagnarde,US Montagnarde,,FR,#7a1b2d,#ffffff,,0,13
+1618,as-baume-les-dames,AS Baume-les-Dames,,FR,#c8102e,#ffffff,,0,2
+1619,as-evry,AS Évry,,FR,#0a7d3c,#ffffff,,0,3
+1620,uson-mondeville,USON Mondeville,,FR,#0a4ea2,#ffffff,,0,1
+1621,us-marignane,US Marignane,,FR,#0a4ea2,#ffffff,,0,1
+1622,fc-montceau,FC Montceau,,FR,#4b2e83,#ffffff,,0,12
+1623,us-fc-vesoul,US FC Vesoul,,FR,#ffd500,#ffffff,,0,3
+1624,levallois-sc,Levallois SC,,FR,#0a4ea2,#ffffff,,0,3
+1625,racing-club-de-paris,Racing Club de Paris,,FR,#ffd500,#ffffff,,0,3
+1626,as-lyon-duchere,AS Lyon Duchère,,FR,#ffd500,#ffffff,,0,11
+1627,vendee-les-herbiers,Vendée Les Herbiers,,FR,#4b2e83,#ffffff,,0,25
+1628,afc-compiegne,AFC Compiègne,,FR,#7a1b2d,#ffffff,,0,4
+1629,calais-rufc,Calais RUFC,,FR,#f58113,#ffffff,,0,15
+1630,as-porto-vecchio,AS Porto Vecchio,,FR,#f58113,#ffffff,,0,2
+1631,fc-vaulx-en-velin,FC Vaulx-en-Velin,,FR,#7a1b2d,#ffffff,,0,4
+1632,limoges-fc,Limoges FC,,FR,#4b2e83,#ffffff,,0,4
+1633,fa-carcassonne-villalbe,FA Carcassonne Villalbe,,FR,#f58113,#ffffff,,0,4
+1634,langon-fc,Langon FC,,FR,#111111,#ffffff,,0,2
+1635,fc-chalonnais,FC Châlonnais,,FR,#6cace4,#ffffff,,0,2
+1636,cso-amneville,CSO Amnéville,,FR,#ffd500,#ffffff,,0,5
+1637,fc-dieppe,FC Dieppe,,FR,#f58113,#ffffff,,0,6
+1638,fc-libourne-saint-seurin,FC Libourne-Saint-Seurin,,FR,#0a4ea2,#ffffff,,0,15
+1639,es-thaon,ES Thaon,,FR,#f58113,#ffffff,,0,14
+1640,fc-bayeux,FC Bayeux,,FR,#4b2e83,#ffffff,,0,1
+1641,olympique-marcquois,Olympique Marcquois,,FR,#ffd500,#ffffff,,0,4
+1642,us-pays-saint-omer,US Pays Saint-Omer,,FR,#f58113,#ffffff,,0,11
+1643,as-cherbourg,AS Cherbourg,,FR,#ffd500,#ffffff,,0,4
+1644,fc-annonay,FC Annonay,,FR,#f58113,#ffffff,,0,1
+1645,ues-montmorillon,UES Montmorillon,,FR,#4b2e83,#ffffff,,0,1
+1646,fc-sens,FC Sens,,FR,#4b2e83,#ffffff,,0,2
+1647,us-vand-uvre,US Vandœuvre,,FR,#7a1b2d,#ffffff,,0,1
+1648,gallia-club-lunel,Gallia Club Lunel,,FR,#c8102e,#ffffff,,0,1
+1649,es-lambres,ES Lambres,,FR,#ffd500,#ffffff,,0,4
+1650,fc-issy,FC Issy,,FR,#f58113,#ffffff,,0,3
+1651,cs-avion,CS Avion,,FR,#ffd500,#ffffff,,0,2
+1652,stade-olympique-millau,Stade Olympique Millau,,FR,#4b2e83,#ffffff,,0,1
+1653,sc-douai,SC Douai,,FR,#111111,#ffffff,,0,1
+1654,us-change,US Changé,,FR,#7a1b2d,#ffffff,,0,4
+1655,balma-sc,Balma SC,,FR,#6cace4,#ffffff,,0,1
+1656,stade-luconnais,Stade luçonnais,,FR,#ffd500,#ffffff,,0,1
+1657,us-saint-malo,US Saint-Malo,,FR,#ffd500,#ffffff,,0,12
+1658,es-frejus,ES Fréjus,,FR,#ffd500,#ffffff,,0,2
+1659,as-yzeure,AS Yzeure,,FR,#0a4ea2,#ffffff,,0,9
+1660,us-lusitanos,US Lusitanos,,FR,#6cace4,#ffffff,,0,3
+1661,as-algerienne-de-villeurbanne,AS Algérienne de Villeurbanne,,FR,#0a4ea2,#ffffff,,0,1
+1662,rco-agde,RCO Agde,,FR,#f58113,#ffffff,,0,9
+1663,es-viry-chatillon,ES Viry-Chatillon,,FR,#111111,#ffffff,,0,6
+1664,us-forbach,US Forbach,,FR,#ffd500,#ffffff,,0,3
+1665,us-montelimar,US Montélimar,,FR,#4b2e83,#ffffff,,0,1
+1666,les-genets-d-anglet,Les Genêts d'Anglet,,FR,#0a4ea2,#ffffff,,0,1
+1667,stade-quimperois,Stade Quimpérois,,FR,#ffd500,#ffffff,,0,1
+1668,es-la-rochelle,ES La Rochelle,,FR,#f58113,#ffffff,,0,1
+1669,ac-seyssinet,AC Seyssinet,,FR,#111111,#ffffff,,0,3
+1670,us-maubeuge,US Maubeuge,,FR,#c8102e,#ffffff,,0,2
+1671,os-aire-football,OS Aire Football,,FR,#f58113,#ffffff,,0,2
+1672,stade-plabennec,Stade Plabennec,,FR,#ffd500,#ffffff,,0,16
+1673,ja-biarritz,JA Biarritz,,FR,#7a1b2d,#ffffff,,0,2
+1674,saint-colomban-locmine,Saint-Colomban Locminé,,FR,#7a1b2d,#ffffff,,0,5
+1675,fc-mantois,FC Mantois,,FR,#0a4ea2,#ffffff,,0,3
+1676,as-moulins,AS Moulins,,FR,#0a7d3c,#ffffff,,0,10
+1677,eds-montlucon,ÉDS Montluçon,,FR,#7a1b2d,#ffffff,,0,3
+1678,aviron-bayonnais,Aviron Bayonnais,,FR,#0a4ea2,#ffffff,,0,9
+1679,beaujolais-monts-d-or,Beaujolais Monts d'Or,,FR,#4b2e83,#ffffff,,0,1
+1680,as-ernolsheim,AS Ernolsheim,,FR,#c8102e,#ffffff,,0,1
+1681,football-croix-de-savoie-74,Football Croix de Savoie 74,,FR,#7a1b2d,#ffffff,,0,4
+1682,vesoul-hsf,Vesoul HSF,,FR,#4b2e83,#ffffff,,0,5
+1683,tarbes-stado,Tarbes Stado,,FR,#f58113,#ffffff,,0,1
+1684,blois-foot-41,Blois Foot 41,,FR,#111111,#ffffff,,0,3
+1685,as-gambsheim,AS Gambsheim,,FR,#4b2e83,#ffffff,,0,1
+1686,albi,Albi,,FR,#4b2e83,#ffffff,,0,4
+1687,co-saint-dizier,CO Saint-Dizier,,FR,#7a1b2d,#ffffff,,0,2
+1688,fc-cournon,FC Cournon,,FR,#0a4ea2,#ffffff,,0,2
+1689,olympique-saumur,Olympique Saumur,,FR,#f58113,#ffffff,,0,10
+1690,us-langueux,US Langueux,,FR,#4b2e83,#ffffff,,0,1
+1691,so-romorantin,SO Romorantin,,FR,#ffd500,#ffffff,,0,14
+1692,rhone-vallee,Rhône-Vallée,,FR,#c8102e,#ffffff,,0,2
+1693,sainte-genevieve-des-bois,Sainte-Geneviève-des-Bois,,FR,#ffd500,#ffffff,,0,4
+1694,esc-longueau,ESC Longueau,,FR,#c8102e,#ffffff,,0,4
+1695,usc-corte,USC Corte,,FR,#ffd500,#ffffff,,0,4
+1696,ja-drancy,JA Drancy,,FR,#c8102e,#ffffff,,0,13
+1697,st-pryve-st-hilaire,St-Pryvé St-Hilaire,,FR,#c8102e,#ffffff,,0,7
+1698,entente-ssg,Entente SSG,,FR,#0a4ea2,#ffffff,,0,13
+1699,hyeres-fc,Hyères FC,,FR,#6cace4,#ffffff,,0,4
+1700,cms-oissel,CMS Oissel,,FR,#4b2e83,#ffffff,,0,3
+1701,us-roye,US Roye,,FR,#111111,#ffffff,,0,2
+1702,us-alencon,US Alençon,,FR,#ffd500,#ffffff,,0,4
+1703,noisy-le-sec,Noisy-le-Sec,,FR,#111111,#ffffff,,0,2
+1704,bois-guillaume,Bois-Guillaume,,FR,#f58113,#ffffff,,0,4
+1705,sr-colmar,SR Colmar,,FR,#4b2e83,#ffffff,,0,6
+1706,us-chantilly,US Chantilly,,FR,#4b2e83,#ffffff,,0,5
+1707,us-torcy,US Torcy,,FR,#c8102e,#ffffff,,0,2
+1708,es-uzes-pont-du-gard,ES Uzès Pont du Gard,,FR,#4b2e83,#ffffff,,0,1
+1709,villemomble,Villemomble,,FR,#c8102e,#ffffff,,0,1
+1710,ostwald,Ostwald,,FR,#0a7d3c,#ffffff,,0,1
+1711,us-gravelines,US Gravelines,,FR,#0a4ea2,#ffffff,,0,2
+1712,pont-de-cheruy,Pont-de-Chéruy,,FR,#4b2e83,#ffffff,,0,1
+1713,pluvigner,Pluvigner,,FR,#4b2e83,#ffffff,,0,1
+1714,angouleme-cfc,Angoulême CFC,,FR,#4b2e83,#ffffff,,0,11
+1715,ac-cambrai,AC Cambrai,,FR,#0a7d3c,#ffffff,,0,4
+1716,sc-feignies,SC Feignies,,FR,#c8102e,#ffffff,,0,1
+1717,jarville,Jarville,,FR,#0a7d3c,#ffffff,,0,4
+1718,chateaubriant-voltigeurs,Châteaubriant Voltigeurs,,FR,#7a1b2d,#ffffff,,0,7
+1719,us-palaiseau,US Palaiseau,,FR,#f58113,#ffffff,,0,1
+1720,laon,Laon,,FR,#4b2e83,#ffffff,,0,3
+1721,sc-selongey,SC Selongey,,FR,#111111,#ffffff,,0,1
+1722,le-poire-sur-vie-vf,Le Poiré-sur-Vie VF,,FR,#6cace4,#ffffff,,0,10
+1723,union-sportive-luzenac,Union Sportive Luzenac,,FR,#f58113,#ffffff,,0,1
+1724,ss-jeanne-d-arc,SS Jeanne d'Arc,,FR,#0a7d3c,#ffffff,,0,1
+1725,uja-alfortville,UJA Alfortville,,FR,#111111,#ffffff,,0,1
+1726,fce-schirrhein,FCE Schirrhein,,FR,#111111,#ffffff,,0,2
+1727,asf-andrezieux,ASF Andrézieux,,FR,#7a1b2d,#ffffff,,0,5
+1728,grande-synthe,Grande-Synthe,,FR,#111111,#ffffff,,0,3
+1729,port-la-nouvelle,Port-La-Nouvelle,,FR,#ffd500,#ffffff,,0,1
+1730,arras-football,Arras Football,,FR,#111111,#ffffff,,0,4
+1731,eclaron,Eclaron,,FR,#6cace4,#ffffff,,0,1
+1732,orly,Orly,,FR,#6cace4,#ffffff,,0,1
+1733,us-pont-de-roide,US Pont-de-Roide,,FR,#4b2e83,#ffffff,,0,1
+1734,fc-chauray,FC Chauray,,FR,#0a7d3c,#ffffff,,0,4
+1735,su-agen,SU Agen,,FR,#0a4ea2,#ffffff,,0,4
+1736,fc-seclin,FC Seclin,,FR,#0a7d3c,#ffffff,,0,1
+1737,fc-versailles,FC Versailles,,FR,#c8102e,#ffffff,,0,12
+1738,as-lattes,AS Lattes,,FR,#f58113,#ffffff,,0,1
+1739,es-bonchamp-les-laval,ES Bonchamp-lès-Laval,,FR,#0a7d3c,#ffffff,,0,1
+1740,la-grande-motte,La Grande-Motte,,FR,#0a7d3c,#ffffff,,0,1
+1741,us-marquette,US Marquette,,FR,#ffd500,#ffffff,,0,1
+1742,as-saint-ouen,AS Saint-Ouen,,FR,#0a7d3c,#ffffff,,0,1
+1743,sa-thiers,SA Thiers,,FR,#7a1b2d,#ffffff,,0,4
+1744,so-chambery,SO Chambéry,,FR,#7a1b2d,#ffffff,,0,4
+1745,us-chauvigny,US Chauvigny,,FR,#7a1b2d,#ffffff,,0,4
+1746,ua-cognac,UA Cognac,,FR,#6cace4,#ffffff,,0,1
+1747,etoile-fc,Étoile FC,,FR,#c8102e,#ffffff,,0,9
+1748,usc-paray,USC Paray,,FR,#6cace4,#ffffff,,0,1
+1749,poitiers-fc,Poitiers FC,,FR,#4b2e83,#ffffff,,0,1
+1750,sa-sezanne,SA Sézanne,,FR,#6cace4,#ffffff,,0,1
+1751,sable-fc,Sablé FC,,FR,#0a4ea2,#ffffff,,0,5
+1752,lucon-vf,Luçon VF,,FR,#4b2e83,#ffffff,,0,4
+1753,as-prix-les-mezieres,AS Prix-lès-Mézières,,FR,#0a4ea2,#ffffff,,0,5
+1754,marseille-consolat,Marseille Consolat,,FR,#111111,#ffffff,,0,5
+1755,asm-belfort,ASM Belfort,,FR,#0a4ea2,#ffffff,,0,8
+1756,as-savigneux-montbrison,AS Savigneux Montbrison,,FR,#6cace4,#ffffff,,0,2
+1757,as-minguettes,AS Minguettes,,FR,#0a7d3c,#ffffff,,0,2
+1758,stade-bordelais,Stade Bordelais,,FR,#4b2e83,#ffffff,,0,5
+1759,fc-drouais,FC Drouais,,FR,#c8102e,#ffffff,,0,1
+1760,ussa-vertou,USSA Vertou,,FR,#0a7d3c,#ffffff,,0,4
+1761,cs-meaux,CS Meaux,,FR,#f58113,#ffffff,,0,1
+1762,stade-portelois,Stade Portelois,,FR,#f58113,#ffffff,,0,2
+1763,ca-pontarlier,CA Pontarlier,,FR,#0a7d3c,#ffffff,,0,5
+1764,avenir-foot-lozere,Avenir Foot Lòzere,,FR,#0a4ea2,#ffffff,,0,2
+1765,monts-d-or-azergues-foot,Monts d'Or Azergues Foot,,FR,#4b2e83,#ffffff,,0,2
+1766,aubagne-fc,Aubagne FC,,FR,#0a7d3c,#ffffff,,0,9
+1767,magny-renaissance,Magny Renaissance,,FR,#c8102e,#ffffff,,0,3
+1768,fc-bressuire,FC Bressuire,,FR,#4b2e83,#ffffff,,0,4
+1769,saint-amand-fc,Saint-Amand FC,,FR,#0a4ea2,#ffffff,,0,1
+1770,ic-croix,IC Croix,,FR,#0a4ea2,#ffffff,,0,8
+1771,as-cayolle,AS Cayolle,,FR,#f58113,#ffffff,,0,1
+1772,football-balagne-ile-rousse,Football Balagne Île-Rousse,,FR,#6cace4,#ffffff,,0,2
+1773,la-suze,La Suze,,FR,#0a7d3c,#ffffff,,0,1
+1774,fc-quimperle,FC Quimperlé,,FR,#7a1b2d,#ffffff,,0,1
+1775,club-franciscain,Club Franciscain,,FR,#111111,#ffffff,,0,5
+1776,af-bobigny,AF Bobigny,,FR,#7a1b2d,#ffffff,,0,1
+1777,us-sarre-union,US Sarre-Union,,FR,#7a1b2d,#ffffff,,0,10
+1778,as-pagny-sur-moselle,AS Pagny-sur-Moselle,,FR,#ffd500,#ffffff,,0,2
+1779,dinan-lehon,Dinan Léhon,,FR,#f58113,#ffffff,,0,9
+1780,so-cholet,SO Cholet,,FR,#c8102e,#ffffff,,0,6
+1781,us-sainte-marienne,US Sainte-Marienne,,FR,#c8102e,#ffffff,,0,1
+1782,blanc-mesnil-sport,Blanc Mesnil Sport,,FR,#4b2e83,#ffffff,,0,1
+1783,ta-rennes,TA Rennes,,FR,#c8102e,#ffffff,,0,3
+1784,us-granvillaise,US Granvillaise,,FR,#f58113,#ffffff,,0,13
+1785,toulouse-rodeo,Toulouse Rodéo,,FR,#c8102e,#ffffff,,0,2
+1786,rc-epernay-champagne,RC Épernay Champagne,,FR,#6cace4,#ffffff,,0,1
+1787,cs-volvic,CS Volvic,,FR,#0a4ea2,#ffffff,,0,2
+1788,sarreguemines-fc,Sarreguemines FC,,FR,#111111,#ffffff,,0,7
+1789,saint-jean-beaulieu,Saint-Jean Beaulieu,,FR,#f58113,#ffffff,,0,1
+1790,bergerac-perigord-fc,Bergerac Périgord FC,,FR,#0a4ea2,#ffffff,,0,14
+1791,as-excelsior,AS Excelsior,,FR,#6cace4,#ffffff,,0,1
+1792,entente-feignies-aulnoye,Entente Feignies Aulnoye,,FR,#c8102e,#ffffff,,0,13
+1793,luneville,Luneville,,FR,#0a4ea2,#ffffff,,0,3
+1794,fc-fleury-91,FC Fleury 91,,FR,#7a1b2d,#ffffff,,0,9
+1795,co-avallonnais,CO Avallonnais,,FR,#6cace4,#ffffff,,0,1
+1796,as-fabregues,AS Fabrègues,,FR,#0a4ea2,#ffffff,,0,7
+1797,fc-chartres,FC Chartres,,FR,#0a7d3c,#ffffff,,0,1
+1798,houilles-ac,Houilles AC,,FR,#0a4ea2,#ffffff,,0,3
+1799,canet-roussillon,Canet Roussillon,,FR,#0a7d3c,#ffffff,,0,12
+1800,sud-nivernais,Sud Nivernais,,FR,#c8102e,#ffffff,,0,1
+1801,us-colomiers,US Colomiers,,FR,#7a1b2d,#ffffff,,0,5
+1802,le-puy-foot-43,Le Puy Foot 43,,FR,#7a1b2d,#ffffff,,0,19
+1803,sc-hazebrouck,SC Hazebrouck,,FR,#f58113,#ffffff,,0,1
+1804,fc-still-1930,FC Still 1930,,FR,#0a4ea2,#ffffff,,0,1
+1805,asc-biesheim,ASC Biesheim,,FR,#c8102e,#ffffff,,0,7
+1806,usm-senlis,USM Senlis,,FR,#f58113,#ffffff,,0,1
+1807,marignane-gignac-fc,Marignane Gignac FC,,FR,#c8102e,#ffffff,,0,2
+1808,aiglons-le-lamentin,Aiglons Le Lamentin,,FR,#4b2e83,#ffffff,,0,3
+1809,stade-pontivyen,Stade Pontivyen,,FR,#ffd500,#ffffff,,0,4
+1810,fc-limonest,FC Limonest,,FR,#4b2e83,#ffffff,,0,7
+1811,fc-aurillac-arpajon-ca,FC Aurillac-Arpajon CA,,FR,#6cace4,#ffffff,,0,1
+1812,olympique-strasbourg,Olympique Strasbourg,,FR,#0a7d3c,#ffffff,,0,1
+1813,noisy-le-grand-fc,Noisy-Le-Grand FC,,FR,#6cace4,#ffffff,,0,2
+1814,js-saint-pierroise,JS Saint-Pierroise,,FR,#6cace4,#ffffff,,0,4
+1815,fc-guichen,FC Guichen,,FR,#0a7d3c,#ffffff,,0,3
+1816,esm-gonfreville,ESM Gonfreville,,FR,#111111,#ffffff,,0,3
+1817,athletico-marseille,Athletico Marseille,,FR,#0a7d3c,#ffffff,,0,2
+1818,fc-challans,FC Challans,,FR,#7a1b2d,#ffffff,,0,4
+1819,fc-bastia-borgo,FC Bastia-Borgo,,FR,#ffd500,#ffffff,,0,3
+1820,reims-sainte-anne,Reims Sainte-Anne,,FR,#7a1b2d,#ffffff,,0,7
+1821,ssep-hombourg-haut,SSEP Hombourg-Haut,,FR,#f58113,#ffffff,,0,3
+1822,esa-linas-montlhery,ESA Linas-Montlhéry,,FR,#0a7d3c,#ffffff,,0,9
+1823,fc-mtsapere,FC Mtsapéré,,FR,#7a1b2d,#ffffff,,0,2
+1824,us-sinnamary,US Sinnamary,,FR,#111111,#ffffff,,0,2
+1825,phare-petit-canal,Phare Petit-Canal,,FR,#7a1b2d,#ffffff,,0,1
+1826,venissieux-fc,Vénissieux FC,,FR,#111111,#ffffff,,0,5
+1827,gfa-rumilly-vallieres,GFA Rumilly Vallières,,FR,#f58113,#ffffff,,0,9
+1828,fc-saint-meziery,FC Saint-Méziéry,,FR,#0a4ea2,#ffffff,,0,3
+1829,fc-loon-plage,FC Loon-Plage,,FR,#6cace4,#ffffff,,0,7
+1830,as-steenvoorde,AS Steenvoorde,,FR,#7a1b2d,#ffffff,,0,1
+1831,castelnau-le-cres-fc,Castelnau Le Crès FC,,FR,#0a7d3c,#ffffff,,0,1
+1832,fce-merignac-arlac,FCE Mérignac Arlac,,FR,#7a1b2d,#ffffff,,0,3
+1833,stade-poitevin,Stade Poitevin,,FR,#f58113,#ffffff,,0,7
+1834,saint-brice-fc,Saint Brice FC,,FR,#0a4ea2,#ffffff,,0,2
+1835,uf-maconnais,UF Mâconnais,,FR,#7a1b2d,#ffffff,,0,6
+1836,fc-chamalieres,FC Chamalières,,FR,#c8102e,#ffffff,,0,4
+1837,andrezieux-boutheon-fc,Andrézieux-Bouthéon FC,,FR,#4b2e83,#ffffff,,0,5
+1838,fc-soleil-bischheim,FC Soleil Bischheim,,FR,#111111,#ffffff,,0,3
+1839,us-lege-cap-ferret,US Lège-Cap-Ferret,,FR,#6cace4,#ffffff,,0,3
+1840,saint-clement-montferrier,Saint Clément Montferrier,,FR,#111111,#ffffff,,0,1
+1841,asc-des-makes,ASC des Makes,,FR,#4b2e83,#ffffff,,0,1
+1842,saint-denis-fc,Saint-Denis FC,,FR,#7a1b2d,#ffffff,,0,9
+1843,fc-saint-cyr-collonges,FC Saint-Cyr Collonges,,FR,#f58113,#ffffff,,0,2
+1844,sag-cestas,SAG Cestas,,FR,#7a1b2d,#ffffff,,0,1
+1845,fc-chusclan-laudun-l-ardoise,FC Chusclan-Laudun-l'Ardoise,,FR,#111111,#ffffff,,0,1
+1846,cs-pledrannais,CS Plédrannais,,FR,#ffd500,#ffffff,,0,1
+1847,les-jumeaux-m-zouasia-as,Les Jumeaux M'Zouasia AS,,FR,#6cace4,#ffffff,,0,3
+1848,fc-langlade,FC Langlade,,FR,#c8102e,#ffffff,,0,1
+1849,bresse-jura-foot,Bresse Jura Foot,,FR,#6cace4,#ffffff,,0,1
+1850,us-philibertine,US Philibertine,,FR,#7a1b2d,#ffffff,,0,6
+1851,us-liffre,US Liffré,,FR,#ffd500,#ffffff,,0,2
+1852,cs-neuville-sur-saone,CS Neuville-sur-Saône,,FR,#0a7d3c,#ffffff,,0,2
+1853,moulins-yzeure-foot,Moulins Yzeure Foot,,FR,#0a7d3c,#ffffff,,0,2
+1854,vierzon-fc,Vierzon FC,,FR,#0a7d3c,#ffffff,,0,8
+1855,ouest-tourangeau,Ouest Tourangeau,,FR,#0a7d3c,#ffffff,,0,1
+1856,asl-koetzingue,ASL Koetzingue,,FR,#f58113,#ffffff,,0,1
+1857,lyon-la-duchere,Lyon-La Duchère,,FR,#111111,#ffffff,,0,8
+1858,esof-la-roche,ESOF La Roche,,FR,#c8102e,#ffffff,,0,3
+1859,cannet-rocheville,Cannet Rocheville,,FR,#0a4ea2,#ffffff,,0,4
+1860,us-blavozy,US Blavozy,,FR,#6cace4,#ffffff,,0,1
+1861,rc-vichy,RC Vichy,,FR,#6cace4,#ffffff,,0,1
+1862,union-cosnoise,Union Cosnoise,,FR,#4b2e83,#ffffff,,0,4
+1863,toulouse-metropole,Toulouse Métropole,,FR,#0a7d3c,#ffffff,,0,2
+1864,us-thionville-lusitanos,US Thionville-Lusitanos,,FR,#ffd500,#ffffff,,0,7
+1865,asc-saint-apollinaire,ASC Saint-Apollinaire,,FR,#c8102e,#ffffff,,0,1
+1866,esperance-aulnaysienne,Esperance Aulnaysienne,,FR,#f58113,#ffffff,,0,1
+1867,montlucon-football,Montluçon Football,,FR,#7a1b2d,#ffffff,,0,1
+1868,rc-lons-le-saunier,RC Lons-le-Saunier,,FR,#7a1b2d,#ffffff,,0,1
+1869,jura-dolois,Jura Dolois,,FR,#7a1b2d,#ffffff,,0,4
+1870,as-illzach-modenheim,AS Illzach Modenheim,,FR,#7a1b2d,#ffffff,,0,2
+1871,us-esquelbecq,US Esquelbecq,,FR,#0a7d3c,#ffffff,,0,1
+1872,chambery-sf,Chambéry SF,,FR,#f58113,#ffffff,,0,11
+1873,ag-caennaise,AG Caennaise,,FR,#ffd500,#ffffff,,0,3
+1874,es-anzin-saint-aubin,ES Anzin-Saint-Aubin,,FR,#0a4ea2,#ffffff,,0,1
+1875,as-venus,AS Vénus,,FR,#4b2e83,#ffffff,,0,2
+1876,cs-mainvilliers,CS Mainvilliers,,FR,#ffd500,#ffffff,,0,1
+1877,lucon-fc,Luçon FC,,FR,#f58113,#ffffff,,0,1
+1878,es-gueret,ES Guéret,,FR,#c8102e,#ffffff,,0,1
+1879,c-chartres-football,C'Chartres Football,,FR,#7a1b2d,#ffffff,,0,4
+1880,agl-drapeau-fougeres,AGL Drapeau Fougères,,FR,#6cace4,#ffffff,,0,3
+1881,as-etaples,AS Étaples,,FR,#f58113,#ffffff,,0,1
+1882,club-colonial,Club Colonial,,FR,#0a7d3c,#ffffff,,0,1
+1883,asc-de-l-ouest,ASC de l'Ouest,,FR,#6cace4,#ffffff,,0,1
+1884,csc-cayenne,CSC Cayenne,,FR,#ffd500,#ffffff,,0,2
+1885,solidarite-scolaire,Solidarité Scolaire,,FR,#c8102e,#ffffff,,0,2
+1886,as-gosier,AS Gosier,,FR,#ffd500,#ffffff,,0,1
+1887,stade-bethunois,Stade Béthunois,,FR,#f58113,#ffffff,,0,4
+1888,as-val-de-reuil,AS Val de Reuil,,FR,#f58113,#ffffff,,0,1
+1889,as-trouville-deauville,AS Trouville Deauville,,FR,#ffd500,#ffffff,,0,1
+1890,plancoet-arguenon-fc,Plancoët-Arguenon FC,,FR,#7a1b2d,#ffffff,,0,2
+1891,ccs-saint-etienne,CCS Saint-Étienne,,FR,#0a4ea2,#ffffff,,0,1
+1892,hauts-lyonnais,Hauts Lyonnais,,FR,#c8102e,#ffffff,,0,8
+1893,fc-93-bobigny,FC 93 Bobigny,,FR,#f58113,#ffffff,,0,4
+1894,union-lorraine-de-plantieres,Union Lorraine de Plantières,,FR,#ffd500,#ffffff,,0,1
+1895,us-perros-louannec,US Perros-Louannec,,FR,#ffd500,#ffffff,,0,2
+1896,lannion-fc,Lannion FC,,FR,#f58113,#ffffff,,0,3
+1897,as-panazol,AS Panazol,,FR,#c8102e,#ffffff,,0,5
+1898,moissy-cramayel-ussm,Moissy-Cramayel USSM,,FR,#6cace4,#ffffff,,0,1
+1899,olympique-lumbrois,Olympique Lumbrois,,FR,#6cace4,#ffffff,,0,1
+1900,morteau-montlebon,Morteau Montlebon,,FR,#111111,#ffffff,,0,2
+1901,fc-nogentais,FC Nogentais,,FR,#c8102e,#ffffff,,0,1
+1902,as-morhange,AS Morhange,,FR,#6cace4,#ffffff,,0,1
+1903,montchat-lyon,Montchat Lyon,,FR,#6cace4,#ffffff,,0,2
+1904,saint-marcel,Saint Marcel,,FR,#111111,#ffffff,,0,1
+1905,fc-eloyes,FC Eloyes,,FR,#0a7d3c,#ffffff,,0,1
+1906,evreux-fc-27,Évreux FC 27,,FR,#f58113,#ffffff,,0,5
+1907,esm-hamel,ESM Hamel,,FR,#0a4ea2,#ffffff,,0,1
+1908,rc-salouel-saleux,RC Salouël Saleux,,FR,#ffd500,#ffffff,,0,2
+1909,cs-feytiat,CS Feytiat,,FR,#f58113,#ffffff,,0,2
+1910,fc-saint-julien,FC Saint-Julien,,FR,#ffd500,#ffffff,,0,1
+1911,fc-dutemple,FC Dutemple,,FR,#4b2e83,#ffffff,,0,1
+1912,as-chatou,AS Chatou,,FR,#7a1b2d,#ffffff,,0,2
+1913,es-nanterre,ES Nanterre,,FR,#111111,#ffffff,,0,1
+1914,rc-champigneulles,RC Champigneulles,,FR,#111111,#ffffff,,0,1
+1915,fc-raismes,FC Raismes,,FR,#0a4ea2,#ffffff,,0,2
+1916,es-bully,ES Bully,,FR,#f58113,#ffffff,,0,1
+1917,tourcoing-football-club,Tourcoing Football Club,,FR,#0a7d3c,#ffffff,,0,1
+1918,j3-amilly,J3 Amilly,,FR,#111111,#ffffff,,0,2
+1919,cergy-pontoise-fc,Cergy-Pontoise FC,,FR,#4b2e83,#ffffff,,0,1
+1920,limens-jsa,Limens JSA,,FR,#4b2e83,#ffffff,,0,1
+1921,montauban-fc,Montauban FC,,FR,#6cace4,#ffffff,,0,4
+1922,es-molsheim-ernolsheim,ES Molsheim-Ernolsheim,,FR,#4b2e83,#ffffff,,0,1
+1923,us-mineurs-waziers,US Mineurs Waziers,,FR,#7a1b2d,#ffffff,,0,1
+1924,fc-cite-6,FC Cite 6,,FR,#c8102e,#ffffff,,0,1
+1925,ergue-gaberic,Ergué-Gaberic,,FR,#6cace4,#ffffff,,0,4
+1926,chemin-bas-d-avignon,Chemin Bas d'Avignon,,FR,#7a1b2d,#ffffff,,0,2
+1927,us-tregunc,US Trégunc,,FR,#0a4ea2,#ffffff,,0,1
+1928,hienghene-sport,Hienghène Sport,,FR,#111111,#ffffff,,0,2
+1929,gallia-lucciana,Gallia Lucciana,,FR,#0a4ea2,#ffffff,,0,3
+1930,velay-fc,Velay FC,,FR,#6cace4,#ffffff,,0,2
+1931,co-les-ulis,CO Les Ulis,,FR,#c8102e,#ffffff,,0,2
+1932,salinieres-aigues-mortes,Salinieres Aigues Mortes,,FR,#4b2e83,#ffffff,,0,1
+1933,orvault-sports,Orvault Sports,,FR,#c8102e,#ffffff,,0,2
+1934,liancourt-clermont,Liancourt Clermont,,FR,#111111,#ffffff,,0,3
+1935,paris-13-atletico,Paris 13 Atletico,,FR,#6cace4,#ffffff,,0,2
+1936,us-reipertswiller,US Reipertswiller,,FR,#6cace4,#ffffff,,0,2
+1937,esperance-chartres-de-bretagne,Espérance Chartres-de-Bretagne,,FR,#f58113,#ffffff,,0,1
+1938,golden-lion,Golden Lion,,FR,#f58113,#ffffff,,0,4
+1939,diables-noirs,Diables Noirs,,FR,#6cace4,#ffffff,,0,3
+1940,ndc-angers,NDC Angers,,FR,#7a1b2d,#ffffff,,0,1
+1941,grand-quevilly,Grand-Quevilly,,FR,#ffd500,#ffffff,,0,1
+1942,us-gregorienne,US Grégorienne,,FR,#ffd500,#ffffff,,0,1
+1943,eperlecques,Éperlecques,,FR,#4b2e83,#ffffff,,0,1
+1944,onet-le-chateau,Onet-le-Château,,FR,#111111,#ffffff,,0,2
+1945,us-feurs,US Feurs,,FR,#4b2e83,#ffffff,,0,4
+1946,rc-grasse,RC Grasse,,FR,#f58113,#ffffff,,0,3
+1947,roche-saint-genest,Roche Saint-Genest,,FR,#0a7d3c,#ffffff,,0,3
+1948,fc-geispolsheim-01,FC Geispolsheim 01,,FR,#0a4ea2,#ffffff,,0,2
+1949,mareuil-sc,Mareuil SC,,FR,#c8102e,#ffffff,,0,1
+1950,biars-bretenoux,Biars-Bretenoux,,FR,#0a4ea2,#ffffff,,0,2
+1951,sa-merignac,SA Mérignac,,FR,#ffd500,#ffffff,,0,4
+1952,avoine-occ,Avoine OCC,,FR,#0a4ea2,#ffffff,,0,6
+1953,fc-borgo,FC Borgo,,FR,#111111,#ffffff,,0,1
+1954,pays-de-cassel,Pays de Cassel,,FR,#4b2e83,#ffffff,,0,5
+1955,cs-chaumontois,CS Chaumontois,,FR,#4b2e83,#ffffff,,0,1
+1956,fc-lescar,FC Lescar,,FR,#7a1b2d,#ffffff,,0,1
+1957,boe-bon-encontre,Boé Bon Encontre,,FR,#7a1b2d,#ffffff,,0,2
+1958,sc-marnaval,SC Marnaval,,FR,#0a7d3c,#ffffff,,0,2
+1959,fc-bondues,FC Bondues,,FR,#c8102e,#ffffff,,0,2
+1960,us-escaudain,US Escaudain,,FR,#7a1b2d,#ffffff,,0,1
+1961,saint-esteve-perpignan,Saint-Estève Perpignan,,FR,#111111,#ffffff,,0,2
+1962,fu-narbonne,FU Narbonne,,FR,#111111,#ffffff,,0,1
+1963,auray-fc,Auray FC,,FR,#ffd500,#ffffff,,0,1
+1964,bellevue-nantes,Bellevue Nantes,,FR,#ffd500,#ffffff,,0,1
+1965,basse-goulaine,Basse Goulaine,,FR,#6cace4,#ffffff,,0,1
+1966,pont-sainte-maxence,Pont Sainte-Maxence,,FR,#6cace4,#ffffff,,0,1
+1967,marcoussis-nozay,Marcoussis Nozay,,FR,#c8102e,#ffffff,,0,2
+1968,le-pays-du-valois,Le Pays du Valois,,FR,#ffd500,#ffffff,,0,1
+1969,ac-paris-15,AC Paris 15,,FR,#c8102e,#ffffff,,0,2
+1970,saint-doulchard,Saint-Doulchard,,FR,#111111,#ffffff,,0,1
+1971,strasbourg-koenigshoffen,Strasbourg Koenigshoffen,,FR,#7a1b2d,#ffffff,,0,3
+1972,es-gandrange,ES Gandrange,,FR,#c8102e,#ffffff,,0,1
+1973,es-heillecourt,ES Heillecourt,,FR,#7a1b2d,#ffffff,,0,1
+1974,villerupt-thil,Villerupt Thil,,FR,#4b2e83,#ffffff,,0,4
+1975,villers-les-nancy,Villers-lès-Nancy,,FR,#ffd500,#ffffff,,0,1
+1976,havre-caucriauville,Havre Caucriauville,,FR,#7a1b2d,#ffffff,,0,1
+1977,af-virois,AF Virois,,FR,#7a1b2d,#ffffff,,0,3
+1978,alberes-argeles,Alberes Argelès,,FR,#f58113,#ffffff,,0,1
+1979,sene-fc,Séné FC,,FR,#7a1b2d,#ffffff,,0,1
+1980,la-chataigneraie,La Châtaigneraie,,FR,#ffd500,#ffffff,,0,3
+1981,teteghem,Téteghem,,FR,#0a4ea2,#ffffff,,0,1
+1982,etoile-morne-a-l-eau,Etoile Morne-à-l'Eau,,FR,#0a4ea2,#ffffff,,0,2
+1983,sporting-baie-mahault,Sporting Baie-Mahault,,FR,#f58113,#ffffff,,0,2
+1984,asc-le-geldar,ASC Le Geldar,,FR,#4b2e83,#ffffff,,0,3
+1985,asu-grand-santi,ASU Grand Santi,,FR,#0a7d3c,#ffffff,,0,2
+1986,es-tarentaise,ES Tarentaise,,FR,#6cace4,#ffffff,,0,1
+1987,bourges-foot-18,Bourges Foot 18,,FR,#6cace4,#ffffff,,0,1
+1988,la-tamponnaise,La Tamponnaise,,FR,#4b2e83,#ffffff,,0,3
+1989,provin,Provin,,FR,#c8102e,#ffffff,,0,1
+1990,as-pirae,AS Pirae,,FR,#ffd500,#ffffff,,0,1
+1991,villejuif-us,Villejuif US,,FR,#6cace4,#ffffff,,0,1
+1992,e-itancourt-neuville,E. Itancourt-Neuville,,FR,#7a1b2d,#ffffff,,0,2
+1993,as-lavernose-lherm-mauzac,AS Lavernose Lherm Mauzac,,FR,#f58113,#ffffff,,0,1
+1994,rc-doullens,RC Doullens,,FR,#f58113,#ffffff,,0,1
+1995,as-rosador,AS Rosador,,FR,#6cace4,#ffffff,,0,1
+1996,asc-agouado,ASC Agouado,,FR,#0a7d3c,#ffffff,,0,1
+1997,fc-plessis-robinson,FC Plessis Robinson,,FR,#7a1b2d,#ffffff,,0,2
+1998,esa-brissac,ESA Brissac,,FR,#111111,#ffffff,,0,1
+1999,thonon-evian-fc,Thonon Évian FC,,FR,#4b2e83,#ffffff,,0,2
+2000,metz-apm,Metz APM,,FR,#4b2e83,#ffffff,,0,1
+2001,es-fosseenne,ES Fosséenne,,FR,#c8102e,#ffffff,,0,1
+2002,plougastel-fc,Plougastel FC,,FR,#6cace4,#ffffff,,0,1
+2003,us-fougeres,US Fougères,,FR,#7a1b2d,#ffffff,,0,1
+2004,rc-calais,RC Calais,,FR,#f58113,#ffffff,,0,5
+2005,st-aubin-guerande,St-Aubin Guérande,,FR,#7a1b2d,#ffffff,,0,1
+2006,us-revel,US Revel,,FR,#0a4ea2,#ffffff,,0,3
+2007,us-castanet,US Castanet,,FR,#0a4ea2,#ffffff,,0,2
+2008,samaritaine,Samaritaine,,FR,#f58113,#ffffff,,0,2
+2009,montdidier-ac,Montdidier AC,,FR,#c8102e,#ffffff,,0,1
+2010,france-aizenay,France Aizenay,,FR,#0a7d3c,#ffffff,,0,1
+2011,fc-bassin-arcachon,FC Bassin Arcachon,,FR,#111111,#ffffff,,0,2
+2012,fc-montlouis,FC Montlouis,,FR,#0a4ea2,#ffffff,,0,1
+2013,stade-paimpolais,Stade Paimpolais,,FR,#c8102e,#ffffff,,0,3
+2014,fc-flers,FC Flers,,FR,#c8102e,#ffffff,,0,1
+2015,chateaugiron,Châteaugiron,,FR,#4b2e83,#ffffff,,0,1
+2016,us-noeux-les-mines,US Noeux-les-Mines,,FR,#ffd500,#ffffff,,0,1
+2017,js-douvres,JS Douvres,,FR,#0a7d3c,#ffffff,,0,2
+2018,us-choisy-au-bac,US Choisy-au-Bac,,FR,#c8102e,#ffffff,,0,1
+2019,as-villers-houlgate,AS Villers Houlgate,,FR,#ffd500,#ffffff,,0,2
+2020,fc-equeurdreville,FC Equeurdreville,,FR,#7a1b2d,#ffffff,,0,1
+2021,racing-club-de-france,Racing Club de France,,FR,#111111,#ffffff,,0,4
+2022,saint-michel-fc-91,Saint-Michel FC 91,,FR,#0a7d3c,#ffffff,,0,1
+2023,as-furiani-agliani,AS Furiani-Agliani,,FR,#c8102e,#ffffff,,0,2
+2024,sa-le-quesnoy,SA Le Quesnoy,,FR,#4b2e83,#ffffff,,0,1
+2025,fcm-troyes,FCM Troyes,,FR,#6cace4,#ffffff,,0,2
+2026,us-camon,US Camon,,FR,#6cace4,#ffffff,,0,1
+2027,fc-schweighouse-sur-moder,FC Schweighouse Sur Moder,,FR,#ffd500,#ffffff,,0,1
+2028,jeunesse-villenavaise,Jeunesse Villenavaise,,FR,#111111,#ffffff,,0,2
+2029,ja-isle,JA Isle,,FR,#f58113,#ffffff,,0,1
+2030,aunis-avenir,Aunis Avenir,,FR,#4b2e83,#ffffff,,0,1
+2031,stade-mayennais,Stade Mayennais,,FR,#c8102e,#ffffff,,0,2
+2032,fa-morlaas-est-bearn,FA Morlaas Est-Bearn,,FR,#ffd500,#ffffff,,0,1
+2033,auch-football,Auch Football,,FR,#0a4ea2,#ffffff,,0,1
+2034,fc-espaly,FC Espaly,,FR,#111111,#ffffff,,0,5
+2035,fc-seyssins,FC Seyssins,,FR,#111111,#ffffff,,0,1
+2036,roannais-foot-42,Roannais Foot 42,,FR,#6cace4,#ffffff,,0,1
+2037,squadra-valincu-arr,Squadra Valincu ARR,,FR,#111111,#ffffff,,0,1
+2038,ea-saint-renan,EA Saint-Renan,,FR,#111111,#ffffff,,0,1
+2039,cs-moulien,CS Moulien,,FR,#111111,#ffffff,,0,4
+2040,etoile-maritime,Étoile Maritime,,FR,#ffd500,#ffffff,,0,2
+2041,as-domerat,AS Domérat,,FR,#0a4ea2,#ffffff,,0,1
+2042,us-bleriot-plage,US Blériot-Plage,,FR,#ffd500,#ffffff,,0,1
+2043,fc-chaponnay-marennes,FC Chaponnay-Marennes,,FR,#111111,#ffffff,,0,1
+2044,carlisle-united,Carlisle United,,EN,#f58113,#ffffff,,0,107
+2045,chester-city,Chester City,,EN,#0a7d3c,#ffffff,,0,35
+2046,sutton-united,Sutton United,,EN,#0a7d3c,#ffffff,,0,24
+2047,exeter-city,Exeter City,,EN,#f58113,#ffffff,,0,77
+2048,bromsgrove-rovers,Bromsgrove Rovers,,EN,#ffd500,#ffffff,,0,1
+2049,kidderminster-harriers,Kidderminster Harriers,,EN,#7a1b2d,#ffffff,,0,28
+2050,bath-city-fc,Bath City FC,,EN,#c8102e,#ffffff,,0,5
+2051,barnet-fc,Barnet FC,,EN,#f58113,#ffffff,,0,77
+2052,cambridge-united,Cambridge United,,EN,#0a4ea2,#ffffff,,0,78
+2053,enfield-fc,Enfield FC,,EN,#0a4ea2,#ffffff,,0,1
+2054,bristol-rovers,Bristol Rovers,,EN,#ffd500,#ffffff,,0,111
+2055,mansfield-town,Mansfield Town,,EN,#c8102e,#ffffff,,0,85
+2056,marlow,Marlow,,EN,#0a7d3c,#ffffff,,0,1
+2057,altrincham-fc,Altrincham FC,,EN,#7a1b2d,#ffffff,,0,12
+2058,aylesbury-united,Aylesbury United,,EN,#4b2e83,#ffffff,,0,1
+2059,scarborough-fc,Scarborough FC,,EN,#f58113,#ffffff,,0,17
+2060,shrewsbury-town,Shrewsbury Town,,EN,#0a4ea2,#ffffff,,0,106
+2061,gravesend-northfleet,Gravesend & Northfleet,,EN,#7a1b2d,#ffffff,,0,1
+2062,hereford-united,Hereford United,,EN,#0a4ea2,#ffffff,,0,49
+2063,rochdale-afc,Rochdale AFC,,EN,#7a1b2d,#ffffff,,0,97
+2064,woking-fc,Woking FC,,EN,#111111,#ffffff,,0,23
+2065,stevenage-borough-fc,Stevenage Borough FC,,EN,#4b2e83,#ffffff,,0,11
+2066,hednesford-town,Hednesford Town,,EN,#0a7d3c,#ffffff,,0,5
+2067,york-city,York City,,EN,#0a7d3c,#ffffff,,0,52
+2068,chesterfield-fc,Chesterfield FC,,EN,#f58113,#ffffff,,0,85
+2069,emley-afc-old,Emley AFC (old),,EN,#f58113,#ffffff,,0,1
+2070,northampton-town,Northampton Town,,EN,#7a1b2d,#ffffff,,0,102
+2071,cheltenham-town,Cheltenham Town,,EN,#0a4ea2,#ffffff,,0,90
+2072,darlington-fc,Darlington FC,,EN,#111111,#ffffff,,0,42
+2073,macclesfield-town,Macclesfield Town,,EN,#111111,#ffffff,,0,66
+2074,southport-fc,Southport FC,,EN,#c8102e,#ffffff,,0,13
+2075,leyton-orient,Leyton Orient,,EN,#111111,#ffffff,,0,102
+2076,rushden-diamonds-fc,Rushden & Diamonds FC,,EN,#7a1b2d,#ffffff,,0,18
+2077,torquay-united,Torquay United,,EN,#111111,#ffffff,,0,56
+2078,dagenham-redbridge,Dagenham & Redbridge,,EN,#f58113,#ffffff,,0,42
+2079,morecambe-fc,Morecambe FC,,EN,#ffd500,#ffffff,,0,65
+2080,kingstonian-fc,Kingstonian FC,,EN,#111111,#ffffff,,0,5
+2081,canvey-island,Canvey Island,,EN,#111111,#ffffff,,0,3
+2082,farnborough-town,Farnborough Town,,EN,#7a1b2d,#ffffff,,0,4
+2083,telford-united,Telford United,,EN,#0a4ea2,#ffffff,,0,10
+2084,hartlepool-united,Hartlepool United,,EN,#111111,#ffffff,,0,89
+2085,accrington-stanley,Accrington Stanley,,EN,#111111,#ffffff,,0,65
+2086,yeading,Yeading,,EN,#0a7d3c,#ffffff,,0,2
+2087,boston-united,Boston United,,EN,#0a7d3c,#ffffff,,0,13
+2088,cambridge-city,Cambridge City,,EN,#f58113,#ffffff,,0,2
+2089,eastbourne-borough,Eastbourne Borough,,EN,#7a1b2d,#ffffff,,0,4
+2090,weymouth-fc,Weymouth FC,,EN,#111111,#ffffff,,0,7
+2091,histon-fc,Histon FC,,EN,#111111,#ffffff,,0,7
+2092,grays-athletic,Grays Athletic,,EN,#f58113,#ffffff,,0,4
+2093,tamworth-fc,Tamworth FC,,EN,#4b2e83,#ffffff,,0,15
+2094,folkestone-invicta,Folkestone Invicta,,EN,#f58113,#ffffff,,0,1
+2095,harrogate-town,Harrogate Town,,EN,#0a7d3c,#ffffff,,0,22
+2096,northwich-victoria,Northwich Victoria,,EN,#7a1b2d,#ffffff,,0,10
+2097,leamington-fc,Leamington FC,,EN,#6cace4,#ffffff,,0,1
+2098,burscough,Burscough,,EN,#4b2e83,#ffffff,,0,2
+2099,chippenham-town,Chippenham Town,,EN,#f58113,#ffffff,,0,5
+2100,worcester-city,Worcester City,,EN,#c8102e,#ffffff,,0,7
+2101,welling-united-fc,Welling United FC,,EN,#0a7d3c,#ffffff,,0,5
+2102,chasetown-fc,Chasetown FC,,EN,#4b2e83,#ffffff,,0,4
+2103,halifax-town,Halifax Town,,EN,#4b2e83,#ffffff,,0,22
+2104,aldershot-town,Aldershot Town,,EN,#ffd500,#ffffff,,0,40
+2105,nuneaton-borough-afc,Nuneaton Borough AFC,,EN,#ffd500,#ffffff,,0,4
+2106,barrow-afc,Barrow AFC,,EN,#c8102e,#ffffff,,0,31
+2107,leatherhead-fc,Leatherhead FC,,EN,#6cace4,#ffffff,,0,4
+2108,salisbury-city,Salisbury City,,EN,#0a4ea2,#ffffff,,0,9
+2109,fleetwood-town,Fleetwood Town,,EN,#0a4ea2,#ffffff,,0,59
+2110,basingstoke-town,Basingstoke Town,,EN,#7a1b2d,#ffffff,,0,7
+2111,bromley-fc,Bromley FC,,EN,#0a4ea2,#ffffff,,0,14
+2112,newport-county,Newport County,,EN,#f58113,#ffffff,,0,64
+2113,kettering-town,Kettering Town,,EN,#c8102e,#ffffff,,0,12
+2114,havant-waterlooville,Havant & Waterlooville,,EN,#6cace4,#ffffff,,0,11
+2115,farsley-celtic,Farsley Celtic,,EN,#111111,#ffffff,,0,1
+2116,king-s-lynn,King's Lynn,,EN,#4b2e83,#ffffff,,0,6
+2117,stafford-rangers,Stafford Rangers,,EN,#c8102e,#ffffff,,0,1
+2118,workington-afc,Workington AFC,,EN,#f58113,#ffffff,,0,1
+2119,staines-town,Staines Town,,EN,#c8102e,#ffffff,,0,8
+2120,forest-green-rovers,Forest Green Rovers,,EN,#111111,#ffffff,,0,39
+2121,blyth-spartans,Blyth Spartans,,EN,#4b2e83,#ffffff,,0,7
+2122,ebbsfleet-united,Ebbsfleet United,,EN,#f58113,#ffffff,,0,9
+2123,curzon-ashton,Curzon Ashton,,EN,#f58113,#ffffff,,0,7
+2124,droylsden-fc,Droylsden FC,,EN,#6cace4,#ffffff,,0,6
+2125,dorchester-town,Dorchester Town,,EN,#f58113,#ffffff,,0,3
+2126,eastwood-town,Eastwood Town,,EN,#6cace4,#ffffff,,0,3
+2127,alfreton-town,Alfreton Town,,EN,#ffd500,#ffffff,,0,11
+2128,paulton-rovers,Paulton Rovers,,EN,#ffd500,#ffffff,,0,1
+2129,stourbridge-fc,Stourbridge FC,,EN,#f58113,#ffffff,,0,14
+2130,gateshead-fc,Gateshead FC,,EN,#c8102e,#ffffff,,0,19
+2131,tooting-mitcham-utd,Tooting & Mitcham Utd,,EN,#c8102e,#ffffff,,0,1
+2132,eastleigh-fc,Eastleigh FC,,EN,#ffd500,#ffffff,,0,22
+2133,ilkeston-town,Ilkeston Town,,EN,#4b2e83,#ffffff,,0,1
+2134,nuneaton-town,Nuneaton Town,,EN,#6cace4,#ffffff,,0,4
+2135,hinckley-united,Hinckley United,,EN,#111111,#ffffff,,0,3
+2136,lowestoft-town,Lowestoft Town,,EN,#0a7d3c,#ffffff,,0,1
+2137,wealdstone-fc,Wealdstone FC,,EN,#7a1b2d,#ffffff,,0,3
+2138,united-of-manchester,United of Manchester,,EN,#4b2e83,#ffffff,,0,5
+2139,harrow-borough,Harrow Borough,,EN,#c8102e,#ffffff,,0,3
+2140,corby-town,Corby Town,,EN,#7a1b2d,#ffffff,,0,4
+2141,hayes-yeading-united,Hayes & Yeading United,,EN,#c8102e,#ffffff,,0,4
+2142,hythe-town,Hythe Town,,EN,#f58113,#ffffff,,0,1
+2143,guiseley-afc,Guiseley AFC,,EN,#6cace4,#ffffff,,0,9
+2144,crawley-town,Crawley Town,,EN,#111111,#ffffff,,0,56
+2145,dover-athletic,Dover Athletic,,EN,#0a4ea2,#ffffff,,0,14
+2146,swindon-supermarine,Swindon Supermarine,,EN,#6cace4,#ffffff,,0,2
+2147,dartford-fc,Dartford FC,,EN,#ffd500,#ffffff,,0,7
+2148,tipton-town,Tipton Town,,EN,#4b2e83,#ffffff,,0,1
+2149,chelmsford-city,Chelmsford City,,EN,#c8102e,#ffffff,,0,10
+2150,hendon-fc,Hendon FC,,EN,#f58113,#ffffff,,0,2
+2151,stevenage-fc,Stevenage FC,,EN,#7a1b2d,#ffffff,,0,61
+2152,vauxhall-motors,Vauxhall Motors,,EN,#6cace4,#ffffff,,0,1
+2153,east-thurrock-united,East Thurrock United,,EN,#f58113,#ffffff,,0,2
+2154,nantwich-town,Nantwich Town,,EN,#0a7d3c,#ffffff,,0,3
+2155,afc-totton,AFC Totton,,EN,#111111,#ffffff,,0,2
+2156,bradford-park-avenue,Bradford Park Avenue,,EN,#c8102e,#ffffff,,0,2
+2157,arlesey-town,Arlesey Town,,EN,#6cace4,#ffffff,,0,2
+2158,maidenhead-united,Maidenhead United,,EN,#4b2e83,#ffffff,,0,11
+2159,redbridge-fc,Redbridge FC,,EN,#ffd500,#ffffff,,0,2
+2160,boreham-wood,Boreham Wood,,EN,#111111,#ffffff,,0,23
+2161,metropolitan-police,Metropolitan Police,,EN,#c8102e,#ffffff,,0,2
+2162,bishop-s-stortford,Bishop's Stortford,,EN,#c8102e,#ffffff,,0,3
+2163,hastings-united,Hastings United,,EN,#4b2e83,#ffffff,,0,4
+2164,yate-town,Yate Town,,EN,#ffd500,#ffffff,,0,2
+2165,afc-fylde,AFC Fylde,,EN,#4b2e83,#ffffff,,0,13
+2166,braintree-town,Braintree Town,,EN,#0a7d3c,#ffffff,,0,8
+2167,slough-town,Slough Town,,EN,#7a1b2d,#ffffff,,0,7
+2168,gloucester-city,Gloucester City,,EN,#7a1b2d,#ffffff,,0,2
+2169,daventry-town-fc,Daventry Town FC,,EN,#f58113,#ffffff,,0,1
+2170,st-albans-city,St. Albans City,,EN,#ffd500,#ffffff,,0,5
+2171,biggleswade-town-fc,Biggleswade Town FC,,EN,#7a1b2d,#ffffff,,0,1
+2172,brackley-town,Brackley Town,,EN,#7a1b2d,#ffffff,,0,10
+2173,shortwood-united,Shortwood United,,EN,#6cace4,#ffffff,,0,1
+2174,warrington-town-fc,Warrington Town FC,,EN,#0a4ea2,#ffffff,,0,2
+2175,hemel-hempstead-town,Hemel Hempstead Town,,EN,#c8102e,#ffffff,,0,1
+2176,gosport-borough-fc,Gosport Borough FC,,EN,#6cace4,#ffffff,,0,1
+2177,norton-united-fc,Norton United FC,,EN,#0a7d3c,#ffffff,,0,1
+2178,concord-rangers,Concord Rangers,,EN,#4b2e83,#ffffff,,0,3
+2179,weston-super-mare-afc,Weston-super-Mare AFC,,EN,#c8102e,#ffffff,,0,3
+2180,maidstone-united,Maidstone United,,EN,#4b2e83,#ffffff,,0,17
+2181,salford-city,Salford City,,EN,#f58113,#ffffff,,0,24
+2182,barwell-fc,Barwell FC,,EN,#4b2e83,#ffffff,,0,1
+2183,stalybridge-celtic,Stalybridge Celtic,,EN,#c8102e,#ffffff,,0,1
+2184,didcot-town-fc,Didcot Town FC,,EN,#4b2e83,#ffffff,,0,1
+2185,chesham-united,Chesham United,,EN,#0a7d3c,#ffffff,,0,5
+2186,gainsborough-trinity,Gainsborough Trinity,,EN,#ffd500,#ffffff,,0,3
+2187,whitehawk-fc,Whitehawk FC,,EN,#ffd500,#ffffff,,0,5
+2188,merstham-fc,Merstham FC,,EN,#111111,#ffffff,,0,1
+2189,solihull-moors,Solihull Moors,,EN,#0a7d3c,#ffffff,,0,15
+2190,westfields-fc,Westfields FC,,EN,#c8102e,#ffffff,,0,2
+2191,spennymoor-town,Spennymoor Town,,EN,#c8102e,#ffffff,,0,1
+2192,taunton-town,Taunton Town,,EN,#7a1b2d,#ffffff,,0,3
+2193,stamford-afc,Stamford AFC,,EN,#0a4ea2,#ffffff,,0,1
+2194,hyde-united,Hyde United,,EN,#111111,#ffffff,,0,1
+2195,shaw-lane-afc,Shaw Lane AFC,,EN,#0a4ea2,#ffffff,,0,1
+2196,billericay-town,Billericay Town,,EN,#c8102e,#ffffff,,0,5
+2197,truro-city,Truro City,,EN,#0a7d3c,#ffffff,,0,1
+2198,heybridge-swifts-fc,Heybridge Swifts FC,,EN,#7a1b2d,#ffffff,,0,1
+2199,chorley-fc,Chorley FC,,EN,#ffd500,#ffffff,,0,8
+2200,haringey-borough,Haringey Borough,,EN,#0a7d3c,#ffffff,,0,1
+2201,hitchin-town,Hitchin Town,,EN,#111111,#ffffff,,0,1
+2202,hampton-richmond-borough,Hampton & Richmond Borough,,EN,#111111,#ffffff,,0,2
+2203,dulwich-hamlet,Dulwich Hamlet,,EN,#0a7d3c,#ffffff,,0,1
+2204,carshalton-athletic,Carshalton Athletic,,EN,#0a7d3c,#ffffff,,0,1
+2205,maldon-tiptree-fc,Maldon & Tiptree FC,,EN,#ffd500,#ffffff,,0,3
+2206,chichester-city-fc,Chichester City FC,,EN,#0a7d3c,#ffffff,,0,1
+2207,skelmersdale-united,Skelmersdale United,,EN,#4b2e83,#ffffff,,0,1
+2208,tonbridge-angels,Tonbridge Angels,,EN,#0a7d3c,#ffffff,,0,2
+2209,south-shields-fc,South Shields FC,,EN,#111111,#ffffff,,0,2
+2210,marine-afc,Marine AFC,,EN,#111111,#ffffff,,0,4
+2211,banbury-united-fc,Banbury United FC,,EN,#7a1b2d,#ffffff,,0,2
+2212,cray-valley-pm,Cray Valley (PM),,EN,#0a7d3c,#ffffff,,0,3
+2213,afc-sudbury,AFC Sudbury,,EN,#f58113,#ffffff,,0,1
+2214,horsham-fc,Horsham FC,,EN,#0a4ea2,#ffffff,,0,5
+2215,buxton-fc,Buxton FC,,EN,#ffd500,#ffffff,,0,4
+2216,bowers-pitsea-fc,Bowers & Pitsea FC,,EN,#111111,#ffffff,,0,1
+2217,stratford-town,Stratford Town,,EN,#c8102e,#ffffff,,0,1
+2218,merthyr-town,Merthyr Town,,EN,#0a4ea2,#ffffff,,0,1
+2219,coalville-town,Coalville Town,,EN,#6cace4,#ffffff,,0,1
+2220,needham-market,Needham Market,,EN,#0a4ea2,#ffffff,,0,1
+2221,alvechurch-fc,Alvechurch FC,,EN,#f58113,#ffffff,,0,2
+2222,bracknell-town,Bracknell Town,,EN,#ffd500,#ffffff,,0,2
+2223,sheppey-united,Sheppey United,,EN,#c8102e,#ffffff,,0,1
+2224,worthing-fc,Worthing FC,,EN,#4b2e83,#ffffff,,0,2
+2225,whitby-town,Whitby Town,,EN,#7a1b2d,#ffffff,,0,1
+2226,worksop-town-fc,Worksop Town FC,,EN,#7a1b2d,#ffffff,,0,1
+2227,ramsgate,Ramsgate,,EN,#111111,#ffffff,,0,2
+2228,rushall-olympic,Rushall Olympic,,EN,#c8102e,#ffffff,,0,1
+2229,harborough-town,Harborough Town,,EN,#f58113,#ffffff,,0,1
+2230,werder-bremen-ii,Werder Bremen II,,DE,#f58113,#ffffff,,0,15
+2231,spvgg-plattling,SpVgg Plattling,,DE,#0a7d3c,#ffffff,,0,2
+2232,kilia-kiel,Kilia Kiel,,DE,#4b2e83,#ffffff,,0,1
+2233,sv-ludweiler,SV Ludweiler,,DE,#f58113,#ffffff,,0,1
+2234,spvgg-erkenschwick,SpVgg Erkenschwick,,DE,#ffd500,#ffffff,,0,1
+2235,bayern-munchen-ii,Bayern München II,,DE,#6cace4,#ffffff,,0,13
+2236,1-fc-pforzheim,1. FC Pforzheim,,DE,#4b2e83,#ffffff,,0,2
+2237,fc-remscheid,FC Remscheid,,DE,#ffd500,#ffffff,,0,2
+2238,sv-boblingen,SV Böblingen,,DE,#111111,#ffffff,,0,1
+2239,fsv-salmrohr,FSV Salmrohr,,DE,#c8102e,#ffffff,,0,8
+2240,tsv-havelse,TSV Havelse,,DE,#c8102e,#ffffff,,0,5
+2241,tsf-ditzingen,TSF Ditzingen,,DE,#111111,#ffffff,,0,1
+2242,fc-oberneuland,FC Oberneuland,,DE,#c8102e,#ffffff,,0,11
+2243,chemnitzer-fc,Chemnitzer FC,,DE,#111111,#ffffff,,0,27
+2244,asv-neumarkt,ASV Neumarkt,,DE,#4b2e83,#ffffff,,0,1
+2245,tebe-berlin,TeBe Berlin,,DE,#111111,#ffffff,,0,21
+2246,sportfreunde-ricklingen,Sportfreunde Ricklingen,,DE,#f58113,#ffffff,,0,1
+2247,rot-wei-ludenscheid,Rot-Weiß Lüdenscheid,,DE,#6cace4,#ffffff,,0,1
+2248,fortuna-koln,Fortuna Köln,,DE,#ffd500,#ffffff,,0,10
+2249,waldhof-mannheim,Waldhof Mannheim,,DE,#111111,#ffffff,,0,28
+2250,fc-carl-zeiss-jena,FC Carl Zeiss Jena,,DE,#6cace4,#ffffff,,0,35
+2251,bayer-05-uerdingen,Bayer 05 Uerdingen,,DE,#6cace4,#ffffff,,0,4
+2252,stahl-eisenhuttenstadt,Stahl Eisenhüttenstadt,,DE,#6cace4,#ffffff,,0,3
+2253,sv-mettlach,SV Mettlach,,DE,#f58113,#ffffff,,0,2
+2254,sachsen-leipzig,Sachsen Leipzig,,DE,#0a4ea2,#ffffff,,0,4
+2255,vfb-gaggenau-alt,VfB Gaggenau (alt),,DE,#0a7d3c,#ffffff,,0,2
+2256,spvg-marl,SpVg Marl,,DE,#0a4ea2,#ffffff,,0,2
+2257,borussia-fulda,Borussia Fulda,,DE,#0a4ea2,#ffffff,,0,1
+2258,greifswalder-sc,Greifswalder SC,,DE,#111111,#ffffff,,0,7
+2259,tsg-pfeddersheim,TSG Pfeddersheim,,DE,#c8102e,#ffffff,,0,6
+2260,eintracht-haiger-alt,Eintracht Haiger (alt),,DE,#f58113,#ffffff,,0,2
+2261,rasensport-elmshorn,Rasensport Elmshorn,,DE,#4b2e83,#ffffff,,0,1
+2262,fc-carl-zeiss-jena-ii,FC Carl Zeiss Jena II,,DE,#6cace4,#ffffff,,0,1
+2263,1-fc-bocholt,1. FC Bocholt,,DE,#ffd500,#ffffff,,0,1
+2264,rot-weiss-essen,Rot-Weiss Essen,,DE,#6cace4,#ffffff,,0,30
+2265,kickers-offenbach,Kickers Offenbach,,DE,#c8102e,#ffffff,,0,37
+2266,stuttgarter-kickers,Stuttgarter Kickers,,DE,#ffd500,#ffffff,,0,25
+2267,spfr-oesede,Spfr. Oesede,,DE,#111111,#ffffff,,0,1
+2268,hallescher-fc,Hallescher FC,,DE,#0a7d3c,#ffffff,,0,13
+2269,bsv-stahl-brandenburg,BSV Stahl Brandenburg,,DE,#4b2e83,#ffffff,,0,1
+2270,altona-93,Altona 93,,DE,#0a4ea2,#ffffff,,0,1
+2271,sc-gro-rosseln,SC Großrosseln,,DE,#0a7d3c,#ffffff,,0,1
+2272,sv-linx,SV Linx,,DE,#6cace4,#ffffff,,0,2
+2273,rot-wei-erfurt,Rot-Weiß Erfurt,,DE,#111111,#ffffff,,0,13
+2274,sg-egelsbach,SG Egelsbach,,DE,#f58113,#ffffff,,0,1
+2275,sc-gottingen-05,SC Göttingen 05,,DE,#4b2e83,#ffffff,,0,1
+2276,fc-schalke-04-ii,FC Schalke 04 II,,DE,#0a4ea2,#ffffff,,0,2
+2277,sv-edenkoben,SV Edenkoben,,DE,#7a1b2d,#ffffff,,0,1
+2278,tus-paderborn-neuhaus,TuS Paderborn-Neuhaus,,DE,#6cace4,#ffffff,,0,2
+2279,karlsruher-sc-ii,Karlsruher SC II,,DE,#ffd500,#ffffff,,0,4
+2280,tsv-vestenbergsgreuth,TSV Vestenbergsgreuth,,DE,#ffd500,#ffffff,,0,3
+2281,fv-zeulenroda,FV Zeulenroda,,DE,#0a4ea2,#ffffff,,0,1
+2282,fsv-zwickau,FSV Zwickau,,DE,#0a7d3c,#ffffff,,0,8
+2283,heider-sv,Heider SV,,DE,#4b2e83,#ffffff,,0,1
+2284,ssv-vorsfelde,SSV Vorsfelde,,DE,#ffd500,#ffffff,,0,2
+2285,1-fc-nurnberg-ii,1. FC Nürnberg II,,DE,#f58113,#ffffff,,0,1
+2286,sc-neukirchen,SC Neukirchen,,DE,#6cace4,#ffffff,,0,2
+2287,1-sc-norderstedt,1. SC Norderstedt,,DE,#ffd500,#ffffff,,0,2
+2288,1-fc-koln-ii,1. FC Köln II,,DE,#6cace4,#ffffff,,0,4
+2289,kfc-uerdingen-05,KFC Uerdingen 05,,DE,#0a4ea2,#ffffff,,0,15
+2290,spvgg-beckum,SpVgg Beckum,,DE,#6cace4,#ffffff,,0,1
+2291,lok-altmark-stendal,Lok Altmark Stendal,,DE,#4b2e83,#ffffff,,0,3
+2292,hamburger-sv-ii,Hamburger SV II,,DE,#7a1b2d,#ffffff,,0,2
+2293,fc-bremerhaven,FC Bremerhaven,,DE,#7a1b2d,#ffffff,,0,3
+2294,sv-bonlanden,SV Bonlanden,,DE,#f58113,#ffffff,,0,1
+2295,rot-wei-oberhausen,Rot-Weiß Oberhausen,,DE,#111111,#ffffff,,0,26
+2296,fv-donaueschingen,FV Donaueschingen,,DE,#0a4ea2,#ffffff,,0,1
+2297,bayer-leverkusen-ii,Bayer Leverkusen II,,DE,#f58113,#ffffff,,0,5
+2298,kickers-emden,Kickers Emden,,DE,#ffd500,#ffffff,,0,4
+2299,vfr-mannheim,VfR Mannheim,,DE,#0a7d3c,#ffffff,,0,4
+2300,borussia-neunkirchen,Borussia Neunkirchen,,DE,#0a4ea2,#ffffff,,0,3
+2301,wacker-nordhausen,Wacker Nordhausen,,DE,#0a7d3c,#ffffff,,0,3
+2302,sv-wehen-taunusstein,SV Wehen-Taunusstein,,DE,#0a4ea2,#ffffff,,0,3
+2303,vfb-leipzig-ii,VfB Leipzig II,,DE,#111111,#ffffff,,0,1
+2304,sv-warnemunde,SV Warnemünde,,DE,#c8102e,#ffffff,,0,1
+2305,djk-waldberg,DJK Waldberg,,DE,#c8102e,#ffffff,,0,1
+2306,tsv-pansdorf,TSV Pansdorf,,DE,#7a1b2d,#ffffff,,0,1
+2307,bor-monchengladbach-ii,Bor. Mönchengladbach II,,DE,#6cace4,#ffffff,,0,1
+2308,1-fc-kaiserslautern-ii,1. FC Kaiserslautern II,,DE,#4b2e83,#ffffff,,0,1
+2309,tus-celle,TuS Celle,,DE,#111111,#ffffff,,0,1
+2310,reinickendorfer-fuchse,Reinickendorfer Füchse,,DE,#111111,#ffffff,,0,2
+2311,fc-singen-04,FC Singen 04,,DE,#0a7d3c,#ffffff,,0,3
+2312,vfl-halle-96,VfL Halle 96,,DE,#ffd500,#ffffff,,0,2
+2313,eintracht-trier,Eintracht Trier,,DE,#0a7d3c,#ffffff,,0,25
+2314,sv-schalding-heining,SV Schalding-Heining,,DE,#111111,#ffffff,,0,1
+2315,sportfreunde-eisbachtal,Sportfreunde Eisbachtal,,DE,#7a1b2d,#ffffff,,0,2
+2316,fc-st-pauli-ii,FC St. Pauli II,,DE,#0a7d3c,#ffffff,,0,2
+2317,hansa-rostock-ii,Hansa Rostock II,,DE,#7a1b2d,#ffffff,,0,3
+2318,fc-denzlingen,FC Denzlingen,,DE,#0a7d3c,#ffffff,,0,1
+2319,energie-cottbus-ii,Energie Cottbus II,,DE,#4b2e83,#ffffff,,0,2
+2320,sportfreunde-dorfmerkingen,Sportfreunde Dorfmerkingen,,DE,#ffd500,#ffffff,,0,2
+2321,sg-01-hoechst,SG 01 Hoechst,,DE,#c8102e,#ffffff,,0,1
+2322,sv-19-straelen,SV 19 Straelen,,DE,#0a4ea2,#ffffff,,0,2
+2323,sportfreunde-siegen,Sportfreunde Siegen,,DE,#0a7d3c,#ffffff,,0,10
+2324,sc-07-idar-oberstein,SC 07 Idar-Oberstein,,DE,#0a4ea2,#ffffff,,0,1
+2325,vfb-lichterfelde-1892,VfB Lichterfelde 1892,,DE,#c8102e,#ffffff,,0,1
+2326,sg-post-sud-regensburg,SG Post Süd/Regensburg,,DE,#111111,#ffffff,,0,1
+2327,lr-ahlen,LR Ahlen,,DE,#ffd500,#ffffff,,0,11
+2328,vfl-hamm-sieg,VfL Hamm/Sieg,,DE,#7a1b2d,#ffffff,,0,2
+2329,vfc-plauen,VFC Plauen,,DE,#f58113,#ffffff,,0,3
+2330,fk-pirmasens,FK Pirmasens,,DE,#ffd500,#ffffff,,0,5
+2331,bfc-dynamo,BFC Dynamo,,DE,#c8102e,#ffffff,,0,7
+2332,tus-langerwehe,TuS Langerwehe,,DE,#c8102e,#ffffff,,0,1
+2333,fc-schonberg-95,FC Schönberg 95,,DE,#f58113,#ffffff,,0,7
+2334,spvgg-landshut,SpVgg Landshut,,DE,#0a7d3c,#ffffff,,0,1
+2335,sc-verl,SC Verl,,DE,#6cace4,#ffffff,,0,6
+2336,tsv-1860-rosenheim,TSV 1860 Rosenheim,,DE,#7a1b2d,#ffffff,,0,2
+2337,sc-halberg-brebach,SC Halberg Brebach,,DE,#ffd500,#ffffff,,0,1
+2338,tus-dassendorf,TuS Dassendorf,,DE,#7a1b2d,#ffffff,,0,3
+2339,tebe-berlin-ii,TeBe Berlin II,,DE,#7a1b2d,#ffffff,,0,1
+2340,fc-ismaning,FC Ismaning,,DE,#0a7d3c,#ffffff,,0,1
+2341,vfb-stuttgart-ii,VfB Stuttgart II,,DE,#c8102e,#ffffff,,0,3
+2342,fc-teningen,FC Teningen,,DE,#111111,#ffffff,,0,3
+2343,tsv-1896-rain,TSV 1896 Rain,,DE,#ffd500,#ffffff,,0,1
+2344,sc-pfullendorf,SC Pfullendorf,,DE,#7a1b2d,#ffffff,,0,5
+2345,sv-yesilyurt,SV Yesilyurt,,DE,#c8102e,#ffffff,,0,1
+2346,wurzburger-fv,Würzburger FV,,DE,#7a1b2d,#ffffff,,0,2
+2347,fc-bw-bruhl,FC BW Brühl,,DE,#c8102e,#ffffff,,0,1
+2348,vfr-aalen,VfR Aalen,,DE,#7a1b2d,#ffffff,,0,12
+2349,vfl-wolfsburg-ii,VfL Wolfsburg II,,DE,#ffd500,#ffffff,,0,6
+2350,fc-schuttorf-09,FC Schüttorf 09,,DE,#0a4ea2,#ffffff,,0,1
+2351,sc-freiburg-ii,SC Freiburg II,,DE,#0a4ea2,#ffffff,,0,1
+2352,wacker-burghausen,Wacker Burghausen,,DE,#6cace4,#ffffff,,0,11
+2353,concordia-ihrhove,Concordia Ihrhove,,DE,#111111,#ffffff,,0,1
+2354,bahlinger-sc,Bahlinger SC,,DE,#0a4ea2,#ffffff,,0,3
+2355,1-fc-saarbrucken-ii,1. FC Saarbrücken II,,DE,#f58113,#ffffff,,0,1
+2356,alemannia-aachen-ii,Alemannia Aachen II,,DE,#0a4ea2,#ffffff,,0,2
+2357,uhlenhorster-sc-paloma,Uhlenhorster SC Paloma,,DE,#6cace4,#ffffff,,0,2
+2358,1-fsv-mainz-05-ii,1. FSV Mainz 05 II,,DE,#c8102e,#ffffff,,0,4
+2359,ludwigsfelder-fc,Ludwigsfelder FC,,DE,#7a1b2d,#ffffff,,0,1
+2360,tsv-gerbrunn,TSV Gerbrunn,,DE,#0a4ea2,#ffffff,,0,1
+2361,asv-bergedorf,ASV Bergedorf,,DE,#6cace4,#ffffff,,0,2
+2362,tsv-aindling,TSV Aindling,,DE,#c8102e,#ffffff,,0,2
+2363,fc-emmendingen,FC Emmendingen,,DE,#7a1b2d,#ffffff,,0,1
+2364,schwarz-wei-rehden,Schwarz-Weiß Rehden,,DE,#c8102e,#ffffff,,0,4
+2365,vfl-kirchheim-teck,VfL Kirchheim/Teck,,DE,#f58113,#ffffff,,0,1
+2366,fce-rheine,FCE Rheine,,DE,#0a4ea2,#ffffff,,0,1
+2367,egc-wirges,EGC Wirges,,DE,#f58113,#ffffff,,0,1
+2368,ssvg-velbert,SSVg Velbert,,DE,#0a4ea2,#ffffff,,0,2
+2369,jahn-regensburg-ii,Jahn Regensburg II,,DE,#7a1b2d,#ffffff,,0,1
+2370,hannover-96-ii,Hannover 96 II,,DE,#6cace4,#ffffff,,0,1
+2371,tsv-volpke,TSV Völpke,,DE,#6cace4,#ffffff,,0,1
+2372,tus-mayen,TuS Mayen,,DE,#0a4ea2,#ffffff,,0,1
+2373,hertha-bsc-ii,Hertha BSC II,,DE,#7a1b2d,#ffffff,,0,1
+2374,vfr-neumunster,VfR Neumünster,,DE,#c8102e,#ffffff,,0,2
+2375,germania-schoneiche,Germania Schöneiche,,DE,#0a7d3c,#ffffff,,0,1
+2376,vfl-bochum-ii,VfL Bochum II,,DE,#111111,#ffffff,,0,1
+2377,fc-08-villingen,FC 08 Villingen,,DE,#f58113,#ffffff,,0,7
+2378,rot-wei-erfurt-ii,Rot-Weiß Erfurt II,,DE,#ffd500,#ffffff,,0,1
+2379,tus-koblenz,TuS Koblenz,,DE,#4b2e83,#ffffff,,0,13
+2380,1-fc-eschborn,1. FC Eschborn,,DE,#0a4ea2,#ffffff,,0,1
+2381,fc-kutzhof,FC Kutzhof,,DE,#0a4ea2,#ffffff,,0,1
+2382,msv-1919-neuruppin,MSV 1919 Neuruppin,,DE,#111111,#ffffff,,0,1
+2383,magdeburger-sv-90,Magdeburger SV 90,,DE,#4b2e83,#ffffff,,0,1
+2384,westfalia-herne,Westfalia Herne,,DE,#4b2e83,#ffffff,,0,1
+2385,spvgg-bayreuth,SpVgg Bayreuth,,DE,#c8102e,#ffffff,,0,3
+2386,tsg-thannhausen,TSG Thannhausen,,DE,#6cace4,#ffffff,,0,1
+2387,bv-cloppenburg,BV Cloppenburg,,DE,#ffd500,#ffffff,,0,1
+2388,delbrucker-sc,Delbrücker SC,,DE,#f58113,#ffffff,,0,1
+2389,1-fc-gera-03,1. FC Gera 03,,DE,#ffd500,#ffffff,,0,2
+2390,sv-ro-bach,SV Roßbach,,DE,#6cace4,#ffffff,,0,2
+2391,rot-weiss-ahlen,Rot Weiss Ahlen,,DE,#0a7d3c,#ffffff,,0,6
+2392,sv-wilhelmshaven,SV Wilhelmshaven,,DE,#0a7d3c,#ffffff,,0,4
+2393,rot-wei-hasborn,Rot-Weiß Hasborn,,DE,#7a1b2d,#ffffff,,0,1
+2394,sv-wehen-wiesbaden,SV Wehen Wiesbaden,,DE,#0a7d3c,#ffffff,,0,16
+2395,victoria-hamburg,Victoria Hamburg,,DE,#4b2e83,#ffffff,,0,5
+2396,normannia-gmund,Normannia Gmünd,,DE,#6cace4,#ffffff,,0,1
+2397,tsg-neustrelitz,TSG Neustrelitz,,DE,#0a4ea2,#ffffff,,0,4
+2398,sv-seligenporten,SV Seligenporten,,DE,#7a1b2d,#ffffff,,0,1
+2399,wormatia-worms,Wormatia Worms,,DE,#c8102e,#ffffff,,0,4
+2400,sv-niederauerbach,SV Niederauerbach,,DE,#6cace4,#ffffff,,0,1
+2401,eintracht-nordhorn,Eintracht Nordhorn,,DE,#0a4ea2,#ffffff,,0,1
+2402,vfb-fichte-bielefeld,VfB Fichte Bielefeld,,DE,#6cace4,#ffffff,,0,1
+2403,fc-wegberg-beeck,FC Wegberg-Beeck,,DE,#c8102e,#ffffff,,0,1
+2404,spvgg-ansbach,SpVgg Ansbach,,DE,#f58113,#ffffff,,0,1
+2405,asv-durlach,ASV Durlach,,DE,#0a4ea2,#ffffff,,0,1
+2406,fc-hansa-luneburg,FC Hansa Lüneburg,,DE,#0a4ea2,#ffffff,,0,1
+2407,sg-sonnenhof-gro-aspach,SG Sonnenhof Großaspach,,DE,#7a1b2d,#ffffff,,0,2
+2408,spvgg-weiden,SpVgg Weiden,,DE,#7a1b2d,#ffffff,,0,1
+2409,germania-windeck,Germania Windeck,,DE,#7a1b2d,#ffffff,,0,3
+2410,concordia-hamburg,Concordia Hamburg,,DE,#c8102e,#ffffff,,0,1
+2411,vfb-speldorf,VFB Speldorf,,DE,#7a1b2d,#ffffff,,0,1
+2412,torgelower-sv-greif,Torgelower SV Greif,,DE,#ffd500,#ffffff,,0,2
+2413,spvgg-neckarelz,SpVgg Neckarelz,,DE,#6cace4,#ffffff,,0,1
+2414,sportfreunde-lotte,Sportfreunde Lotte,,DE,#0a4ea2,#ffffff,,0,8
+2415,schwarz-wei-essen,Schwarz-Weiß Essen,,DE,#111111,#ffffff,,0,1
+2416,zfc-meuselwitz,ZFC Meuselwitz,,DE,#6cace4,#ffffff,,0,2
+2417,tus-heeslingen,TuS Heeslingen,,DE,#c8102e,#ffffff,,0,1
+2418,bak-ankaraspor-07,BAK Ankaraspor 07,,DE,#c8102e,#ffffff,,0,1
+2419,eimsbutteler-tv,Eimsbütteler TV,,DE,#ffd500,#ffffff,,0,1
+2420,fc-anker-wismar,FC Anker Wismar,,DE,#4b2e83,#ffffff,,0,1
+2421,hessen-kassel,Hessen Kassel,,DE,#7a1b2d,#ffffff,,0,2
+2422,svn-zweibrucken,SVN Zweibrücken,,DE,#4b2e83,#ffffff,,0,1
+2423,sc-wiedenbruck,SC Wiedenbrück,,DE,#ffd500,#ffffff,,0,4
+2424,sv-falkensee-finkenkrug,SV Falkensee-Finkenkrug,,DE,#f58113,#ffffff,,0,1
+2425,offenburger-fv,Offenburger FV,,DE,#c8102e,#ffffff,,0,1
+2426,berliner-ak-07,Berliner AK 07,,DE,#ffd500,#ffffff,,0,2
+2427,fc-nottingen,FC Nöttingen,,DE,#c8102e,#ffffff,,0,4
+2428,fc-hennef-05,FC Hennef 05,,DE,#c8102e,#ffffff,,0,1
+2429,sportfreunde-baumberg,Sportfreunde Baumberg,,DE,#c8102e,#ffffff,,0,1
+2430,sg-aumund-vegesack,SG Aumund-Vegesack,,DE,#0a7d3c,#ffffff,,0,1
+2431,neckarsulmer-sport-union,Neckarsulmer Sport-Union,,DE,#ffd500,#ffffff,,0,1
+2432,sv-lippstadt-08,SV Lippstadt 08,,DE,#4b2e83,#ffffff,,0,1
+2433,sv-schott-jena,SV SCHOTT Jena,,DE,#f58113,#ffffff,,0,1
+2434,optik-rathenow,Optik Rathenow,,DE,#7a1b2d,#ffffff,,0,2
+2435,fv-illertissen,FV Illertissen,,DE,#c8102e,#ffffff,,0,4
+2436,sv-alemannia-waldalgesheim,SV Alemannia Waldalgesheim,,DE,#f58113,#ffffff,,0,1
+2437,bremer-sv,Bremer SV,,DE,#7a1b2d,#ffffff,,0,6
+2438,viktoria-koln,Viktoria Köln,,DE,#0a7d3c,#ffffff,,0,9
+2439,fc-astoria-walldorf,FC-Astoria Walldorf,,DE,#4b2e83,#ffffff,,0,5
+2440,ft-braunschweig,FT Braunschweig,,DE,#111111,#ffffff,,0,1
+2441,sv-waldkirch,SV Waldkirch,,DE,#f58113,#ffffff,,0,1
+2442,fc-viktoria-1889-berlin,FC Viktoria 1889 Berlin,,DE,#c8102e,#ffffff,,0,4
+2443,1-fc-neubrandenburg-04,1. FC Neubrandenburg 04,,DE,#0a4ea2,#ffffff,,0,1
+2444,tus-erndtebruck,TuS Erndtebrück,,DE,#f58113,#ffffff,,0,3
+2445,hsv-barmbek-uhlenhorst,HSV Barmbek-Uhlenhorst,,DE,#0a4ea2,#ffffff,,0,1
+2446,fv-ravensburg,FV Ravensburg,,DE,#7a1b2d,#ffffff,,0,1
+2447,sv-drochtersen-assel,SV Drochtersen/Assel,,DE,#0a4ea2,#ffffff,,0,3
+2448,bfc-preussen,BFC Preussen,,DE,#ffd500,#ffffff,,0,1
+2449,eintracht-norderstedt,Eintracht Norderstedt,,DE,#4b2e83,#ffffff,,0,4
+2450,germania-egestorf-langreder,Germania Egestorf/Langreder,,DE,#111111,#ffffff,,0,1
+2451,sc-hauenstein,SC Hauenstein,,DE,#0a7d3c,#ffffff,,0,1
+2452,germania-halberstadt,Germania Halberstadt,,DE,#4b2e83,#ffffff,,0,2
+2453,luneburger-sk-hansa,Lüneburger SK Hansa,,DE,#f58113,#ffffff,,0,1
+2454,lts-bremerhaven,LTS Bremerhaven,,DE,#c8102e,#ffffff,,0,1
+2455,1-fc-rielasingen-arlen,1. FC Rielasingen-Arlen,,DE,#c8102e,#ffffff,,0,2
+2456,sv-eichede,SV Eichede,,DE,#111111,#ffffff,,0,1
+2457,bonner-sc,Bonner SC,,DE,#7a1b2d,#ffffff,,0,1
+2458,sv-morlautern,SV Morlautern,,DE,#4b2e83,#ffffff,,0,1
+2459,sv-rodinghausen,SV Rödinghausen,,DE,#6cace4,#ffffff,,0,4
+2460,1-cfr-pforzheim,1. CfR Pforzheim,,DE,#0a4ea2,#ffffff,,0,1
+2461,1-fc-lok-stendal,1. FC Lok Stendal,,DE,#ffd500,#ffffff,,0,1
+2462,tsv-steinbach-haiger,TSV Steinbach Haiger,,DE,#4b2e83,#ffffff,,0,2
+2463,rot-wei-koblenz,Rot-Weiß Koblenz,,DE,#6cace4,#ffffff,,0,3
+2464,weiche-flensburg-08,Weiche Flensburg 08,,DE,#4b2e83,#ffffff,,0,3
+2465,bsg-chemie-leipzig,BSG Chemie Leipzig,,DE,#0a4ea2,#ffffff,,0,2
+2466,ssv-jeddeloh-ii,SSV Jeddeloh II,,DE,#6cace4,#ffffff,,0,1
+2467,bsc-hastedt,BSC Hastedt,,DE,#0a4ea2,#ffffff,,0,1
+2468,ksv-baunatal,KSV Baunatal,,DE,#c8102e,#ffffff,,0,1
+2469,atlas-delmenhorst,Atlas Delmenhorst,,DE,#111111,#ffffff,,0,2
+2470,vfb-eichstatt,VfB Eichstätt,,DE,#0a4ea2,#ffffff,,0,1
+2471,sv-todesfelde,SV Todesfelde,,DE,#7a1b2d,#ffffff,,0,1
+2472,mtv-eintracht-celle,MTV Eintracht Celle,,DE,#0a4ea2,#ffffff,,0,1
+2473,fv-engers-07,FV Engers 07,,DE,#111111,#ffffff,,0,2
+2474,union-furstenwalde,Union Fürstenwalde,,DE,#c8102e,#ffffff,,0,1
+2475,rsv-meinerzhagen,RSV Meinerzhagen,,DE,#c8102e,#ffffff,,0,1
+2476,vsg-altglienicke,VSG Altglienicke,,DE,#0a7d3c,#ffffff,,0,1
+2477,1-fc-duren,1. FC Düren,,DE,#4b2e83,#ffffff,,0,1
+2478,1-fc-lok-leipzig,1. FC Lok Leipzig,,DE,#6cace4,#ffffff,,0,2
+2479,turkgucu-munchen,Türkgücü München,,DE,#6cace4,#ffffff,,0,1
+2480,1-fc-kaan-marienborn,1. FC Kaan-Marienborn,,DE,#c8102e,#ffffff,,0,1
+2481,einheit-wernigerode,Einheit Wernigerode,,DE,#111111,#ffffff,,0,1
+2482,tsv-schott-mainz,TSV Schott Mainz,,DE,#ffd500,#ffffff,,0,3
+2483,sv-oberachern,SV Oberachern,,DE,#111111,#ffffff,,0,2
+2484,blau-wei-lohne,Blau-Weiß Lohne,,DE,#111111,#ffffff,,0,1
+2485,fc-teutonia-05,FC Teutonia 05,,DE,#4b2e83,#ffffff,,0,3
+2486,tus-bersenbruck,TuS Bersenbrück,,DE,#0a7d3c,#ffffff,,0,1
+2487,tsg-balingen,TSG Balingen,,DE,#4b2e83,#ffffff,,0,1
+2488,rostocker-fc,Rostocker FC,,DE,#6cace4,#ffffff,,0,1
+2489,tus-makkabi-berlin,TuS Makkabi Berlin,,DE,#f58113,#ffffff,,0,1
+2490,1-fc-phonix-lubeck,1. FC Phönix Lübeck,,DE,#0a7d3c,#ffffff,,0,1
+2491,vfv-hildesheim,VfV Hildesheim,,DE,#ffd500,#ffffff,,0,1
+2492,uda-gramenet,UDA Gramenet,,ES,#0a7d3c,#ffffff,,0,10
+2493,cd-burriana,CD Burriana,,ES,#0a7d3c,#ffffff,,0,1
+2494,cf-gandia,CF Gandia,,ES,#ffd500,#ffffff,,0,1
+2495,barakaldo-cf,Barakaldo CF,,ES,#0a4ea2,#ffffff,,0,16
+2496,cd-aurrera-de-vitoria,CD Aurrerá de Vitoria,,ES,#7a1b2d,#ffffff,,0,2
+2497,ud-orotava,UD Orotava,,ES,#f58113,#ffffff,,0,1
+2498,universidad-las-palmas,Universidad Las Palmas,,ES,#6cace4,#ffffff,,0,4
+2499,ue-lleida,UE Lleida,,ES,#4b2e83,#ffffff,,0,9
+2500,sd-beasain,SD Beasain,,ES,#4b2e83,#ffffff,,0,4
+2501,cd-mensajero,CD Mensajero,,ES,#6cace4,#ffffff,,0,6
+2502,gimnastica-torrelavega,Gimnástica Torrelavega,,ES,#f58113,#ffffff,,0,9
+2503,polideportivo-ejido,Polideportivo Ejido,,ES,#0a4ea2,#ffffff,,0,12
+2504,guadix-club-de-futbol,Guadix Club de Fútbol,,ES,#7a1b2d,#ffffff,,0,2
+2505,ue-figueres,UE Figueres,,ES,#0a7d3c,#ffffff,,0,6
+2506,ud-ss-reyes,UD SS Reyes,,ES,#0a7d3c,#ffffff,,0,8
+2507,sd-lemona,SD Lemona,,ES,#4b2e83,#ffffff,,0,2
+2508,amurrio-club,Amurrio Club,,ES,#6cace4,#ffffff,,0,3
+2509,gimnastic-de-tarragona,Gimnàstic de Tarragona,,ES,#ffd500,#ffffff,,0,28
+2510,cd-diter-zafra,CD Díter Zafra,,ES,#ffd500,#ffffff,,0,1
+2511,ce-l-hospitalet,CE L'Hospitalet,,ES,#111111,#ffffff,,0,14
+2512,novelda-cf,Novelda CF,,ES,#c8102e,#ffffff,,0,6
+2513,ud-pajara-playas,UD Pájara Playas,,ES,#0a7d3c,#ffffff,,0,1
+2514,ud-lanzarote,UD Lanzarote,,ES,#4b2e83,#ffffff,,0,10
+2515,marino-de-luanco,Marino de Luanco,,ES,#0a7d3c,#ffffff,,0,2
+2516,palamos-cf,Palamós CF,,ES,#4b2e83,#ffffff,,0,2
+2517,motril-cf,Motril CF,,ES,#0a7d3c,#ffffff,,0,1
+2518,cp-cacereno,CP Cacereño,,ES,#0a7d3c,#ffffff,,0,13
+2519,cd-linares,CD Linares,,ES,#6cace4,#ffffff,,0,3
+2520,jerez-cf,Jerez CF,,ES,#6cace4,#ffffff,,0,1
+2521,cd-corralejo,CD Corralejo,,ES,#6cace4,#ffffff,,0,1
+2522,cd-villanueva,CD Villanueva,,ES,#ffd500,#ffffff,,0,1
+2523,zamora-cf,Zamora CF,,ES,#ffd500,#ffffff,,0,16
+2524,ub-conquense,UB Conquense,,ES,#6cace4,#ffffff,,0,4
+2525,lorca-deportiva,Lorca Deportiva,,ES,#111111,#ffffff,,0,11
+2526,ce-sabadell,CE Sabadell,,ES,#0a7d3c,#ffffff,,0,8
+2527,cerro-reyes,Cerro Reyes,,ES,#111111,#ffffff,,0,1
+2528,ccd-cerceda,CCD Cerceda,,ES,#7a1b2d,#ffffff,,0,1
+2529,gimnastica-segoviana,Gimnástica Segoviana,,ES,#0a7d3c,#ffffff,,0,12
+2530,cd-recreacion-de-la-rioja,CD Recreación de La Rioja,,ES,#4b2e83,#ffffff,,0,1
+2531,don-benito,Don Benito,,ES,#4b2e83,#ffffff,,0,2
+2532,cd-baza,CD Baza,,ES,#4b2e83,#ffffff,,0,2
+2533,sd-tenisca,SD Tenisca,,ES,#0a4ea2,#ffffff,,0,1
+2534,pena-sport-fc,Peña Sport FC,,ES,#c8102e,#ffffff,,0,7
+2535,cf-badalona,CF Badalona,,ES,#f58113,#ffffff,,0,8
+2536,racing-portuense,Racing Portuense,,ES,#4b2e83,#ffffff,,0,3
+2537,ecija-balompie,Écija Balompié,,ES,#4b2e83,#ffffff,,0,4
+2538,cd-denia,CD Dénia,,ES,#111111,#ffffff,,0,2
+2539,benidorm-cd,Benidorm CD,,ES,#111111,#ffffff,,0,2
+2540,club-portugalete,Club Portugalete,,ES,#4b2e83,#ffffff,,0,8
+2541,orihuela-cf,Orihuela CF,,ES,#7a1b2d,#ffffff,,0,4
+2542,cf-atletico-ciudad,CF Atlético Ciudad,,ES,#4b2e83,#ffffff,,0,2
+2543,ud-marbella,UD Marbella,,ES,#c8102e,#ffffff,,0,11
+2544,ad-alcorcon,AD Alcorcón,,ES,#0a4ea2,#ffffff,,0,36
+2545,union-deportiva-puertollano,Unión Deportiva Puertollano,,ES,#0a7d3c,#ffffff,,0,2
+2546,cd-san-roque,CD San Roque,,ES,#f58113,#ffffff,,0,6
+2547,ue-llagostera,UE Llagostera,,ES,#4b2e83,#ffffff,,0,10
+2548,ud-melilla,UD Melilla,,ES,#111111,#ffffff,,0,15
+2549,cd-sarinena,CD Sariñena,,ES,#6cace4,#ffffff,,0,2
+2550,cd-puerta-bonita,CD Puerta Bonita,,ES,#6cace4,#ffffff,,0,1
+2551,ue-sant-andreu,UE Sant Andreu,,ES,#7a1b2d,#ffffff,,0,9
+2552,pena-deportiva,Peña Deportiva,,ES,#f58113,#ffffff,,0,7
+2553,cd-laudio,CD Laudio,,ES,#c8102e,#ffffff,,0,3
+2554,atletico-granadilla,Atlético Granadilla,,ES,#0a4ea2,#ffffff,,0,2
+2555,ue-olot,UE Olot,,ES,#0a4ea2,#ffffff,,0,10
+2556,huracan-cf,Huracán CF,,ES,#ffd500,#ffffff,,0,3
+2557,cd-tropezon,CD Tropezón,,ES,#ffd500,#ffffff,,0,1
+2558,cd-tuilla,CD Tuilla,,ES,#4b2e83,#ffffff,,0,2
+2559,caudal-deportivo,Caudal Deportivo,,ES,#4b2e83,#ffffff,,0,5
+2560,ad-san-juan,AD San Juan,,ES,#0a7d3c,#ffffff,,0,4
+2561,la-hoya-lorca-cf,La Hoya Lorca CF,,ES,#0a7d3c,#ffffff,,0,2
+2562,el-palo-fc,El Palo FC,,ES,#ffd500,#ffffff,,0,1
+2563,san-fernando-cd,San Fernando CD,,ES,#111111,#ffffff,,0,5
+2564,rb-linense,RB Linense,,ES,#f58113,#ffffff,,0,10
+2565,lleida-esportiu,Lleida Esportiu,,ES,#111111,#ffffff,,0,22
+2566,lucena-cf,Lucena CF,,ES,#111111,#ffffff,,0,1
+2567,haro-deportivo,Haro Deportivo,,ES,#0a4ea2,#ffffff,,0,6
+2568,olimpic-xativa,Olímpic Xàtiva,,ES,#ffd500,#ffffff,,0,4
+2569,cd-tudelano,CD Tudelano,,ES,#ffd500,#ffffff,,0,11
+2570,ud-somozas,UD Somozas,,ES,#0a4ea2,#ffffff,,0,2
+2571,cd-varea,CD Varea,,ES,#6cace4,#ffffff,,0,4
+2572,sd-leioa,SD Leioa,,ES,#0a7d3c,#ffffff,,0,8
+2573,sestao-river,Sestao River,,ES,#111111,#ffffff,,0,10
+2574,cd-izarra,CD Izarra,,ES,#ffd500,#ffffff,,0,3
+2575,cd-puertollano,CD Puertollano,,ES,#0a4ea2,#ffffff,,0,1
+2576,cd-teruel,CD Teruel,,ES,#111111,#ffffff,,0,6
+2577,cf-trival-valderas,CF Trival Valderas,,ES,#0a7d3c,#ffffff,,0,1
+2578,atletico-astorga,Atlético Astorga,,ES,#f58113,#ffffff,,0,3
+2579,cd-lealtad,CD Lealtad,,ES,#c8102e,#ffffff,,0,5
+2580,cf-villanovense,CF Villanovense,,ES,#0a4ea2,#ffffff,,0,12
+2581,real-aviles,Real Avilés,,ES,#0a4ea2,#ffffff,,0,3
+2582,cd-guijuelo,CD Guijuelo,,ES,#4b2e83,#ffffff,,0,14
+2583,ue-cornella,UE Cornellà,,ES,#f58113,#ffffff,,0,11
+2584,merida-ad,Mérida AD,,ES,#ffd500,#ffffff,,0,6
+2585,condal-club,Condal Club,,ES,#ffd500,#ffffff,,0,1
+2586,arandina-cf,Arandina CF,,ES,#6cace4,#ffffff,,0,5
+2587,cd-ebro,CD Ebro,,ES,#4b2e83,#ffffff,,0,10
+2588,cd-laredo,CD Laredo,,ES,#0a7d3c,#ffffff,,0,7
+2589,cf-talavera,CF Talavera,,ES,#0a4ea2,#ffffff,,0,8
+2590,sd-formentera,SD Formentera,,ES,#4b2e83,#ffffff,,0,12
+2591,fc-asco,FC Ascó,,ES,#4b2e83,#ffffff,,0,1
+2592,ud-socuellamos,UD Socuéllamos,,ES,#4b2e83,#ffffff,,0,6
+2593,linares-deportivo,Linares Deportivo,,ES,#111111,#ffffff,,0,11
+2594,fc-jumilla,FC Jumilla,,ES,#0a7d3c,#ffffff,,0,1
+2595,cd-boiro,CD Boiro,,ES,#0a4ea2,#ffffff,,0,3
+2596,ud-villa-santa-brigida,UD Villa Santa Brígida,,ES,#f58113,#ffffff,,0,1
+2597,atletico-saguntino,Atlético Saguntino,,ES,#0a7d3c,#ffffff,,0,2
+2598,ae-prat,AE Prat,,ES,#6cace4,#ffffff,,0,1
+2599,sd-zamudio,SD Zamudio,,ES,#ffd500,#ffffff,,0,1
+2600,atletico-mancha-real,Atlético Mancha Real,,ES,#f58113,#ffffff,,0,4
+2601,atletico-sanluqueno-cf,Atlético Sanluqueño CF,,ES,#7a1b2d,#ffffff,,0,5
+2602,arenas-de-getxo,Arenas de Getxo,,ES,#ffd500,#ffffff,,0,3
+2603,cd-calahorra,CD Calahorra,,ES,#ffd500,#ffffff,,0,8
+2604,ca-cirbonero,CA Cirbonero,,ES,#f58113,#ffffff,,0,2
+2605,scd-durango,SCD Durango,,ES,#4b2e83,#ffffff,,0,2
+2606,rapido-de-bouzas,Rápido de Bouzas,,ES,#f58113,#ffffff,,0,1
+2607,union-adarve,Unión Adarve,,ES,#6cace4,#ffffff,,0,3
+2608,antequera-cf,Antequera CF,,ES,#c8102e,#ffffff,,0,4
+2609,arcos-cf,Arcos CF,,ES,#f58113,#ffffff,,0,1
+2610,sd-tarazona,SD Tarazona,,ES,#0a4ea2,#ffffff,,0,4
+2611,atletico-baleares,Atlético Baleares,,ES,#c8102e,#ffffff,,0,8
+2612,ontinyent-cf,Ontinyent CF,,ES,#7a1b2d,#ffffff,,0,2
+2613,sd-gernika,SD Gernika,,ES,#4b2e83,#ffffff,,0,4
+2614,unionistas-cf,Unionistas CF,,ES,#111111,#ffffff,,0,11
+2615,ud-mutilvera,UD Mutilvera,,ES,#4b2e83,#ffffff,,0,3
+2616,coruxo-fc,Coruxo FC,,ES,#f58113,#ffffff,,0,3
+2617,cf-illueca,CF Illueca,,ES,#6cace4,#ffffff,,0,1
+2618,up-langreo,UP Langreo,,ES,#4b2e83,#ffffff,,0,2
+2619,um-escobedo,UM Escobedo,,ES,#0a4ea2,#ffffff,,0,2
+2620,cf-intercity,CF Intercity,,ES,#0a4ea2,#ffffff,,0,4
+2621,el-palmar-cf,El Palmar CF,,ES,#111111,#ffffff,,0,1
+2622,comillas-cf,Comillas CF,,ES,#7a1b2d,#ffffff,,0,1
+2623,tolosa-cf,Tolosa CF,,ES,#111111,#ffffff,,0,1
+2624,cd-el-alamo,CD El Álamo,,ES,#c8102e,#ffffff,,0,1
+2625,bergantinos-fc,Bergantiños FC,,ES,#111111,#ffffff,,0,4
+2626,cd-pena-azagresa,CD Peña Azagresa,,ES,#7a1b2d,#ffffff,,0,1
+2627,ca-antoniano,CA Antoniano,,ES,#0a7d3c,#ffffff,,0,2
+2628,las-rozas-cf,Las Rozas CF,,ES,#111111,#ffffff,,0,5
+2629,ud-tamaraceite,UD Tamaraceite,,ES,#111111,#ffffff,,0,2
+2630,cd-becerril,CD Becerril,,ES,#f58113,#ffffff,,0,1
+2631,cf-la-nucia,CF La Nucía,,ES,#0a7d3c,#ffffff,,0,5
+2632,yeclano-deportivo,Yeclano Deportivo,,ES,#0a7d3c,#ffffff,,0,7
+2633,ca-pulpileno,CA Pulpileño,,ES,#0a4ea2,#ffffff,,0,2
+2634,cd-marchamalo,CD Marchamalo,,ES,#ffd500,#ffffff,,0,2
+2635,ud-tomares,UD Tomares,,ES,#4b2e83,#ffffff,,0,1
+2636,cd-cantolagua,CD Cantolagua,,ES,#f58113,#ffffff,,0,1
+2637,ciudad-de-lucena,Ciudad de Lucena,,ES,#0a4ea2,#ffffff,,0,2
+2638,cd-coria,CD Coria,,ES,#4b2e83,#ffffff,,0,4
+2639,quintanar-del-rey,Quintanar del Rey,,ES,#4b2e83,#ffffff,,0,2
+2640,racing-murcia-fc,Racing Murcia FC,,ES,#4b2e83,#ffffff,,0,1
+2641,cd-cardassar,CD Cardassar,,ES,#6cace4,#ffffff,,0,2
+2642,inter-de-madrid,Inter de Madrid,,ES,#6cace4,#ffffff,,0,2
+2643,cd-bunol,CD Buñol,,ES,#7a1b2d,#ffffff,,0,3
+2644,cd-rincon,CD Rincón,,ES,#7a1b2d,#ffffff,,0,2
+2645,cd-marino,CD Marino,,ES,#c8102e,#ffffff,,0,1
+2646,cd-el-ejido-2012,CD El Ejido 2012,,ES,#111111,#ffffff,,0,1
+2647,cda-navalcarnero,CDA Navalcarnero,,ES,#6cace4,#ffffff,,0,6
+2648,anaitasuna-ft,Anaitasuna FT,,ES,#6cace4,#ffffff,,0,1
+2649,cd-ribadumia,CD Ribadumia,,ES,#c8102e,#ffffff,,0,1
+2650,racing-rioja-cf,Racing Rioja CF,,ES,#0a7d3c,#ffffff,,0,3
+2651,ud-llanera,UD Llanera,,ES,#ffd500,#ffffff,,0,4
+2652,ud-poblense,UD Poblense,,ES,#ffd500,#ffffff,,0,2
+2653,nalon-cf,Nalón CF,,ES,#c8102e,#ffffff,,0,1
+2654,sd-solares,SD Solares,,ES,#f58113,#ffffff,,0,2
+2655,cd-utrillas,CD Utrillas,,ES,#4b2e83,#ffffff,,0,2
+2656,cd-injerto,CD Injerto,,ES,#4b2e83,#ffffff,,0,1
+2657,cd-aldeano,CD Aldeano,,ES,#0a4ea2,#ffffff,,0,1
+2658,unami-cp,Unami CP,,ES,#4b2e83,#ffffff,,0,2
+2659,victoria-cf,Victoria CF,,ES,#111111,#ffffff,,0,2
+2660,cd-hernani,CD Hernani,,ES,#0a4ea2,#ffffff,,0,1
+2661,cf-san-agustin,CF San Agustín,,ES,#7a1b2d,#ffffff,,0,2
+2662,mora-cf,Mora CF,,ES,#7a1b2d,#ffffff,,0,1
+2663,cfj-mollerussa,CFJ Mollerussa,,ES,#c8102e,#ffffff,,0,4
+2664,penya-independent,Penya Independent,,ES,#ffd500,#ffffff,,0,1
+2665,cfi-alicante,CFI Alicante,,ES,#f58113,#ffffff,,0,2
+2666,ceuta-6-de-junio,Ceuta 6 de Junio,,ES,#c8102e,#ffffff,,0,4
+2667,cd-villa-de-fortuna,CD Villa de Fortuna,,ES,#ffd500,#ffffff,,0,2
+2668,atletico-espeleno,Atlético Espeleño,,ES,#c8102e,#ffffff,,0,1
+2669,huracan-melilla,Huracán Melilla,,ES,#111111,#ffffff,,0,2
+2670,atarfe-industrial-cf,Atarfe Industrial CF,,ES,#0a7d3c,#ffffff,,0,1
+2671,cd-laguna,CD Laguna,,ES,#6cace4,#ffffff,,0,2
+2672,cf-jaraiz,CF Jaraíz,,ES,#0a4ea2,#ffffff,,0,1
+2673,cd-cayon,CD Cayón,,ES,#ffd500,#ffffff,,0,3
+2674,naxara-cd,Náxara CD,,ES,#0a7d3c,#ffffff,,0,2
+2675,union-club-ceares,Unión Club Ceares,,ES,#0a4ea2,#ffffff,,0,1
+2676,ud-montijo,UD Montijo,,ES,#ffd500,#ffffff,,0,1
+2677,cd-brea,CD Brea,,ES,#6cace4,#ffffff,,0,1
+2678,ud-alzira,UD Alzira,,ES,#4b2e83,#ffffff,,0,2
+2679,ce-andratx,CE Andratx,,ES,#7a1b2d,#ffffff,,0,4
+2680,ce-europa,CE Europa,,ES,#111111,#ffffff,,0,3
+2681,cd-arenteiro,CD Arenteiro,,ES,#0a7d3c,#ffffff,,0,6
+2682,cf-panaderia-pulido,CF Panadería Pulido,,ES,#111111,#ffffff,,0,1
+2683,cs-puertollano-cf,CS Puertollano CF,,ES,#4b2e83,#ffffff,,0,1
+2684,cd-cristo-atletico,CD Cristo Atlético,,ES,#7a1b2d,#ffffff,,0,3
+2685,xerez-dfc,Xerez DFC,,ES,#7a1b2d,#ffffff,,0,1
+2686,cd-amigo,CD Amigó,,ES,#111111,#ffffff,,0,1
+2687,cd-fuentes,CD Fuentes,,ES,#ffd500,#ffffff,,0,2
+2688,cd-l-alcora,CD l'Alcora,,ES,#4b2e83,#ffffff,,0,2
+2689,velarde-cf,Velarde CF,,ES,#6cace4,#ffffff,,0,2
+2690,turegano-cf,Turégano CF,,ES,#f58113,#ffffff,,0,3
+2691,cd-autol,CD Autol,,ES,#4b2e83,#ffffff,,0,2
+2692,dinamo-san-juan,Dinamo San Juan,,ES,#7a1b2d,#ffffff,,0,1
+2693,cd-algar,CD Algar,,ES,#111111,#ffffff,,0,2
+2694,cd-santa-amalia,CD Santa Amalia,,ES,#4b2e83,#ffffff,,0,2
+2695,universitario-fc,Universitario FC,,ES,#0a7d3c,#ffffff,,0,1
+2696,ud-barbadas,UD Barbadás,,ES,#7a1b2d,#ffffff,,0,2
+2697,atletico-de-lugones,Atlético de Lugones,,ES,#f58113,#ffffff,,0,3
+2698,cd-cazalegas,CD Cazalegas,,ES,#6cace4,#ffffff,,0,2
+2699,cd-los-yebenes-san-bruno,CD Los Yébenes-San Bruno,,ES,#4b2e83,#ffffff,,0,1
+2700,cd-manacor,CD Manacor,,ES,#7a1b2d,#ffffff,,0,2
+2701,cd-huetor-tajar,CD Huétor Tájar,,ES,#0a4ea2,#ffffff,,0,1
+2702,utrera-cd,Utrera CD,,ES,#0a7d3c,#ffffff,,0,1
+2703,sd-almazan,SD Almazán,,ES,#0a4ea2,#ffffff,,0,1
+2704,cf-vimenor,CF Vimenor,,ES,#4b2e83,#ffffff,,0,1
+2705,cd-alfaro,CD Alfaro,,ES,#0a4ea2,#ffffff,,0,2
+2706,cd-diocesano,CD Diocesano,,ES,#4b2e83,#ffffff,,0,2
+2707,juventud-torremolinos,Juventud Torremolinos,,ES,#0a7d3c,#ffffff,,0,3
+2708,cd-atletico-paso,CD Atlético Paso,,ES,#c8102e,#ffffff,,0,3
+2709,ce-manresa,CE Manresa,,ES,#0a4ea2,#ffffff,,0,2
+2710,cd-arnedo,CD Arnedo,,ES,#0a7d3c,#ffffff,,0,2
+2711,utebo-fc,Utebo FC,,ES,#4b2e83,#ffffff,,0,3
+2712,cd-pradejon,CD Pradejón,,ES,#4b2e83,#ffffff,,0,1
+2713,cp-mijas-las-lagunas,CP Mijas Las Lagunas,,ES,#0a7d3c,#ffffff,,0,1
+2714,chiclana-cf,Chiclana CF,,ES,#6cace4,#ffffff,,0,4
+2715,cd-hernan-cortes,CD Hernán Cortés,,ES,#7a1b2d,#ffffff,,0,2
+2716,cd-sauzal,CD Sauzal,,ES,#0a7d3c,#ffffff,,0,1
+2717,cd-santurtzi,CD Santurtzi,,ES,#c8102e,#ffffff,,0,1
+2718,ad-tardienta,AD Tardienta,,ES,#6cace4,#ffffff,,0,2
+2719,cd-zirauki,CD Zirauki,,ES,#ffd500,#ffffff,,0,1
+2720,cd-monte,CD Monte,,ES,#7a1b2d,#ffffff,,0,1
+2721,deportivo-murcia,Deportivo Murcia,,ES,#6cace4,#ffffff,,0,2
+2722,cd-quintanar,CD Quintanar,,ES,#f58113,#ffffff,,0,2
+2723,union-zona-norte,Unión Zona Norte,,ES,#6cace4,#ffffff,,0,1
+2724,ad-llerenense,AD Llerenense,,ES,#ffd500,#ffffff,,0,1
+2725,ud-barbastro,UD Barbastro,,ES,#7a1b2d,#ffffff,,0,4
+2726,cd-valle-de-egues,CD Valle de Egüés,,ES,#f58113,#ffffff,,0,2
+2727,cd-covadonga,CD Covadonga,,ES,#c8102e,#ffffff,,0,1
+2728,cde-ursaria,CDE Ursaria,,ES,#f58113,#ffffff,,0,1
+2729,cd-manchego-ciudad-real,CD Manchego Ciudad Real,,ES,#111111,#ffffff,,0,1
+2730,aguilas-fc,Águilas FC,,ES,#7a1b2d,#ffffff,,0,2
+2731,ue-rubi,UE Rubí,,ES,#111111,#ffffff,,0,1
+2732,arosa-sc,Arosa SC,,ES,#111111,#ffffff,,0,2
+2733,atzeneta-ue,Atzeneta UE,,ES,#7a1b2d,#ffffff,,0,2
+2734,san-tirso-sd,San Tirso SD,,ES,#111111,#ffffff,,0,2
+2735,selaya-fc,Selaya FC,,ES,#0a4ea2,#ffffff,,0,1
+2736,cd-sonseca,CD Sonseca,,ES,#0a7d3c,#ffffff,,0,1
+2737,parla-escuela,Parla Escuela,,ES,#c8102e,#ffffff,,0,1
+2738,astur-cf,Astur CF,,ES,#ffd500,#ffffff,,0,2
+2739,edf-logrono,EDF Logroño,,ES,#ffd500,#ffffff,,0,1
+2740,cd-baztan,CD Baztán,,ES,#0a4ea2,#ffffff,,0,1
+2741,ontinena-cf,Ontiñena CF,,ES,#4b2e83,#ffffff,,0,2
+2742,ud-san-pedro,UD San Pedro,,ES,#f58113,#ffffff,,0,2
+2743,cd-villamuriel,CD Villamuriel,,ES,#6cace4,#ffffff,,0,2
+2744,ef-dolorense,EF Dolorense,,ES,#f58113,#ffffff,,0,1
+2745,manises-cf,Manises CF,,ES,#ffd500,#ffffff,,0,1
+2746,ue-vic,UE Vic,,ES,#0a4ea2,#ffffff,,0,2
+2747,cf-sporting-mahones,CF Sporting Mahonés,,ES,#7a1b2d,#ffffff,,0,1
+2748,cd-gevora,CD Gévora,,ES,#111111,#ffffff,,0,2
+2749,playas-de-sotavento,Playas de Sotavento,,ES,#0a4ea2,#ffffff,,0,1
+2750,cd-mostoles-urjc,CD Móstoles URJC,,ES,#ffd500,#ffffff,,0,1
+2751,cd-cortes,CD Cortes,,ES,#c8102e,#ffffff,,0,1
+2752,cf-badalona-futur,CF Badalona Futur,,ES,#f58113,#ffffff,,0,1
+2753,salamanca-cf-uds,Salamanca CF UDS,,ES,#7a1b2d,#ffffff,,0,1
+2754,deportiva-minera,Deportiva Minera,,ES,#c8102e,#ffffff,,0,1
+2755,cd-cuarte,CD Cuarte,,ES,#0a7d3c,#ffffff,,0,1
+2756,cd-estepona,CD Estepona,,ES,#111111,#ffffff,,0,1
+2757,jeunesse-evolution,Jeunesse Evolution,,FR,#111111,#ffffff,,0,2
+2758,fcsr-obernai,FCSR Obernai,,FR,#7a1b2d,#ffffff,,0,1
+2759,fc-freyming,FC Freyming,,FR,#111111,#ffffff,,0,1
+2760,us-crepy-en-valois,US Crépy-en-Valois,,FR,#6cace4,#ffffff,,0,1
+2761,as-ginglin-cesson,AS Ginglin Cesson,,FR,#0a4ea2,#ffffff,,0,2
+2762,goal-fc,GOAL FC,,FR,#111111,#ffffff,,0,3
+2763,cg-haubourdin,CG Haubourdin,,FR,#4b2e83,#ffffff,,0,1
+2764,ruffiac-malestroit-foot,Ruffiac Malestroit Foot,,FR,#0a4ea2,#ffffff,,0,1
+2765,rc-saint-joseph,RC Saint-Joseph,,FR,#0a4ea2,#ffffff,,0,3
+2766,fc-prj,FC PRJ,,FR,#c8102e,#ffffff,,0,1
+2767,st-pierre-de-milizac,St-Pierre de Milizac,,FR,#0a7d3c,#ffffff,,0,1
+2768,fc-grandvillars,FC Grandvillars,,FR,#0a7d3c,#ffffff,,0,1
+2769,esb-marboz,ESB Marboz,,FR,#7a1b2d,#ffffff,,0,1
+2770,cluses-scionzier-fc,Cluses-Scionzier FC,,FR,#ffd500,#ffffff,,0,2
+2771,us-nousseviller,US Nousseviller,,FR,#0a7d3c,#ffffff,,0,1
+2772,olympique-charleville-prix-am,Olympique Charleville Prix AM,,FR,#7a1b2d,#ffffff,,0,1
+2773,stade-beaucairois,Stade Beaucairois,,FR,#0a7d3c,#ffffff,,0,1
+2774,asjr-football,ASJR Football,,FR,#6cace4,#ffffff,,0,1
+2775,fc-foron,FC Foron,,FR,#0a7d3c,#ffffff,,0,1
+2776,as-guereins,AS Guereins,,FR,#111111,#ffffff,,0,1
+2777,oc-cesson-sevigne,OC Cesson-Sévigné,,FR,#6cace4,#ffffff,,0,2
+2778,ca-boulay,CA Boulay,,FR,#f58113,#ffffff,,0,1
+2779,fc-serquigny-nassandres,FC Serquigny-Nassandres,,FR,#7a1b2d,#ffffff,,0,1
+2780,calais-beau-marais,Calais Beau Marais,,FR,#0a4ea2,#ffffff,,0,2
+2781,cazaux-olympique,Cazaux Olympique,,FR,#4b2e83,#ffffff,,0,1
+2782,fc-comtal,FC Comtal,,FR,#0a4ea2,#ffffff,,0,1
+2783,es-grau-du-roi,ES Grau-du-Roi,,FR,#4b2e83,#ffffff,,0,1
+2784,as-dragon,AS Dragon,,FR,#4b2e83,#ffffff,,0,2
+2785,fc-hettange-grande,FC Hettange Grande,,FR,#c8102e,#ffffff,,0,1
+2786,association-still-mutzig,Association Still-Mutzig,,FR,#ffd500,#ffffff,,0,3
+2787,fa-illkirch-graffenstaden,FA Illkirch Graffenstaden,,FR,#f58113,#ffffff,,0,1
+2788,rc-labourse,RC Labourse,,FR,#f58113,#ffffff,,0,1
+2789,etoile-club-anstaing-chereng,Etoile Club Anstaing Chéreng,,FR,#6cace4,#ffffff,,0,1
+2790,rc-roubaix,RC Roubaix,,FR,#f58113,#ffffff,,0,1
+2791,sfc-neuilly-sur-marne,SFC Neuilly-sur-Marne,,FR,#0a4ea2,#ffffff,,0,2
+2792,cs-bretigny,CS Brétigny,,FR,#0a7d3c,#ffffff,,0,1
+2793,le-touquet-paris-plage-ac,Le Touquet-Paris-Plage AC,,FR,#0a7d3c,#ffffff,,0,2
+2794,fc-porto-portugais-d-amiens,FC Porto Portugais d'Amiens,,FR,#ffd500,#ffffff,,0,1
+2795,fc-fief-geste,FC Fief-Gesté,,FR,#4b2e83,#ffffff,,0,1
+2796,us-monnaie,US Monnaie,,FR,#c8102e,#ffffff,,0,2
+2797,mos-caen,MOS Caen,,FR,#4b2e83,#ffffff,,0,1
+2798,us-bolbec,US Bolbec,,FR,#6cace4,#ffffff,,0,2
+2799,cobsp-football,COBSP Football,,FR,#ffd500,#ffffff,,0,1
+2800,es-beaumont-saint-cyr,ES Beaumont Saint-Cyr,,FR,#ffd500,#ffffff,,0,2
+2801,avenir-mourenxois,Avenir Mourenxois,,FR,#6cace4,#ffffff,,0,1
+2802,fc-marmande-47,FC Marmande 47,,FR,#111111,#ffffff,,0,3
+2803,us-couzeix-chaptelat,US Couzeix-Chaptelat,,FR,#7a1b2d,#ffffff,,0,2
+2804,sauveteurs-brivois,Sauveteurs Brivois,,FR,#6cace4,#ffffff,,0,1
+2805,as-montferrand,AS Montferrand,,FR,#f58113,#ffffff,,0,1
+2806,l-union-saint-jean-fc,L'Union Saint-Jean FC,,FR,#111111,#ffffff,,0,3
+2807,olympique-de-valence,Olympique de Valence,,FR,#c8102e,#ffffff,,0,2
+2808,lempdes-sf,Lempdes SF,,FR,#4b2e83,#ffffff,,0,1
+2809,carnoux-fc,Carnoux FC,,FR,#7a1b2d,#ffffff,,0,2
+2810,sc-anduzien,SC Anduzien,,FR,#6cace4,#ffffff,,0,1
+2811,fc-valdahon-vercel,FC Valdahon Vercel,,FR,#c8102e,#ffffff,,0,1
+2812,us-noyelles-sous-lens,US Noyelles-sous-Lens,,FR,#0a7d3c,#ffffff,,0,2
+2813,fc-allobroges-asafia,FC Allobroges Asafia,,FR,#c8102e,#ffffff,,0,1
+2814,aigles-d-or-de-mana,Aigles d'Or de Mana,,FR,#ffd500,#ffffff,,0,1
+2815,etoile-de-matoury,Étoile de Matoury,,FR,#0a7d3c,#ffffff,,0,2
+2816,n-israel,Israël,Israel,IL,#c8102e,#ffffff,,1,10
+2817,n-france,France,,FR,#1f3a93,#ffffff,,1,439
+2818,n-austria,Autriche,Austria,AT,#ed2939,#ffffff,,1,28
+2819,n-sweden,Suède,Sweden,SE,#ffcd00,#005293,,1,55
+2820,n-russia,Russie,Russia,RU,#ffd500,#ffffff,,1,41
+2821,n-finland,Finlande,Finland,FI,#ffd500,#ffffff,,1,11
+2822,n-bulgaria,Bulgarie,Bulgaria,BG,#6cace4,#ffffff,,1,20
+2823,n-italy,Italie,Italy,IT,#0066b2,#ffffff,,1,78
+2824,n-chile,Chili,Chile,CL,#f58113,#ffffff,,1,16
+2825,n-australia,Australie,Australia,AU,#ffcd00,#00843d,,1,25
+2826,n-japan,Japon,Japan,JP,#0a2a8f,#ffffff,,1,35
+2827,n-germany,Allemagne,Germany,DE,#ffffff,#000000,,1,99
+2828,n-bolivia,Bolivie,Bolivia,BO,#0a7d3c,#ffffff,,1,4
+2829,n-spain,Espagne,Spain,ES,#c60b1e,#ffc400,,1,93
+2830,n-south-korea,Corée du Sud,South Korea,KR,#e2001a,#ffffff,,1,35
+2831,n-colombia,Colombie,Colombia,CO,#fcd116,#003893,,1,24
+2832,n-romania,Roumanie,Romania,RO,#111111,#ffffff,,1,33
+2833,n-republic-of-ireland,Irlande,Republic of Ireland,IE,#169b62,#ffffff,,1,22
+2834,n-united-states,États-Unis,United States,US,#ffffff,#0a3161,,1,34
+2835,n-switzerland,Suisse,Switzerland,CH,#e2001a,#ffffff,,1,55
+2836,n-belgium,Belgique,Belgium,BE,#e30613,#000000,,1,61
+2837,n-morocco,Maroc,Morocco,MA,#c1272d,#006233,,1,26
+2838,n-cameroon,Cameroun,Cameroon,CM,#007a5e,#ce1126,,1,21
+2839,n-norway,Norvège,Norway,NO,#ba0c2f,#ffffff,,1,20
+2840,n-mexico,Mexique,Mexico,MX,#006847,#ffffff,,1,39
+2841,n-brazil,Brésil,Brazil,BR,#ffdc02,#009739,,1,60
+2842,n-netherlands,Pays-Bas,Netherlands,NL,#f36c21,#ffffff,,1,81
+2843,n-saudi-arabia,Arabie saoudite,Saudi Arabia,SA,#c8102e,#ffffff,,1,22
+2844,n-argentina,Argentine,Argentina,AR,#75aadb,#ffffff,,1,50
+2845,n-greece,Grèce,Greece,GR,#0a4ea2,#ffffff,,1,27
+2846,n-nigeria,Nigeria,,NG,#008751,#ffffff,,1,22
+2847,n-czech-republic,Tchéquie,Czech Republic,CZ,#f58113,#ffffff,,1,40
+2848,n-slovakia,Slovaquie,Slovakia,SK,#0a4ea2,#ffffff,,1,19
+2849,n-poland,Pologne,Poland,PL,#ffffff,#dc143c,,1,35
+2850,n-azerbaijan,Azerbaïdjan,Azerbaijan,AZ,#4b2e83,#ffffff,,1,4
+2851,n-armenia,Arménie,Armenia,AM,#c8102e,#ffffff,,1,5
+2852,n-england,Angleterre,England,EN,#ffffff,#c8102e,,1,82
+2853,n-denmark,Danemark,Denmark,DK,#c8102e,#ffffff,,1,49
+2854,n-portugal,Portugal,,PT,#c8102e,#046a38,,1,77
+2855,n-scotland,Écosse,Scotland,SC,#0a2a5b,#ffffff,,1,22
+2856,n-turkey,Turquie,Turkey,TR,#e30a17,#ffffff,,1,41
+2857,n-croatia,Croatie,Croatia,HR,#ffffff,#e2001a,,1,68
+2858,n-south-africa,Afrique du Sud,South Africa,ZA,#f58113,#ffffff,,1,16
+2859,n-paraguay,Paraguay,,PY,#4b2e83,#ffffff,,1,24
+2860,n-jamaica,Jamaïque,Jamaica,JM,#ffd500,#ffffff,,1,4
+2861,n-serbia,Serbie,Serbia,RS,#4b2e83,#ffffff,,1,29
+2862,n-iran,Iran,,IR,#ffd500,#ffffff,,1,18
+2863,n-tunisia,Tunisie,Tunisia,TN,#0a4ea2,#ffffff,,1,21
+2864,n-iceland,Islande,Iceland,IS,#0a4ea2,#ffffff,,1,16
+2865,n-andorra,Andorre,Andorra,AD,#0a7d3c,#ffffff,,1,5
+2866,n-ukraine,Ukraine,,UA,#ffd500,#005bbb,,1,32
+2867,n-northern-ireland,Irlande du Nord,Northern Ireland,NI,#0a4ea2,#ffffff,,1,6
+2868,n-slovenia,Slovénie,Slovenia,SI,#0a7d3c,#ffffff,,1,16
+2869,n-algeria,Algérie,Algeria,DZ,#ffffff,#006233,,1,12
+2870,n-senegal,Sénégal,Senegal,SN,#ffffff,#00853f,,1,16
+2871,n-uruguay,Uruguay,,UY,#6cace4,#ffffff,,1,29
+2872,n-ecuador,Équateur,Ecuador,EC,#f58113,#ffffff,,1,18
+2873,n-china,Chine,China,CN,#4b2e83,#ffffff,,1,5
+2874,n-costa-rica,Costa Rica,,CR,#111111,#ffffff,,1,19
+2875,n-cyprus,Chypre,Cyprus,CY,#4b2e83,#ffffff,,1,4
+2876,n-malta,Malte,Malta,MT,#111111,#ffffff,,1,2
+2877,n-egypt,Égypte,Egypt,EG,#c8102e,#ffffff,,1,9
+2878,n-new-zealand,Nouvelle-Zélande,New Zealand,NZ,#0a7d3c,#ffffff,,1,7
+2879,n-latvia,Lettonie,Latvia,LV,#0a4ea2,#ffffff,,1,3
+2880,n-bosnia-and-herzegovina,Bosnie-Herzégovine,Bosnia and Herzegovina,BA,#0a4ea2,#ffffff,,1,13
+2881,n-faroe-islands,Îles Féroé,Faroe Islands,FO,#0a7d3c,#ffffff,,1,6
+2882,n-hungary,Hongrie,Hungary,HU,#6cace4,#ffffff,,1,11
+2883,n-ivory-coast,Côte d'Ivoire,Ivory Coast,CI,#f77f00,#ffffff,,1,17
+2884,n-trinidad-and-tobago,Trinité-et-Tobago,Trinidad and Tobago,TT,#ffd500,#ffffff,,1,3
+2885,n-angola,Angola,,AO,#6cace4,#ffffff,,1,3
+2886,n-ghana,Ghana,,GH,#0a7d3c,#ffffff,,1,19
+2887,n-togo,Togo,,TG,#c8102e,#ffffff,,1,3
+2888,n-georgia,Géorgie,Georgia,GE,#c8102e,#ffffff,,1,8
+2889,n-lithuania,Lituanie,Lithuania,LT,#4b2e83,#ffffff,,1,4
+2890,n-north-korea,Corée du Nord,North Korea,KP,#7a1b2d,#ffffff,,1,3
+2891,n-honduras,Honduras,,HN,#f58113,#ffffff,,1,6
+2892,n-belarus,Biélorussie,Belarus,BY,#ffd500,#ffffff,,1,6
+2893,n-luxembourg,Luxembourg,,LU,#4b2e83,#ffffff,,1,5
+2894,n-albania,Albanie,Albania,AL,#111111,#ffffff,,1,12
+2895,n-estonia,Estonie,Estonia,EE,#6cace4,#ffffff,,1,1
+2896,n-wales,Pays de Galles,Wales,WA,#ffd500,#ffffff,,1,15
+2897,n-peru,Pérou,Peru,PE,#ffd500,#ffffff,,1,3
+2898,n-panama,Panama,,PA,#4b2e83,#ffffff,,1,6
+2899,n-moldova,Moldavie,Moldova,MD,#111111,#ffffff,,1,2
+2900,n-kazakhstan,Kazakhstan,,KZ,#c8102e,#ffffff,,1,2
+2901,n-north-macedonia,Macédoine du Nord,North Macedonia,MK,#7a1b2d,#ffffff,,1,3
+2902,n-qatar,Qatar,,QA,#7a1b2d,#ffffff,,1,6
+2903,n-canada,Canada,,CA,#d80621,#ffffff,,1,9
+2904,n-gibraltar,Gibraltar,,GI,#7a1b2d,#ffffff,,1,2
+2905,n-haiti,Haïti,Haiti,HT,#ffd500,#ffffff,,1,3
+2906,n-curacao,Curaçao,,CW,#111111,#ffffff,,1,3
+2907,n-cape-verde,Cap-Vert,Cape Verde,CV,#ffd500,#ffffff,,1,4
+2908,n-iraq,Irak,Iraq,IQ,#4b2e83,#ffffff,,1,3
+2909,n-jordan,Jordanie,Jordan,JO,#ffd500,#ffffff,,1,3
+2910,n-dr-congo,RD Congo,DR Congo,CD,#c8102e,#ffffff,,1,4
+2911,n-uzbekistan,Ouzbékistan,Uzbekistan,UZ,#0a7d3c,#ffffff,,1,3
