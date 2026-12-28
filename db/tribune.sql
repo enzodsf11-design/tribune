@@ -169,3 +169,10 @@ create policy tribune_lire on storage.objects for select to authenticated using(
   or exists(select 1 from public.medias m where m.chemin=objects.name or m.mini=objects.name)));
 create policy tribune_ajouter on storage.objects for insert to authenticated with check(bucket_id='souvenirs' and (storage.foldername(name))[1]=(select auth.uid())::text and (select prive.membre()));
 create policy tribune_retirer on storage.objects for delete to authenticated using(bucket_id='souvenirs' and (storage.foldername(name))[1]=(select auth.uid())::text);
+
+-- Place prise par les photos et vidéos : réponse pour l'hôte seulement
+create function public.place() returns jsonb language sql stable security definer set search_path='' as $$
+  select jsonb_build_object('o',coalesce(sum((o.metadata->>'size')::bigint),0),'n',(select count(*) from public.medias))
+  from storage.objects o where o.bucket_id='souvenirs' having exists(select 1 from prive.reglages r where r.admin=(select auth.uid())) $$;
+revoke execute on function public.place() from public,anon;
+grant execute on function public.place() to authenticated;

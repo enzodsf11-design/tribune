@@ -138,6 +138,7 @@ nav button{position:relative}nav [data-b]::after{content:attr(data-b);position:a
 #auth{position:fixed;inset:0;z-index:20;overflow:auto;background:var(--y);color:#111;padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}#auth>div{max-width:420px;margin:auto;display:grid;gap:18px}
 #auth h1{font-size:52px;line-height:.95;font-weight:900;font-stretch:120%;letter-spacing:-.02em}#auth .lead{font-size:18px;font-weight:600;line-height:1.35}#auth form{display:grid;gap:12px}#auth .f input{background:#fff;color:#111;border-color:#fff;min-height:52px}#auth .btn{background:#111;color:#fff;min-height:54px;border-radius:27px;font-size:17px}#auth .seg{background:#0001}#auth .seg [aria-pressed=true]{background:#111;color:#fff}#auth .err{font-weight:700;background:#fff;border-radius:12px;padding:12px 14px}#auth .astuce{border-top:2px solid #111;padding-top:14px;font-size:15px}
 .inst{display:flex;gap:12px;align-items:center;margin:14px 16px 0;padding:12px 6px 12px 14px;border-radius:14px;background:var(--card);font-size:15px;line-height:1.35}.inst p{flex:1}.inst svg.pa,#auth svg.pa{width:20px;height:20px;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.jau{height:14px;border-radius:7px;background:var(--card);overflow:hidden;margin:12px 0 8px;box-shadow:inset 0 0 0 1px var(--line)}.jau i{display:block;height:100%;border-radius:7px;background:var(--y)}
 .code{font-size:28px;font-weight:900;font-stretch:90%;letter-spacing:.06em;user-select:all;-webkit-user-select:all}
 #toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#111;color:#fff;border:1px solid #444;border-radius:24px;padding:12px 20px;font-weight:650;font-size:15px;width:max-content;max-width:calc(100% - 32px);margin:0;inset-inline-end:auto;top:auto}
 </style>
@@ -307,7 +308,7 @@ function pick(e){const b=$('map').getBoundingClientRect(),x=e.clientX-b.left,y=e
 new ResizeObserver(()=>paint()).observe($('map'));
 
 /* Base de données : connexion, lecture, proches */
-let editMe=false,soc=null,sb=null,code=null,liens={},recu={},refus={},ecrits=0,enCours=false,offre=null;
+let editMe=false,soc=null,sb=null,code=null,place=null,liens={},recu={},refus={},ecrits=0,enCours=false,offre=null;
 const P_={},CACHE='tribune-donnees',FURL='tribune-fichiers';
 const ami=id=>liens[id]==='ok',nomDe=id=>id===uid?'toi':people.find(p=>p.id===id)?.pseudo||'quelqu’un';
 const demandes=()=>people.filter(p=>p.id!==uid&&recu[p.id]&&!refus[p.id]);
@@ -319,7 +320,7 @@ function poser(D){uid=D.uid;code=D.code||null;owner=!!code;people=D.profils||[];
  for(const k in P_)delete P_[k];const M=new Map;for(const a of D.matchs||[]){const m={...a.m,place:'',avec:'',txt:'',...(a.u===uid?a.n:{}),media:a.l||[]};if(a.u===uid)M.set(a.id,m);const q=P_[a.u]??={amis:{},pub:{}};q.amis[a.id]=m;const pu=m.media.filter(x=>x.s==='p');if(pu.length)q.pub[a.id]={...m,place:'',avec:'',txt:'',media:pu}}
  mine=M;mode='db';ready=true}
 async function charger(){if(enCours||!sb)return;enCours=true;const n=ecrits;try{const D=await rpc('tout');if(n!==ecrits){enCours=false;return charger()}
-  if(!D?.uid)throw Error('session');poser(D);note('');try{localStorage.setItem(CACHE,JSON.stringify(D))}catch{}refresh();if(who&&$('dView').open)fillProche()}
+  if(!D?.uid)throw Error('session');poser(D);note('');try{localStorage.setItem(CACHE,JSON.stringify(D))}catch{}refresh();if(who&&$('dView').open)fillProche();if(code)rpc('place').then(x=>{if(x&&JSON.stringify(x)!==JSON.stringify(place)){place=x;if(tab==='proches')drawProches()}}).catch(()=>{})}
  catch(e){ready=true;note(navigator.onLine===false||/fetch|network|load failed/i.test(e.message)?'Hors ligne : tu vois la dernière version de ton carnet.':'Ton carnet n’est pas joignable pour l’instant. Rouvre l’appli dans un moment.')}finally{enCours=false}}
 async function lien(f,id,t){try{ecrits++;const r=await rpc(f,{p_qui:id});toast(typeof t==='function'?t(r):t)}catch{toast(RESEAU)}await charger();social()}
 function social(){badge();if(tab==='proches')drawProches();if(who&&$('dView').open)fillProche()}
@@ -336,6 +337,8 @@ document.addEventListener('error',e=>{const t=e.target,f=t?.dataset?.f;if(!f||t.
 function deQui(id,src){const o=Object.entries(src||{}).filter(([,m])=>m&&/^\d{8}$/.test(m.d)&&m.v?.id&&m.h&&m.a).map(([k,m])=>[id+'~'+k,{...m,media:Array.isArray(m.media)?m.media:[]}]);for(const [k,m] of o)pv[k]=m;return list(o)}
 const quand=t=>{const n=Math.floor((new Date().setHours(24,0,0,0)-t)/864e5);return n<1?'aujourd’hui':n<2?'hier':n<7?`il y a ${n} jours`:'le '+new Date(t).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})};
 const ava=p=>{const c=p.club?cols('~',p.club):['#ffd60a','#111111'];return `<span class="av" style="background:${c[0]};color:${on(c[0])}">${esc([...(p.pseudo||'?')][0].toUpperCase())}</span>`};
+/* Place prise sur le 1 Go gratuit, montrée à l’hôte seulement */
+const jauge=()=>{const q=1e9,p=Math.min(100,place.o/q*100),mo=place.o/1e6,t=mo<10?mo.toLocaleString('fr-FR',{maximumFractionDigits:1}):Math.round(mo).toLocaleString('fr-FR');return `<div class="sec"><h2>Place utilisée</h2><div class="jau" role="img" aria-label="${Math.round(p)} % de la place utilisée"><i style="width:${Math.max(p,place.o?1.5:0)}%${p>80?';background:var(--bad)':''}"></i></div><p><b>${t} Mo</b> sur 1 Go, ${pl(+place.n||0,'photo ou vidéo','photos et vidéos')}</p>${p>80?'<p class="small" style="color:var(--bad);font-weight:650;margin-top:4px">Bientôt plein : pense à supprimer quelques vidéos.</p>':''}<p class="mut small" style="margin-top:4px">Toi seul vois cette jauge.</p></div>`};
 const btLien=id=>ami(id)?'':liens[id]?'<span class="mut small">Demande envoyée</span>':recu[id]&&!refus[id]?`<span class="bt"><button class="btn" data-ask="${esc(id)}">Accepter</button><button class="btn alt" data-nop="${esc(id)}">Refuser</button></span>`:`<button class="btn" data-ask="${esc(id)}">Ajouter</button>`;
 const post=({p,m,t})=>`<article class="po"><button class="who" ${p.id===uid?'disabled':`data-p="${esc(p.id)}"`}>${ava(p)}<span><b>${p.id===uid?'Toi':esc(p.pseudo)}</b><br><span class="mut small">${m.media.length?`${pl(m.media.length,'souvenir')}, `:''}ajouté ${quand(t)}</span></span></button>${ticket(m,0,m.id,p.id)}</article>`;
 const flux=(Q,k)=>Q.flatMap(p=>deQui(p.id,P_[p.id]?.[k]).map(m=>({p,m,t:Math.min(Date.now(),Math.max(+m.t||0,...m.media.map(x=>+x.t||0)))}))).sort((a,b)=>b.t-a.t).slice(0,40);
@@ -354,6 +357,7 @@ function drawProches(){
   h+=`<div class="sec" style="margin-top:22px"><h2>Mes proches</h2>${A.map(p=>li(p,club(p),`<span style="text-align:right"><strong style="font-size:28px;font-weight:900;font-stretch:75%;line-height:1">${esc(+p.stades||0)}</strong><br><span class="mut small">${+p.stades>1?'stades':'stade'}</span></span>`)).join('')||'<p class="mut" style="margin-top:8px">Personne pour l’instant.</p>'}</div>`;
   if(X.length)h+=`<div class="sec"><h2>Aussi sur Tribune</h2>${X.map(p=>li(p,club(p),btLien(p.id))).join('')}</div>`;
   if(code)h+=`<div class="sec"><h2>Inviter quelqu’un</h2><p style="margin:8px 0 6px">Envoie-lui le lien et ce code. Il en aura besoin pour créer son compte.</p><p class="code">${esc(code)}</p><p style="margin-top:12px"><button class="btn" id="invit">Envoyer l’invitation</button></p></div>`;
+  if(code&&place)h+=jauge();
   h+=`<div class="sec">${prof()}</div><p class="mut small" style="margin-top:16px">Tes proches voient tes matchs, tes stades, ta note d’ambiance et les photos que tu leur partages. Ta place, avec qui tu étais et ton texte restent pour toi.</p><div class="act"><button class="btn alt" id="sortir">Se déconnecter</button><button class="btn bad" id="suppr">Supprimer mon compte</button></div><p class="mut small" style="margin-top:12px">Résultats : <a style="color:inherit" href="https://github.com/schochastics/football-data" target="_blank" rel="noopener">football-data de schochastics</a> (ODC-By), openfootball, footballcsv et martj42. Photos de stades : Wikimedia Commons, crédit sous chaque photo.</p>`}
  B.innerHTML=h}
 
