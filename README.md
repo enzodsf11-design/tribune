@@ -15,4 +15,6 @@ Résultats, noms harmonisés et doublons retirés :
 
 Clubs et stades : Wikidata (CC0). Photos de stades : Wikimedia Commons, crédits dans matchs/photos.csv.
 
+Écussons (`ecussons/`) : marques de leurs clubs, affichées seulement pour les reconnaître. Images réunies par [JoseArroyave/football-logos](https://github.com/JoseArroyave/football-logos), [luukhopman/football-logos](https://github.com/luukhopman/football-logos), football-logos/football-crests, mactahmin-data et Wikipédia. Drapeaux : [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags), MIT.
+
 Projet privé et non commercial, sans lien avec les clubs ni les ligues.
