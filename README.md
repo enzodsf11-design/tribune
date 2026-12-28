@@ -2,4 +2,17 @@
 
 Carnet de stades, à installer sur l’écran d’accueil. `db/tribune.sql` crée la base Supabase, `config.js` la relie au site.
 
-Résultats : football-data de schochastics (ODC-By), openfootball, footballcsv, martj42. Photos de stades : Wikimedia Commons, crédits dans data/photos.csv.
+Les données lues par le site sont dans `matchs/`. Le dossier `data/` ne sert plus qu’aux téléphones pas encore à jour.
+
+Résultats, noms harmonisés et doublons retirés :
+
+- [schochastics/football-data](https://github.com/schochastics/football-data), ODC-By 1.0
+- [PrinceGOdsplan/football-results-elo-events](https://github.com/PrinceGOdsplan/football-results-elo-events), CC BY 4.0, avec eatpizzanot/soccer-dataset et API-Football
+- [ddevetak/football-results-dataset](https://github.com/ddevetak/football-results-dataset), CC BY 4.0
+- [oladeeayo/open-matchday](https://github.com/oladeeayo/open-matchday), usage non commercial
+- [football-data.co.uk](https://www.football-data.co.uk), usage personnel non commercial
+- [oguzkazankaya/mactahmin-data](https://github.com/oguzkazankaya/mactahmin-data), [minmaxxxer/champions-league-odds](https://github.com/minmaxxxer/champions-league-odds), openfootball, footballcsv, martj42/international_results, RSSSF (Karel Stokkermans)
+
+Clubs et stades : Wikidata (CC0). Photos de stades : Wikimedia Commons, crédits dans matchs/photos.csv.
+
+Projet privé et non commercial, sans lien avec les clubs ni les ligues.
