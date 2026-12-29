@@ -2,203 +2,203 @@ _3ef,Bent Skammelsrud
 _19o,Kjetil Rekdal
 9jn,Frode Johnsen
 9sx,Jarkko Wiss
-_4ve,Dagfinn Enerly
+_4vf,Dagfinn Enerly
 _4ur,Jerry Månsson
 _46c,Erik Nevland
-_4vf,Jørgen Tengesdal
+_4vg,Jørgen Tengesdal
 _4td,Bengt Sæternes
 _4tz,Trond Ludvigsen
 _4ux,Thomas Røed
 _4u4,Espen Hoff
 _4tq,Thomas Hafstad
-_4vg,Terje Leonardsen
+_4vh,Terje Leonardsen
 _4tb,Bala Garba
 _4t3,Thorstein Helstad
-_4vh,Petter Andreassen
-_4vi,Kent Karlsen
+_4vi,Petter Andreassen
+_4vj,Kent Karlsen
 _4tu,Anders Blomquist
 _4us,Aasmund Bjørkan
 _4ts,Andreas Ottosson
-_4vj,Ousmane Nyan
+_4vk,Ousmane Nyan
 _4ta,Tommy Bergersen
-_4vk,Magnus Kihlberg
+_4vl,Magnus Kihlberg
 _4uu,Magnus Powell
 _4u8,Petter Belsvik
 _4ug,Thomas Finstad
 d3n,Magne Hoseth
 7ez,Christian Wilhelmsson
 _4u7,Tryggvi Guðmundsson
-_4vl,Ole Andreas Nilsen
+_4vm,Ole Andreas Nilsen
 _4bk,Ríkharður Daðason
-_4vm,Lars Habberstad
+_4vn,Lars Habberstad
 _4u2,Bjarte Aarsheim
 _4uj,Trond Bjørnsen
-_4vn,Eivind Karlsbakk
+_4vo,Eivind Karlsbakk
 _4r7,Fredrik Winsnes
 _4tl,Morten Knutsen
-_4vo,Anders Juliussen
+_4vp,Anders Juliussen
 _2r7,Ståle Stensaas
 _4ue,Tommy Berntsen
-_4vp,Arild Sundgot
+_4vq,Arild Sundgot
 _4uf,Pål Strand
 _4v9,Asle Andersen
 _4u9,Morten Fevang
 dooq,Kim Larsen
 _4ti,Rune Medalen
-_4vq,Pål Håpnes
+_4vr,Pål Håpnes
 _4u5,Ronny Deila
-_4vr,Rune Berger
+_4vs,Rune Berger
 _396,Tom Kåre Staurvik
 _4v4,Jon Eirik Ødegaard
-_4vs,Rune Hagen
+_4vt,Rune Hagen
 _4up,Pascal Simpson
 _2rh,Roar Strand
-_4vt,Rune Wiken
-_4vu,Børge Hernes
+_4vu,Rune Wiken
+_4vv,Børge Hernes
 _1k1,Mons Ivar Mjelde
 7ew,Hannu Tihinen
-_4vv,Tomas Ražanauskas
+_4vw,Tomas Ražanauskas
 _4t2,Raymond Kvisvik
 _4u1,Morten Berre
-_4vw,Bjørn Dahl
+_4vx,Bjørn Dahl
 _4ty,Hans Ramberg
-_4vx,Preben Gundersen
-_4vy,Jonas Jonsson
-_4vz,Knut Sirevåg
+_4vy,Preben Gundersen
+_4vz,Jonas Jonsson
+_4w0,Knut Sirevåg
 _4vb,Christer Basma
-_4w0,André Muri
+_4w1,André Muri
 2rm,Tobias Linderoth
 _4ub,Bernt Hulsker
 _4r2,André Lindbæk
 _4me,Martin Andresen
-_4w1,Johan Winsnes
-_4w2,Peter Olofsson
+_4w2,Johan Winsnes
+_4w3,Peter Olofsson
 2nr,Ragnvald Soma
-_4w3,Knut Fostervold
-_4w4,Roy Wassberg
+_4w4,Knut Fostervold
+_4w5,Roy Wassberg
 _4v3,Tom Henning Hovi
 2nv,Pa-Modou Kah
 _4ut,Eivind Eriksen
-_4w5,Morten Kræmer
+_4w6,Morten Kræmer
 _4tg,Stian Ohr
 _4v2,Christian Michelsen
 _4ui,Richard Ackon
-_4w6,Peter Werni
-_4w7,Roar Christensen
+_4w7,Peter Werni
+_4w8,Roar Christensen
 _4tc,Hans Berggren
 _315,Kjell Olofsson
-_4w8,Arild Berg
-_4w9,Håvard Halvorsen
-_4wa,Dennis Iliohan
-_4wb,Bjørn Berland
+_4w9,Arild Berg
+_4wa,Håvard Halvorsen
+_4wb,Dennis Iliohan
+_4wc,Bjørn Berland
 _13j,Rune Tangen
 _4v7,Jan Frode Nornes
-_4wc,Svante Samuelsson
+_4wd,Svante Samuelsson
 _4v5,Mike Kjølø
 _4v1,Christian Holter
-_4wd,Knut Olav Ystaas
+_4we,Knut Olav Ystaas
 _4cm,Jan Derek Sørensen
-_4we,Kristian Sørli
+_4wf,Kristian Sørli
 _4un,Karl Oskar Fjørtoft
-_4wf,Thomas Breivik
+_4wg,Thomas Breivik
 bn7b,Erik Andersen
 _4t4,Torgeir Bjarmann
 _4ud,Rúnar Kristinsson
 _4tx,Christian Petersen
-_4wg,Joakim Petter Hermansen
+_4wh,Joakim Petter Hermansen
 krq,Alex Valencia
 _4t1,Erik Hoftun
-_4wh,Sven Kloster
-_4wi,Lee Robertson
+_4wi,Sven Kloster
+_4wj,Lee Robertson
 _31b,Kent Bergersen
-_4wj,Arild Andersen
-_4wk,Morten Bakke
+_4wk,Arild Andersen
+_4wl,Morten Bakke
 _4tp,Jonny Hanssen
-_4wl,Sveinung Fjeldstad
+_4wm,Sveinung Fjeldstad
 _4t7,Espen Musæus
-_4wm,Marel Baldvinsson
+_4wn,Marel Baldvinsson
 _4u0,André Hanssen
-_4wn,Christian Steen
+_4wo,Christian Steen
 _4t5,Odd Inge Olsen
 c2j,Daniel Berg Hestad
-_4wo,Ole Hjelmhaug
-_4wp,Tom Berhus
-_4wq,Steinar Lein
+_4wp,Ole Hjelmhaug
+_4wq,Tom Berhus
+_4wr,Steinar Lein
 9jp,Azar Karadas
-_4wr,Rune Vindheim
-_4ws,Kristen Viikmäe
-_4wt,Morten Pedersen
-_4wu,Frode Fermann
-_4wv,Roger Lange
+_4ws,Rune Vindheim
+_4wt,Kristen Viikmäe
+_4wu,Morten Pedersen
+_4wv,Frode Fermann
+_4ww,Roger Lange
 _4tn,Roger Nilsen
 _4uy,Erik Fuglestad
-_4ww,Tom Stenvoll
-_4wx,Egil Ulfstein
-_4wy,Anders Rambekk
+_4wx,Tom Stenvoll
+_4wy,Egil Ulfstein
+_4wz,Anders Rambekk
 _4to,Tor Gunnar Johnsen
-_4wz,Abdoulaye M'Baye
-_4x0,Harald Lødemel
-_4x1,Bjørn Stephansen
+_4x0,Abdoulaye M'Baye
+_4x1,Harald Lødemel
+_4x2,Bjørn Stephansen
 99v,Christer George
-_4x2,Asbjørn Helgeland
-_4x3,Kai Stokkeland
-_4x4,Trond Strande
+_4x3,Asbjørn Helgeland
+_4x4,Kai Stokkeland
+_4x5,Trond Strande
 k8d,Miika Koppinen
-_4x5,Bård Borgersen
+_4x6,Bård Borgersen
 _jq,Jostein Flo
 _4uq,Frode Hansen
-_4x6,Vidar Evensen
-_4x7,Anders Flesche Klunderud
-_4x8,Stig Johansen
+_4x7,Vidar Evensen
+_4x8,Anders Flesche Klunderud
+_4x9,Stig Johansen
 _91,Ørjan Berg
-_4x9,Tom Kristoffersen
-_4xa,Eivind Evensen
-_4xb,André Herfindal
-_4xc,Tom Sanne
+_4xa,Tom Kristoffersen
+_4xb,Eivind Evensen
+_4xc,André Herfindal
+_4xd,Tom Sanne
 _ml,Jan Åge Fjørtoft
 _2ra,Harald Brattbakk
-_4xd,Thor Mikalsen
+_4xe,Thor Mikalsen
 _4um,Geir Atle Undheim
-_4xe,Erlend Hanstveit
+_4xf,Erlend Hanstveit
 2bcq,Ben Wright
-_4xf,Alexander Ødegaard
-_4xg,Espen Søgård
+_4xg,Alexander Ødegaard
+_4xh,Espen Søgård
 13c,Tommy Svindal Larsen
-_4xh,Per Egil Swift
+_4xi,Per Egil Swift
 _4gb,Kjetil Løvvik
-_4xi,Pål Alsaker
+_4xj,Pål Alsaker
 wbza,Lasse Olsen
-_4xj,Petter Furuseth
+_4xk,Petter Furuseth
 _ol,Edwin van Ankeren
-_4xk,Tommy Nilsen
-_4xl,Gard Kristiansen
-_4xm,Tommy Øren
-_4xn,Frode Birkeland
-_4xo,Clayton Zane
+_4xl,Tommy Nilsen
+_4xm,Gard Kristiansen
+_4xn,Tommy Øren
+_4xo,Frode Birkeland
+_4xp,Clayton Zane
 54h,Petter Rudi
-_4xp,Sami Mahlio
+_4xq,Sami Mahlio
 iko,Runar Berg
 _4uo,Robin Berntsen
-_4xq,Christian Kalvenes
+_4xr,Christian Kalvenes
 _4u6,Espen Haug
 _4v6,Pétur Marteinsson
-_4xr,Inge André Olsen
-_4xs,Terje Høsøien
-_4xt,Øyvind Svenning
-_4xu,Fredrik Kjølner
-_4xv,Lars Granås
-_4xw,Veigar Gunnarsson
+_4xs,Inge André Olsen
+_4xt,Terje Høsøien
+_4xu,Øyvind Svenning
+_4xv,Fredrik Kjølner
+_4xw,Lars Granås
+_4xx,Veigar Gunnarsson
 pdj,Jóhann Gudmundsson
-_4xx,Anders Stadheim
-_4xy,Petter Singsaas
-_4xz,Ole Bjørn Sundgot
-_4y0,Joachim Walltin
-_4y1,Tommy Knarvik
-_4y2,Hans Erik Ødegaard
+_4xy,Anders Stadheim
+_4xz,Petter Singsaas
+_4y0,Ole Bjørn Sundgot
+_4y1,Joachim Walltin
+_4y2,Tommy Knarvik
+_4y3,Hans Erik Ødegaard
 srh,Simen Brenne
-_4y3,Dag Christian Sørum
-_4y4,Rune Bolseth
-_4y5,Arne Vidar Moen
+_4y4,Dag Christian Sørum
+_4y5,Rune Bolseth
+_4y6,Arne Vidar Moen
 
 20000702,369,1045,0,3,,0;1,44,,1;0,53,,2
 20000702,370,3517,1,43,,3;1,68,,4;1,81,,5

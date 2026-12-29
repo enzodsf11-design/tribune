@@ -2,54 +2,54 @@ _2b7,Arriaga
 bxh,Jaime Gavilán
 _2ca,Gică Craioveanu
 1iy4,Geni
-_56k,Mateja Kežman
+_56l,Mateja Kežman
 mft,Iván Ania
 bt6,Antonio Pacheco
 _24h,Oli
 k4f,Nenad Mirosavljevic
-_76g,Guille
+_76r,Guille
 hf5,Ochoa
-_76h,Guzmán
-_76i,Del Pino
+_76s,Guzmán
+_76t,Del Pino
 _23x,Pineda
-_76j,Sergio Rodríguez
+_76u,Sergio Rodríguez
 1miy,Raúl Aguilar
-_76k,Álvaro García
+_76v,Álvaro García
 19fe,Ignacio Camacho
 1mib,Javi González
-_76l,Parrado
-_76m,Mesa
-_76n,Antoñana
+_76w,Parrado
+_76x,Mesa
+_76y,Antoñana
 l67,Yoshito Okubo
-_76o,Pagès
+_76z,Pagès
 mgm,Bolo
-_76p,Rubén Soler
+_770,Rubén Soler
 _2bu,Roger
-_6uh,Irurzun
-_76q,Paco Valera
+_6ut,Irurzun
+_771,Paco Valera
 1izr,Adrián
 _2c2,De Paula
-_76r,Higinio
+_772,Higinio
 css,Richard Morales
-_6as,Perera
-_76s,N.
+_6av,Perera
+_773,N.
 8m6r,Benjamín
 mh5,José Julian De La Cuesta
 2s1y,Luíz Carlos
 _3cm,Veljko Paunović
-_5bx,Güiza
-_76t,Cárcel
+_5by,Güiza
+_774,Cárcel
 5w4,Fran Yeste
 rfw,Fernando Llorente
 17du,Iñigo Vélez
-_76u,Chus Herrera
-_6f1,Fernando Baiano
+_775,Chus Herrera
+_6f4,Fernando Baiano
 12s,Ewerthon
-_76v,Colorado
-_76w,Francis
-_6ac,Maximiliano Rodríguez
+_776,Colorado
+_777,Francis
+_6af,Maximiliano Rodríguez
 2f7,David Beckham
-_76x,Xaco
+_778,Xaco
 2gn,Giovanni van Bronckhorst
 28o,Rafa Márquez
 437,Ludovic Giuly
@@ -59,9 +59,9 @@ _76x,Xaco
 _4at,Munitis
 5sd,Juan Carlos Valerón
 5sb,Lionel Scaloni
-_76y,Jarque
-_74x,Alexander Medina
-_6an,Martí
+_779,Jarque
+_758,Alexander Medina
+_6aq,Martí
 2us,Frédéric Kanouté
 _3hj,Ezquerro
 2pm,Henrik Larsson
@@ -70,12 +70,12 @@ _3hj,Ezquerro
 k9j,Maxi López
 _3hv,Miguel
 htq,Riki
-_5o3,Eduardo Costa
+_5o5,Eduardo Costa
 639,Jonathan Soriano
-_667,Mariano Pernía
+_669,Mariano Pernía
 _243,Víctor
-_65x,Muñoz
-_5oe,Bernardo Romeo
+_65z,Muñoz
+_5og,Bernardo Romeo
 byv,Robinho
 jpx,Sergio Ramos
 qwm,Roberto Soldado
@@ -93,11 +93,11 @@ llv,Lionel Messi
 cb4,Júlio Baptista
 jj8,Rubén Castro
 66e,Luis García
-_74y,Cicinho
+_759,Cicinho
 _3c0,Ronaldo
 _1yy,Roberto Carlos
 63f,Raúl Tamudo
-_6by,Coro
+_6c1,Coro
 
 20051019,152,139,0,1,,0
 20051020,138,134,1,29,,1;1,45,,2;0,90,,3

@@ -1,0 +1,48 @@
+13le,Victor Mendy
+9ac,Sébastien Renouard
+_6p3,Cris
+4am,Romain Rocchi
+4bh,Chaouki Ben Saada
+12z4,Anthony Modeste
+30o,Habib Bamogo
+xds,Benoît Trémoulinas
+xdp,Gabriel Obertan
+_6es,Eduardo
+2z0,Fernando Cavenaghi
+dfw,Lilian Compan
+103r,Bakary Sako
+jdq,Jacob Mulenga
+47f,Alaeddine Yahia
+_7jy,Laurent Hervé
+47t,Kemal Bourhani
+30s,Péguy Luyindula
+1hvy,El Fardou Ben
+h9q,Moussa Sow
+ih6,Jean-Michel Lesage
+4by,Cédric Kanté
+_80h,Bourgeois
+l4v,Sidi Keita
+el1,Jérémy Clément
+idt,Yoan Gouffran
+2ej,David Bellion
+9nb,Souleymane Diawara
+fqt,Wendel
+ku6,Seïd Khiter
+9jv,Marc Planus
+elc,Yoann Gourcuff
+
+20081111,0,15,1,21,,0;1,28,,1;0,48,,2;1,66,,3
+20081111,6,50,0,8,p,4;0,30,,5;0,46,,6
+20081111,7,20,0,13,,7;0,23,,8;0,31,,8;1,33,,9;1,44,p,9;0,77,,a
+20081111,12,45,0,44,,b;1,55,,c;1,71,,d
+20081111,17,10,1,108,,e
+20081111,67,14,0,74,,f;0,91,,g
+20081112,2,21,0,30,,h;0,36,,h
+20081112,24,8,0,15,,i;1,24,,j;0,90+3,p,k
+20090113,6,24,0,88,,l
+20090113,67,15,0,45,,f;1,50,,m
+20090114,2,10,0,15,c,n;0,90+2,,o
+20090114,7,45,0,25,,p;0,56,,q;1,80,,d
+20090204,2,7,1,18,,q;1,88,,r;1,90,,s
+20090204,6,67,1,60,,t;0,87,,4
+20090425,7,67,0,3,,s;0,10,,u;0,13,,p;0,40,,v

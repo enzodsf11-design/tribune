@@ -10,7 +10,7 @@ tgx,Iñigo Díaz de Cerio
 4tyu,José Mari
 19rv,Cristhian Stuani
 13rt,Mario Bermejo
-_8qt,Larrea
+_8rm,Larrea
 mh0,Aritz Aduriz
 1dov,Vicente Guaita
 edw,Álvaro Negredo
@@ -21,18 +21,18 @@ kdb,Sergio Agüero
 yjv,Diego Costa
 x48,Fran Mérida
 udu,Jozy Altidore
-_6s6,Moreno
+_6sa,Moreno
 2p4e,Adrián Sardinero
 13oi,Markel Bergara
 rex,Jeffrey Sarpong
-_8qu,Elustondo
+_8rn,Elustondo
 59y,Henok Goitom
 16cq,Leonardo Ulloa
 5ti,Juanfran
 17b6,Saúl
 5vz,Carlos Gurpegui
 sul,Daniel Osvaldo
-_6c5,Barragán
+_6c8,Barragán
 18i3,Iván Bolado
 dad,Kennedy
 1los,Edu Bedia
@@ -44,12 +44,12 @@ elm,Karim Benzema
 5ro,Xabi Alonso
 1iqe,Nolito
 65c,Gabriel Milito
-_76h,Guzmán
+_76s,Guzmán
 ygz,Bojan Krkic
 llv,Lionel Messi
 1jq6,Aridane Santana
-_5by,Gabilondo
-_5ix,Orbaiz
+_5bz,Gabilondo
+_5iz,Orbaiz
 mgq,Eneko Romo
 6ar,Rodri
 1due,Bernardo Espinosa
@@ -65,7 +65,7 @@ jja,Matteo Contini
 c0t,Jiri Jarosik
 jj8,Rubén Castro
 sxp,Imanol Agirretxe
-_8qv,Osado
+_8ro,Osado
 1tt4,Isco
 183u,Sofiane Feghouli
 19ye,Emilio Nsue
@@ -79,7 +79,7 @@ suk,Abel Aguilar
 1iqx,Pepe Díaz
 rio,Mesut Özil
 13sz,Pedro León
-_7kv,Simão
+_7l5,Simão
 1pvp,Salomón Rondón
 b87,Quincy Owusu-Abeyie
 c74,Romaric
@@ -103,7 +103,7 @@ c6v,Santi Cazorla
 eqo,Giuseppe Rossi
 ns9,Marco Ruben
 66e,Luis García
-_5is,Casquero
+_5iu,Casquero
 179f,Pablo Piatti
 5o9,Juanma Ortiz
 35sr,Michaël Pereira
@@ -114,11 +114,11 @@ bxl,Xisco Muñoz
 605,Alexis Ruano
 2mo,Diego Forlán
 jpx,Sergio Ramos
-_755,Renato
+_75g,Renato
 2us,Frédéric Kanouté
-_65q,Arzu
+_65s,Arzu
 64p,Miguel Ángel Corona
-_6uq,Crusat
+_6v2,Crusat
 xy8,Pablo Álvarez
 65o,David Villa
 6ur,Emmanuel Adebayor

@@ -1,62 +1,62 @@
-_62u,Adriano
+_62w,Adriano
 38c,Ricardo Quaresma
 q3r,Modou Sougou
-_58r,Zé Manel
+_58s,Zé Manel
 q0a,Nani
-_73g,Deivid
+_73r,Deivid
 _2rf,Zé Carlos
 xtz,Ronny
 b18,Geraldo Alves
-_7fc,Hernâni
+_7fm,Hernâni
 2mv6,Jardel
 io3,Vasco Matos
-_7fd,Anilton
-_7fe,Cedric Moukouri
+_7fn,Anilton
+_7fo,Cedric Moukouri
 16oh,Nei
 b1x,Lito
 b3t,Nandinho
 up4,Hélder Barbosa
-_631,Wender
+_633,Wender
 2a4,Roland Linz
 msm,Przemyslaw Kazmierczak
 awp,Briguel
-_7ff,Zé Pedro
+_7fp,Zé Pedro
 pyj,Roma
 i0c,Rui Duarte
 a5s,Raúl Meireles
 k90,Lucho González
 k4z,Lino
-_7fg,Wegno
+_7fq,Wegno
 as7,Éder Bonfim
 a7i,Luisão
 p4c,Gélson
-_7fh,Nivaldo
+_7fr,Nivaldo
 b03,Antolín Alcaraz
 gh6,Marek Cech
 b75,Mário Sérgio
-_585,Paulo César
+_586,Paulo César
 ta1,Julien Fernandes
 3zl,Hélder Postiga
-_73m,Lisandro López
+_73x,Lisandro López
 _4ol,Tarik Sektioui
 7lo,Konstantinos Katsouranis
-_634,João Paulo
+_636,João Paulo
 y1v,Alecsandro
 as4,Tonel
-_7fi,Szabolcs Gyano
+_7fs,Szabolcs Gyano
 ayc,Hélder Rosário
-_745,Juliano Spadacio
+_74g,Juliano Spadacio
 w8q,André Leão
-_63d,Paulo Jorge
+_63f,Paulo Jorge
 a5h,Filipe Anunciação
 2sq,Nuno Gomes
-_6i5,Simão
+_6i8,Simão
 4pm,Georgios Karagounis
 _3iw,Dário
-_7fj,Collins Mbesuma
-_5cj,Marcelo Lipatín
+_7ft,Collins Mbesuma
+_5ck,Marcelo Lipatín
 ylz,Dame N'Doye
-_5q5,Bruno
+_5q7,Bruno
 q8e,Ricardo Pateiro
 ark,Liedson
 mpw,Marcel
@@ -64,7 +64,7 @@ b77,Luís Filipe
 azj,Mário Carlos
 ejq,Ricardo Chaves
 4pd,Fabrizio Miccoli
-_57v,Ricardo Fernandes
+_57w,Ricardo Fernandes
 vmg,Rodrigo Alvim
 hej,Bruno Amaro
 jfb,Miguel Pedro
@@ -78,92 +78,92 @@ y2y,Zé Vítor
 _4pr,Patacas
 c9v,Andrey Karyaka
 xtx,Yannick Djaló
-_6sl,Zé Gomes
+_6sp,Zé Gomes
 jh7,Kevin Amuneke
 1ueg,Paulo Gomes
 iyk,Bartosz Slusarski
-_6t0,Danilo
+_6t4,Danilo
 _29v,Maurício
 hba,Yohanna Buba
 7km,Bruno Moraes
 jxd,Grégory Arnolin
-_73n,Marcinho
-_7fk,Alex von Schwedler
+_73y,Marcinho
+_7fu,Alex von Schwedler
 4uoe,Cesinha
 t5w,Tiago Fraga
 qvb,Dady
 ddc,Paulo Sérgio
-_73s,Édson
-_7fl,Didi
+_743,Édson
+_7fv,Didi
 ndu,Ivanildo
 z9x,Nenê
 _3i4,Ricardo Silva
 aql,Petit
-_63p,Ricardo
+_63r,Ricardo
 _1y7,Chaínho
-_6sj,Luciano Fonseca
-_73p,Kanu
-_73j,Nem
-_7fm,Luciano Ratinho
+_6sn,Luciano Fonseca
+_740,Kanu
+_73u,Nem
+_7fw,Luciano Ratinho
 o5w,Varela
-_7fn,Nestor Alvarez
+_7fx,Nestor Alvarez
 mo1,Ibson
-_5qf,Ricardo Rocha
+_5qh,Ricardo Rocha
 you,Maciel
 2mt,Rodrigo Tello
 1jui,Saulo
-_7fo,Artur Futre
+_7fy,Artur Futre
 _2b2,Vítor Manuel
-_6i7,Jaime Júnior
+_6ia,Jaime Júnior
 a63,Ricardo Sousa
 lxqz,Alonso
 b2v,Primo
 au2,Jorge Leitão
 601,Litos
-_579,Émile Mbamba
+_57a,Émile Mbamba
 bq7k,João Pinto
 _48u,Frechaut
 a7a,Tiago Gomes
 2z9k,Silas
 jd9,Rúben Amorim
-_6o9,Rafał Grzelak
+_6od,Rafał Grzelak
 ay8,Eliseu
 a4g,Nuno Assis
 awk,Pepe
-_7fp,Edu Silva
+_7fz,Edu Silva
 jlf,Orestes
 o6u,Francisco Fonseca
 j2j,Fajardo
-_7fq,Léo
-_6i0,Damian Tixier
-_7fr,Elias
+_7g0,Léo
+_6i3,Damian Tixier
+_7g1,Elias
 yhn,Antunes
 106o,Andrade
-_630,Binho
+_632,Binho
 2ga,Filipe Oliveira
-_73x,Anselmo
+_748,Anselmo
 psv,Carlos Bueno
 dcc,Joeano
 _wj,Kwame Ayew
 _498,Cristiano
 hye,Diogo Valente
 b1z,Luís Loureiro
-_57r,Marco Paulo
+_57s,Marco Paulo
 2sl,Edgar
 aw5,Gaúcho
-_6in,Diego
-_7fs,Byung-Suk Kim
-_5qn,Alan
+_6iq,Diego
+_7g2,Byung-Suk Kim
+_5qp,Alan
 pvm,Fahel
-_7ft,Jones
-_6sh,Marcos António
-_63c,Nuno Laranjeiro
-_7fu,Cássio
+_7g3,Jones
+_6sl,Marcos António
+_63e,Nuno Laranjeiro
+_7g4,Cássio
 t7g,Deme Ndiaye
 mno,João Moutinho
 qvg,Moses Sakyi
 dvy,Darl Douglas
-_62y,Renato Queirós
+_630,Renato Queirós
 adj,Cândido Costa
 dc6,Jorge Ribeiro
 4ao,Filipe Teixeira
@@ -171,25 +171,25 @@ y2z,Serge N'Gal
 a6m,Pedro Simões
 a4y,Abel Ferreira
 26pt,Jorginho
-_73i,Anderson
-_7fv,Pimenta
-_62m,Leandro Bonfim
+_73t,Anderson
+_7g5,Pimenta
+_62o,Leandro Bonfim
 adl,Almami Moreira
-_7fw,Pitbull
+_7g6,Pitbull
 a7l,Mantorras
 7xt,Andrija Delibasic
 c3y,Leandro Romagnoli
-_7fx,José Garcés
+_7g7,José Garcés
 a4h,Bruno Alves
-_63j,Cadú
+_63l,Cadú
 deh,Sandro Mendes
-_6im,Ricardinho
-_7fy,Vukasin Devic
+_6ip,Ricardinho
+_7g8,Vukasin Devic
 xzt,Jorge Fucile
-_7fz,Madior N'Diaye
+_7g9,Madior N'Diaye
 hwr,Carlos Fernandes
 10ok,Elivélton
-_5s0,Arvid Smit
+_5s2,Arvid Smit
 7kh,Derlei
 zep,Pereirinha
 _4qe,Auri

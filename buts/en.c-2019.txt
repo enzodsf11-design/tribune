@@ -72,7 +72,7 @@ fjnf,Will Grocutt
 222o,Jack Payne
 9c88,Ashley Nadesan
 57ci,Ryan Colclough
-_aj8,A. Butler
+_akk,A. Butler
 5nuv,Reece Grego-Cox
 azro,Panutche Camara
 cnry,Ashley Nathaniel-George
@@ -104,7 +104,7 @@ cy2d,Christie Pattisson
 6w4r,Jake Beesley
 6dlv,James Ball
 23j5,Danny Wright
-_aj9,L. Vaughan
+_akl,L. Vaughan
 7y1v,Kyran Wiltshire
 1bjq,Ched Evans
 7jjx,Ashley Hunter
@@ -117,7 +117,7 @@ a44s,Dan Hector
 4cmk,Rob Tolfrey
 6ece,Louie Theophanous
 a44q,Dan Bennett
-_9d3,R. Hall
+_9e5,R. Hall
 fl0b,Danny Parish
 fl0a,Charlee Hughes
 bukv,Jorome Slew
@@ -196,7 +196,7 @@ dkix,George Nurse
 uml,Reuben Reid
 11sa,Tom Pope
 5bqw,Rhys Browne
-_aja,D. Amoo
+_akm,D. Amoo
 4rbc,Nathan Thomas
 2vpu,Hallam Hope
 aef8,Owen Dale
@@ -206,7 +206,7 @@ fjbl,Saidou Khan
 fyyv,Ross Marshall
 wg0,George Elokobi
 2jgn,Will Keane
-7ygu,Callum Luke Ohare
+7ygu,Callum Ohare
 6v88,Amadou Bakayoko
 6kye,Frankie Kent
 baj2,Serhat Taşdemir

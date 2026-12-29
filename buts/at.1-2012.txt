@@ -2,7 +2,7 @@
 27iw,Terrence Boyd
 29m,Stefan Kulovits
 z1n,Christopher Drazan
-_6d3,Michael Mörz
+_6d6,Michael Mörz
 3qx4,Thorsten Röcher
 bft,René Gartler
 7h8,Tomas Jun
@@ -14,18 +14,18 @@ oat,Rubin Okotie
 e49,Mario Sonnleitner
 t5o,Philipp Hosiner
 2vd,Marcel Schreter
-_950,Solano
+_95w,Solano
 d5t,Michael Liendl
 158v,Richard Sukuta-Pasu
-_5ya,Ilčo Naumoski
+_5yc,Ilčo Naumoski
 kg1,Florin Lovin
 5q0,Roman Kienast
 csq,Tomas Simkovic
-_8v8,Issiaka Ouédraogo
+_8w1,Issiaka Ouédraogo
 2ajv,Marcel Sabitzer
 13lb,Anel Hadzic
-_8ik,Guillem
-_951,Jacobo
+_8jc,Guillem
+_95x,Jacobo
 2de,Imre Szabics
 1790,Manuel Seidl
 szvl,Marcelo Fernandes
@@ -35,27 +35,27 @@ wes,Deni Alar
 d5e,Marko Stankovic
 138s,Dario Tadic
 2mno,Robert Zulj
-_81y,Mario Reiter
+_82e,Mario Reiter
 9xz,Günter Friesenbichler
 11zr,Guido Burgstaller
 299,Steffen Hofmann
 vx1,Julius Perstaller
 2x2t,Havard Nielsen
 p78,Stefan Maierhofer
-_6nf,René Schicker
+_6nj,René Schicker
 qtn,Alexander Grünwald
-_4yq,Peter Hlinka
+_4yr,Peter Hlinka
 33yz,Valon Berisha
 194a,Nikola Vujadinovic
-_952,Lukas Thürauer
+_95y,Lukas Thürauer
 rig,Martin Svejnoha
 2agl,Marvin Potzmann
 d6a,Dario Baldauf
 14bx,Jakob Jantscher
-_8it,Thomas Reifeltshammer
+_8jl,Thomas Reifeltshammer
 obe,Markus Suttner
 1mkx,Christopher Trimmel
-_953,Marcel Ziegl
+_95z,Marcel Ziegl
 v4i,Christian Falk
 15aq,Mihret Topcagic
 zoo,Kaja Rogulj
@@ -68,51 +68,51 @@ csr,Manuel Weber
 4aps,Sadio Mané
 29zy,Florian Kainz
 1pfb,Marco Meilinger
-_954,Clemens Walch
-_824,Markus Hammerer
+_960,Clemens Walch
+_82k,Markus Hammerer
 _25e,Rivera
 14b9,Daniel Schütz
 148n,Isaac Vorsah
-_955,Stefan Rakowitz
+_961,Stefan Rakowitz
 mwv,Christoph Leitgeb
-_6x4,Christian Thonhofer
+_6xf,Christian Thonhofer
 1r1e,Georg Teigl
-_956,Manuel Wallner
-_8vb,Bernhard Schachner
-_957,Thomas Fröschl
-_7sy,Nacho Rodríguez
+_962,Manuel Wallner
+_8w4,Bernhard Schachner
+_963,Thomas Fröschl
+_7te,Nacho Rodríguez
 g7d,Tomas Abraham
 1loy,Richard Windbichler
 298,Roman Wallner
 2a4,Roland Linz
 281,Florian Mader
-_8v6,Benjamin Sulimani
-_958,Martin Rodler
+_8vz,Benjamin Sulimani
+_964,Martin Rodler
 4vg,Manuel Ortlechner
 1sfl,Daniel Offenbacher
 f7c,Milan Dudic
-_959,Markus Grössinger
-_95a,Christian Schilling
+_965,Markus Grössinger
+_966,Christian Schilling
 _2c2,De Paula
 19kt,Fabian Koch
 1pup,Emir Dilaver
 19kd,Stefan Hierländer
 1mkw,Thomas Bergmann
 2gsg,Maximilian Sax
-_8ij,Jan Marc Riegler
-_95b,Manuel Kerhe
+_8jb,Jan Marc Riegler
+_967,Manuel Kerhe
 1nsf,Michael Novak
 157u,Kevin Kampl
 1u71,Martin Hinteregger
 70i,Branko Boskovic
-_95c,Arvedin Terzić
+_968,Arvedin Terzić
 1kok,Alan
-_95d,David Schloffer
-_8ir,Marco Kofler
+_969,David Schloffer
+_8jj,Marco Kofler
 2bmv,Christian Gartner
 1row,Toni Vastic
-_95e,Tito
-_6n6,Jürgen Säumel
+_96a,Tito
+_6na,Jürgen Säumel
 t08,Harald Pichler
 t6k,Christian Ramsebner
 19ke,Lukas Hinterseer
@@ -125,22 +125,22 @@ d68,Dennis Mimm
 qnj,Dusan Svento
 15f,Ivica Majstorovic
 9y29,Dániel Tóth
-_95f,Ingo Klemen
+_96b,Ingo Klemen
 1x39,Simon Piesinger
 2ch,Alexander Hauser
 d6u,Andreas Hölzl
 3e2u,Dominik Starkl
 yk3,Nacer Barazite
 265,Patrik Jezek
-_6xa,Adnan Mravac
+_6xl,Adnan Mravac
 2kqn,Christoph Martschinko
-_8vc,Serkan Ciftci
+_8w5,Serkan Ciftci
 2kqv,Dominik Wydra
 13py,Ibrahim Sekagya
-_95g,Mario Pollhammer
-_5yk,Herbert Rauter
+_96c,Mario Pollhammer
+_5ym,Herbert Rauter
 35st,Louis Schaub
-_95h,Stephan Stückler
+_96d,Stephan Stückler
 
 20120721,343,342,1,11,,0;1,22,,0
 20120721,344,1015,0,4,,1;0,20,,2;0,55,,3;0,71,,1

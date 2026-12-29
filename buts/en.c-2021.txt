@@ -252,7 +252,7 @@ iz1,Wes Hoolahan
 e685,Hector Kyprianou
 2xdw,Omar Beckles
 4knq,Cole Stockton
-2lo1,Anthony Oconnor
+2lo1,Anthony Dean Oconnor
 36ea,Gavin Massey
 2pe9,Tom Naylor
 1pio,Amari Morgan-Smith
@@ -371,7 +371,7 @@ c85z,Joseph Gibson
 7f45,Oli Hawkins
 xdu,Stephen Quinn
 9ar7,Jason Law
-180t,John Joe Otoole
+180t,John Joseph Otoole
 7kwa,Keshi Anderson
 4l53,David Ferguson
 z6v,Nicky Featherstone

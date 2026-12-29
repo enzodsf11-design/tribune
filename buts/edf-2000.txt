@@ -3,7 +3,7 @@ _32p,Steve Marlet
 2hm,Nicolas Anelka
 4,Youri Djorkaeff
 2gk,Sylvain Wiltord
-_4xo,Clayton Zane
+_4xp,Clayton Zane
 _3of,Eric Carrière
 2gh,Robert Pirès
 16q7,Ramon Menezes

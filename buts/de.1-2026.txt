@@ -14,7 +14,7 @@ kh88,Tidiam Gomis
 j6iq,Antonio Nusa
 a0oa,Rocco Reitz
 7dq5,Christopher Nkunku
-_bth,E. Latte Lath
+_buu,E. Latte Lath
 7s2p,Josip Juranovic
 eu8g,Younes Ebnoutalib
 fyqh,Elias Baum
@@ -28,7 +28,7 @@ p1ej,Said El Mala
 bjv8,Thijs Dallinga
 76kf,Linton Maina
 8lwn,Lukas Petkov
-_bti,F. Onyeka
+_buv,F. Onyeka
 iknn,Cole Campbell
 kw8e,David Mokwa
 56sm,Patrik Schick
@@ -52,7 +52,7 @@ e1dy,Bilal El Khannouss
 jt1x,Finn Jeltsch
 2hko,Marius Bülter
 e8w4,Equi Fernández
-_btj,M. Gutierrez
+_buw,M. Gutierrez
 a6cw,Facundo Medina
 djx9,Jarell Quansah
 eaur,Hugo Bolin
@@ -95,9 +95,9 @@ h3rv,Tom Rothe
 hlgd,Derry Scherhant
 hgx2,Jordy Makengo
 hi2x,Can Uzun
-_btk,J. Maluze
+_bux,J. Maluze
 1lqy,Mario Götze
-_bso,O. Ruoppi
+_bu1,O. Ruoppi
 btyx,Adam Hlozek
 c3lt,Edmond Tapsoba
 hsb2,Hennes Behrens
@@ -136,7 +136,7 @@ jsnf,Max Moerstedt
 ez8b,Jonah Sticker
 cezb,Daniel Svensson
 8bja,Nico Schlotterbeck
-_bst,J. Veerman
+_bu6,J. Veerman
 airo,Ludovit Reis
 hlra,Oskar Wojcik
 jb8b,Neil El Aynaoui
@@ -146,11 +146,11 @@ b54w,Livan Burcu
 5ls0,Aleix García
 4zd2,Nadiem Amiri
 8h6k,Moussa Diaby
-_bsk,A. Moreira
+_btx,A. Moreira
 9q7i,Benedict Hollerbach
 79ad,Sebastiaan Bornauw
 b8jm,Fisnik Asllani
-_btl,T. Moffi
+_buy,T. Moffi
 6eej,Miro Muheim
 etv8,Nathaniel Brown
 6hyr,Jeff Chabot
@@ -187,7 +187,7 @@ e4ub,Carney Chukwuemeka
 79te,Deniz Undav
 aksp,Karl Hein
 fymw,Arijon Ibrahimovic
-_btm,Yannick Engelhardt
+_buz,Yannick Engelhardt
 ojjc,Cyriaque Irié
 f9do,Warmed Omari
 bjsq,Terem Moffi
@@ -213,7 +213,7 @@ kesa,Afonso Moreira
 53dm,Michel Aebischer
 3d4u,Marco Friedl
 crzt,Justin Njinmah
-_btn,Paul Erevbenagie
+_bv0,Paul Erevbenagie
 o176,Juma Bah
 76nd,Kevin Diks
 bkie,Luca Jaquez
@@ -239,7 +239,7 @@ k78h,Jahmai Simpson-Pusey
 9vfz,Moussa Sylla
 eydo,Soufiane El-Faouzi
 8r9a,Joey Veerman
-_bto,Jeremiaha Maluze
+_bv1,Jeremiaha Maluze
 2084,Lukas Kübler
 8umx,Wouter Burger
 r07m,Malik Pimpong

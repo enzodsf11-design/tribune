@@ -1,6 +1,6 @@
 c02q,Adrián Felis
 v7a,Albert Coll
-_b30,Alejandro García
+_b4c,Alejandro García
 klat,Totti
 n0is,Alejandro Albalat
 n0iy,Cristian Navalón
@@ -10,18 +10,18 @@ k0g7,Óscar Gutiérrez
 n0ae,Daniel Incera
 n09y,Portu
 hxtk,Nicolás Carrasco
-_76j,Sergio Rodríguez
+_76u,Sergio Rodríguez
 j3re,Ketchup
 h7w2,Mohammed Moghli
 1jtd,Jesús Rubio
-_b31,Alejandro Manford
-_b32,Rico
+_b4d,Alejandro Manford
+_b4e,Rico
 n0ls,Ismael Martínez
 n0lr,Pablo Nogueiras
 bayl,Sergio
-_b33,Barrientos
-_b34,Sergio Juárez
-_b35,Alfredo Ramos
+_b4f,Barrientos
+_b4g,Sergio Juárez
+_b4h,Alfredo Ramos
 ayb3,Dani Gallardo
 j2fy,Ignacio Tellechea
 m56h,Álvaro Santiago
@@ -63,7 +63,7 @@ bnu2,Óscar Gil
 crqb,David Rodríguez
 5fwk,Ian González
 cvlw,Ricardo Schutte
-_b36,Titi Fernández
+_b4i,Titi Fernández
 ezql,Clau Mendes
 ay9o,Andrei Lupu
 4tmt,Robert Simón
@@ -161,7 +161,7 @@ c567,Cristian Gutiérrez
 9ypw,Jesús Carrillo
 7m5w,Adrián Mancebo
 4nzt,Rubén Mesa
-_b37,David González
+_b4j,David González
 amiw,Taichi Hara
 19db,Salva Sevilla
 bgbv,Pejiño
@@ -172,7 +172,7 @@ mvdz,Alassan Manjam
 3km0,Pol Roigé
 b8w6,Fran Callejón
 az4k,Fran García
-_b38,Nacho Abeledo
+_b4k,Nacho Abeledo
 61l6,Borja Paris
 86p7,Fernando Calleja
 fmn7,Chiqui
@@ -245,7 +245,7 @@ b8h1,Patrick Soko
 8eyz,Uzo Adighibe
 l8s4,Óscar Sánchez
 _2c1,Arpón
-_b39,Chacón
+_b4l,Chacón
 ay9c,Erik Ruiz
 dk87,Álvaro Ramón
 c7ml,Berto Rosas
@@ -274,7 +274,7 @@ c851,Nico Melamed
 bxtt,Roger Brugué
 dogr,Álex Cantero
 d3ib,Iván Gil
-_b2h,C. Albanis
+_b3t,C. Albanis
 cku5,Uros Milovanovic
 4lhg,Aitor García
 ld8g,Libasse Gueye

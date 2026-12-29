@@ -1,5 +1,5 @@
 1bdl,Vincenzo Rennella
-_5y7,Sanel Kuljić
+_5y9,Sanel Kuljić
 obz,Nick Proschwitz
 1ev5,Henri Bienvenu
 ta,Hakan Yakin
@@ -9,9 +9,9 @@ ta,Hakan Yakin
 1bgh,Aleksandar Prijovic
 1a4v,Jorge Teixeira
 3u9,Alexander Frei
-_7lp,Dusan Đurić
+_7lz,Dusan Đurić
 29xh,Jacques Zoua
-_7lh,Cristian Ianu
+_7lr,Cristian Ianu
 15kv,Emiliano Dudar
 3eo,Michael Dingsdag
 18w2,David Abraham
@@ -22,14 +22,14 @@ _7lh,Cristian Ianu
 tbr,Philipp Muntwiler
 _3mb,Carlos Varela
 31es,Gerard Gohou
-_8id,Giuseppe Morello
+_8j5,Giuseppe Morello
 1e4o,Dennis Hediger
 kg5,George Ogăraru
 ziv,Frank Feltscher
 16zh,Emmanuel Mayuka
 a41,Gilles Yapi
-_81q,Federico Almerares
-_79m,Marcos Gelabert
+_826,Federico Almerares
+_79w,Marcos Gelabert
 2xxp,Abdou Dampha
 27h,Boris Smiljanic
 109v,Óscar Scarione
@@ -45,11 +45,11 @@ vsn,Moreno Costanzo
 1ehi,Janko Pacar
 1f61,Fwayo Tembo
 14p4,Sébastien Wüthrich
-_81n,Alessandro Mangiarratti
+_823,Alessandro Mangiarratti
 1eyd,Philippe Koch
-_8ie,Chaker Zouaghi
+_8j6,Chaker Zouaghi
 7rg,Fabrizio Zambrella
-_6xc,Vero Salatic
+_6xn,Vero Salatic
 efm,Lukas Schenkel
 1gh0,Nzuzi Toko
 1ew4,Nico Abegglen
@@ -64,19 +64,19 @@ fdh,Angelo Raso
 1eyy,Admir Mehmedi
 4mut,Tomislav Puljic
 1lo5,Dragan Mihajlovic
-_6cc,Xavier Margairaz
+_6cf,Xavier Margairaz
 1ecn,Timm Klose
 1ble,Amine Chermiti
 1f67,Ammar Jemal
 13ma,Michael Lang
-_6cp,Paulinho
+_6cs,Paulinho
 1exy,Innocent Emeghara
 hit,Vilmos Vanczák
-_6cm,Stipe Matić
+_6cp,Stipe Matić
 3qt,Gürkan Sermeter
 2a0y,Samuel Inkoom
 yuy,Valentin Stocker
-_70k,Dragan Mrđa
+_70v,Dragan Mrđa
 p1b,Bastien Geiger
 gsb,Mario Frick
 gt8,Mark Edusei
@@ -84,7 +84,7 @@ gt8,Mark Edusei
 3vh,Sandro Calabro
 jpi,Elsad Zverotic
 36e4,Remo Freuler
-_8if,Abdullah Omar
+_8j7,Abdullah Omar
 1bex,Senad Lulic
 10v9,Sakari Mattila
 28e,Scott Chipperfield
@@ -93,8 +93,8 @@ _8if,Abdullah Omar
 1ght,Steven Zuber
 ha1,Stéphane Besle
 14jw,Christian Schneuwly
-_8be,Adailton
-_7tm,Ifet Taljevic
+_8c6,Adailton
+_7u2,Ifet Taljevic
 xpg,Geoffrey Tréand
 1lv8,Izet Hajrovic
 dyp,Benjamin Kibebe
@@ -116,35 +116,35 @@ e45,Klemen Lavric
 7wv,Alexander Farnerud
 9a7,Eric Hassli
 3tg,Mario Raimondi
-_81o,Christophe Lambert
+_824,Christophe Lambert
 3lc,Sander Keller
 2d5i,Nico Siegrist
 1f9t,Pa Modou
 tm4,Hemza Mihoubi
 1bfc,Karim Yoda
-_5xt,Michel Renggli
+_5xv,Michel Renggli
 3or,Kristian Nushi
 453,Mathieu Beda
 3om,Davide Callà
-_8ig,José Gonçalves
+_8j8,José Gonçalves
 13n,Ludovic Magnin
 2m7,Markus Neumayr
-_79w,Marco Hämmerli
-_5ki,Axel Konan
+_7a6,Marco Hämmerli
+_5kk,Axel Konan
 xu2,Benjamin Lüthi
-_8ih,Matteo Gritti
+_8j9,Matteo Gritti
 1uyo,Ricardo Rodríguez
 gk6,Florian Stahel
 19jn,Roman Bürki
 fic,Alberto Regazzoni
-_81s,Endogan Adili
+_828,Endogan Adili
 1cjn,Álvaro Domínguez
 1aaf,Stephan Andrist
-_8ii,Brice Owona
+_8ja,Brice Owona
 2ja2,Mathieu Salamand
 2dzz,Granit Xhaka
 3pzs,Sékou Sanogo
-_6cu,Roland Bättig
+_6cx,Roland Bättig
 
 20100717,360,362,0,76,,0;1,80,,1
 20100717,361,339,0,1,,2;1,90,,3

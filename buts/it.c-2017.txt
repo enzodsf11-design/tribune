@@ -24,16 +24,16 @@ muc,Riccardo Cazzola
 3lgx,Simone Branca
 7me3,Filippo Berardi
 1lle,Mattia Minesso
-_a45,Espeto
-_a46,V. Nava
-_a47,P. Valagussa
+_a5d,Espeto
+_a5e,V. Nava
+_a5f,P. Valagussa
 3io4,Jacopo Murano
 41ec,Luigi Canotto
 3lk0,Giuseppe Fornito
 45v0,Daniele Ferretti
 723z,Matteo Buratto
 wcg,Salvatore Burrai
-_a48,G. Corado
+_a5g,G. Corado
 1kmd,Giuseppe Giovinco
 8lwx,Mario Ravasio
 2wug,Carmine Giorgione
@@ -116,7 +116,7 @@ guy,Fabio Mazzeo
 1br3,Federico Macheda
 2sl1,Andrea Schenetti
 2dif,Andrea Arrighini
-_9yu,A. D'Angelo
+_a03,A. D'Angelo
 vvk,Simone Pesce
 3lf3,Andrea Belotti
 1hj2,Adem Ljajic

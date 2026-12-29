@@ -35,7 +35,7 @@ a7wv,Giacomo Graziano
 rnu,Davide Giorgino
 76g8,Luca Gelonese
 8m9u,Alessio Di Massimo
-_abl,Y. Sylla
+_acw,Y. Sylla
 1onx,Federico Scoppa
 171u,Simone Palermo
 7zlc,Nicholas Pierini
@@ -89,7 +89,7 @@ rq6,Slobodan Rajković
 7b6n,Alberto Tronco
 5wpu,Carlos Embalo
 24kj,Niccolò Giannetti
-_abm,A. De Vena
+_acx,A. De Vena
 2t5x,Gastón Brugman
 3fq0,Leonardo Mancuso
 wcg,Salvatore Burrai

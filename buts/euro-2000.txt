@@ -27,7 +27,7 @@ cu2,Álvaro Mejía
 _2os,Dejan Govedarica
 62g,Pedro Munitis
 d,Slobodan Komljenovic
-_4vd,Gaizka Mendieta
+_4ve,Gaizka Mendieta
 4li,Francesco Totti
 4hp,Filippo Inzaghi
 2sq,Nuno Gomes

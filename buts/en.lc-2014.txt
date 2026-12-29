@@ -8,7 +8,7 @@ zm2,Chris Martin
 1azw,Paul Caddis
 1bi9,Ryan Donaldson
 29gd,Mark Duffy
-_9kh,C. Doyle
+_9lj,C. Doyle
 vnw,Neal Bishop
 jl3,Gary McSheffrey
 11rn,Ryan Lowe
@@ -24,7 +24,7 @@ tru,Craig Davies
 wjx,Yoni Buyens
 12l6,Lawrie Wilson
 2rgm,Jordan Cousins
-_9jl,F. Moussa
+_9kn,F. Moussa
 1fnz,Simon Church
 1wun,Jóhann Berg Gudmundsson
 3o7c,Souleymane Doukara
@@ -34,7 +34,7 @@ x8s,Gaetano Berardi
 3t63,Connor Smith
 3w6v,Massimo Luongo
 7fc4,Jordan Williams
-_9ki,B. Fewster
+_9lk,B. Fewster
 an8,Grant Leadbitter
 3i6i,Adam Reach
 20hc,Kike García
@@ -52,9 +52,9 @@ z4i,Jacques Maghoma
 158c,Atdhe Nuhiu
 12a3,Joe Mattock
 3ejd,Lawson D'Ath
-180t,John Joe Otoole
+180t,John Joseph Otoole
 5e6o,Ivan Toney
-_9kj,K. Mohamed
+_9ll,K. Mohamed
 3q2e,Nouha Dicko
 3kbz,Liam McAlinden
 nhe,Sam Ricketts
@@ -62,19 +62,19 @@ nhe,Sam Ricketts
 5ak3,Carlton Morris
 8an0,Joe Riley
 1zm1,Danny Hylton
-_9kk,J. Brown
+_9lm,J. Brown
 13li,Matthew Briggs
 anb,Scott McDonald
 28cc,Michail Antonio
-_9jj,C. Burke
+_9kl,C. Burke
 4igh,Mal Benning
-_9jo,A. Taylor
+_9kq,A. Taylor
 34j7,Ryan Leonard
-_9kl,B. Coker
+_9ln,B. Coker
 5dxj,Kieron Morris
 1bwy,Ben Williamson
 21xc,Jonathan Franks
-_9km,M. Marshall
+_9lo,M. Marshall
 12dw,Chris Lines
 w6z,Neil Austin
 af9,Michael Brown
@@ -89,7 +89,7 @@ yt2,Romain Vincelot
 32ce,Kelvin Mellor
 53ao,Brennan Dickenson
 rbr,Simon Gillett
-_9d5,J. Edwards
+_9e7,J. Edwards
 axo,Alex Morris
 p3i,Kyle McFadzean
 3o4i,Ben Reeves
@@ -112,23 +112,23 @@ zya,Scott Vernon
 1fn6,Ritchie Humphreys
 j0a,David Jones
 3ege,Ollie Banks
-_904,G. Roberts
+_911,G. Roberts
 3puz,Nahki Wells
 2lo6,Tommy Smith
 1gq7,Eoin Doyle
 cff,Jon Stead
-_90o,J. Stead
+_91l,J. Stead
 65kv,Joe Lolley
 3ei4,Stuart Dallas
 33ri,George Porter
 obz,Nick Proschwitz
 1756,Ashley Chambers
-_9kn,D. Batt
+_9lp,D. Batt
 a8p,Andre Boucaud
 2l11,Andre Gray
-_9jr,A. Judge
+_9kt,A. Judge
 1ttc,Ashley Hemmings
-_9ko,Montell Moore
+_9lq,Montell Moore
 bxp,Jamie Cureton
 2kzc,Harlee Dean
 2lk2,Jake Bidwell
@@ -142,7 +142,7 @@ umx,Nicky Maynard
 5opm,Ryan Haynes
 11s5,Shaun Miller
 127w,Andy Butler
-_9kp,B. Davies
+_9lr,B. Davies
 1fv9,Alex Fisher
 2p3u,Marc McNulty
 1bpt,Adam Smith
@@ -172,10 +172,10 @@ sk3,Nathan Dyer
 2u0m,João Carlos Teixeira
 36bb,Jake Forster-Caskey
 1bpi,Yaser Kasim
-_9kq,C. Waldon
+_9ls,C. Waldon
 ad3,Nathan Tyson
 52tc,Liam Wakefield
-_9d4,D. Furman
+_9e6,D. Furman
 1dvy,Johnny Mullins
 cag,Will Hoskins
 2l2a,Diafra Sakho
@@ -193,7 +193,7 @@ tm1,Michael O'Connor
 mcd,Darren Pratley
 tzu,Jermaine Beckford
 27xz,Marcus Haber
-_9kr,B. Inman
+_9lt,B. Inman
 1r49,Chung-yong Lee
 47my,Dwight Gayle
 1low,Adlène Guédioura
@@ -202,14 +202,14 @@ _9kr,B. Inman
 2gm,Stuart Taylor
 2ab8,Will Grigg
 1225,Danny Green
-_98j,B. Pritchard
+_99l,B. Pritchard
 u3m,Jordi Gómez
 od7,Adam Johnson
 udu,Jozy Altidore
 21mz,Connor Wickham
 1tgj,Emanuele Giaccherini
 1hui,Matt Smith
-_8xy,D. Norris
+_8yv,D. Norris
 2bgg,James Hanson
 1fnc,Gary Liddle
 2ju,Jonathan Walters

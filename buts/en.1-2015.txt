@@ -88,7 +88,7 @@ lb2,James Morrison
 1pvp,Salomón Rondón
 18d8,César Azpilicueta
 1bm7,Callum McManaman
-1aql,Yann Gerard Mvila
+1aql,Yann Mvila
 ocg,Scott Sinclair
 564t,Jordan Amavi
 s5w,Ola Toivonen

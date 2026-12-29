@@ -1,14 +1,14 @@
-_5q1,Serginho Baiano
+_5q3,Serginho Baiano
 606,Duda
 a7m,Zlatko Zahovic
 13s,Fernando Meira
 r30,Fumo
 _1zg,Cabral
 ao7,Marius Niculae
-_57v,Ricardo Fernandes
+_57w,Ricardo Fernandes
 _4pd,Ricardo Nascimento
-_58e,Leonardo
-_57w,Marcão
+_58f,Leonardo
+_57x,Marcão
 _3hz,Ferreira
 kzg,Cavaco
 _3a4,Eric Gaúcho
@@ -17,7 +17,7 @@ _sn,Mitchell van der Gaag
 b1z,Luís Loureiro
 _1x9,Barroso
 joq,Carlos
-_58v,Neca
+_58w,Neca
 _4r5,Tomo Šokota
 ap1,Clayton
 aql,Petit
@@ -31,7 +31,7 @@ _3jp,Toñito
 bj8,Brandão
 a5z,Fary Faye
 _49c,Cajú
-_5q2,Cléber
+_5q4,Cléber
 7ke,Marco Ferreira
 a7l,Mantorras
 1wvu,Cristian Zárate
@@ -40,19 +40,19 @@ _1xz,Edmilson
 2h,Zé Roberto
 _3ix,Castanheira
 _48h,Elpidio Silva
-_5q3,Leo Oliveira
+_5q5,Leo Oliveira
 _3jc,Dimitriy Prokopenko
 6lw,Deco
-_5q4,Costinha
-_5q5,Bruno
-_57l,Pena
+_5q6,Costinha
+_5q7,Bruno
+_57m,Pena
 a4v,Guga
 gh7o,Flamarion
 _20c,João Pedro
-_5q6,Tinaia
+_5q8,Tinaia
 _10z,Miner
 _2az,Vítor Vieira
-_5q7,Alexandre Goulart
+_5q9,Alexandre Goulart
 arp,Quim
 2mv6,Jardel
 2z9k,Silas
@@ -61,7 +61,7 @@ _203,Capucho
 _48i,Rudolphe Douala
 2vbn,Mauro
 dei,Albert Meyong
-_5q8,Ico
+_5qa,Ico
 _153,Ljubinko Drulović
 _207,Hugo
 4rpl,Romano Sion
@@ -71,31 +71,31 @@ _1zf,Tuck
 _48u,Frechaut
 _20x,Lemos
 ddc,Paulo Sérgio
-_5q9,Alberto Arriola
+_5qb,Alberto Arriola
 _3it,Jorginho
 _3id,Zé Nando
 _1x2,Figueiredo
 j2g,Basílio Almeida
-_5qa,Miran
-_5qb,Barata
+_5qc,Miran
+_5qd,Barata
 _3i5,Tito
 _27b,Dmitriy Alenichev
 _4kw,Márcio Mexerica
 a4g,Nuno Assis
 _1yp,Carlos Costa
-_5qc,Freddy
+_5qe,Freddy
 dmi,Delson
 _3ij,Gamboa
 _2b3,Quinzinho
 ayk,Rui Borges
 _4pt,Anderson Luíz
-_5qd,Mendonça
+_5qf,Mendonça
 _498,Cristiano
 hy9,Luís Manuel
 hak,Júlio César
 hkc,Telmo
 j5o,Marco Cláudio
-_5qe,Mariano
+_5qg,Mariano
 bq7k,João Pinto
 _1yh,Beto
 _1yn,Kenedy
@@ -105,16 +105,16 @@ _48v,Gouveia
 _1ac,Erwin Sánchez
 2s1u,Fabrício Ceará
 _3i7,Romeu
-_58l,Carlos Ferreira
-_5qf,Ricardo Rocha
-_58r,Zé Manel
-_5qg,Mawete Júnior
-_5qh,Zé Afonso
+_58m,Carlos Ferreira
+_5qh,Ricardo Rocha
+_58s,Zé Manel
+_5qi,Mawete Júnior
+_5qj,Zé Afonso
 a61,Martelinho
-_5qi,Rui Dolores
+_5qk,Rui Dolores
 _2aw,Gaspar
 kq88,Marcelinho
-_5qj,Juninho Petrolina
+_5ql,Juninho Petrolina
 _3jh,Demétrios
 b3t,Nandinho
 1t6h,Hugo Gomes
@@ -125,11 +125,11 @@ j2d,Rui Miguel
 _4b9,Rafael Jaques
 b2k,Paulo Alves
 38c,Ricardo Quaresma
-_5qk,Pedro Correia
+_5qm,Pedro Correia
 _3ir,Vargas
-_5ql,Toy
+_5qn,Toy
 apa,Zé António
-_58d,Manoel
+_58e,Manoel
 a4k,Carlos Carneiro
 b2q,Pedrinha
 you,Maciel
@@ -138,11 +138,11 @@ _208,Rui Gregório
 _1aj,Hassan Nader
 _4qd,Verona
 7l2,César Peixoto
-_58y,Marco
+_58z,Marco
 _3b7,João Pinto
 dkw,André Neles
 aw7,Danny
-_584,Ivan Litera
+_585,Ivan Litera
 _48x,Ramires
 4kx,Cafu
 _209,Quim Berto
@@ -154,23 +154,23 @@ deb,Hélio Sousa
 _29n,Margarido
 7ko,Edgaras Jankauskas
 _29q,Carlitos
-_5qm,Michael Curcija
-_58i,Zeferino
+_5qo,Michael Curcija
+_58j,Zeferino
 b3f,Torrão
-_587,Lobão
+_588,Lobão
 _3in,Paulo Piedade
 awp,Briguel
-_5qn,Alan
+_5qp,Alan
 a50,Rogério Matias
 _49m,Sérgio Nunes
-_586,Ivan Đurđjević
+_587,Ivan Đurđjević
 rui,Djalmir
-_5qo,Glaedson
+_5qq,Glaedson
 185f,Gábor Vayer
-_5qp,Olivier Pickeu
-_5qq,Richardson
+_5qr,Olivier Pickeu
+_5qs,Richardson
 b3v,Ivo Afonso
-_5qr,Rui André
+_5qt,Rui André
 1ms5,Bruno Ribeiro
 _425,Abdel Sattar Sabry
 2dv,Benni McCarthy
@@ -180,7 +180,7 @@ _2as,Idalécio
 695,Hugo Costa
 _3ik,Paiva
 a63,Ricardo Sousa
-_5qs,Artur Jorge
+_5qu,Artur Jorge
 a79,Argel Fuchs
 b75,Mário Sérgio
 _2ap,Paulo Bento
@@ -188,12 +188,12 @@ l5t,Patrick
 awi,Dinda
 _49r,Edu Brasil
 2oo,Hugo Viana
-_58s,Miguel
-_5qt,Facundo Quiroga
-_58n,Filipe
+_58t,Miguel
+_5qv,Facundo Quiroga
+_58o,Filipe
 _2be,Riva
 i0c,Rui Duarte
-_591,Agunbiade Abiodun
+_592,Agunbiade Abiodun
 adj,Cândido Costa
 _2b1,Marco Nuno
 a5k,Mário Loja
@@ -204,15 +204,15 @@ a6y,Anders Andersson
 _4qf,Sandro
 deh,Sandro Mendes
 17yn,Geraldo
-_5qu,Joca
+_5qw,Joca
 a5m,André Macanga
-_5qv,Rodri
+_5qx,Rodri
 a54,Hugo Cunha
-_5qw,Manú
-_5qx,Blagojce Rutevski
-_57m,Éder Gaucho
-_5qy,Mauricio Hanuch
-_5qz,Wilson
+_5qy,Manú
+_5qz,Blagojce Rutevski
+_57n,Éder Gaucho
+_5r0,Mauricio Hanuch
+_5r1,Wilson
 
 20010810,266,428,0,44,,0;0,69,,0;0,83,,1
 20010811,437,261,1,15,,2;1,47,,3;0,83,,4;0,90,,5

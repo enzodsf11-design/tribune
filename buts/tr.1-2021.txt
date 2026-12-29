@@ -310,7 +310,7 @@ zk3,Domagoj Vida
 11se,Luiz Adriano
 4qqb,Buğra Çağıran
 89xq,Okechukwu Azubuike
-_ai7,E. Siopis
+_ajj,E. Siopis
 2x2w,Jonas Svensson
 92cn,Victor Nelsson
 h9w,Bafétimbi Gomis
@@ -358,7 +358,7 @@ bjsg,Samed Onur
 52u0,Ronaldo Mendes
 acqf,Berat Özdemir
 4a9j,Davide Biraschi
-_avg,Carlos Ponck
+_awr,Carlos Ponck
 ifs0,Philip Awuku
 iq12,Hayrullah Erkip
 199g,Ibrahim Öztürk

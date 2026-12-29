@@ -1,15 +1,15 @@
-_7s0,Thomas Rønning
+_7sg,Thomas Rønning
 sqn,Vadim Demidov
-_6wf,Daniel Nannskog
+_6wq,Daniel Nannskog
 lbw,Morten Moldskred
-_799,Douglas Sequeira
-_7kl,Johan Andersson
+_79j,Douglas Sequeira
+_7kv,Johan Andersson
 _2sp,Sigurd Rushfeldt
-_4vp,Arild Sundgot
+_4vq,Arild Sundgot
 _4r7,Fredrik Winsnes
 tfp,Steffen Nystrøm
 kn9,Jone Samuelsen
-_7kb,Endre Knudsen
+_7kl,Endre Knudsen
 w5d,Jonathan Parr
 1bvl,Mame Diouf
 _4td,Bengt Sæternes
@@ -21,126 +21,126 @@ _2rl,Steffen Iversen
 _4t3,Thorstein Helstad
 brm,Njogu Demba-Nyrén
 g4qb,Thiaguinho
-_7kn,José Mota
+_7kx,José Mota
 imz,Olivier Occéan
 _4u4,Espen Hoff
-_7hg,Bojan Zajić
+_7hq,Bojan Zajić
 s5a,Alanzinho
 3lfk,Daniel Holm
-_4xf,Alexander Ødegaard
-_4xm,Tommy Øren
-_78x,Yssouf Koné
+_4xg,Alexander Ødegaard
+_4xn,Tommy Øren
+_797,Yssouf Koné
 w3t,Marcus Pedersen
-_5x3,Tor Hogne Aarøy
+_5x5,Tor Hogne Aarøy
 d3n,Magne Hoseth
-_4x8,Stig Johansen
+_4x9,Stig Johansen
 srr,Tarik Elyounoussi
-_7kp,Abgar Barsom
+_7kz,Abgar Barsom
 1brh,Mohammed Abdellaoue
-_79d,Kim Holmen
-_6ly,Ólafur Bjarnason
+_79n,Kim Holmen
+_6m2,Ólafur Bjarnason
 c2j,Daniel Berg Hestad
-_6b2,Jan Gunnar Solli
+_6b5,Jan Gunnar Solli
 ab5,Indridi Sigurdsson
 _300,David Nielsen
 1bxl,Odion Ighalo
 ppw,Diego Guastavino
-_7km,Olivier Karekezi
+_7kw,Olivier Karekezi
 vw7,Ruben Yttergård Jenssen
-_4ww,Tom Stenvoll
-_7ko,Wallace
+_4wx,Tom Stenvoll
+_7ky,Wallace
 _4cm,Jan Derek Sørensen
-_7s1,Per Rønning
+_7sh,Per Rønning
 xo4,Thomas Sörum
 _4tg,Stian Ohr
-_6w4,Allan Gaarde
-_6lv,Børre Steenslid
-_6wi,Juha Pasoja
-_6mf,Oluwasegun Abiodun
+_6wf,Allan Gaarde
+_6lz,Børre Steenslid
+_6wt,Juha Pasoja
+_6mj,Oluwasegun Abiodun
 9jp,Azar Karadas
 kdy,Petter Vaagan Moen
-_5xc,Raio Piiroja
+_5xe,Raio Piiroja
 tww,Luton Shelton
-_78s,Peter Ijeh
-_6wb,John Anders Bjørkøy
-_7ki,Glenn Andersen
+_792,Peter Ijeh
+_6wm,John Anders Bjørkøy
+_7ks,Glenn Andersen
 _2r7,Ståle Stensaas
 inc,Morten Skjönsberg
 h40,Christian Keller
 ehl,Jon Inge Höiland
-_794,Adriano
-_4xw,Veigar Gunnarsson
-_6md,Kevin Larsen
+_79e,Adriano
+_4xx,Veigar Gunnarsson
+_6mh,Kevin Larsen
 99v,Christer George
 ql1,Birkir Bjarnason
 xix,Alo Bärengrub
-_78w,Nikolai Stokholm
-_7s2,André Danielsen
+_796,Nikolai Stokholm
+_7si,André Danielsen
 dbd,Besart Berisha
 w54,Rune Ertsas
-_7kr,Peter Larsen
+_7l1,Peter Larsen
 sb7,Jarl André Storbaek
 _4ty,Hans Ramberg
-_5wq,Kasey Wehrman
-_6ax,Øyvind Gjerde
-_6we,Vegar Bjerke
-_7s3,Patrik Gerrbrand
-_5ru,André Bergdølmo
+_5ws,Kasey Wehrman
+_6b0,Øyvind Gjerde
+_6wp,Vegar Bjerke
+_7sj,Patrik Gerrbrand
+_5rw,André Bergdølmo
 qp3,Erik Huseklepp
 iko,Runar Berg
-_5jt,Trond Olsen
+_5jv,Trond Olsen
 4qv,Mikael Dorsin
 rsp,Mikael Lustig
-_7s4,Mame Niang
+_7sk,Mame Niang
 dyr,Mattias Moström
-_798,Mattias Andersson
-_7s5,Ante Vitaić
+_79i,Mattias Andersson
+_7sl,Ante Vitaić
 iyp,Tomasz Sokolowski
-_6b1,Helge Haugen
+_6b4,Helge Haugen
 srh,Simen Brenne
-_7s6,Aksel Skjølsvik
+_7sm,Aksel Skjølsvik
 ksg,Gylfi Einarsson
 u8u,Didier Ya Konan
 uwr,Marek Sapara
 rl5,Martin Fillo
-_4y1,Tommy Knarvik
+_4y2,Tommy Knarvik
 k8d,Miika Koppinen
-_7s7,Toni Koskela
+_7sn,Toni Koskela
 19zg,Lucas Pratto
-_6mr,Steinar Pedersen
+_6mv,Steinar Pedersen
 6kf,Frode Kippe
-_7s8,Birkir Sævarsson
+_7so,Birkir Sævarsson
 2nt,Alexander Aas
-_7kh,Vidar Nisja
-_5kb,Johan Arneng
-_5ju,Knut Henry Haraldsen
-_5j8,Christian Berg
+_7kr,Vidar Nisja
+_5kd,Johan Arneng
+_5jw,Knut Henry Haraldsen
+_5ja,Christian Berg
 klx,Kjetil Waehler
-_5wt,Freddy Dos Santos
+_5wv,Freddy Dos Santos
 14dc,Éverton Costa
-_7s9,John Pelu
+_7sp,John Pelu
 _2rh,Roar Strand
 1o2n,Rodolph Austin
-_4wn,Christian Steen
+_4wo,Christian Steen
 w52,Pape Paté Diouf
-_4xe,Erlend Hanstveit
-_7sa,Pálmi Pálmason
+_4xf,Erlend Hanstveit
+_7sq,Pálmi Pálmason
 moe,Elmar Bjarnason
-_7sb,Frode Bjørnevik
+_7sr,Frode Bjørnevik
 _2y0,Vidar Riseth
-_6wh,Andreas Tegström
+_6ws,Andreas Tegström
 wag,Tommy Høiland
-_6mo,Magnus Myklebust
-_5k5,Peter Kopteff
-_6bd,Trond Fredriksen
-_7sc,Agim Shabani
+_6ms,Magnus Myklebust
+_5k7,Peter Kopteff
+_6bg,Trond Fredriksen
+_7ss,Agim Shabani
 2nr,Ragnvald Soma
 tg3,Christian Bolaños
 _4ub,Bernt Hulsker
-_7sd,Fredrik Carlsen
-_6wr,Erik Mjelde
+_7st,Fredrik Carlsen
+_6x2,Erik Mjelde
 1kqi,Malick Mané
-_7se,Makhtar Thioune
+_7su,Makhtar Thioune
 27wn,Mix Diskerud
 290b,Hakon Skogseid
 1bva,Chukwuma Akabueze
@@ -148,61 +148,61 @@ _7se,Makhtar Thioune
 ugb,Clarence Goodson
 1kkr,Jo Inge Berget
 1266,Erling Knudtzon
-_4vw,Bjørn Dahl
-_6wm,Kristján Sigurðsson
+_4vx,Bjørn Dahl
+_6wx,Kristján Sigurðsson
 ka3,Péter Kovács
-_5x1,Amund Skiri
+_5x3,Amund Skiri
 ael,Bjørn Helge Riise
 _4me,Martin Andresen
-_5xd,Lars Strand
-_6wp,Geir Fevang
+_5xf,Lars Strand
+_6x0,Geir Fevang
 18q,Rade Prica
-_7sf,Samir Saric
-_7sg,Mos Abdellaoue
-_4wy,Anders Rambekk
+_7sv,Samir Saric
+_7sw,Mos Abdellaoue
+_4wz,Anders Rambekk
 hcr,Anders Lindegaard
-_7sh,Edwin Eziyodawe
-_7si,Daigo Kobayashi
-_4xr,Inge André Olsen
+_7sx,Edwin Eziyodawe
+_7sy,Daigo Kobayashi
+_4xs,Inge André Olsen
 2nj,Pontus Farnerud
-_7sj,Alfred Sankoh
-_7sk,Espen Nystuen
+_7sz,Alfred Sankoh
+_7t0,Espen Nystuen
 kdk,Ardian Gashi
 1kng,Muhamed Keita
-_7sl,Rune Hansen
-_7sm,Fredrik Dahm
+_7t1,Rune Hansen
+_7t2,Fredrik Dahm
 lgk,Joel Lindpere
-_5ws,Kristofer Hæstad
+_5wu,Kristofer Hæstad
 boc,Jacob Sørensen
 _4tz,Trond Ludvigsen
-_7sn,Dawda Leigh
+_7t3,Dawda Leigh
 27wj,André Hansen
-_7so,Aram Khalili
+_7t4,Aram Khalili
 12x6,Ebrima Sohna
-_7sp,Fenan Salčinović
+_7t5,Fenan Salčinović
 lym,Admir Rascic
 1qws,Celso Borges
-_7sq,Vidar Martinsen
+_7t6,Vidar Martinsen
 1bvq,Vegard Forren
-_7sr,Mads Stokkelien
-_4w0,André Muri
+_7t7,Mads Stokkelien
+_4w1,André Muri
 3kc,Fredrik Berglund
 38fj,Marciano
-_6w7,Alexander Mathisen
-_6wk,Samuel Isaksen
+_6wi,Alexander Mathisen
+_6wv,Samuel Isaksen
 1kl1,Vegar Hedenstad
 2j8,Eirik Bakke
 xni,Fredrik Nordkvelle
 2bto,Nosa Igiebor
-_7ss,Paul Obiefule
-_6lz,Kenneth Dokken
-_79c,Fredrik Gulsvik
+_7t8,Paul Obiefule
+_6m3,Kenneth Dokken
+_79m,Fredrik Gulsvik
 kpw,Khari Stephenson
-_7kq,Tijan Jaiteh
+_7l0,Tijan Jaiteh
 tf3,Amin Soleiman Askar
-_6mk,Marius Johnsen
-_78v,Birger Madsen
-_4xg,Espen Søgård
+_6mo,Marius Johnsen
+_795,Birger Madsen
+_4xh,Espen Søgård
 vs7,Magnus Lekven
 _4u9,Morten Fevang
 

@@ -13,7 +13,7 @@ bmub,Milutin Osmajic
 5l9l,Daniel Iversen
 9aqi,Scott Twine
 876i,Tyrese Campbell
-7ygu,Callum Luke Ohare
+7ygu,Callum Ohare
 6anm,Ross McCrorie
 bdkt,Anis Mehmeti
 6abx,Emil Riis
@@ -131,7 +131,7 @@ bfry,Cameron Archer
 asvq,Nathan Wood
 f8sv,Kwadwo Baah
 fvxp,Rocco Vata
-_bic,B. Akintola
+_bjp,B. Akintola
 afcw,Max Bird
 dvj7,Kyle Joseph
 f43s,Max Cleworth
@@ -177,7 +177,7 @@ a2ey,Nik Prelec
 dks7,Adam Randell
 4bjm,Greg Leigh
 cgtk,Samuel Iling-Junior
-_bid,M. Gillesphey
+_bjq,M. Gillesphey
 4vmq,Greg Docherty
 7oys,Bright Osayi-Samuel
 a15u,Jens Cajuste
@@ -205,7 +205,7 @@ eb25,Jordan James
 9lob,Ross Stewart
 bebr,Rob Atkinson
 9q68,Josh Maja
-_bie,Yang Min-Hyuk
+_bjr,Yang Min-Hyuk
 aypq,Ellis Simms
 dfpk,Kaine Kesler-Hayden
 69vi,George Dobson
@@ -292,7 +292,7 @@ jryi,Ishé Samuels-Smith
 f03w,Enis Destan
 fzw5,Charlie Hughes
 3znu,Bobby De Cordova-Reid
-_bif,C. Jander
+_bjs,C. Jander
 df9r,Tom Fellows
 5hd8,Cameron Burgess
 dknu,Iván Azón
@@ -366,7 +366,7 @@ cgk3,Liam Thompson
 1lx7,Liam Cooper
 6r61,Azor Matusiwa
 a016,Karamoko Dembélé
-_big,S. Thomas
+_bjt,S. Thomas
 llk8,Tyler Bindon
 iqfm,Oliver Arblaster
 e685,Hector Kyprianou
@@ -408,7 +408,7 @@ iqg1,Karoy Anderson
 kqdz,Romain Esse
 aho7,Kyogo Furuhashi
 bmto,Mathias Jørgensen
-_bih,B. Powell
+_bju,B. Powell
 jxdf,Connor Patrick Oriordan
 edmm,Ben Chrisene
 nkjy,Papa Amadou Diallo
@@ -419,11 +419,11 @@ ab4r,Chris Mepham
 hixk,Callum Doyle
 1y38,Steve Cook
 bdmn,Kayne Ramsay
-_bii,E. Adams
+_bjv,E. Adams
 8zjx,Lewis Gibson
 bc3g,Harry Clarke
-_8yn,L. Chambers
-_bcw,M. Alli
+_8zk,L. Chambers
+_be9,M. Alli
 aukt,Flynn Downes
 bfyw,Josh Key
 ckxm,Myles Peart-Harris
@@ -437,7 +437,7 @@ fx4i,Mohamed Touré
 mg34,Divine Mukasa
 79rp,Daniel Grimshaw
 4ib0,Sondre Tronstad
-_bij,C. McGhee
+_bjw,C. McGhee
 c5yl,Odeluga Offiah
 duq9,Carl Rushworth
 bzgk,Jayden Fevrier
@@ -445,7 +445,7 @@ bzgk,Jayden Fevrier
 3l2c,Paddy McNair
 noeh,Daniel Bennie
 e8yw,August Priske
-_bik,G. Caballero
+_bjx,G. Caballero
 fj1t,Tayo Adaramola
 z3o,Craig Forsyth
 jc05,Kuryu Matsuki
@@ -457,11 +457,11 @@ cksy,Jesurun Rak-Sakyi
 aspw,Hayden Carter
 5j3k,Yuri Ribeiro
 9svx,Derry Murkin
-_bch,J. Yates
+_bdu,J. Yates
 o2l6,Oliver Bostock
 65n3,Krystian Bielik
 52hp,Connor Ogilvie
-_9kk,J. Brown
+_9lm,J. Brown
 fba2,Ben Nelson
 f318,Milan Smit
 dout,Daryl Dike
@@ -475,10 +475,10 @@ c1oh,Edoardo Bove
 fj21,Andrew Moran
 cl5u,Pelle Mattsson
 8ujb,Joel Latibeaudiere
-_bil,N. Eile
+_bjy,N. Eile
 91c5,Frank Onyeka
 f5ft,Jaydon Banel
-_bim,K. Anderson
+_bjz,K. Anderson
 f0wj,Brodie Spencer
 34b5,Matty Godden
 fmpc,Welington
@@ -489,15 +489,15 @@ bqd2,Cameron Pring
 jnn4,Derek Mazou-Sacko
 fj8x,Liam Gibbs
 bn3w,Rhys Norrington-Davies
-_bin,J. Solis Romero
+_bk0,J. Solis Romero
 dw0w,James Abankwah
 d30c,Oscar Fraulo
 dzko,Max Johnston
 4wmo,Liam Lindsay
 f5ng,Harvey Blair
 53yz,Will Vaulks
-_bio,W. Grainger
-_bip,T. Woodward
+_bk1,W. Grainger
+_bk2,T. Woodward
 eg3q,Leo Walta
 2lk2,Jake Bidwell
 1x68,David Cornell

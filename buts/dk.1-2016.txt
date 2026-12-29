@@ -127,7 +127,7 @@ hoo,Mikkel Rask
 3no6,Ludwig Augustinsson
 20rb,Jonas Thorsen
 g3a,Lasse Kryger
-3gf0,Conor Stephen Obrien
+3gf0,Conor Obrien
 5fgk,Lebogang Phiri
 26t0,Nicklas Helenius
 1hxt,Emil Lyng

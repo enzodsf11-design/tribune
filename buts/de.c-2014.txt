@@ -31,13 +31,13 @@ jun,Lukasz Piszczek
 133m,Elia Soriano
 1kxi,Adrián Ramos
 x5v,Zouhair Bouadoud
-_9ks,A. Ibrahimaj
+_9lw,A. Ibrahimaj
 55v8,Ali Ibrahimaj
-_9kt,M. Glowacz
+_9lx,M. Glowacz
 p2d,Zafer Yelen
 e2w,Edmond Kapllani
-_8tj,A. Huber
-_9ku,S. Dalman
+_8uc,A. Huber
+_9ly,S. Dalman
 ol4,Christopher Nöthe
 2pfx,Sebastian Maier
 zt9,Ante Budimir
@@ -141,7 +141,7 @@ of8,Fabian Schönheim
 1by,Heiko Westermann
 38g,Rafael van der Vaart
 40a4,Sven Michel
-_9kv,M. Holz
+_9lz,M. Holz
 136m,Justin Eilers
 158x,Nils Teixeira
 1uac,Luca Dürholtz

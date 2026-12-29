@@ -474,7 +474,7 @@ ve7,Mathieu Valbuena
 49mj,Jander
 1qrp,Antonio Jakolis
 221a,Graeme Shinnie
-2lo1,Anthony Oconnor
+2lo1,Anthony Dean Oconnor
 2hyu,Viktor Claesson
 5296,Wanderson
 771p,Shapi Suleymanov
@@ -747,7 +747,7 @@ uun,Leonardo Bonucci
 ga5,Milan Petrzela
 2jwf,Jan Kopic
 3rsk,Anthony Nwakaeme
-_a0l,D. Elo
+_a1u,D. Elo
 297,Andreas Ivanschitz
 1ca2,Martin Zeman
 1uqc,Mattia Bottani
@@ -903,7 +903,7 @@ f72,Dusan Basta
 4s39,Fábio Martins
 2sf2,Michalis Bakakis
 4o47,Patrik Hrosovsky
-_a0m,Alves
+_a1v,Alves
 ru8,Miralem Sulejmani
 4rxq,Danilo Pantic
 35b0,Kerim Frei

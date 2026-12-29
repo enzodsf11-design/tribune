@@ -117,7 +117,7 @@ ucl,Caner Erkin
 1cjs,Víctor Ruiz
 2dev,Ömer Ali Şahiner
 4qqt,Furkan Soyalp
-_ai8,Junior Maranhão
+_ajk,Junior Maranhão
 3akj,Bartlomiej Pawlowski
 2gae,Günay Güvenç
 b5jp,Braian Samudio

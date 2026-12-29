@@ -9,7 +9,7 @@
 1a1t,Adrian Winter
 1ght,Steven Zuber
 1exy,Innocent Emeghara
-_7lp,Dusan Đurić
+_7lz,Dusan Đurić
 1eyy,Admir Mehmedi
 pq1,Goran Karanovic
 jmr,Patrik Baumann
@@ -25,7 +25,7 @@ ziv,Frank Feltscher
 3pb,Jérôme Schneider
 xm1,Matias Vitkieviez
 hit,Vilmos Vanczák
-_8be,Adailton
+_8c6,Adailton
 1uyw,Xherdan Shaqiri
 36q2,Adilson Goiano
 2jrw,Ishmael Yartey
@@ -44,7 +44,7 @@ vq1,Jahmir Hyka
 vsn,Moreno Costanzo
 4d2,Matt Moussilou
 1yw7,Andreas Wittwer
-_7ln,Vallori
+_7lx,Vallori
 ets,Eudis
 1ez1,Stéphane Nater
 2kaz,Max Veloso
@@ -56,8 +56,8 @@ vhp,Xavier Hochstrasser
 30q,Pascal Feindouno
 gk6,Florian Stahel
 p1b,Bastien Geiger
-_5me,Nicolas Marazzi
-_6sf,Arizmendi
+_5mg,Nicolas Marazzi
+_6sj,Arizmendi
 14kz,Fabian Frei
 3td,Alain Nef
 1vc4,François Affolter
@@ -72,7 +72,7 @@ vji,Mario Mutsch
 xpg,Geoffrey Tréand
 ta,Hakan Yakin
 _4h7,Milaim Rama
-_5xt,Michel Renggli
+_5xv,Michel Renggli
 19js,Aleksandar Dragovic
 cfq,Paíto
 m5d,Dusan Veskovac
@@ -82,20 +82,20 @@ pqc,Enrico Schirinzi
 13ma,Michael Lang
 2mx9,François Moubandje
 1uyo,Ricardo Rodríguez
-_7lh,Cristian Ianu
+_7lr,Cristian Ianu
 1gh0,Nzuzi Toko
-_70k,Dragan Mrđa
+_70v,Dragan Mrđa
 1chy,Jan Lecjaks
 2qsv,Issaga Diallo
 1e4o,Dennis Hediger
 473,Nicolas Marin
-_6cc,Xavier Margairaz
+_6cf,Xavier Margairaz
 2b61,Oliver Buff
 jox,Guilherme Afonso
 1bfc,Karim Yoda
 3tj,Daniel Gygax
 24wy,Sally Sarr
-_8iw,Júnior Negrão
+_8jv,Júnior Negrão
 3r0,Marco Wölfli
 f6f,Daniel Pavlovic
 2xxp,Abdou Dampha
@@ -106,12 +106,12 @@ yuy,Valentin Stocker
 4kmw,Pedro Henrique
 c9i,Daniël de Ridder
 11en,Moshe Ohayon
-_8v0,Danilo
+_8vt,Danilo
 28f,Philipp Degen
 rfb,Julian Esteban
-_8v1,Danick Yerly
+_8vu,Danick Yerly
 7re,Arnaud Bühler
-_6cm,Stipe Matić
+_6cp,Stipe Matić
 wkd,Yann Sommer
 3py,Tibert Pont
 5tv,Peter Luccin
@@ -121,11 +121,11 @@ uut,Yassine Chikhaoui
 bob,Michael Silberbauer
 2dz0,Janick Kamber
 1lv8,Izet Hajrovic
-_8v2,Daniel Soares
+_8vv,Daniel Soares
 qmw,Scott Sutter
 1td4,Asmir Kajevic
 cwm,Markus Steinhöfer
-_8v3,Aislan
+_8vw,Aislan
 2ecc,Ju-ho Park
 1e04,Thierry Moutinho
 35uy,Alexander González
@@ -135,7 +135,7 @@ _3ik,Paiva
 3jpl,Berat Djimsiti
 3si,David Zibung
 1eh6,Burim Kukeli
-_8v4,Ardit Zenuni
+_8vx,Ardit Zenuni
 
 20110716,339,338,1,50,,0;0,56,,1
 20110716,355,341,0,74,,2

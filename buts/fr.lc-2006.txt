@@ -1,0 +1,22 @@
+_6kp,Fernando Menegazzo
+47p,Florent Malouda
+_6yz,Moncef Zerka
+44t,Sidney Govou
+10v,Alou Diarra
+5dm,Cédric Fauré
+_7kj,Mamadou Samassa
+_6zb,Grafite
+_7kk,Michael Isabey
+q6u,Florian Marange
+45i,Jean-Claude Darcheville
+_43b,David Jemmali
+42r,Éric Abidal
+pwk,Henrique
+
+20061219,7,3,0,99,p,0
+20061220,0,21,0,53,,1;1,65,,2;0,78,,3;0,90,,4
+20061220,8,23,1,51,,5
+20061220,17,29,1,48,,6;1,51,,7;0,74,,8
+20070116,23,7,1,58,,9;1,75,p,a;0,85,c,b
+20070117,0,29,0,23,,c
+20070331,0,7,1,89,,d

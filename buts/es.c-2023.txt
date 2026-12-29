@@ -7,7 +7,7 @@ hsjj,Pibe
 pp4x,Toro Milano
 pm3e,Mario Minguela
 pm2h,Cristóbal Soto
-_b86,Ourdani
+_b9j,Ourdani
 pm2g,Adri Lorenzo
 pllx,Carlos Cotrina
 j1f5,Unai Matey
@@ -35,7 +35,7 @@ a06x,Konrad de la Fuente
 ebkj,Carlos Álvarez
 d3lq,Álex Blesa
 5750,Rober Ibáñez
-_ad0,Brugui
+_aeb,Brugui
 91z0,Dani Gómez
 dogr,Álex Cantero
 b46s,Largie Ramazani
@@ -46,7 +46,7 @@ b0ky,Julián Araujo
 fq14,Alberto Moleiro
 k5ny,Pau Ferrer
 13qu,Ángel Rodríguez
-_b7x,Elady
+_b9a,Elady
 af6o,Brian Triviño
 23t3,Mario Martos
 8jo2,Miguel Marí
@@ -176,9 +176,9 @@ ixjn,Soule Sidibe
 1kgx,Lucas Pérez
 l2w5,Martín Ochoa
 fvyg,David Mella
-_b87,David Sanz
-_b88,Christian Díaz
-_b89,Adrián López
+_b9k,David Sanz
+_b9l,Christian Díaz
+_b9m,Adrián López
 8dk5,Héctor Alonso
 7ixn,Jesús Villar
 9bdw,Chema Núñez
@@ -254,7 +254,7 @@ mt3f,Kevin Sánchez
 b6xa,Davo
 9c18,Sergio González
 3czy,Javi Eraso
-_b7p,R. Edwards
+_b92,R. Edwards
 9r4q,Juanpe
 p995,Antoñito Cordero
 djf1,Jesús Owono
@@ -299,7 +299,7 @@ huvr,Louis Booker
 b9bn,Miguel Gutiérrez
 24nt,Portu
 dvlr,José Enrique
-_b8a,Dani Martín
+_b9n,Dani Martín
 1p88,Quique González
 dliz,Miguel Rodríguez
 790t,Unai Núñez

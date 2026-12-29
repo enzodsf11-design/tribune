@@ -14,7 +14,7 @@ hxx,Rui Jorge
 v9,Jörg Albertz
 2gn,Giovanni van Bronckhorst
 9vk,Billy Dodds
-_55i,Jardel
+_55j,Jardel
 _19i,Gheorghe Hagi
 _2vk,Shabani Nonda
 _ut,Marco Simone
@@ -54,7 +54,7 @@ _2r2,Krzysztof Warzycha
 61,Mehmet Scholl
 5y,Hasan Salihamidzic
 5m,Carsten Jancker
-_5c1,Bjørn Johansen
+_5c2,Bjørn Johansen
 2hm,Nicolas Anelka
 2k4,Laurent Robert
 36q,Talal El Karkouri
@@ -63,7 +63,7 @@ _2rr,Lee Bowyer
 _2yv,Sergej Barbarez
 5sb,Lionel Scaloni
 4fo,Alessio Tacchinardi
-_5c2,Yannis Goumas
+_5c3,Yannis Goumas
 376,David Trezeguet
 _4cm,Jan Derek Sørensen
 _6a,Giovane Élber
@@ -71,7 +71,7 @@ _6a,Giovane Élber
 na,Didier Dheedene
 5an,Ahmet Dursun
 _15,Pascal Nouma
-_5c3,Aleksey Bakharev
+_5c4,Aleksey Bakharev
 bj5,Andriy Vorobey
 2gk,Sylvain Wiltord
 _1vz,Martin Keown
@@ -92,15 +92,15 @@ _42y,Mark Viduka
 _47i,Dominic Matteo
 2j8,Eirik Bakke
 _35v,Darren Huckerby
-_5c4,Giorgios Nasiopoulos
+_5c5,Giorgios Nasiopoulos
 2md,Paul Scholes
 3ci,Wilfred Bouma
 2pn,Mark van Bommel
-_56k,Mateja Kežman
+_56l,Mateja Kežman
 952a,Andriy Gusin
 _4rd,Georgi Demetradze
 _2rh,Roar Strand
-_4x8,Stig Johansen
+_4x9,Stig Johansen
 18q,Rade Prica
 2nj,Pontus Farnerud
 2f2,Freddie Ljungberg
@@ -112,11 +112,11 @@ _4kz,Bülent Akin
 67m,Hakan Ünsal
 2vy,Andrey Kanchelskis
 3o,Tomas Rosicky
-_5c5,Gennadiy Zubov
-_52s,Michal Horňák
+_5c6,Gennadiy Zubov
+_52t,Michal Horňák
 c0t,Jiri Jarosik
 17xj,Robson
-_5c6,Marcão
+_5c7,Marcão
 _3bz,Juan Sánchez
 _bq,Ulf Kirsten
 5o5,Raúl
@@ -124,8 +124,8 @@ _bq,Ulf Kirsten
 2nq,Luís Figo
 2gh,Robert Pirès
 _1zr,Dimas
-_56t,Daniel Jensen
-_5c7,Dainius Gleveckas
+_56u,Daniel Jensen
+_5c8,Dainius Gleveckas
 2hj,Dwight Yorke
 1gd7,Victor
 _v3,Demetrio Albertini
@@ -133,10 +133,10 @@ _11v,José Mari
 ddc,Paulo Sérgio
 _4cn,Kakha Kaladze
 _4co,Vladislav Vashchuk
-_5c8,Tomasz Radzinski
-_5c9,Alin Stoica
-_5ca,Valentin Belkevich
-_5cb,Jesper Jansson
+_5c9,Tomasz Radzinski
+_5ca,Alin Stoica
+_5cb,Valentin Belkevich
+_5cc,Jesper Jansson
 63k,Alvaro Santos
 4a8,Frédéric Déhu
 99v,Christer George
@@ -146,7 +146,7 @@ _2pb,Darko Kovačević
 _3p5,Andrej Panadić
 3cp,André Ooijer
 b7c,Pablo Contreras
-_50j,Nicolas Bonnal
+_50k,Nicolas Bonnal
 _1p7,Bülent Korkmaz
 _md,Ray Parlour
 _4aw,Lauren Etame Mayer
@@ -160,7 +160,7 @@ _vj,Giuseppe Favalli
 2r5,Steed Malbranque
 _1jk,Gilbert Prilasnig
 4ec,Pierre Laigle
-_5cc,Ronny Venema
+_5cd,Ronny Venema
 3ny,Kenny Miller
 _3xr,Costinha
 _341,Ergün Penbe
@@ -173,13 +173,13 @@ _124,Luis Enrique
 5v2,Gabri
 _4ql,Serginho
 32y,Roy Makaay
-_5cd,Bertrand Crasson
+_5ce,Bertrand Crasson
 3d3,Adil Ramzi
 u1,Souleymane Youla
 5o,Jens Jeremies
 b2n,Paulo Sousa
 7kt,Angelos Basinas
-_5ce,Nicklas Persson
+_5cf,Nicklas Persson
 _338,Jimmy Algerino
 _4ar,Turu Flores
 4pm,Georgios Karagounis
@@ -202,7 +202,7 @@ _1k8,Tomica Kocijan
 2ml,Wes Brown
 _3h0,Djalminha
 _u1,Dennis Bergkamp
-_50v,Edmilson
+_50w,Edmilson
 5t3,Santiago Solari
 44t,Sidney Govou
 4p5,Roberto Baronio
@@ -216,8 +216,8 @@ _268,Jocelyn Angloma
 _25f,Siniša Mihajlović
 2k8,Jason Wilcox
 7el,Aruna Dindane
-_4vc,Bart Goor
-_5cf,Dmytro Parfyonov
+_4vd,Bart Goor
+_5cg,Dmytro Parfyonov
 386,Claude Makélélé
 2hv,Rio Ferdinand
 _11x,Mendieta

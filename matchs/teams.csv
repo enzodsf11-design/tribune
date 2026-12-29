@@ -1,75 +1,75 @@
 n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
-0,lyon,Lyon,Olympique Lyonnais|OL,FR,#ffffff,#d8232a,:stade-de-gerland 20160109:groupama-stadium,0,1611,0
-1,marseille,Marseille,Olympique de Marseille|Olympique Marseille|OM,FR,#ffffff,#2faee0,:orange-velodrome,0,1483,1
-2,paris-sg,Paris SG,Paris Saint-Germain|Paris Saint-Germain FC|PSG,FR,#0b2a5b,#da291c,:parc-des-princes,0,1644,2
-3,st-etienne,Saint-Étienne,AS Saint-Étienne|ASSE|Saint-Etienne|Les Verts,FR,#00934a,#ffffff,:stade-geoffroy-guichard,0,1381,3
-4,monaco,Monaco,AS Monaco|AS Monaco FC|ASM,FR,#e2001a,#ffffff,:stade-louis-ii,0,1519,4
-5,lille,Lille,Lille OSC|LOSC|LOSC Lille,FR,#e01e13,#20325f,:stade-grimonprez-jooris 20040715:stadium-lille-metropole 20120815:decathlon-arena-pierre-mauroy,0,1514,5
-6,nice,Nice,OGC Nice|OGCN,FR,#000000,#d50e24,:stade-du-ray 20130922:allianz-riviera,0,1355,6
-7,bordeaux,Bordeaux,Girondins Bordeaux|Girondins de Bordeaux|FCGB,FR,#1b2a57,#ffffff,:stade-chaban-delmas 20150520:matmut-atlantique,0,1383,7
-8,rennes,Rennes,Stade Rennais|Stade Rennais FC 1901|Stade Rennais FC|SRFC,FR,#e13327,#000000,:roazhon-park,0,1397,8
-9,nantes,Nantes,FC Nantes|FCN,FR,#fcd405,#00853e,:stade-de-la-beaujoire,0,1404,9
-10,lens,Lens,RC Lens|Racing Club de Lens|RCL,FR,#fff200,#e2001a,:stade-bollaert-delelis,0,1406,10
-11,strasbourg,Strasbourg,RC Strasbourg|RC Strasbourg Alsace|RCSA,FR,#0095da,#ffffff,:stade-de-la-meinau,0,1236,11
-12,montpellier,Montpellier,Montpellier HSC|MHSC,FR,#1c2c5b,#f15a22,:stade-de-la-mosson,0,1351,12
-13,toulouse,Toulouse,Toulouse FC|TFC,FR,#5b2a86,#ffffff,:stadium-de-toulouse,0,1232,13
-14,auxerre,Auxerre,AJ Auxerre|AJA,FR,#ffffff,#0a4ea2,:stade-de-l-abbe-deschamps,0,1411,14
-15,metz,Metz,FC Metz,FR,#6e1f3a,#ffffff,:stade-saint-symphorien,0,1330,15
-16,lorient,Lorient,FC Lorient,FR,#f58113,#000000,:stade-du-moustoir,0,1220,16
-17,sochaux,Sochaux,FC Sochaux,FR,#ffd500,#003a70,:stade-auguste-bonal,0,1324,17
-18,bastia,Bastia,SC Bastia|SCB,FR,#1d4aa0,#ffffff,:stade-armand-cesari,0,1133,18
-19,caen,Caen,SM Caen|Stade Malherbe Caen,FR,#0a2a66,#e2001a,:stade-michel-d-ornano,0,1285,19
-20,guingamp,Guingamp,EA Guingamp|En Avant Guingamp,FR,#d9001b,#000000,:stade-du-roudourou,0,1242,20
-21,nancy,Nancy,AS Nancy Lorraine|ASNL,FR,#ffffff,#c8102e,:stade-marcel-picot,0,1206,21
-22,troyes,Troyes,ES Troyes AC|ESTAC Troyes|ESTAC,FR,#0056a7,#ffffff,:stade-de-l-aube,0,1182,22
-23,reims,Reims,Stade de Reims|SDR,FR,#d50032,#ffffff,:stade-auguste-delaune,0,901,23
-24,le-havre,Le Havre,Le Havre AC|Havre AC|HAC,FR,#7ab8e6,#14284b,:stade-jules-deschaseaux 20120712:stade-oceane,0,1287,24
-25,angers,Angers,Angers SCO|SCO,FR,#000000,#ffffff,:stade-raymond-kopa,0,943,25
-26,valenciennes,Valenciennes,Valenciennes FC|VAFC,FR,#c8102e,#ffffff,:stade-nungesser 20110726:stade-du-hainaut,0,847,26
-27,ajaccio,AC Ajaccio,ACA,FR,#d6001c,#ffffff,:stade-michel-moretti,0,1045,27
-28,brest,Brest,Stade Brestois 29|Stade Brestois|SB29,FR,#e2001a,#ffffff,:stade-francis-le-ble,0,901,28
-29,le-mans,Le Mans,Le Mans FC|MUC 72,FR,#c8102e,#f9c300,:stade-leon-bollee 20110125:stade-marie-marvingt,0,998,29
-30,dijon,Dijon,Dijon FCO|DFCO,FR,#d6001c,#ffffff,:stade-gaston-gerard,0,893,30
-31,cannes,Cannes,AS Cannes,FR,#d6001c,#ffffff,:stade-pierre-de-coubertin,0,373,31
-32,sedan,Sedan,CS Sedan,FR,#d9281e,#0a7d3c,:stade-emile-albeau 20001001:stade-louis-dugauguez,0,745,32
-33,evian-thonon-gaillard,Évian TG,Évian Thonon Gaillard|ETG,FR,#e6007e,#89cff0,:parc-des-sports-d-annecy,0,246,33
+0,lyon,Lyon,Olympique Lyonnais|OL,FR,#ffffff,#d8232a,:stade-de-gerland 20160109:groupama-stadium,0,1667,0
+1,marseille,Marseille,Olympique de Marseille|Olympique Marseille|OM,FR,#ffffff,#2faee0,:orange-velodrome,0,1534,1
+2,paris-sg,Paris SG,Paris Saint-Germain|Paris Saint-Germain FC|PSG,FR,#0b2a5b,#da291c,:parc-des-princes,0,1720,2
+3,st-etienne,Saint-Étienne,AS Saint-Étienne|ASSE|Saint-Etienne|Les Verts,FR,#00934a,#ffffff,:stade-geoffroy-guichard,0,1436,3
+4,monaco,Monaco,AS Monaco|AS Monaco FC|ASM,FR,#e2001a,#ffffff,:stade-louis-ii,0,1588,4
+5,lille,Lille,Lille OSC|LOSC|LOSC Lille,FR,#e01e13,#20325f,:stade-grimonprez-jooris 20040715:stadium-lille-metropole 20120815:decathlon-arena-pierre-mauroy,0,1562,5
+6,nice,Nice,OGC Nice|OGCN,FR,#000000,#d50e24,:stade-du-ray 20130922:allianz-riviera,0,1402,6
+7,bordeaux,Bordeaux,Girondins Bordeaux|Girondins de Bordeaux|FCGB,FR,#1b2a57,#ffffff,:stade-chaban-delmas 20150520:matmut-atlantique,0,1447,7
+8,rennes,Rennes,Stade Rennais|Stade Rennais FC 1901|Stade Rennais FC|SRFC,FR,#e13327,#000000,:roazhon-park,0,1450,8
+9,nantes,Nantes,FC Nantes|FCN,FR,#fcd405,#00853e,:stade-de-la-beaujoire,0,1457,9
+10,lens,Lens,RC Lens|Racing Club de Lens|RCL,FR,#fff200,#e2001a,:stade-bollaert-delelis,0,1465,10
+11,strasbourg,Strasbourg,RC Strasbourg|RC Strasbourg Alsace|RCSA,FR,#0095da,#ffffff,:stade-de-la-meinau,0,1278,11
+12,montpellier,Montpellier,Montpellier HSC|MHSC,FR,#1c2c5b,#f15a22,:stade-de-la-mosson,0,1409,12
+13,toulouse,Toulouse,Toulouse FC|TFC,FR,#5b2a86,#ffffff,:stadium-de-toulouse,0,1281,13
+14,auxerre,Auxerre,AJ Auxerre|AJA,FR,#ffffff,#0a4ea2,:stade-de-l-abbe-deschamps,0,1473,14
+15,metz,Metz,FC Metz,FR,#6e1f3a,#ffffff,:stade-saint-symphorien,0,1388,15
+16,lorient,Lorient,FC Lorient,FR,#f58113,#000000,:stade-du-moustoir,0,1269,16
+17,sochaux,Sochaux,FC Sochaux,FR,#ffd500,#003a70,:stade-auguste-bonal,0,1376,17
+18,bastia,Bastia,SC Bastia|SCB,FR,#1d4aa0,#ffffff,:stade-armand-cesari,0,1179,18
+19,caen,Caen,SM Caen|Stade Malherbe Caen,FR,#0a2a66,#e2001a,:stade-michel-d-ornano,0,1331,19
+20,guingamp,Guingamp,EA Guingamp|En Avant Guingamp,FR,#d9001b,#000000,:stade-du-roudourou,0,1299,20
+21,nancy,Nancy,AS Nancy Lorraine|ASNL,FR,#ffffff,#c8102e,:stade-marcel-picot,0,1265,21
+22,troyes,Troyes,ES Troyes AC|ESTAC Troyes|ESTAC,FR,#0056a7,#ffffff,:stade-de-l-aube,0,1228,22
+23,reims,Reims,Stade de Reims|SDR,FR,#d50032,#ffffff,:stade-auguste-delaune,0,930,23
+24,le-havre,Le Havre,Le Havre AC|Havre AC|HAC,FR,#7ab8e6,#14284b,:stade-jules-deschaseaux 20120712:stade-oceane,0,1340,24
+25,angers,Angers,Angers SCO|SCO,FR,#000000,#ffffff,:stade-raymond-kopa,0,972,25
+26,valenciennes,Valenciennes,Valenciennes FC|VAFC,FR,#c8102e,#ffffff,:stade-nungesser 20110726:stade-du-hainaut,0,872,26
+27,ajaccio,AC Ajaccio,ACA,FR,#d6001c,#ffffff,:stade-michel-moretti,0,1078,27
+28,brest,Brest,Stade Brestois 29|Stade Brestois|SB29,FR,#e2001a,#ffffff,:stade-francis-le-ble,0,923,28
+29,le-mans,Le Mans,Le Mans FC|MUC 72,FR,#c8102e,#f9c300,:stade-leon-bollee 20110125:stade-marie-marvingt,0,1048,29
+30,dijon,Dijon,Dijon FCO|DFCO,FR,#d6001c,#ffffff,:stade-gaston-gerard,0,923,30
+31,cannes,Cannes,AS Cannes,FR,#d6001c,#ffffff,:stade-pierre-de-coubertin,0,390,31
+32,sedan,Sedan,CS Sedan,FR,#d9281e,#0a7d3c,:stade-emile-albeau 20001001:stade-louis-dugauguez,0,777,32
+33,evian-thonon-gaillard,Évian TG,Évian Thonon Gaillard|ETG,FR,#e6007e,#89cff0,:parc-des-sports-d-annecy,0,256,33
 34,annecy,Annecy,FC Annecy,FR,#d6001c,#ffffff,:parc-des-sports-d-annecy,0,267,34
-35,martigues,Martigues,FC Martigues,FR,#e2001a,#ffd500,:stade-francis-turcan,0,433,35
-36,clermont,Clermont,Clermont Foot 63|Clermont Foot,FR,#b5121b,#1b3f8b,:stade-gabriel-montpied,0,921,36
-37,nimes,Nîmes,Nîmes Olympique,FR,#c8102e,#ffffff,:stade-des-costieres 20221226:stade-des-antonins,0,866,37
-38,amiens,Amiens,Amiens SC,FR,#ffffff,#000000,:stade-moulonguet 19990724:stade-de-la-licorne,0,1090,38
-39,grenoble,Grenoble,Grenoble Foot 38|GF38,FR,#004b93,#ffffff,:stade-lesdiguieres 20080215:stade-des-alpes,0,781,39
-40,istres,Istres,FC Istres,FR,#4b2e83,#ffffff,:stade-parsemain,0,437,40
-41,gueugnon,Gueugnon,FC Gueugnon,FR,#ffd500,#0a4ea2,:stade-jean-laville,0,517,41
-42,boulogne,Boulogne,US Boulogne|USBCO,FR,#d6001c,#000000,:stade-de-la-liberation,0,667,42
-43,arles,Arles-Avignon,AC Arles-Avignon,FR,#6cace4,#ffd500,:parc-des-sports-d-avignon,0,233,43
-44,ajaccio-gfco,Gazélec Ajaccio,Gazélec FC Ajaccio,FR,#d6001c,#0a4ea2,:stade-ange-casanova,0,351,44
-45,chateauroux,Châteauroux,LB Châteauroux|Berrichonne,FR,#d6001c,#0a4ea2,:stade-gaston-petit,0,1141,45
-46,red-star,Red Star,Red Star FC|Red Star 93,FR,#0a6b3b,#ffffff,:stade-bauer,0,698,46
-47,paris-fc,Paris FC,PFC,FR,#13294b,#6cace4,:stade-charlety 20250815:stade-jean-bouin,0,598,47
-48,laval,Laval,Stade Lavallois|Stade Laval,FR,#f58113,#000000,:stade-francis-le-basser,0,1074,48
-49,niort,Niort,Chamois Niortais,FR,#0a4ea2,#ffffff,:stade-rene-gaillard,0,939,49
-50,creteil,Créteil,US Créteil-Lusitanos,FR,#0a4ea2,#ffffff,:stade-dominique-duvauchelle,0,672,50
-51,orleans,Orléans,US Orléans,FR,#ffd500,#d6001c,:stade-de-la-source,0,572,51
-52,dunkerque,Dunkerque,USL Dunkerque,FR,#0a4ea2,#ffffff,:stade-marcel-tribut,0,500,52
-53,rodez,Rodez,Rodez AF,FR,#d6001c,#ffd500,:stade-paul-lignon,0,371,53
+35,martigues,Martigues,FC Martigues,FR,#e2001a,#ffd500,:stade-francis-turcan,0,446,35
+36,clermont,Clermont,Clermont Foot 63|Clermont Foot,FR,#b5121b,#1b3f8b,:stade-gabriel-montpied,0,964,36
+37,nimes,Nîmes,Nîmes Olympique,FR,#c8102e,#ffffff,:stade-des-costieres 20221226:stade-des-antonins,0,906,37
+38,amiens,Amiens,Amiens SC,FR,#ffffff,#000000,:stade-moulonguet 19990724:stade-de-la-licorne,0,1139,38
+39,grenoble,Grenoble,Grenoble Foot 38|GF38,FR,#004b93,#ffffff,:stade-lesdiguieres 20080215:stade-des-alpes,0,795,39
+40,istres,Istres,FC Istres,FR,#4b2e83,#ffffff,:stade-parsemain,0,457,40
+41,gueugnon,Gueugnon,FC Gueugnon,FR,#ffd500,#0a4ea2,:stade-jean-laville,0,546,41
+42,boulogne,Boulogne,US Boulogne|USBCO,FR,#d6001c,#000000,:stade-de-la-liberation,0,681,42
+43,arles,Arles-Avignon,AC Arles-Avignon,FR,#6cace4,#ffd500,:parc-des-sports-d-avignon,0,246,43
+44,ajaccio-gfco,Gazélec Ajaccio,Gazélec FC Ajaccio,FR,#d6001c,#0a4ea2,:stade-ange-casanova,0,363,44
+45,chateauroux,Châteauroux,LB Châteauroux|Berrichonne,FR,#d6001c,#0a4ea2,:stade-gaston-petit,0,1186,45
+46,red-star,Red Star,Red Star FC|Red Star 93,FR,#0a6b3b,#ffffff,:stade-bauer,0,721,46
+47,paris-fc,Paris FC,PFC,FR,#13294b,#6cace4,:stade-charlety 20250815:stade-jean-bouin,0,608,47
+48,laval,Laval,Stade Lavallois|Stade Laval,FR,#f58113,#000000,:stade-francis-le-basser,0,1113,48
+49,niort,Niort,Chamois Niortais,FR,#0a4ea2,#ffffff,:stade-rene-gaillard,0,980,49
+50,creteil,Créteil,US Créteil-Lusitanos,FR,#0a4ea2,#ffffff,:stade-dominique-duvauchelle,0,703,50
+51,orleans,Orléans,US Orléans,FR,#ffd500,#d6001c,:stade-de-la-source,0,584,51
+52,dunkerque,Dunkerque,USL Dunkerque,FR,#0a4ea2,#ffffff,:stade-marcel-tribut,0,507,52
+53,rodez,Rodez,Rodez AF,FR,#d6001c,#ffd500,:stade-paul-lignon,0,372,53
 54,pau-fc,Pau FC,Pau,FR,#ffd500,#0a4ea2,:nouste-camp,0,398,54
-55,quevilly-rouen,Quevilly-Rouen,US Quevilly-Rouen|QRM,FR,#ffd500,#000000,:stade-robert-diochon,0,485,55
-56,rouen,Rouen,FC Rouen,FR,#d6001c,#ffffff,:stade-robert-diochon,0,255,56
-57,bourg-peronnas,Bourg-Péronnas,FC Bourg-Péronnas|Bourg-en-Bresse,FR,#0a4ea2,#ffffff,:stade-marcel-verchere,0,497,57
-58,beziers,Béziers,AS Béziers,FR,#d6001c,#0a4ea2,:stade-de-sauclieres,0,163,58
-59,tours,Tours,Tours FC,FR,#7ab8e6,#000000,:stade-de-la-vallee-du-cher,0,470,59
-60,beauvais,Beauvais,AS Beauvais,FR,#d6001c,#ffffff,:stade-pierre-brisson,0,292,60
-61,besancon,Besançon,Besançon RC,FR,#d6001c,#0a4ea2,:stade-leo-lagrange,0,90,61
-62,epinal,Épinal,SAS Épinal,FR,#ffd500,#0a4ea2,:stade-de-la-colombiere,0,275,62
-63,mulhouse,Mulhouse,FC Mulhouse,FR,#d6001c,#ffffff,:stade-de-l-ill,0,101,63
-64,sete,Sète,FC Sète,FR,#0a7d3c,#ffffff,:stade-louis-michel,0,115,64
-65,toulon,Toulon,SC Toulon,FR,#0a4ea2,#ffd500,:stade-mayol,0,119,65
-66,valence,Valence,ASOA Valence,FR,#d6001c,#0a4ea2,:stade-georges-pompidou,0,252,66
-67,vannes,Vannes,Vannes OC,FR,#000000,#ffffff,:stade-de-la-rabine,0,252,67
-68,louhans-cuis,Louhans-Cuiseaux,,FR,#d6001c,#ffd500,:stade-du-bram,0,139,68
-69,st-brieuc,Saint-Brieuc,Stade Briochin,FR,#ffd500,#0a4ea2,:stade-fred-aubert,0,193,69
-70,chambly,Chambly,FC Chambly,FR,#d6001c,#0a4ea2,:stade-pierre-brisson,0,288,70
+55,quevilly-rouen,Quevilly-Rouen,US Quevilly-Rouen|QRM,FR,#ffd500,#000000,:stade-robert-diochon,0,488,55
+56,rouen,Rouen,FC Rouen,FR,#d6001c,#ffffff,:stade-robert-diochon,0,258,56
+57,bourg-peronnas,Bourg-Péronnas,FC Bourg-Péronnas|Bourg-en-Bresse,FR,#0a4ea2,#ffffff,:stade-marcel-verchere,0,508,57
+58,beziers,Béziers,AS Béziers,FR,#d6001c,#0a4ea2,:stade-de-sauclieres,0,166,58
+59,tours,Tours,Tours FC,FR,#7ab8e6,#000000,:stade-de-la-vallee-du-cher,0,495,59
+60,beauvais,Beauvais,AS Beauvais,FR,#d6001c,#ffffff,:stade-pierre-brisson,0,309,60
+61,besancon,Besançon,Besançon RC,FR,#d6001c,#0a4ea2,:stade-leo-lagrange,0,92,61
+62,epinal,Épinal,SAS Épinal,FR,#ffd500,#0a4ea2,:stade-de-la-colombiere,0,280,62
+63,mulhouse,Mulhouse,FC Mulhouse,FR,#d6001c,#ffffff,:stade-de-l-ill,0,107,63
+64,sete,Sète,FC Sète,FR,#0a7d3c,#ffffff,:stade-louis-michel,0,121,64
+65,toulon,Toulon,SC Toulon,FR,#0a4ea2,#ffd500,:stade-mayol,0,123,65
+66,valence,Valence,ASOA Valence,FR,#d6001c,#0a4ea2,:stade-georges-pompidou,0,267,66
+67,vannes,Vannes,Vannes OC,FR,#000000,#ffffff,:stade-de-la-rabine,0,267,67
+68,louhans-cuis,Louhans-Cuiseaux,,FR,#d6001c,#ffd500,:stade-du-bram,0,153,68
+69,st-brieuc,Saint-Brieuc,Stade Briochin,FR,#ffd500,#0a4ea2,:stade-fred-aubert,0,198,69
+70,chambly,Chambly,FC Chambly,FR,#d6001c,#0a4ea2,:stade-pierre-brisson,0,289,70
 71,arsenal,Arsenal,,EN,#db0007,#ffffff,:highbury 20060720:emirates-stadium,0,1852,71
 72,aston-villa,Aston Villa,,EN,#670e36,#95bfe5,:villa-park,0,1608,72
 73,barnsley,Barnsley,,EN,#d71920,#ffffff,:oakwell,0,1154,73
@@ -415,11 +415,11 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 413,dundee-united,Dundee United,Dundee Utd,SC,#f58113,#111111,:tannadice-park,0,1031,413
 414,heart-of-midlothian,Heart of Midlothian,Hearts,SC,#7a1b2d,#ffffff,:tynecastle-stadium,0,1216,414
 415,ross-county-fc,Ross County FC,Ross County,SC,#0a4ea2,#ffffff,:victoria-park,0,451,415
-416,charleville,Charleville,,FR,#0a4ea2,#ffffff,:stade-du-petit-bois,0,42,416
-417,perpignan,Perpignan,,FR,#0a7d3c,#ffffff,:stade-jean-laffon,0,43,417
+416,charleville,Charleville,,FR,#0a4ea2,#ffffff,:stade-du-petit-bois,0,45,416
+417,perpignan,Perpignan,,FR,#0a7d3c,#ffffff,:stade-jean-laffon,0,48,417
 418,wasquehal,ES Wasquehal,,FR,#6cace4,#ffffff,,0,-1,1578
 419,libourne,FC Libourne-Saint-Seurin,,FR,#0a4ea2,#ffffff,,0,-1,1638
-420,ca-bastia,CA Bastia,,FR,#0a4ea2,#ffffff,:stade-erbajolo,0,183,
+420,ca-bastia,CA Bastia,,FR,#0a4ea2,#ffffff,:stade-erbajolo,0,187,
 421,concarneau,Concarneau,,FR,#6cace4,#ffffff,:stade-guy-piriou,0,377,421
 422,logrones,Logrones,,ES,#4b2e83,#ffffff,:estadio-las-gaunas,0,316,
 423,lerida,Lleida,,ES,#ffd500,#ffffff,,0,-1,505
@@ -1577,7 +1577,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1575,es-vitrolles,ES Vitrolles,,FR,#0a4ea2,#ffffff,,0,2,1575
 1576,fc-saint-louis-neuweg,FC Saint-Louis Neuweg,,FR,#f58113,#ffffff,,0,6,
 1577,fcm-aubervilliers,FCM Aubervilliers,,FR,#111111,#ffffff,,0,8,1577
-1578,es-wasquehal,ES Wasquehal,Wasquehal,FR,#6cace4,#ffffff,:stadium-lille-metropole,0,253,1578
+1578,es-wasquehal,ES Wasquehal,Wasquehal,FR,#6cace4,#ffffff,:stadium-lille-metropole,0,264,1578
 1579,esa-brive,ESA Brive,Brive,FR,#4b2e83,#ffffff,,0,8,1579
 1580,ja-armentieres,JA Armentières,,FR,#7a1b2d,#ffffff,,0,4,
 1581,fc-bourges,FC Bourges,,FR,#f58113,#ffffff,,0,3,1581
@@ -1600,7 +1600,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1598,as-angouleme-charente-92,AS Angoulême Charente 92,,FR,#f58113,#ffffff,,0,7,1598
 1599,so-chatellerault,SO Châtellerault,,FR,#6cace4,#ffffff,,0,7,1599
 1600,fco-saint-jean-de-la-ruelle,FCO Saint-Jean-de-la-Ruelle,,FR,#f58113,#ffffff,,0,1,
-1601,olympique-ales,Olympique Alès,,FR,#f58113,#ffffff,,0,11,1601
+1601,olympique-ales,Olympique Alès,,FR,#f58113,#ffffff,,0,13,1601
 1602,aurillac-fca,Aurillac FCA,,FR,#f58113,#ffffff,,0,4,
 1603,thionville-fc,Thionville FC,US Thionville-Lusitanos,FR,#ffd500,#ffffff,,0,36,
 1604,us-vermelles,US Vermelles,,FR,#0a4ea2,#ffffff,,0,4,1604
@@ -1637,7 +1637,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1635,fc-chalonnais,FC Châlonnais,,FR,#6cace4,#ffffff,,0,2,
 1636,cso-amneville,CSO Amnéville,Amnéville,FR,#ffd500,#ffffff,,0,6,
 1637,fc-dieppe,FC Dieppe,,FR,#f58113,#ffffff,,0,7,1637
-1638,fc-libourne-saint-seurin,FC Libourne-Saint-Seurin,Libourne,FR,#0a4ea2,#ffffff,:stade-jean-antoine-moueix,0,94,1638
+1638,fc-libourne-saint-seurin,FC Libourne-Saint-Seurin,Libourne,FR,#0a4ea2,#ffffff,:stade-jean-antoine-moueix,0,99,1638
 1639,es-thaon,ES Thaon,,FR,#f58113,#ffffff,,0,18,1639
 1640,fc-bayeux,FC Bayeux,,FR,#4b2e83,#ffffff,,0,3,
 1641,olympique-marcquois,Olympique Marcquois,,FR,#ffd500,#ffffff,,0,6,1641
@@ -4112,3 +4112,4 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 4110,asd-torres,ASD Torres,,IT,#7a1b2d,#ffffff,,0,1,4110
 4111,audace-cerignola,Audace Cerignola,,IT,#6cace4,#ffffff,,0,2,4111
 4112,union-brescia,Union Brescia,,IT,#6cace4,#ffffff,,0,1,4112
+4113,stade-poitevin-fc,Stade Poitevin,Poitiers|Stade Poitevin FC,FR,#0a4ea2,#ffffff,,0,6,

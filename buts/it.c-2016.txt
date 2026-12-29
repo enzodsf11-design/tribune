@@ -22,9 +22,9 @@ mud,Daniel Ciofani
 4j0,Matteo Brighi
 55sl,Filip Raicevic
 3371,Matteo Di Piazza
-_9wo,S. D'Alterio
+_9xv,S. D'Alterio
 5uqz,Francesco Giorno
-_9wp,F. Lorenzini
+_9xw,F. Lorenzini
 22ny,Cristian Galano
 mug,Stefano Del Sante
 3bmk,Simone Corazza
@@ -46,7 +46,7 @@ gw2,Simone Rizzato
 m9d,Michele Troiano
 72uo,Fabio Gerli
 4a0x,Tommy Maistrello
-_9wq,J. Rantier
+_9xx,J. Rantier
 2jru,Franco Lepore
 1d1j,Mario Pacilli
 17wi,Salvatore Caturano

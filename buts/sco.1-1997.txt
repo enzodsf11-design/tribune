@@ -49,7 +49,7 @@ _3pg,Eliphas Shivute
 9w7,Gerry Britton
 2k0,David Weir
 _2kd,Stéphane Adam
-32r,Philip Odonnell
+32r,Phil Odonnell
 ayv,Morten Wieghorst
 _318,Andy McLaren
 _w3,Paul Gascoigne

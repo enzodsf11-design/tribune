@@ -41,7 +41,7 @@ aiu2,Ísak Snær Thorvaldsson
 nstx,Markus Walker
 nbx2,Villum Berthelsen
 51jf,Jordi Vanlerberghe
-_bmm,Oskar Fenger
+_bnz,Oskar Fenger
 a3fg,Luis Binks
 9zx0,Ivan Milicevic
 b1an,Alexander Lind
@@ -59,10 +59,10 @@ n8yy,Robert
 78ad,Alex Král
 cfcc,Simon Colyn
 cpvr,Rami Al Hajj
-_bmn,Lucas Thorst Riisgaard
+_bo0,Lucas Thorst Riisgaard
 l2qq,Thapelo Maseko
 5l9q,Asger Sörensen
-_bmo,Marvin Nasnas
+_bo1,Marvin Nasnas
 owq8,Maher Carrizo
 e370,Osaze De Rosario
 b4w9,Ole Martin Kolskogen
@@ -72,19 +72,19 @@ b4w9,Ole Martin Kolskogen
 mzqn,Viktor Dadason
 dulp,Topi Keskinen
 irmg,Laurits Pedersen
-_bmp,Alex Ahl-Holmström
+_bo2,Alex Ahl-Holmström
 m9gt,Ismaïl Seydi
 7x90,Rasmus Kristensen
 fwh7,Max Ejdum
 dzi1,Gue-sung Cho
 9m1j,Magnus Jensen
-_bmq,Alexander Madsen
+_bo3,Alexander Madsen
 itlg,Villads Westh
 rveq,Malthe Hansen
 4cyc,Andreas Cornelius
 rzde,Adam Kleis-Kristoffersen
 dyvr,Magnus Knudsen
-_bmr,Jacob Bonde
+_bo4,Jacob Bonde
 c76b,Brynjar Ingi Bjarnason
 m31q,Jacob Ambaek
 5l9s,Jens Thomasen
@@ -99,8 +99,8 @@ bl85,Dalton Wilkins
 9yel,Teodor Berg Haltvik
 6v8b,Philip Billing
 bbr7,Tobias Bech
-_bms,Giulio
-_bmt,Kingsley Bimpong
+_bo5,Giulio
+_bo6,Kingsley Bimpong
 e2an,Julius Madsen
 rka7,John Batigi
 b1ul,Marko Divkovic
@@ -119,13 +119,13 @@ hkk6,Jacob Andersen
 mphz,Stefen Tchamche
 6aby,Nicklas Røjkjær
 jw0y,Juho Lähteenmäki
-_bmu,Julius Körkkö
+_bo7,Julius Körkkö
 jegy,Christian Jörgensen
 1wts,Rasmus Falk
 bmqq,Frederik Alves
 4awb,Daníel Leó Grétarsson
 jv9o,Hjalte Bidstrup
-_bmv,Davíd Aronsson
+_bo8,Davíd Aronsson
 mcop,Noah Markmann
 b7pd,Martin Sjølstad
 54g4,Ulrik Yttergård Jenssen

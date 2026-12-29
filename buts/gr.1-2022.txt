@@ -186,7 +186,7 @@ cnya,Bandiougou Fadiga
 dcrk,Nikolaos Athanasiou
 7lqs,Michaell Chirinos
 9mdz,Alexandros Malis
-1aql,Yann Gerard Mvila
+1aql,Yann Mvila
 57ba,Giannis Kargas
 2rp8,Georgios Valerianos
 4q9c,László Kleinheisler
@@ -228,7 +228,7 @@ c87s,Jeison Medina
 9fmr,Miguel Mellado
 4erk,Alexander Jeremejeff
 2m0q,Alfredo Mejía
-_avr,Dmitro Chigrinskiy
+_ax2,Dmitro Chigrinskiy
 aikd,Santiago Mosquera
 5i20,Juanpi
 2xfp,Praxitelis Vouros

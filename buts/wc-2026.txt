@@ -242,9 +242,9 @@ cpxm,Azzedine Ounahi
 1goy,Neymar
 9c8s,Charles De Ketelaere
 794o,Mikel Merino
-_blc,F. Torres
+_bmp,F. Torres
 5375,Yasser Ibrahim
-_bld,M. Attia
+_bmq,M. Attia
 2qje,Hossam Hassan
 7mmj,Cristian Romero
 8mr1,Gonzalo Montiel
@@ -253,7 +253,7 @@ dw5f,Enzo Fernández
 5mc2,Timothy Castagne
 1uyo,Ricardo Rodríguez
 ccgo,Julián Alvarez
-_ble,J. Lopez
+_bmr,J. Lopez
 asov,Morgan Rogers
 8uzf,Ezri Konsa
 aadb,Eberechi Eze

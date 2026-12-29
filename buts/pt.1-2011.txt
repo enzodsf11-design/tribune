@@ -6,10 +6,10 @@
 7fx,Marat Izmailov
 1q5u,Hulk
 yju,Vítor Silva
-_7qr,Anderson do Ó
+_7r7,Anderson do Ó
 2nz4,João Silva
 7km,Bruno Moraes
-_91h,Danilo Cintra
+_92d,Danilo Cintra
 1t6p,Éder
 ta6,João Vilela
 k0m,Cristian Săpunaru
@@ -21,9 +21,9 @@ ze1,Óscar Cardozo
 2qmm,Lorenzo Melgarejo
 2moe,Michel
 1rhl,Ivo Pinto
-_58v,Neca
+_58w,Neca
 qvb,Dady
-_91i,Cauê
+_92e,Cauê
 j63,André Cunha
 qsq,Cláudio
 14y7,Rafael Miranda
@@ -69,14 +69,14 @@ yqp,Paulo Vinícius
 1m7m,Nico Gaitán
 2y9a,Danilo Dias
 2elp,Freire
-_91j,Luis Figueroa
+_92f,Luis Figueroa
 2afp,Abdoulaye Ba
 17u2,Adrien Silva
 4ai,Hugo Leal
 a7i,Luisão
 l73,Diego Capel
 2flj,Elizeu
-_8nd,Wálter
+_8o6,Wálter
 u5u,Fredy Guarín
 3e8j,Luís Leal
 2miq,Siaka Bamba
@@ -84,7 +84,7 @@ u5u,Fredy Guarín
 17ta,Mateus Borges
 q4q,Steven Defour
 awf,Alan
-_91k,Ewerton
+_92g,Ewerton
 tx8,Vítor Gomes
 t3k,Daniel Carriço
 45y2,Roberto
@@ -92,7 +92,7 @@ t3k,Daniel Carriço
 2tgx,Rodrigo
 a4g,Nuno Assis
 2k14,Mario Rondón
-_91l,Douglas
+_92h,Douglas
 484y,Djaniny
 18xg,Marinho
 t9a,Matías Fernández
@@ -110,7 +110,7 @@ s1q,Javi García
 b2l,Paulo César
 1hle,Wíres
 ut8,Bédi Buval
-_7fq,Léo
+_7g0,Léo
 rqb,Ezequiel Garay
 pt4,Cristian Rodríguez
 awp,Briguel
@@ -129,7 +129,7 @@ i0c,Rui Duarte
 1lmj,Nemanja Matic
 2w7l,André Carrillo
 1tcs,John Ogu
-_7x5,Elvis
+_7xl,Elvis
 1ubw,Anderson Mineiro
 1lym,Rodrigo Galo
 l2c,Rolando
@@ -145,7 +145,7 @@ ap2,Custódio
 689,Marc Janko
 18yj,Castro
 1tcn,Maicon
-_91m,Michel Lugo
+_92i,Michel Lugo
 4kmf,Christian Irobiso
 l49,João Guilherme
 j66,Ricardo Batista
@@ -153,7 +153,7 @@ nx7,Ladji Keita
 mnq,Edinho
 13hi,Fernando
 11kr,Diogo Cunha
-_7wx,Roberto De Sousa
+_7xd,Roberto De Sousa
 q94,Tiago Targino
 hej,Bruno Amaro
 2jg5,Ney
@@ -161,7 +161,7 @@ hej,Bruno Amaro
 z6k,Márcio Mossoró
 2vuy,Zé Luís
 hzf,Bruno China
-_5ql,Toy
+_5qn,Toy
 17xj,Robson
 2f6n,Fidelis
 15jl,Cássio
@@ -186,7 +186,7 @@ viy,Nuno André Coelho
 16mt,Diego Barcellos
 jfb,Miguel Pedro
 21ib,Pedro Queirós
-_73v,Ânderson Polga
+_746,Ânderson Polga
 ufw,Arturo Álvarez
 13hz,Djalma
 3rhp,Rúben Ferreira

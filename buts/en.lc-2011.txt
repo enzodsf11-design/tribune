@@ -20,7 +20,7 @@ lkx,Jay Emmanuel-Thomas
 1evb,Ben Tozer
 1fyt,Paul Turnbull
 2wcd,Jack Compton
-_8ye,Ramón Nuñez
+_8zb,Ramón Nuñez
 afh,Michael Flynn
 mdq,Ross McCormack
 1nol,Mike Edwards
@@ -42,7 +42,7 @@ a7s,Chris Brown
 2tjd,Kyle Bennett
 3sla,Michael Richardson
 ahs,Mark Phillips
-_7vj,Gary Roberts
+_7vz,Gary Roberts
 29kr,Lee Novak
 2w72,Jack Hunt
 tsg,Doug Loft
@@ -58,7 +58,7 @@ qe7,Iain Hume
 jl4,Matt Mills
 83p,Paul Gallagher
 3dj6,Jeffrey Schlupp
-p64,Djombo Dany Gael Nguessan
+p64,Dany Nguessan
 stx,Scott Donnelly
 sk4,Joel Grant
 117s,Kayode Odejayi
@@ -66,7 +66,7 @@ sk4,Joel Grant
 117p,Steven Gillespie
 28l5,Stuart Beavon
 1fc1,Guillem Bauza
-_91d,Chris Shephard
+_929,Chris Shephard
 2eal,Yoann Arquin
 125l,Danny Whitaker
 1bjr,Ashley Grimes
@@ -82,7 +82,7 @@ xdu,Stephen Quinn
 1fwl,Chris Dagnall
 18cu,Andy Barcham
 2lo9,David Ball
-_91e,Stacy Long
+_92a,Stacy Long
 1htn,Michael Bostwick
 z7b,George Boyd
 cbr,Chris Beardsley
@@ -124,7 +124,7 @@ se1,Hamer Bouazza
 2tq,Tamika Mkandawire
 ajp,Chris Hackett
 128m,Mike Jones
-_91f,P. Picken
+_92b,P. Picken
 2tw,Lloyd Dyer
 364,Neil Danns
 17vs,Andy King
@@ -134,11 +134,11 @@ yr6,Radoslaw Majewski
 2l1z,Marvin Sordell
 z3o,Craig Forsyth
 w5c,Matt Harrold
-_91g,J. Kuffour
+_92c,J. Kuffour
 2sw,Shane Cansdell-Sherriff
 av9,Mark Wright
 w7g,Nicky Wroe
-_74p,Sylvain Ebanks-Blake
+_750,Sylvain Ebanks-Blake
 rvf,Nenad Milijas
 113i,Sam Vokes
 1g4c,Rubén Rochina
@@ -237,11 +237,11 @@ vye,Lucas Leiva
 od7,Adam Johnson
 lws,Edin Džeko
 elz,Samir Nasri
-_8nz,A. Johnson
+_8os,A. Johnson
 1wg5,Luca Scapuzzi
 4xw,Dorus de Vries
 te2,Jamie Darryl Ohara
-_8aa,S. Ward
+_8b2,S. Ward
 kdb,Sergio Agüero
 3ny,Kenny Miller
 jl8,Anthony Gerrard

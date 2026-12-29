@@ -258,7 +258,7 @@ wvy,Leandro
 2a9w,Dmitriy Polyanin
 178k,Luís Neto
 241b,Aslan Dudiev
-1aql,Yann Gerard Mvila
+1aql,Yann Mvila
 2d4m,Jucilei
 2xuj,Sergey Bryzgalov
 1l14,Kanu

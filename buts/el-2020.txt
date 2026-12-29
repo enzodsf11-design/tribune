@@ -451,7 +451,7 @@ iw4,Lior Refaelov
 31ay,Etzaz Hussain
 ci5o,Marcus Pedersen
 3moo,Ohi Omoijuanfo
-_ar9,O. Dadya
+_asl,O. Dadya
 69wr,Lukas Provod
 36hg,Nicolae Stanciu
 d1hx,Adolfo Gaich
@@ -579,10 +579,10 @@ jdn,Claudiu Keșerü
 3dwp,Caner Osmanpaşa
 3qiw,Fayçal Fajr
 1ton,Hakan Arslan
-_ara,Or Dadya
+_asm,Or Dadya
 2p42,Kerem Demirbay
 5c2s,Vladyslav Kochergin
-_arb,E. Nazaryna
+_asn,E. Nazaryna
 40qr,Ante Rebić
 69xu,Jonathan Bamba
 6vu3,Ondrej Lingr
@@ -648,7 +648,7 @@ xde,Jan Vertonghen
 3n2w,Giovanni Di Lorenzo
 2egk,Bruno Martins Indi
 4l3r,Taras Kacharaba
-_arc,Abdulla Yusuf Helal
+_aso,Abdulla Yusuf Helal
 5dwm,Niklas Dorsch
 8jq0,Martin Hongla
 4zob,Cristian Benavente
@@ -726,7 +726,7 @@ a19i,Joe Aribo
 3djz,Andreas Bouchalakis
 ve7,Mathieu Valbuena
 8219,Ibrahim Sangaré
-1aql,Yann Gerard Mvila
+1aql,Yann Mvila
 22hh,Youssef El Arabi
 7299,Georgios Masouras
 53dm,Michel Aebischer

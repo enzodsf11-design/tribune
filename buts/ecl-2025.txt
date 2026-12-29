@@ -141,7 +141,7 @@ e6uf,Aleksey Shalashnikov
 8e3m,Greg Walters
 afkc,Dylan Rees
 bqn3,Carlo Zammit Lonardelli
-cxy2,Charles Mmombwa
+cxy2,Kokola Charles William Mmombwa
 7k1g,Aldayr Hernández
 fdcr,Nathan Wood
 g0l3,James Crole
@@ -817,7 +817,7 @@ iel4,Pedro Henrique
 ez04,Marko Lazetić
 8o9c,Waldo Rubio
 5n4z,Riad Bajic
-_bhv,Ledes Gustavo
+_bj8,Ledes Gustavo
 7ovx,Djordje Ivanovic
 dkzg,Yerson Chacón
 4esx,Marcus Rohdén
@@ -916,7 +916,7 @@ oln8,Bob Nii Armah
 9asl,Jaakko Oksanen
 fnyl,Tyrick Mitchell
 o8b6,Samir El Mourabet
-_bhw,S. Pilios
+_bj9,S. Pilios
 57ct,Filip Jagiello
 jv8q,Yannick Agnero
 5wcy,Augusto Batalla

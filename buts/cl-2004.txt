@@ -1,7 +1,7 @@
-_6qq,Alex
-_6s3,Vicente
+_6qu,Alex
+_6s7,Vicente
 _yu,Rubén Baraja
-_5ke,Adriano
+_5kg,Adriano
 6lw,Deco
 5r1,Chris Sutton
 437,Ludovic Giuly
@@ -9,7 +9,7 @@ _5ke,Adriano
 37s,Clarence Seedorf
 1gbn,Nelson González
 9jn,Frode Johnsen
-_6oz,Cris
+_6p3,Cris
 30d,Pierre-Alain Frau
 2mn,Ruud van Nistelrooy
 2fs,John Terry
@@ -37,11 +37,11 @@ c7h,Mert Nobre
 _1yy,Roberto Carlos
 4g2,Mauro Camoranesi
 2h,Zé Roberto
-_5dv,Ieroklis Stoltidis
+_5dw,Ieroklis Stoltidis
 7h8,Tomas Jun
 4b8,Michael Essien
 2gk,Sylvain Wiltord
-_6kr,Diogo Rincón
+_6ku,Diogo Rincón
 tv,Andriy Voronin
 _h6,Jens Nowotny
 2f0,Florin Cernat
@@ -64,7 +64,7 @@ ej1,Vágner Love
 2f2,Freddie Ljungberg
 _2rh,Roar Strand
 4yc,Javier Chevantón
-_5cw,Yiannis Okkas
+_5cx,Yiannis Okkas
 12t,Michael Owen
 4hb,Roque Júnior
 16k,Wesley Sonck
@@ -89,21 +89,21 @@ _3w7,John de Jong
 _3le,Emmanuel Olisadebe
 2gp,Pascal Cygan
 7ek,Oleg Iachtchouk
-_56t,Daniel Jensen
+_56u,Daniel Jensen
 fvs,DaMarcus Beasley
 2ot,Alan Thompson
 3d4,Arjen Robben
 5f5,Selçuk Şahin
 47p,Florent Malouda
 hjy,Nilmar
-_5ph,Lukáš Zelenka
+_5pj,Lukáš Zelenka
 _1z9,Jorge Andrade
 4lk,Vincenzo Montella
 3b5,Alessandro Del Piero
 5re,Gabriel Schürrer
 jw4,Ayila Yussuf
 bvw,Maris Verpakovskis
-_6tq,Barukh Dego
+_6tu,Barukh Dego
 c9i,Daniël de Ridder
 2mj,Gary Neville
 44o,Mahamadou Diarra
@@ -113,14 +113,14 @@ es,Claudio Pizarro
 eo,Torsten Frings
 _3xq,Predrag Đorđević
 7hi,Radoslav Kovac
-_5e3,Traianos Dellas
+_5e4,Traianos Dellas
 7k6,Maksim Shatskikh
 2dy,John Hartson
 _32s,Valérien Ismaël
 3cp,André Ooijer
 4ij,Bernardo Corradi
 37u,Marco Di Vaio
-_5do,Michalis Konstantinou
+_5dp,Michalis Konstantinou
 _4t3,Thorstein Helstad
 7ck,Rudi Skacel
 4u3,Fabrice Pancrate
@@ -131,25 +131,25 @@ _4t1,Erik Hoftun
 3do,Robin van Persie
 1ky,Nelson Valdez
 2ij,Damien Duff
-_6in,Diego
+_6iq,Diego
 bil,Julius Aghahowa
 7l8,Dimitrios Papadopoulos
 _a5,Markus Münch
 7id,Lucian Sânmărtean
 el4,Sylvain Idangar
-_6l4,Bryan Bergougnoux
+_6l8,Bryan Bergougnoux
 2lo,Rivaldo
 394,Florent Sinama-Pongolle
 2s5,Neil Mellor
 2ed,Steven Gerrard
 42u,Gaël Givet
-_6ok,Maicon
+_6oo,Maicon
 6ur,Emmanuel Adebayor
 _3c0,Ronaldo
 18f,Juan
 1q,Marko Babic
 _3vp,Tomáš Galásek
-_6hj,Nicolae Mitea
+_6hm,Nicolae Mitea
 1r,Michael Ballack
 66e,Luis García
 2hg,John Arne Riise
@@ -157,11 +157,11 @@ pj,Dietmar Hamann
 5sq,Iván Helguera
 2gy,Kolo Touré
 2mq,Hernán Crespo
-_65v,Belletti
+_65x,Belletti
 k9j,Maxi López
 7kr,Ricardo Costa
 _1b,Johan Micoud
-_6tr,Jérémy Berthod
+_6tv,Jérémy Berthod
 2fv,Frank Lampard
 376,David Trezeguet
 _3ag,Jorge Costa

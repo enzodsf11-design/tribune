@@ -1,4 +1,4 @@
-_7ap,Cephas Chimedza
+_7az,Cephas Chimedza
 a1r,Igor de Camargo
 a1t,Vincent Euvrard
 e7k,Aloys Nong
@@ -18,7 +18,7 @@ emg,Milos Maric
 tmc,Vadis Odjidja-Ofoe
 mmc,Cyril Théréau
 tbk,Joseph Akpala
-_4vc,Bart Goor
+_4vd,Bart Goor
 bit,Milan Jovanovic
 1ffo,Matías Suárez
 e7m,Anthony Portier
@@ -29,12 +29,12 @@ c9c,Dániel Tőzsér
 5al,Karel Adriaan Roby Korneel Dhaene
 18dm,Teddy Chevalier
 7fv,Karel Geraerts
-_83a,Daniel Chávez
+_843,Daniel Chávez
 uj0,Randall Azofeifa
 3c3,Jelle Van Damme
 hgj,Franck Berrier
 7ek,Oleg Iachtchouk
-_83b,Moussa Koita
+_844,Moussa Koita
 a2v,Jonas Ivens
 260,Ibrahima Sidibé
 5f9,Marcel Mbayo
@@ -50,10 +50,10 @@ o3x,Jonathan Wilmet
 22c5,Romelu Lukaku
 fpb,Sanharib Malki
 ya0,Abdul-Yakuni Iddi
-_7b3,Ebrahima Ibou
+_7bd,Ebrahima Ibou
 h9l,Fabien Camus
 a9p,Rachid Farssi
-t7l,Ernest Webnje Nfor
+t7l,Ernest Nfor
 lgw,Leon Benko
 onk,Guillaume Gillet
 16k,Wesley Sonck
@@ -67,21 +67,21 @@ wzg,Jelle Vossen
 q4s,Roland Juhász
 12qh,Christian Benteke
 wrg,Ivan Perišić
-_83c,Bavon Tshibuabua
-_6y6,Dawid Janczyk
+_845,Bavon Tshibuabua
+_6yh,Dawid Janczyk
 gs5,Grégory Christ
 z2n,Geoffrey Mujangi Bia
 7es,Sherjill MacDonald
-_83d,Felipe
+_846,Felipe
 i37,Ondrej Mazuch
 oio,Oleksandr Yakovenko
 1jzr,Ronald Vargas
 mjo,Dorge Kouemaha
 ive,Elyaniv Barda
-_7an,Alexandre
-_7wb,Cris Makiese
+_7ax,Alexandre
+_7wr,Cris Makiese
 7wk,Bernt Evens
-_6xa,Adnan Mravac
+_6xl,Adnan Mravac
 eaa,Giuseppe Rossini
 zpq,Boubacar Dialiba
 x65,Torben Joneleit
@@ -93,7 +93,7 @@ qcu,Hassan El Mouataz
 k7m,David Vandenbroeck
 9yk,Alessandro Cordaro
 alr,Jimmy Hempte
-_6zw,Dieter Dekelver
+_707,Dieter Dekelver
 1z44,Mats Rits
 b03,Antolín Alcaraz
 wpl,Tom De Sutter
@@ -102,43 +102,43 @@ a3u,Bram Vandenbussche
 7ga,Kevin Roelandts
 1lc4,Bojan Bozovic
 ut4,Joachim Mununga
-_7wd,Romeo Van Dessel
-_83e,Gohi Bi Cyriac
-_70z,Majid Oulmers
+_7wt,Romeo Van Dessel
+_847,Gohi Bi Cyriac
+_71a,Majid Oulmers
 1270,Roberto Rosales
 vpo,Steven De Petter
 lb6,Damir Mirvic
 1e49,Stefan Nikolic
 a35,Mohamed Messoudi
 kcn,Ludwin Van Nieuwenhuyze
-_83f,Hervé Onana
-_6n4,Tosin Dosunmu
+_848,Hervé Onana
+_6n8,Tosin Dosunmu
 1bqh,Joeri Dequevy
 r1j,Axel Witsel
 fdl,Jurgen Sierens
-_7ae,Mohamed Dahmane
+_7ao,Mohamed Dahmane
 ghn,Jugoslav Lazic
 a9g,Peter Delorge
-_7ay,Vuza Nyoni
+_7b8,Vuza Nyoni
 rt9,Nebojsa Pavlovic
 hwl,Steffen Ernemann
 abc,Bernd Thijs
 qzz,Elimane Coulibaly
 1xq8,Yassine El Ghanassy
 c83,Jonathan Legear
-_70g,Nicolás Frutos
+_70r,Nicolás Frutos
 tn2,Ryan Donk
 52v9,Tiago Silva
 wy7,Brecht Capon
-_7n7,Marc Wagemakers
+_7nh,Marc Wagemakers
 1cdo,Nils Schouterden
 e9v,Issame Charaï
 7fq,Hans Cornelis
 wm3,Nabil Dirar
-_83g,Cédric Ciza
-_7w1,João Carlos
+_849,Cédric Ciza
+_7wh,João Carlos
 qux,Ibrahima Gueyé
-_83h,Moussa Traoré
+_84a,Moussa Traoré
 uye,Dejan Kelhar
 9yo,Davy De Beule
 12on,Nikita Rukavytsya
@@ -147,28 +147,28 @@ xxz,Yoav Ziv
 1zoo,Reynaldo
 a97,Koen Daerden
 wjx,Yoni Buyens
-_617,Joris Van Hout
+_619,Joris Van Hout
 q4q,Steven Defour
-_70v,Mahamadou Kéré
+_716,Mahamadou Kéré
 aqd,Tony Sergeant
 mso,Gunther Vanaudenaerde
-_7ag,Olivier Doll
+_7aq,Olivier Doll
 1whf,Kevin De Bruyne
 wz3,Sven Kums
-_7mx,Ederson
+_7n7,Ederson
 1hxt,Emil Lyng
 h8i,Laurent Ciman
 dqk,Sébastien Pocognoli
-_702,Orlando
+_70d,Orlando
 1qel,Jarno Molenberghs
-_83i,Glenn Van Asten
-_56j,Tom Soetaers
+_84b,Glenn Van Asten
+_56k,Tom Soetaers
 _4r5,Tomo Šokota
 qts,Maxime Biset
-_83j,Samuel Yeboah
+_84c,Samuel Yeboah
 2z9a,Liliu
 608,Ivan Leko
-_6op,Luigi Pieroni
+_6ot,Luigi Pieroni
 fns,Steve Colpaert
 mai,Tomislav Mikulic
 1fna,Cheikhou Kouyaté

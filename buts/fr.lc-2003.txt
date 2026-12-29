@@ -1,0 +1,45 @@
+_50t,Cyril Rool
+48n,John Utaka
+_4zl,David Hellebuyck
+4cw,Jean Makoun
+473,Nicolas Marin
+dfw,Lilian Compan
+4cr,Philippe Brunel
+_5hq,Christophe Meslin
+48z,Mario Yepes
+464,Jérémy Mathieu
+46t,Yann Lachuer
+326,Djibril Cissé
+46m,Philippe Mexès
+_2kz,Laurent Peyrelade
+ig1,Johann Charpenet
+_4d2,Philippe Celdran
+_36,Florian Maurice
+49j,Kelly Berville
+376w,Christiansen Gauthier
+_6ky,Malik Hebbar
+_1c2,Wilson Oruma
+30d,Pierre-Alain Frau
+_3ge,Mickaël Pagis
+_5nt,Fabrice Jau
+49b,Viorel Moldovan
+d3x,Yohan Hautcoeur
+37o,Bonaventure Kalou
+_1e1,Patrice Carteron
+49d,Grégory Pujol
+45t,Sylvain Monsoreau
+
+20031216,10,7,0,44,,0;0,86,,1
+20031217,5,3,1,24,,2;0,59,,3;1,62,,4;1,73,,5;0,90,,6
+20031217,6,15,0,78,,7
+20031217,9,36,0,119,,8
+20031217,17,1,0,43,,9
+20031217,22,14,1,3,,a;1,27,,b;1,65,,c
+20031217,29,32,0,95,,d;1,114,,e;0,116,,d;0,119,,f
+20031217,41,18,1,15,,g;0,17,,h;0,48,,i;0,88,,j
+20040113,10,17,1,17,,k;1,23,,l;1,62,,m;1,65,,l
+20040114,3,6,0,31,,n;0,53,p,5
+20040114,29,9,1,63,,o;0,65,,p
+20040114,41,14,1,86,,q
+20040204,3,17,0,18,,r;0,22,,5;1,42,,9;1,61,,k;1,104,,k
+20040417,9,17,0,13,,s;1,18,,t

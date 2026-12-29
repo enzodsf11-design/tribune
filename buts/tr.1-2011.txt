@@ -4,7 +4,7 @@ by6,Aristide Bancé
 1cjn,Álvaro Domínguez
 3vzd,Ehiosun Ekigho
 uj0,Randall Azofeifa
-_5r7,Burak Özsaraç
+_5r9,Burak Özsaraç
 19s5,Diego Ângelo
 7kw,Hugo Almeida
 14by,Batuhan Karadeniz
@@ -50,17 +50,17 @@ t3l,Cristian Riveros
 7f9,Zurab Khizanishvili
 moz,Ergün Teber
 y9a,Veselin Minev
-_7oz,Beto
+_7p9,Beto
 19ev,Erdem Özgenç
 17m8,Kagan Söylemezgiller
-_8ol,Morten 'Duncan' Rasmussen
+_8pe,Morten 'Duncan' Rasmussen
 ks8,Tomas Sivok
 ge5,Filip Holosko
 ucl,Caner Erkin
 2f0,Florin Cernat
 14ac,Doka Madureira
 un3,André Moritz
-_621,Simão
+_623,Simão
 1tt7,Soner Aydoğdu
 gac,Jan Rajnoch
 12ge,Michael Eneramo
@@ -88,7 +88,7 @@ ypw,Serdar Aziz
 t3u,Aykut Demir
 1u6v,Oktay Delibalta
 q2l,Isaac Promise
-_8og,Ali Kuçik
+_8p9,Ali Kuçik
 yq4,Özer Hurmaci
 m7b,Stanislav Sestak
 3dlg,Ahmet İlhan Özek
@@ -106,7 +106,7 @@ kz,Deniz Barış
 t7m,Ali Zitouni
 it7,Samuel Holmén
 1w6u,Veysel Sarı
-_839,Prince Tagoe
+_842,Prince Tagoe
 5io,Yalçın Ayhan
 17nv,Yiğit Gökoğlan
 1dr,Halil Altıntop
@@ -123,7 +123,7 @@ rey,Murat Yıldırım
 8b,Fabian Ernst
 5nb,Egemen Korkmaz
 1no,Erdal Kilicaslan
-_7p2,Remzi Kaçar
+_7pc,Remzi Kaçar
 smb,Ilhan Parlak
 5fy,Ali Tandoğan
 6p4,Ekrem Eksioglu
@@ -152,7 +152,7 @@ qn7,Milan Cerny
 v90,Gustavo Colman
 1llk,Wissem Ben Yahia
 d84,Mehmet Topuz
-_92j,Edu
+_93f,Edu
 17ly,Sefa Yılmaz
 dh5,Hakan Özmert
 1zv,Elyasa Süme
@@ -195,7 +195,7 @@ uwr,Marek Sapara
 1g5b,Serol Demirhan
 5o2,Ugur Boral
 qzu,Volkan Yaman
-_6pe,Silvino
+_6pi,Silvino
 q2q,Erhan Güven
 i9m,Erkan Zengin
 19e5,Eren Güngör

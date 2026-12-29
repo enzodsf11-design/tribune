@@ -1,9 +1,9 @@
 1qf2,Lukasz Skorupski
-_8x9,Mariusz Przybylski
+_8y6,Mariusz Przybylski
 442b,Arkadiusz Milik
-_6od,Andradina
-_83t,Mouhamadou Traoré
-_6xu,Grzegorz Bonin
+_6oh,Andradina
+_84m,Mouhamadou Traoré
+_6y5,Grzegorz Bonin
 1v8n,Donald Djousse
 zef,Kebba Ceesay
 iyk,Bartosz Slusarski
@@ -12,23 +12,23 @@ zlc,Vojo Ubiparip
 j55,Fabian Pawela
 my8,Dawid Plizga
 1hrq,Alexis Norambuena
-_7v3,Sebastian Dudek
+_7vj,Sebastian Dudek
 wsu,Lukasz Broz
 msm,Przemyslaw Kazmierczak
 _43f,Danijel Ljuboja
 qkg,Pavol Stano
-_83r,Maciej Szmatiuk
+_84k,Maciej Szmatiuk
 yfl,Maor Melikson
-_7hj,Tzvetan Genkov
+_7ht,Tzvetan Genkov
 1cyl,Daniel Golebiewski
 pf7,Piotr Wisniewski
 3j4n,Pawel Wszolek
 smu,Jacek Kielb
 3a2x,Maciej Makuszewski
-_6e2,Róbert Jež
+_6e5,Róbert Jež
 2raa,Rubén Jurado
 33o1,Arkadiusz Wozniak
-_8x4,Mehdi Ben Dhifallah
+_8y1,Mehdi Ben Dhifallah
 4lzo,Mariusz Rybicki
 msi,Lukasz Tralka
 3dsp,Lukasz Teodorczyk
@@ -44,12 +44,12 @@ jva,Vladimer Dvalishvili
 7y4,Ivica Iliev
 pkq,Wojciech Kedziora
 529z,Aléx Bruno
-_98y,Ricardinho
+_9a0,Ricardinho
 1lmn,Dominik Furman
 l0j,Miroslav Radovic
-_7bd,Robert Kolendowicz
+_7bn,Robert Kolendowicz
 2dj8,Waldemar Sobota
-_98z,Kamil Adamek
+_9a1,Kamil Adamek
 bi7,Tomasz Frankowski
 pwq,Tomasz Brzyski
 25j9,Arkadiusz Piech
@@ -58,10 +58,10 @@ pku,Tomasz Podgorski
 11ap,Adam Danch
 abw,Marcin Zewlakow
 g13,Maciej Korzym
-_990,Damian Chmiel
+_9a2,Damian Chmiel
 n0q,Mariusz Zganiacz
 zdk,Szymon Pawlowski
-_7va,Jakub Smektała
+_7vq,Jakub Smektała
 r4h,Tomasz Wrobel
 l19,Tomasz Jodlowiec
 2by1,Lukasz Gikiewicz
@@ -75,7 +75,7 @@ prc,Pawel Sobolewski
 pfo,Piotr Cwielong
 iuj,Aleksander Kwiek
 1hfi,Préjuce Nakoulma
-_6yf,Łukasz Garguła
+_6yq,Łukasz Garguła
 25id,Jakub Kosecki
 psc,Pawel Buzala
 4n1i,Patryk Wolski
@@ -83,14 +83,14 @@ psc,Pawel Buzala
 oxm,Marcin Kaczmarek
 z1j,Maciej Dabrowski
 1qey,Mateusz Machaj
-_991,Kamil Wacławczyk
+_9a3,Kamil Wacławczyk
 cks,Sebastian Mila
 qg9,Rok Elsner
-_7bs,Rafał Boguski
+_7c2,Rafał Boguski
 _41t,Grzegorz Rasiak
-_8x7,Liran Cohen
+_8y4,Liran Cohen
 1628,Michal Pazdan
-_992,Adrian Basta
+_9a4,Adrian Basta
 1ta,Emil Noll
 2gzw,Artur Lenartowski
 1hp2,Fernando Cuerda
@@ -100,7 +100,7 @@ wwb,Matej Izvolt
 14dr,Grzegorz Kuswik
 1dn4,Pavel Sultes
 ox9,Rafal Murawski
-_993,Kacper Łazaj
+_9a5,Kacper Łazaj
 iyo,Jakub Rzezniczak
 15gu,Damian Zbozien
 pso,Lukasz Piatek
@@ -113,11 +113,11 @@ zrz,Vlastimir Jovanovic
 n01,Lukasz Madej
 16ch,Cristian Díaz
 yv5,Tomasz Kupisz
-_573,Ebi Smolarek
+_574,Ebi Smolarek
 _419,Andrzej Niedzielan
 337z,Bartosz Bereszyński
 13m1,Krzysztof Maczynski
-_994,Osman Chávez
+_9a6,Osman Chávez
 mzr,Adrian Budka
 16fg,Deleu
 1qmg,Costa Nhamoinesu
@@ -125,23 +125,23 @@ mzr,Adrian Budka
 qr8,Aleksandar Tunchev
 3q1q,Mateusz Zachara
 1lmi,Wojciech Luczak
-_60t,Adrian Sikora
+_60v,Adrian Sikora
 411k,Krystian Nowak
-_995,Miłosz Przybecki
+_9a7,Miłosz Przybecki
 1qp5,Bartosz Rymaniak
 3akj,Bartlomiej Pawlowski
 prh,Marek Wasiluk
 148x,Iñaki Astiz
-_8lk,Tadas Kijanskas
-_6gt,Błażej Telichowski
+_8md,Tadas Kijanskas
+_6gw,Błażej Telichowski
 iym,Marek Sokolowski
 2rta,Marcin Kaminski
 _3k0,Marcin Baszczyński
 111s,Kasper Hämäläinen
-_6y9,Tomasz Zahorski
-_6g7,Piotr Brożek
+_6yk,Tomasz Zahorski
+_6ga,Piotr Brożek
 3vev,Tomas Docekal
-_7v5,Adam Banaś
+_7vl,Adam Banaś
 iur,Marek Zienczuk
 149c,Mindaugas Panka
 1ef7,Dani Quintana
@@ -157,12 +157,12 @@ oxl,Pawel Golanski
 49s5,Filip Starzynski
 _3ll,Radosław Sobolewski
 sc7,Marcin Robak
-_60g,Ireneusz Jeleń
+_60i,Ireneusz Jeleń
 1dnz,Artis Lazdins
 2rdw,Adrian Blad
-_996,Đorđe Čotra
+_9a8,Đorđe Čotra
 pfz,Lukasz Janoszka
-_997,Rudolf Urban
+_9a9,Rudolf Urban
 4lzh,Veljko Batrovic
 1qbt,Tomasz Holota
 3o2e,Adrian Rakowski
@@ -172,22 +172,22 @@ nmf,Daniel Sikorski
 2la4,Piotr Malarczyk
 ox6,Bartosz Lawa
 lke,Ivica Vrdoljak
-_7n2,Emmanuel Sarki
+_7nc,Emmanuel Sarki
 5jeg,Seweryn Michalski
 _1e6,Piotr Reiss
 tjf,Patryk Malecki
-_6yi,Hernâni
-_8wz,Tomasz Górkiewicz
+_6yt,Hernâni
+_8xw,Tomasz Górkiewicz
 54zj,Przemyslaw Frankowski
 1nys,Maciej Malkowski
 3aai,Bartosz Kopacz
 qm3,Aleksandar Todorovski
 46io,Princewill Okachi
-_844,Bartłomiej Bartosiak
-_998,Kamil Poźniak
+_84x,Bartłomiej Bartosiak
+_9aa,Kamil Poźniak
 3atk,Mateusz Matras
 2t6p,Mateusz Mozdzen
-_7vc,Marcin Wodecki
+_7vs,Marcin Wodecki
 wu2,Piotr Grzelczak
 2i7d,Michal Kucharczyk
 333b,Mateusz Mak
@@ -195,15 +195,15 @@ qqb,Dalibor Stevanovic
 2afm,Pawel Oleksy
 4qi1,Radoslaw Murawski
 2qi1,Sylwester Patejuk
-_999,Tomasz Chałas
+_9ab,Tomasz Chałas
 r1v,Bartlomiej Konieczny
-_83k,Szymon Sawala
+_84d,Szymon Sawala
 1qc8,Pavol Cicman
-_72x,Michael Bemben
-_6ej,Eric Mouloungui
-_586,Ivan Đurđjević
+_738,Michael Bemben
+_6em,Eric Mouloungui
+_587,Ivan Đurđjević
 333c,Michal Mak
-_99a,Paweł Tarnowski
+_9ac,Paweł Tarnowski
 2e2o,Sergei Mosnikov
 
 20120817,1118,1143,0,21,c,0;1,68,,1;1,81,,2

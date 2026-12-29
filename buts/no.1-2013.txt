@@ -2,65 +2,65 @@ x8l,Mike Jensen
 _4u1,Morten Berre
 1kkr,Jo Inge Berget
 2y5q,Martin Linnes
-_6b2,Jan Gunnar Solli
-_9a1,Agnaldo
-_6bt,Øyvind Hoås
-_7kg,Christian Brink
+_6b5,Jan Gunnar Solli
+_9b3,Agnaldo
+_6bw,Øyvind Hoås
+_7kq,Christian Brink
 z7a,Ernest Asante
 1bgh,Aleksandar Prijovic
-_94k,Thomas Bendiksen
+_95g,Thomas Bendiksen
 4k2q,Leke James
-_8sg,Lars Fuhre
+_8t9,Lars Fuhre
 pdn,Patrik Ingelsten
 xq2,Daniel Bamberg
 tf3,Amin Soleiman Askar
-_6w7,Alexander Mathisen
+_6wi,Alexander Mathisen
 2p13,Herolind Shala
-_6wt,Bjørnar Holmvik
+_6x4,Bjørnar Holmvik
 2pqc,Sidy Sagna
 2x2x,Gustav Valsvik
-_9a2,Kenneth Sola
-_6tr,Jérémy Berthod
+_9b4,Kenneth Sola
+_6tv,Jérémy Berthod
 3535,Daniel Chima Chukwu
 46oa,Zlatko Tripic
 112s,Martin Pusic
 4ckt,Bård Finne
-_7s8,Birkir Sævarsson
-_94f,Markus Jonsson
+_7so,Birkir Sævarsson
+_95b,Markus Jonsson
 wel,Lars Christopher Vilsvik
 2loe,Abdisalam Ibrahim
 52b4,Nana Boateng
-_4y4,Rune Bolseth
+_4y5,Rune Bolseth
 111w,Riku Riski
 2ec5,Giancarlo González
 1ye4,Håvard Storbæk
 kn9,Jone Samuelsen
 9jn,Frode Johnsen
-_94n,George White
+_95j,George White
 3dxi,Fredrik Ulvestad
-_7kr,Peter Larsen
+_7l1,Peter Larsen
 152x,Matthías Vilhjálmsson
 1kqi,Malick Mané
 51d8,Abderrazak Hamdallah
 3dbe,Magnus Stamnestrø
 vw4,Mounir Hamoud
-_8si,Michael Haukås
+_8tb,Michael Haukås
 359p,Martin Ovenstad
 2ev6,John Chibuike
 3wf5,Veton Berisha
 2rpw,Torgeir Børven
-_9a3,Gudmund Kongshavn
-_8rx,Magnus Andersen
+_9b5,Gudmund Kongshavn
+_8sq,Magnus Andersen
 27wk,Remi Johansen
 dyr,Mattias Moström
 _4u4,Espen Hoff
 wag,Tommy Høiland
 qp3,Erik Huseklepp
-_8sl,Mats Kaland
-_5jt,Trond Olsen
+_8te,Mats Kaland
+_5jv,Trond Olsen
 st7,Joona Toivio
 27ul,Rolf Daniel Vikstøl
-_7ki,Glenn Andersen
+_7ks,Glenn Andersen
 4b77,Kristoffer Larsen
 1xh1,Gudmundur Kristjánsson
 1clj,Borek Dockal
@@ -68,36 +68,36 @@ _7ki,Glenn Andersen
 9jp,Azar Karadas
 1kab,Zdenek Ondrasek
 qqk,Jaroslaw Fojut
-_7sd,Fredrik Carlsen
+_7st,Fredrik Carlsen
 2df8,Fredrik Gulbrandsen
-_8sa,Henrik Furebotn
-_8gv,Marius Helle
+_8t3,Henrik Furebotn
+_8hn,Marius Helle
 ael,Bjørn Helge Riise
 _4t3,Thorstein Helstad
 3v1o,Fredrik Torsteinbø
-_8sf,Steinþór Þorsteinsson
+_8t8,Steinþór Þorsteinsson
 zhy,Nicki Bille Nielsen
 1vhz,Alexander Søderlund
 ab5,Indridi Sigurdsson
 kn3,Johan Bjørdal
-_8v6,Benjamin Sulimani
+_8vz,Benjamin Sulimani
 1bw3,Ola Kamara
 9jy,Øyvind Storflor
-_6wm,Kristján Sigurðsson
+_6wx,Kristján Sigurðsson
 ka3,Péter Kovács
 27w3,Fredrik Berge
 123t,Adem Güven
 3xoh,Kristoffer Haraldseid
-_7hg,Bojan Zajić
-_8hi,Tom Breive
-_9a4,Nicolaj Høgh
-_5jv,Martin Wiig
+_7hq,Bojan Zajić
+_8ia,Tom Breive
+_9b6,Nicolaj Høgh
+_5jx,Martin Wiig
 1266,Erling Knudtzon
-_7sa,Pálmi Pálmason
+_7sq,Pálmi Pálmason
 4oe1,Fredrik Oldrup Jensen
 vw0,Tore Reginiussen
 126o,Mohammed Fellah
-_5ws,Kristofer Hæstad
+_5wu,Kristofer Hæstad
 lbw,Morten Moldskred
 1iyh,Dusan Cvetinovic
 25x7,David Myrestam
@@ -105,62 +105,62 @@ srh,Simen Brenne
 1zvd,Adama Diomande
 55lz,Aaron Olanare
 sb7,Jarl André Storbaek
-_8h2,Michael Barrantes
+_8hu,Michael Barrantes
 vw9,Jo Nymo Matland
-_94p,Aleksander Solli
+_95l,Aleksander Solli
 1kcb,Alejandro Castro
 2mnr,Bismar Acosta
 4ib0,Sondre Tronstad
 1chy,Jan Lecjaks
-_8s6,Edvard Skagestad
+_8sz,Edvard Skagestad
 1muq,Christian Gytkjær
 1feg,Daniel Mojsov
-_7se,Makhtar Thioune
-_81h,Jesper Mathisen
-_6b1,Helge Haugen
+_7su,Makhtar Thioune
+_81x,Jesper Mathisen
+_6b4,Helge Haugen
 40f8,Kristoffer Barmen
 1omo,Anders Østli
 9uv,Markus Heikkinen
-_94g,Tor Øyvind Hovda
+_95c,Tor Øyvind Hovda
 wab,Mikkel Vendelbo
-_7s6,Aksel Skjølsvik
+_7sm,Aksel Skjølsvik
 27wv,Pål André Helland
 ydz,Tobias Mikkelsen
 2a4l,Magnar Ødegaard
 104d,King Gyan
 2xbn,Thomas Drage
-_81a,Tor Andreassen
+_81q,Tor Andreassen
 wb7,Even Hovland
 d3n,Magne Hoseth
 290b,Hakon Skogseid
 kdy,Petter Vaagan Moen
-_7kl,Johan Andersson
+_7kv,Johan Andersson
 zkw,Steven Lennon
 6kf,Frode Kippe
 31ay,Etzaz Hussain
 438v,Mats Møller Dæhli
-_7s2,André Danielsen
+_7si,André Danielsen
 37ez,Elbasan Rashani
 1c37,Claes Kronberg
 400k,Mohamed Elyounoussi
 25n8,Flamur Kastrati
-_8s9,Snorre Krogsgård
+_8t2,Snorre Krogsgård
 tfp,Steffen Nystrøm
 1kqv,Joakim Våge Nilsen
-_6wr,Erik Mjelde
+_6x2,Erik Mjelde
 1bug,Stefan Johansen
-_815,Daniel Arnefjord
+_81l,Daniel Arnefjord
 hwl,Steffen Ernemann
 2x2w,Jonas Svensson
 qf1,Christian Grindheim
 3v8a,Niklas Gunnarsson
-_4w0,André Muri
-_9a5,Mahatma Otoo
-_8sb,Vegard Aanestad
+_4w1,André Muri
+_9b7,Mahatma Otoo
+_8t4,Vegard Aanestad
 2x2q,Emil Jonassen
 5ry6,Håkon Lorentzen
-_94t,Þórarinn Valdimarsson
-_7kh,Vidar Nisja
+_95p,Þórarinn Valdimarsson
+_7kr,Vidar Nisja
 31c8,Steve Clark
 1bqx,Ulrik Flo
 1bvq,Vegard Forren
@@ -169,13 +169,13 @@ _7kh,Vidar Nisja
 4qv,Mikael Dorsin
 2g16,Jón Dadi Bödvarsson
 2b2r,Stian Ringstad
-_817,Demar Phillips
-_9a6,Dane Richards
+_81n,Demar Phillips
+_9b8,Dane Richards
 1r29,Craig Henderson
 4rib,Nicolai Næss
 39nl,Fredrik Brustad
 3vhb,Gustav Wikheim
-_9a7,Francisco Santos
+_9b9,Francisco Santos
 xo4,Thomas Sörum
 c2j,Daniel Berg Hestad
 4k2e,Franck Boli
@@ -189,18 +189,18 @@ c2j,Daniel Berg Hestad
 40av,Babacar Sarr
 3ly,Markus Berger
 ejw,Franck Dja Djédjé
-_6wp,Geir Fevang
+_6x0,Geir Fevang
 3x64,Yaya Sané
 4j25,Badou Ndiaye
 51h1,Mouhamadou Ndiaye
 1321,Stefan Strandberg
 tan,Ibba Laajab
-_4wt,Morten Pedersen
+_4wu,Morten Pedersen
 5ry7,Sander Svendsen
 2y7k,Sverrir Ingi Ingason
 1dxj,Pablo Fontanello
 4gy3,Marius Høibråten
-_8rw,Ørjan Hopen
+_8sp,Ørjan Hopen
 4t6x,Kasper Skaanes
 ehl,Jon Inge Höiland
 2qsp,Lars Saetra
@@ -223,24 +223,24 @@ wb1,Per-Egil Flo
 4of2,Marius Lundemo
 2b2m,Ruben Gabrielsen
 6s14,Martin Ødegaard
-_9a8,Tim Nilsen
+_9ba,Tim Nilsen
 2foz,Kristoffer Tokstad
-_8sd,Jonatan Tollås
+_8t6,Jonatan Tollås
 3ady,Jonas Grønner
 3xno,Herman Stengel
-_9a9,Anders Karlsen
+_9bb,Anders Karlsen
 vs3,Steffen Hagen
 3rrt,Ole Selnæs
 3lfk,Daniel Holm
 1x67,Amin Nouri
 4vyi,Anders Trondsen
-_9aa,Ole Langås
+_9bc,Ole Langås
 5c4w,Ole Martin Rindarøy
 y8i,Jarkko Hurme
 4usc,Morten Thorsby
-_5x3,Tor Hogne Aarøy
+_5x5,Tor Hogne Aarøy
 w31,Maic Sema
-_8s5,Ruben Holsæter
+_8sy,Ruben Holsæter
 
 20130622,369,1099,0,44,,0
 20130622,1045,370,0,10,,1;1,28,,2;1,40,,3;0,57,,4;0,59,,1;1,90,,5

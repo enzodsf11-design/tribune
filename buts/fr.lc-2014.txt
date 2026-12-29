@@ -1,0 +1,103 @@
+4ekv,Karim Coulibaly
+5r7v,Harrison Manzala
+mlc,Jérémy Blayac
+2jwg,Riad Nouri
+ytw,Ghislain Gimbert
+3tly,Abdoul Kaboré
+yf1,Julien François
+29bg,Johan Martial
+4lj8,Pierrick Capelle
+3diz,Quentin Ngakoutou
+2pef,Seydou Koné
+ut0,Antony Robic
+2q17,Yann Boé-Kane
+2z7y,Grégory Tomas
+1ape,Kévin Diaz
+3nx2,Jérémie Bela
+4dv,Frédéric Piquionne
+4se8,Sunday Mba
+_6ev,Julien Viale
+735p,Mouaad Madri
+10rp,Rincón
+hgm,Yohann Eudeline
+_9lu,Rémy Bonne
+18eq,Grégory Thil
+62xw,Souleymane Sawadogo
+688d,Mamadou Diallo
+4hzh,Ibrahima Seck
+yjc,Itay Shechter
+ih6,Jean-Michel Lesage
+544i,Laurent Abergel
+2zgv,Nicolas Pallois
+3njl,Jean-Daniel Akpa Akpro
+_9lv,Yannis Mbombo
+1o1u,Ryad Boudebouz
+4w9e,Jordan Nkololo
+luw,Julien Féret
+2m84,Nicolas de Préville
+4py,Mamadou Niang
+1cyv,Daniel Wass
+52f2,Valentin Lavigne
+2ogs,José Luis Palomino
+4niz,Neal Maupay
+3u9c,Michy Batshuayi
+1bul,Anders Konradsen
+4bw3,Juan Falcón
+16md,Oswaldo Vizcarrondo
+1f8n,Sloan Privat
+onk,Guillaume Gillet
+30mg,Yannick Carrasco
+58z,Henri Bedimo
+15sb,Mariano
+35gj,Michael Frey
+2px,Sylvain Armand
+23vx,Romain Hamouma
+yhb,Johan Cavalli
+xj6,Clément Chantôme
+ihc,Christophe Mandanne
+2nz,Zlatan Ibrahimović
+5djw,Alexander Djiku
+1t,Dimitar Berbatov
+27a0,Sébastien Corchia
+3bx,Maxwell
+
+20140812,21,24,0,12,,0;0,45,,0;1,55,,1
+20140812,25,37,0,7,,2;1,10,,3;0,90+1,,2
+20140812,26,22,1,23,,4;0,56,,5;1,57,,4;1,74,,4
+20140812,28,44,1,64,,6;0,90+1,,7
+20140812,36,40,0,5,,8
+20140812,43,49,0,19,,9;1,24,,a;0,54,,9;1,70,,a;0,86,,9
+20140812,48,17,0,11,,b;0,90+3,,b
+20140812,51,14,1,44,,c;0,45+3,,d
+20140812,59,30,0,6,,e;0,64,,e;1,66,,f;1,71,,f
+20140812,420,50,1,96,,g;1,105,,g;0,108,,h
+20140826,14,21,0,10,,i;0,41,p,i;0,73,,i
+20140826,22,27,1,52,,j;1,54,,j;1,59,,j;1,65,,j;0,67,,k
+20140826,25,43,0,24,,l;1,66,,m;1,75,,m
+20140826,45,36,0,18,,n;1,35,,o;1,83,,o;1,90,,o
+20140826,48,30,0,51,,p
+20140826,50,44,0,34,,q;1,45+1,,6;0,80,,q
+20141028,9,48,0,4,,r;0,57,,r;0,72,,r;0,90+1,,r
+20141028,10,50,1,58,,s;1,87,,s
+20141028,12,27,1,44,,t
+20141028,13,7,1,17,,u;1,24,,u;1,68,,u;0,84,,v
+20141028,18,14,1,13,,w;0,58,,x;0,64,,x;0,71,,x
+20141028,19,36,1,49,,y;0,55,,z;1,61,,y;0,72,,z;0,83,,z;1,88,,y;0,120+1,,z
+20141028,23,43,0,26,,10;1,63,,11;1,81,,11;0,90,,10;1,102,,11
+20141028,33,16,0,7,,12;1,15,,13;1,73,,13
+20141029,6,15,1,5,,14;1,13,,14;1,17,,14;0,20,,15;0,37,,15;0,88,p,15
+20141029,8,1,1,19,,16;0,60,,17;0,90+3,,17
+20141216,9,15,1,60,,18;1,62,,18;0,71,,19;0,83,p,19;0,92,,19;0,118,,19
+20141216,18,19,1,12,,1a;0,42,,1b;1,72,,1a;0,89,,1b;0,103,,1b
+20141217,0,4,1,97,,1c;0,106,,1d
+20141217,5,7,1,17,,1e;0,30,,1f
+20141217,8,50,0,69,,1g
+20141217,16,3,1,48,,1h
+20141217,27,2,0,27,p,1i;1,55,,1j;1,80,,1j;1,84,,1j
+20141217,43,20,1,13,,1k;1,68,,1k
+20150113,3,2,1,72,,1l
+20150113,18,8,1,12,,1g;0,46,,1m;0,71,c,1m;0,90,,1m
+20150114,4,20,0,8,,1n;0,90+4,,1n
+20150114,5,9,0,9,,1o;0,69,,1o
+20150203,5,2,1,27,,1p
+20150411,18,2,1,21,,1l;1,41,,1l;1,80,,1l;1,90+2,,1l

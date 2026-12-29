@@ -1,0 +1,6 @@
+_1b,Johan Micoud
+_ut,Marco Simone
+_23,Raí
+_2,Jean-Pierre Papin
+
+19980404,2,7,1,30,,0;0,80,,1;0,106,,2;1,114,,3

@@ -14,7 +14,7 @@ hvss,Braun
 hvri,Jony Abuín
 6ep3,Javi Ontiveros
 hvr5,Josemi Cerro
-_arg,Daniel Fernández
+_ass,Daniel Fernández
 6edr,Kike Barja
 5e74,Brandon Thomas
 1bhm,Facundo Roncaglia
@@ -48,7 +48,7 @@ gtwx,Álvaro Rodríguez
 894s,Fran Manzanara
 84zm,Roberto Corral
 ctjm,Javi Gómez
-_arh,Juanma García
+_ast,Juanma García
 1lu2,Saúl Berjón
 31l3,Guillermo Fernández
 b3hd,Jaume Pascual
@@ -81,7 +81,7 @@ b46s,Largie Ramazani
 6ohs,Fran Villalba
 7hxh,Javier Añón
 8r6f,Javi Puado
-_aio,Miguelón
+_ak0,Miguelón
 63t8,Paolo Fernandes
 9hn3,Iñigo Muñoz
 692l,Jordi Sánchez
@@ -170,7 +170,7 @@ cxtm,Antonio López
 7jsq,Lucho Sánchez
 bdc1,Aarón Sánchez
 7wfv,Juancho Victoria
-_ari,Miguelete Ramírez
+_asu,Miguelete Ramírez
 614s,Kenedy
 18m9,Jorge Molina
 dj1z,Antonio Aranda
@@ -190,7 +190,7 @@ b3i1,Óscar Valentín
 6s7r,Juan Esnáider
 fss2,Facu Esnáider
 htlc,Markel Eskurtza
-_arj,Xabier Soraluze
+_asv,Xabier Soraluze
 5dr6,Enes Ünal
 2z3n,Francisco Portillo
 13qu,Ángel Rodríguez

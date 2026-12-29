@@ -17,7 +17,7 @@ _co,Christian Nerlinger
 2qt,Jaap Stam
 _26t,Stefano Fiore
 2fo,William Gallas
-_5q4,Costinha
+_5q6,Costinha
 7xt,Andrija Delibasic
 44q,Juninho Pernambucano
 4mu,Julio Cruz
@@ -33,19 +33,19 @@ _43d,Édouard Cissé
 3ci,Wilfred Bouma
 5xn,Walter Pandiani
 _3cz,Vassilios Tsiartas
-_6kr,Diogo Rincón
+_6ku,Diogo Rincón
 437,Ludovic Giuly
 _4j6,Dado Pršo
 jbyw,Sergio González
 _3ww,Daniele Adani
-_6ks,Sergey Fedorov
+_6kv,Sergey Fedorov
 4h1,Christian Vieri
 7f3,Ivica Mornar
 5z,Roque Santa Cruz
 7c1,Liam Miller
 5r1,Chris Sutton
 5ro,Xabi Alonso
-_5dv,Ieroklis Stoltidis
+_5dw,Ieroklis Stoltidis
 2s3,Pavel Nedved
 _1qw,Sergen Yalçin
 7je,Libor Sionko
@@ -57,7 +57,7 @@ _2vg,Karel Poborský
 5t3,Santiago Solari
 2ef,Zinédine Zidane
 16k,Wesley Sonck
-_6kt,Emerson
+_6kw,Emerson
 7hb,Pantelis Konstantinidis
 30s,Péguy Luyindula
 5sg,Diego Tristán
@@ -69,10 +69,10 @@ _24b,De Pedro
 5aq,Cihan Haspolatli
 3ct,Theo Lucius
 7k6,Maksim Shatskikh
-_5ca,Valentin Belkevich
+_5cb,Valentin Belkevich
 2h3,Thierry Henry
 7fy,Dmitriy Loskov
-_6ku,Mikheil Ashvetia
+_6kx,Mikheil Ashvetia
 cjel,Dmitriy Khokhlov
 _48y,Maniche
 7kh,Derlei
@@ -85,12 +85,12 @@ _32p,Steve Marlet
 gy,Zvonimir Soldo
 2nz,Zlatan Ibrahimović
 2mk,Phil Neville
-_5ph,Lukáš Zelenka
-_61e,Daniel Pancu
+_5pj,Lukáš Zelenka
+_61g,Daniel Pancu
 2mo,Diego Forlán
 5tv,Peter Luccin
 _2oz,Savo Milošević
-_5bv,Vágner
+_5bw,Vágner
 38g,Rafael van der Vaart
 2mq,Hernán Crespo
 2g8,Eidur Gudjohnsen
@@ -98,8 +98,8 @@ _5bv,Vágner
 2dv,Benni McCarthy
 2li,Kaká
 5bb,Ronaldo
-_5do,Michalis Konstantinou
-_6it,Panagiotis Fyssas
+_5dp,Michalis Konstantinou
+_6iw,Panagiotis Fyssas
 gn,Andreas Hinkel
 438,Jérôme Rothen
 5sb,Lionel Scaloni
@@ -113,43 +113,43 @@ _3xp,Dimitrios Mavrogenidis
 7hr,Nery Castillo
 2htw,Giovanni
 3d6,Jan Vennegoor of Hesselink
-_65z,Héctor
+_661,Héctor
 5sd,Juan Carlos Valerón
 _111,Luque
 2f2,Freddie Ljungberg
-_59c,Edu Gaspar
+_59d,Edu Gaspar
 2gh,Robert Pirès
 7ew,Hannu Tihinen
-_5by,Gabilondo
+_5bz,Gabilondo
 5re,Gabriel Schürrer
-_5to,Maksim Buznikin
+_5tq,Maksim Buznikin
 7fw,Sergey Ignashevich
-_5wa,Winston Parks
+_5wc,Winston Parks
 2f7,David Beckham
 3c9,Mido
 5tw,Aleksandr Mostovoy
 _4t8,Rune Lange
 4jw,Roberto Muzzi
-_5o4,Timo Wenzel
+_5o6,Timo Wenzel
 2pu,Andriy Shevchenko
 2mm,Ryan Giggs
 5u0,Jesuli
 _120,José Ignacio
 2pk,Michael Mols
-_68t,Raimondas Žutautas
+_68v,Raimondas Žutautas
 7kt,Angelos Basinas
 2g7,Jimmy Floyd Hasselbaink
 2ua,Wayne Bridge
-_524,Marek Kincl
+_525,Marek Kincl
 2dy,John Hartson
 _2c2,De Paula
 4pd,Fabrizio Miccoli
 cuj,Enzo Maresca
 4g7,Marcelo Zalayeta
 _3w7,John de Jong
-_5b7,Edu
+_5b8,Edu
 7fx,Marat Izmailov
-_5tj,Vladimir Maminov
+_5tl,Vladimir Maminov
 13s,Fernando Meira
 2md,Paul Scholes
 7h8,Tomas Jun
@@ -163,7 +163,7 @@ _ys,Fran
 _2vk,Shabani Nonda
 2f5,Jesper Grønkjær
 5e1,Hugo Ibarra
-_6ij,Carlos Alberto
+_6im,Carlos Alberto
 
 20030916,99,390,0,13,,0;0,14,,1;0,33,,2;0,40,,3;0,83,,4
 20030916,122,1,1,26,,5;0,29,,6;0,34,,7;0,57,,7;0,61,,8;1,83,,9

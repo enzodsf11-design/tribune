@@ -4,7 +4,7 @@
 2fv,Frank Lampard
 394,Florent Sinama-Pongolle
 66e,Luis García
-_65q,Arzu
+_65s,Arzu
 2li,Kaká
 eax,Alex
 2pu,Andriy Shevchenko
@@ -12,8 +12,8 @@ eax,Alex
 7f8,Peter Løvenkrands
 awk,Pepe
 _4j6,Dado Pršo
-_5ul,Sotirios Kyrgiakos
-_6w5,Alejandro Lago
+_5un,Sotirios Kyrgiakos
+_6wg,Alejandro Lago
 eli,Per Ciljan Skjelbred
 _3xp,Dimitrios Mavrogenidis
 9jy,Øyvind Storflor
@@ -27,12 +27,12 @@ _u1,Dennis Bergkamp
 4pd,Fabrizio Miccoli
 2s3,Pavel Nedved
 376,David Trezeguet
-_6zn,Jeanvion Yulu-Matondo
+_6zy,Jeanvion Yulu-Matondo
 2b1,Paolo Guerrero
-_5ok,Miroslav Matušovič
+_5om,Miroslav Matušovič
 3lt,Wesley Sneijder
 2mm,Ryan Giggs
-_6i5,Simão
+_6i8,Simão
 2mn,Ruud van Nistelrooy
 d7r,Felipe
 4jb,Adrian Mutu
@@ -41,7 +41,7 @@ d7r,Felipe
 2f2,Freddie Ljungberg
 2gh,Robert Pirès
 l81,Markus Rosenberg
-_6ci,Selver Hodžić
+_6cl,Selver Hodžić
 1gbn,Nelson González
 9xl,Vangelis Mantzios
 a,Miroslav Klose
@@ -53,18 +53,18 @@ qwm,Roberto Soldado
 iqi,Søren Larsen
 1ds,Hamit Altıntop
 k90,Lucho González
-_6in,Diego
+_6iq,Diego
 qke,Peter Petras
-_76e,Ján Kozák
-_76f,Balazs Borbely
-_6af,Ricardo Oliveira
+_76p,Ján Kozák
+_76q,Balazs Borbely
+_6ai,Ricardo Oliveira
 4lz,Stephen Appiah
-_6oz,Cris
+_6p3,Cris
 2z2,Juan Román Riquelme
 cyf,Manuel Fernandes
 4nj,Antonio Di Natale
 9d,Sebastian Deisler
-_56a,Yannis Anastasiou
+_56b,Yannis Anastasiou
 2j9,Bosko Balaban
 2h3,Thierry Henry
 44t,Sidney Govou
@@ -91,9 +91,9 @@ cuh,Jefferson Farfán
 6a3,Haruna Babangida
 44o,Mahamadou Diarra
 4qv,Mikael Dorsin
-_6ae,Guti
+_6ah,Guti
 7f4,Steven Thompson
-_5w3,Milenko Ačimovič
+_5w5,Milenko Ačimovič
 3do,Robin van Persie
 2pn,Mark van Bommel
 3a9,Samuel Etoo
@@ -102,44 +102,44 @@ _47c,Frank Baumann
 _1b,Johan Micoud
 182,Christian Schulz
 61s,Marcos Senna
-_524,Marek Kincl
+_525,Marek Kincl
 2z3n,Francisco Portillo
-_68r,Gert Verheyen
+_68t,Gert Verheyen
 299,Steffen Hofmann
 304,Mauro Lustrinelli
-_6xf,Adriano Pimenta
+_6xq,Adriano Pimenta
 3ls,Nigel de Jong
 3c7,Nourdin Boukhari
 5v2,Gabri
 j8,Tim Borowski
 2pm,Henrik Larsson
 3b5,Alessandro Del Piero
-_6z3,Ali Karimi
+_6ze,Ali Karimi
 32y,Roy Makaay
 7j8,Martin Petras
-_76b,Costas Charalambides
+_76m,Costas Charalambides
 4kz,Vincent Candela
 2nq,Luís Figo
-_5ke,Adriano
+_5kg,Adriano
 bf,Levan Kobiashvili
-_73m,Lisandro López
+_73x,Lisandro López
 mdq,Ross McCormack
 2lo,Rivaldo
 _4t3,Thorstein Helstad
 elm,Karim Benzema
 kdj,Daniel Braaten
-_6yp,Fred
+_6z0,Fred
 7ei,Vincent Kompany
 4hl,Andrea Pirlo
 143,Christian Poulsen
 _p1,Phillip Cocu
 jpx,Sergio Ramos
 _2n0,Erol Bulut
-_5b3,Guayre
+_5b4,Guayre
 _3hj,Ezquerro
 5v4,Andrés Iniesta
 1ky,Nelson Valdez
-_64a,Nassif Morris
+_64c,Nassif Morris
 eo,Torsten Frings
 2md,Paul Scholes
 5vd,Geovanni
@@ -154,8 +154,8 @@ hlp,Mauro Rosales
 2n8,Dejan Stanković
 2mo,Diego Forlán
 2y8k,Juanfri
-_5b0,Rodolfo Arruabarrena
-_5g8,Emerson
+_5b1,Rodolfo Arruabarrena
+_5g9,Emerson
 6l6,Tiago Mendes
 4hp,Filippo Inzaghi
 _32s,Valérien Ismaël
@@ -164,7 +164,7 @@ _32s,Valérien Ismaël
 437,Ludovic Giuly
 2gy,Kolo Touré
 2gu,Sol Campbell
-_65v,Belletti
+_65x,Belletti
 
 20050913,0,122,0,21,,0;0,26,,1;0,31,,2
 20050913,85,310,0,19,,3

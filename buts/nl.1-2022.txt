@@ -24,7 +24,7 @@ qzv,Burak Yılmaz
 cq7h,Couhaib Driouech
 d7kk,Julian Baas
 6ydz,Vangelis Pavlidis
-_avf,F. Witry
+_awq,F. Witry
 dy3c,Myron van Brederode
 c4xr,Yusuf Barası
 7o9c,Cyril Ngonge
@@ -300,7 +300,7 @@ aeoj,Dirk Proper
 362u,Nicolas Isimat-Mirin
 7qpj,Kik Pierie
 8umh,Shurandy Sambo
-_b21,N. Musampa Nordin
+_b3d,N. Musampa Nordin
 cqjl,Jeremy Antonisse
 bqgb,Bart van Rooij
 2fyk,Calvin Mac-Intosch

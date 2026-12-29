@@ -213,7 +213,7 @@ ean5,Aliou Baldé
 chvy,Loïc Lüthi
 7qzj,Raoul Giger
 js13,Bung Meng Freimann
-_bc2,H. Freimann
+_bdf,H. Freimann
 3x4e,Jean-Philippe Gbamin
 67sg,Kevin Rüegg
 67so,Dario Ulrich
@@ -234,7 +234,7 @@ o2wx,Leart Kabashi
 ikfe,Souleymane N'Diaye
 6twz,Karlo Letica
 ksk9,Beyatt Lekoueiry
-_a9o,L. Obexer
+_aay,L. Obexer
 
 20240720,359,360,1,25,p,0;0,61,,1;0,90+2,,2,3
 20240720,1537,341,1,72,,4,5;1,90+11,,6,7

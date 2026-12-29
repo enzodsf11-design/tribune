@@ -96,7 +96,7 @@ crsh,Cedric Kouadio
 b09u,Adenis Shala
 cpw3,Ardian Limani
 8t83,Junior Ogedi-Uzokwe
-7tsi,Daire Oconchubhair
+7tsi,Daire Oconnor
 dvuo,Wilkson
 fd1l,Brooklyn Borg
 dlhi,Macula
@@ -1047,7 +1047,7 @@ nik3,Ayyoub Bouaddi
 3wf5,Veton Berisha
 hnem,Michael Kayode
 4ar4,Gadi Kinda
-_arr,A. Muhammad
+_at3,A. Muhammad
 1874,Giacomo Bonaventura
 hi2s,Tiago Santos
 dzar,Hákon Arnar Haraldsson

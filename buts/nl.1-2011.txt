@@ -123,7 +123,7 @@ wz3,Sven Kums
 2sau,Hyun-jun Suk
 n5f,Wout Brama
 1cti,Ricky van Haaren
-_914,Jussi Kujala
+_921,Jussi Kujala
 1k67,Samuel Scheimann
 38np,Yanic Wildschut
 1rl6,Bryan Linssen
@@ -211,7 +211,7 @@ xrn,Erik Pieters
 1270,Roberto Rosales
 2oci,Lorenzo Burnet
 s2v,Viktor Elm
-_573,Ebi Smolarek
+_574,Ebi Smolarek
 3c7,Nourdin Boukhari
 1oz7,Davy Pröpper
 np2,Ismail Aissati

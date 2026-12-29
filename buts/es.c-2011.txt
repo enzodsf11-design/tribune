@@ -1,15 +1,15 @@
 5v4,Andrés Iniesta
 22mm,Óscar de Marcos
 xyw,Antonio Calle
-_933,Zurdo
+_93z,Zurdo
 z0n,Adrián López
 2p1x,Antoine Griezmann
 c3x,Xabi Prieto
-_4z9,Geijo
+_4za,Geijo
 1n6l,Diego Ifrán
 xy8,Pablo Álvarez
 17b6,Saúl
-_661,Aranda
+_663,Aranda
 2psh,Juanmi
 1tv1,Juan Muñiz
 19rv,Cristhian Stuani
@@ -18,21 +18,21 @@ _4em,Míchel
 1gwi,Ariel Nahuelpán
 12f7,Dejan Lekic
 izv,Javad Nekounam
-_934,Annunziata
+_940,Annunziata
 1n7r,Marcelo Silva
 1iqx,Pepe Díaz
 1b9h,José Callejón
 6bq,Cristiano Ronaldo
-_935,Alain
+_941,Alain
 v5g,Borja Valero
 2rx3,Jorge Ortí
 1jav,Oriol Riera
 2us,Frédéric Kanouté
 nzr,Nuri Şahin
 3j4y,Raphaël Varane
-_936,Acorán
+_942,Acorán
 1r9r,Joselu
-_937,Adrián Pavón
+_943,Adrián Pavón
 1zj1,Vladimír Weiss
 31fv,Álvaro Vázquez
 18pq,David Rodríguez
@@ -76,7 +76,7 @@ mop,Sami Khedira
 u7l,Gonzalo Higuaín
 elm,Karim Benzema
 1ixc,Mikel Martins
-_5le,Borja
+_5lg,Borja
 sd0,Miguel Pallardó
 1kix,Nagore
 6sm,Cesc Fàbregas
@@ -111,7 +111,7 @@ rfw,Fernando Llorente
 cb3,Dani Alves
 k42,Iván Ramis
 mh0,Aritz Aduriz
-_938,Lambarri
+_944,Lambarri
 1x8e,Jon Aurtenetxe
 1cae,Aitor Blanco
 

@@ -22,7 +22,7 @@ mbw,Barry Fuller
 2w93,Elliott Frear
 10yt,Andy Williams
 ad3,Nathan Tyson
-36wc,Aiden Anthony Obrien
+36wc,Aiden Obrien
 28t1,Steve Morison
 4gto,Lee Gregory
 18cm,Shaun Williams
@@ -95,7 +95,7 @@ ajr,Jefferson Louis
 2l1z,Marvin Sordell
 2ljq,George Moncur
 1fp0,Josh McQuoid
-_9r5,J. Smith
+_9sc,J. Smith
 w5c,Matt Harrold
 j4t,Simon Walton
 8qbq,Chris Lait
@@ -122,7 +122,7 @@ a62e,Ryan Blake
 3zym,Aaron Amadi-Holloway
 uhg,Joe Jacobson
 125v,Ryan Taylor
-5ha7,Callum Odowda
+5ha7,Callum Joshua Ryan Odowda
 1zfh,Kenny Davis
 3vaq,Chez Isaac
 1fzu,Lenell John-Lewis
@@ -211,7 +211,7 @@ un1,Kyel Reid
 2bgg,James Hanson
 4qva,Lee Evans
 1fnc,Gary Liddle
-_8z8,A. McMahon
+_905,A. McMahon
 408c,Devante Cole
 5tvh,Callum Elder
 4qyh,Marcus Maddison
@@ -248,7 +248,7 @@ ykc,Abu Ogogo
 6smd,Juan Gotta
 6u9m,Ayo Obileye
 1756,Ashley Chambers
-_9r6,J. Read
+_9sd,J. Read
 52ht,Jerome Sinclair
 12qh,Christian Benteke
 3rlt,Brad Smith
@@ -271,7 +271,7 @@ pyf,Kevin Mirallas
 3d1y,Jamie Paterson
 2y85,Jason Davidson
 26bg,Matej Vydra
-_9k2,J. Cooper
+_9l4,J. Cooper
 1ewo,Hal Robson-Kanu
 3s6d,Lucas Piazón
 3puz,Nahki Wells
@@ -325,7 +325,7 @@ uhu,Reza Ghoochannejhad
 p61,Micah Richards
 2qr7,Carles Gil
 1c2u,Ryan Cresswell
-180t,John Joe Otoole
+180t,John Joseph Otoole
 umx,Nicky Maynard
 3o4i,Ben Reeves
 58hu,Jake Gray

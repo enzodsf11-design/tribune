@@ -115,7 +115,7 @@ u69,Tom Schütz
 5za9,Marco Richter
 2a3p,Jeffrey Gouweleeuw
 31v,Nico Herzig
-_adc,D. Bisanovic
+_aen,D. Bisanovic
 x0f,André Hahn
 2duz,Philipp Max
 6hzv,Dodi Lukébakio
@@ -151,7 +151,7 @@ ew9,Oscar Wendt
 10pv,Tony Jantschke
 p8n,Patrick Herrmann
 9j0a,Diyar Kücük
-_add,M. Kenneweg
+_aeo,M. Kenneweg
 2bhi,Sebastian Ernst
 wl2,Daniel Keita-Ruel
 r1j,Axel Witsel

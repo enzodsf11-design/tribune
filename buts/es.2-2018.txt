@@ -12,7 +12,7 @@ up3,Alejandro Alfaro
 22hn,Marc Mateu
 3s9u,Pape Maly Diamanka
 yin,Aythami Artiles
-_a62,Fernández
+_a7c,Fernández
 53ch,Cristian Herrera
 2ppd,Juankar
 9z1l,Hicham Boussefiane
@@ -33,7 +33,7 @@ hfe,Toché
 225a,Mossa
 3rqi,Álex Barrera
 59my,Willy Ledesma
-_a5h,Fali Jiménez
+_a6r,Fali Jiménez
 1cd7,David Rocha
 1quo,Lucas Aveldaño
 1x0p,Samuel Camille
@@ -68,7 +68,7 @@ asrh,Nacho Méndez
 31fv,Álvaro Vázquez
 7qqu,Rafa Mir
 4s4c,Tana
-_8q3,Tejera
+_8qw,Tejera
 4qm0,Fran Carbià
 6o6l,Borja Herrera
 5mgl,Àlex Carbonell
@@ -125,7 +125,7 @@ yx4,Jean-Sylvain Babin
 6o6v,José Antonio Martínez
 221n,Germán Sánchez
 w87,Simone Grippo
-_a5t,Dani Lasure
+_a73,Dani Lasure
 84um,José Corpas
 9bdw,Chema Núñez
 25pu,Lago Júnior
@@ -149,7 +149,7 @@ mii,Nino
 80ou,Manu Sánchez
 18rd,Javi Flores
 5rj2,Juan Muñoz
-_670,Juan Carlos
+_672,Juan Carlos
 1jsr,Javi Márquez
 21ow,Miguel Linares
 aumg,Edu Expósito
@@ -164,9 +164,9 @@ k6h,Alberto Zapater
 63hi,Iván Rodríguez
 4ul1,César de la Hoz
 5chr,Saúl García
-_acy,C. Santos
+_ae9,C. Santos
 3ykr,Gonzalo Verdú
-_9xr,Dorca
+_9z0,Dorca
 1mo0,Aridai Cabrera
 35ls,Alberto Escassi
 4n0w,Carlos Fernández
@@ -179,7 +179,7 @@ _9xr,Dorca
 190a,Víctor Díaz
 5e74,Brandon Thomas
 1cnk,Roberto Torres
-_acz,E. Fernández
+_aea,E. Fernández
 dw6,Michael Krohn-Dehli
 2rts,Mario Ortiz
 4kt7,Juanjo Narváez
@@ -187,8 +187,8 @@ dw6,Michael Krohn-Dehli
 21o8,Luso
 ewnm,Francisco Varela
 54b5,Eddy Israfilov
-_9xy,Bellvís
-_ad0,Brugui
+_9z7,Bellvís
+_aeb,Brugui
 a1ng,Neyder Lozano
 595x,Borja Martínez
 2d5q,Sergio Araujo
@@ -198,10 +198,10 @@ bdxp,Andrés Martín
 3d0w,Álex Quintanilla
 26hx,Kike Márquez
 61l1,Luis Milla
-_a5f,P. Caballero
+_a6p,P. Caballero
 26te,Edgar Badia
 9n2c,Alejandro Catena
-_a5g,Luís Gustavo
+_a6q,Luís Gustavo
 1jpf,Juan Domínguez
 y05,Pedro Mosquera
 3a8k,Vicente Gómez
@@ -242,14 +242,14 @@ bawm,Manu Vallejo
 6iqe,Ricardo Vaz
 5ava,Marcos Mauro
 78qq,Esteban Burgos
-_ad1,I. Cofie
+_aec,I. Cofie
 5fc1,Álvaro Traver
-_ad2,Deivid
+_aed,Deivid
 3egg,Jon Ander Garrido
 twa,Tomas Pekhart
 9r4g,Imanol García
 1mir,Abraham
-_9y7,L. Owona
+_9zg,L. Owona
 1jxg,Manu Barreiro
 13r6,Suso Santana
 axsx,Carlos Cordero
@@ -265,7 +265,7 @@ bed1,Dani Escriche
 1fzd,Nick Blackman
 69s9,Sebas Moyano
 u4y,Jesús Olmo
-_8ni,Xisco Jiménez
+_8ob,Xisco Jiménez
 375b,Fidel
 1edx,Xavi Torres
 35uy,Alexander González
@@ -273,7 +273,7 @@ _8ni,Xisco Jiménez
 5fb9,Joao Rodríguez
 v7e,Paco Montañés
 4lbn,Giorgi Papunashvili
-_a5p,Delmás
+_a6z,Delmás
 7863,José Carrillo
 2piu,Benja
 11wq,Jon Erice
@@ -289,17 +289,17 @@ ci8k,David Alba
 3eiz,David Timor
 x48,Fran Mérida
 6t8a,Carlos Abad
-_ad3,Josete Malagón
+_aee,Josete Malagón
 2ps2,Edu Campabadal
-_9xt,Verdés
+_9z2,Verdés
 1x8j,Iñigo Eguaras
 3h10,Diego Caballo
 5rit,Borja Lasso
 8y7b,Uros Racic
-_a5c,Carlos Martínez
+_a6m,Carlos Martínez
 1tv1,Juan Muñiz
 6c3q,Keidi Bare
-_a5d,David Rodríguez
+_a6n,David Rodríguez
 zt9,Ante Budimir
 4j03,Darwin Machís
 4lhg,Aitor García
@@ -314,13 +314,13 @@ rgw,Miguel Flaño
 5yrt,Diego Aguirre
 8kq0,Miguel Loureiro
 4wdk,David Simón
-_ad4,J. Kanté
+_aef,J. Kanté
 1tv9,Edu Ramos
 77tn,Nacho Gil
 6li5,Alberto López
 3otb,Tyronne
 15uf,Isma López
-_9xj,Sandaza
+_9ys,Sandaza
 k7r,Verza
 3thn,Álex Alegría
 20c3,Yacine Qasmi
@@ -328,7 +328,7 @@ k7r,Verza
 4lcs,Miguel Vieira
 2e4l,Dani Ojeda
 6zv4,Dani Calvo
-_ad5,B. Sadik
+_aeg,B. Sadik
 5m91,Cristian Ganea
 2s4o,Borja Granero
 5yd,José Antonio Reyes
@@ -342,20 +342,20 @@ _ad5,B. Sadik
 4s3x,Quini
 2v57,David Morillas
 bdxf,David Andújar
-_a5q,D. Hernández
+_a70,D. Hernández
 3rqp,Álex Menéndez
 4yum,Lolo González
 xyz,Ikechukwu Uche
-_ad6,O. Thioune
+_aeh,O. Thioune
 d7t,Sulley Muntari
 7ave,Carlos Nieto
 2s4p,José Antonio Pardo
-_ad7,D. Jovanović
+_aei,D. Jovanović
 7icc,Joan Sastre
 8dk7,Eric Curbelo
 78m6,Ángel Bastos
 5wgx,Karim Azamoum
-_ad8,M. Somma
+_aej,M. Somma
 6bji,Leo Suárez
 5lrp,Cristian Cedrés
 w1x,Danny Blum
@@ -373,12 +373,12 @@ c9vy,Pol Prats
 r44,Steven
 9epn,Viti Rozada
 54bc,Carlos Pomares
-_ad9,B. Boulhroud
-_9xo,Bernardo
+_aek,B. Boulhroud
+_9yx,Bernardo
 407f,Álex Martínez
-_ada,N. Aguirre
+_ael,N. Aguirre
 66kr,Luis Valcarce
-_adb,S. Srnić
+_aem,S. Srnić
 at72,Sergio Montero
 
 20180817,151,150,0,76,,0,1

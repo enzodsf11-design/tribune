@@ -113,7 +113,7 @@ l2h,Mathieu Bodmer
 4ryj,Florent Mollet
 67g3,Aaron Leya Iseka
 3x50,Wesley Saïd
-1aql,Yann Gerard Mvila
+1aql,Yann Mvila
 1apo,Valère Germain
 1h4w,Kevin Strootman
 68fi,Maxime Lopez

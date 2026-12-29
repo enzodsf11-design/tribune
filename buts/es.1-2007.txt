@@ -6,7 +6,7 @@ o5w,Varela
 9nd,Fabricio Fuentes
 rfr,Gaizka Garitano
 65o,David Villa
-_7ks,Víctor López
+_7l2,Víctor López
 tgx,Iñigo Díaz de Cerio
 _4b7,Gerardo
 4fv,Emiliano Moretti
@@ -14,24 +14,24 @@ cto,Pablo Redondo
 30o,Habib Bamogo
 5os,Matías Lequi
 63f,Raúl Tamudo
-_752,Iago
-_7kt,Sergio González
+_75d,Iago
+_7l3,Sergio González
 htq,Riki
-_6ac,Maximiliano Rodríguez
+_6af,Maximiliano Rodríguez
 3o8g,Alexander Milosevic
 x6j,Nacho Monreal
-_5b7,Edu
+_5b8,Edu
 62l,Javi Guerrero
 h4q,Diego Milito
 5uy,Carles Puyol
 llv,Lionel Messi
 2lp,Ronaldinho
-_5k1,Tobias Grahn
+_5k3,Tobias Grahn
 4fx,Gianluca Zambrotta
 kdb,Sergio Agüero
 5o5,Raúl
 3lt,Wesley Sneijder
-_7ku,Pablo Hernández
+_7l4,Pablo Hernández
 cb8,Jesús Navas
 eq2,Luís Fabiano
 2us,Frédéric Kanouté
@@ -44,21 +44,21 @@ edw,Álvaro Negredo
 13rk,Albert Crusat
 5rs,Joseba Llorente
 5xe,Ariel Ibagaza
-_5bx,Güiza
+_5by,Güiza
 cu2,Álvaro Mejía
-_6af,Ricardo Oliveira
-_6f1,Fernando Baiano
+_6ai,Ricardo Oliveira
+_6f4,Fernando Baiano
 394,Florent Sinama-Pongolle
-_6s2,Nano Rivas
+_6s6,Nano Rivas
 kcl,Óscar Serrano
 15ut,Markel Susaeta
 a3n,Yaya Touré
-_667,Mariano Pernía
+_669,Mariano Pernía
 66e,Luis García
 _2c0,Fernando
 l4g,Rafael Sóbis
 2mn,Ruud van Nistelrooy
-_6ae,Guti
+_6ah,Guti
 suv,Manu del Moral
 7py,García Calvo
 qg7,Sebastián Taborda
@@ -74,11 +74,11 @@ ftm,Andrés Guardado
 639,Jonathan Soriano
 52h,Nihat Kahveci
 62g,Pedro Munitis
-_5iw,Gallardo
+_5iy,Gallardo
 5ot,Albert Riera
 qp5,Raúl García
 2mo,Diego Forlán
-_7kv,Simão
+_7l5,Simão
 _3hv,Miguel
 5wv,Joaquín
 mh0,Aritz Aduriz
@@ -108,7 +108,7 @@ rf5,Felipe Melo
 cb4,Júlio Baptista
 2h3,Thierry Henry
 xz2,Emilio Viqueira
-2np,Andres Dalessandro
+2np,Andres Nicolas Dalessandro
 642,Sergio García
 bxl,Xisco Muñoz
 jpx,Sergio Ramos
@@ -122,19 +122,19 @@ _yu,Rubén Baraja
 5w8,Joseba Etxeberria
 _3il,Sousa
 k42,Iván Ramis
-_5j4,Javi Venta
+_5j6,Javi Venta
 qvb,Dady
 16ds,Diego Godín
-_573,Ebi Smolarek
+_574,Ebi Smolarek
 emd,Mémé Tchité
 61s,Marcos Senna
 ygz,Bojan Krkic
 qo4,Xisco
 62j,Rodolfo Bodipo
 63b,Maxi Rodríguez
-_7kw,Jorge López
+_7l6,Jorge López
 qm6,Kepa Blanco
-_5is,Casquero
+_5iu,Casquero
 k3y,Tuni
 byv,Robinho
 143,Christian Poulsen
@@ -163,15 +163,15 @@ t9a,Matías Fernández
 65c,Gabriel Milito
 p3e,Antonio Barragán
 2rvo,David López
-_66b,Valdo
+_66d,Valdo
 2z3n,Francisco Portillo
-_65q,Arzu
+_65s,Arzu
 4lb,Damiano Tommasi
 3f5,Riga Mustapha
 17ba,Javi Fuego
 618,David Sousa
-_6zb,Sergio Sánchez
-_6by,Coro
+_6zm,Sergio Sánchez
+_6c1,Coro
 nkz,Santiago Acasiete
 5w4,Fran Yeste
 rfw,Fernando Llorente
@@ -179,9 +179,9 @@ rfw,Fernando Llorente
 jj8,Rubén Castro
 17du,Iñigo Vélez
 cst,Pierre Webó
-_66l,Cristian
+_66n,Cristian
 cuj,Enzo Maresca
-_5ir,Capi
+_5it,Capi
 mia,Javier Camuñas
 lcz,Jesús Vázquez
 ffr,Pablo Zabaleta
@@ -191,10 +191,10 @@ ffr,Pablo Zabaleta
 4qu,Fabricio Coloccini
 59y,Henok Goitom
 4yc,Javier Chevantón
-_6c4,Adriano
-_7kx,Mora
+_6c7,Adriano
+_7l7,Mora
 f81,Nikola Zigic
-_7ky,Lucas Licht
+_7l8,Lucas Licht
 req,Rubén de la Red
 1800,Koikili
 k7q,Héctor Font
@@ -202,15 +202,15 @@ k7q,Héctor Font
 cb3,Dani Alves
 hu2,Ángel Vivar Dorado
 5sk,Pablo Amo
-_5bq,Colsa
+_5br,Colsa
 xy8,Pablo Álvarez
 _4ex,Capdevila
 adp,Ivica Dragutinovic
 4hc,Cosmin Contra
-_4z9,Geijo
+_4za,Geijo
 31fv,Álvaro Vázquez
 tiy,Marc Torrejón
-_756,Pulido
+_75h,Pulido
 13rg,Kike Sola
 62x,Alberto Lopo
 _25e,Rivera
@@ -222,7 +222,7 @@ _25e,Rivera
 _3hx,Jofre
 7kt,Angelos Basinas
 y04,Juan Mata
-_7g2,Beto
+_7gc,Beto
 l73,Diego Capel
 ldd,Mario
 3d4,Arjen Robben
@@ -236,7 +236,7 @@ llx,Joan Verdú
 ovd,Carlos Diogo
 rfu,Ángel Lafita
 7ez,Christian Wilhelmsson
-_6sg,Arzo
+_6sk,Arzo
 _2cy,Mario Cotelo
 cbx,Álex Geijo
 66r,Simão
@@ -246,13 +246,13 @@ ns9,Marco Ruben
 5yk,César Cruchaga
 bx8,Raúl Albiol
 awk,Pepe
-_7g5,Marquitos
+_7gf,Marquitos
 bxh,Jaime Gavilán
 jlv,Javier Arizmendi
 _25d,Etxeberria
 31le,Miguel Ángel Sainz-Maza
-_7kz,Sergio Órteman
-_671,Richi
+_7l9,Sergio Órteman
+_673,Richi
 4ab,Gabriel Heinze
 rgw,Miguel Flaño
 5yz,Patxi Puñal
@@ -263,12 +263,12 @@ xyh,Joseba Garmendia
 5so,Borja Fernández
 grh,Filipe Luís
 _4el,Martín Astudillo
-_755,Renato
+_75g,Renato
 s1v,Juande Prados
 c70,Andoni Iraola
 _11k,Juanma
 490,Mathieu Berson
-_6sb,Juan Rodríguez
+_6sf,Juan Rodríguez
 ne9,Oscar Trejo
 _4l7,Ersen Martin
 19fe,Ignacio Camacho

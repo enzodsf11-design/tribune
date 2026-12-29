@@ -206,7 +206,7 @@ arzi,Callum Wright
 902q,Jean-Philippe Mateta
 aadb,Eberechi Eze
 3dj6,Jeffrey Schlupp
-36wc,Aiden Anthony Obrien
+36wc,Aiden Obrien
 d0rm,Josh Coley
 cx9e,Tyler Smith
 5aw8,Will Boyle
@@ -224,7 +224,7 @@ asvn,Noni Madueke
 dw5f,Enzo Fernández
 breh,Zeki Amdouni
 6aip,Josh Brownhill
-_b7m,N.
+_b8z,N.
 3t9p,Joe Ironside
 1fyb,Tommy Rowe
 crq9,Beto

@@ -1,0 +1,22 @@
+2ej,David Bellion
+2hd,Vladimir Smicer
+44k,Florent Balmont
+5dm,Cédric Fauré
+471,Arnaud Gonzalez
+4df,Sébastien Puygrenier
+6ut,Jaroslav Plasil
+4h1,Christian Vieri
+mej,Ederson
+lub,Jonathan Brison
+suu,Manuel da Costa
+_6yz,Moncef Zerka
+312,Marama Vahirua
+1keg,Kim
+
+20060117,6,7,0,45,,0;1,54,,1;0,110,,2
+20060117,20,29,1,96,,3;0,112,,4
+20060117,21,27,0,24,,5
+20060118,13,4,1,66,,6;1,93,,7
+20060207,4,6,1,88,,8
+20060208,21,29,0,44,,9;0,63,,a
+20060422,21,6,0,23,,b;1,49,,c;0,66,,d

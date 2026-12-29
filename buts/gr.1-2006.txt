@@ -3,61 +3,61 @@ cr7,Georgios Barkoglou
 box,Dimitrios Salpingidis
 cr5,Antonis Petropoulos
 7l8,Dimitrios Papadopoulos
-_7ee,Efthimios Kotitsas
-_7ef,Dimitris Kiliaras
+_7eo,Efthimios Kotitsas
+_7ep,Dimitris Kiliaras
 1nc2,Flavinho
 f7qw,Georgios Zacharopoulos
 5jc,Alban Bushi
 63p,Goran Drulic
 sne,Peter Ofori-Quaye
-_6iv,Ioannis Lazanas
+_6iy,Ioannis Lazanas
 qne,Roberto Merino
-_5kc,Paulo Costa
+_5ke,Paulo Costa
 9yv,Angelos Digozis
 yv,Marcin Mieciel
 q0c,Esteban Herrera
-_5ep,Georgios Xenidis
+_5eq,Georgios Xenidis
 m9e,Benjamin Onwuachi
 7xt,Andrija Delibasic
 fgw,Joseph Nwafor
-_7eg,Giorgios Koltsis
-_6tu,Alexis Gavrilopoulos
+_7eq,Giorgios Koltsis
+_6ty,Alexis Gavrilopoulos
 x5s,Marcelo Oliveira
 7hr,Nery Castillo
-_5do,Michalis Konstantinou
-_5dg,Georgios Koutsis
-_7eh,Martín Pautasso
-_6iy,Emmanouil Roubakis
+_5dp,Michalis Konstantinou
+_5dh,Georgios Koutsis
+_7er,Martín Pautasso
+_6j1,Emmanouil Roubakis
 nu3,Emanuel Rivas
-_5e8,Anastasios Katsabis
+_5e9,Anastasios Katsabis
 a0j,Avraam Papadopoulos
 aop,Anestis Agritis
 7ek,Oleg Iachtchouk
-_5od,Marcelo Pletsch
-_76b,Costas Charalambides
-_568,Rogério Belém
-_7ei,Félix Borja
+_5of,Marcelo Pletsch
+_76m,Costas Charalambides
+_569,Rogério Belém
+_7es,Félix Borja
 3mxj,Nikolaos Papadopoulos
-_765,Merkourios Karaliopoulos
+_76g,Merkourios Karaliopoulos
 boq,Loukas Karadimos
 is1,Cleyton
 jtm,Christos Kalantzis
 _4ch,Nikos Liberopoulos
-_5eu,Vassilios Lakis
-_760,Emerson
+_5ev,Vassilios Lakis
+_76b,Emerson
 j9p,Paschalis Melissas
 ktt,Dragan Nacevski
 297,Andreas Ivanschitz
-_7ej,Carlos Zegarra
-_5us,Oliver Makor
-_5u5,Stavros Labriakos
-_7ek,Koke
+_7et,Carlos Zegarra
+_5uu,Oliver Makor
+_5u7,Stavros Labriakos
+_7eu,Koke
 x4m,Franck Guela
-_5u8,Nikos Nikolopoulos
+_5ua,Nikos Nikolopoulos
 fuy,Mario Breska
 _3kf,Maciej Murawski
 bwj,Georgios Abaris
-_5tt,Joël Epalle
+_5tv,Joël Epalle
 c9c,Dániel Tőzsér
 juf,Fanouris Goundoulakis
 qdt,Christos Aravidis
@@ -67,13 +67,13 @@ emg,Milos Maric
 n2k,Fillip
 l0o,Stathis Aloneftis
 ae5,Alexandros Kaklamanos
-_6ty,Altin Haxhi
+_6u2,Altin Haxhi
 qdx,Gustavo Veronesi
-_75z,Georgios Korakakis
+_76a,Georgios Korakakis
 1ba7,Darío Fernández
 146,Tamandani Nsaliwa
-_6ie,Manduca
-_5e3,Traianos Dellas
+_6ih,Manduca
+_5e4,Traianos Dellas
 _2dp,Júlio César
 _4r6,Luciano
 ltt,Filipe da Costa
@@ -83,118 +83,118 @@ elt,Stelios Iliadis
 7hc,Athanasios Kostoulas
 cnu,Anastasios Kyriakos
 9ze,Leonidas Kampantais
-_7el,Mariano Messera
-_7em,Diego Quintana
-_6tt,Wellington
+_7ev,Mariano Messera
+_7ew,Diego Quintana
+_6tx,Wellington
 _2r1,Giorgos Charalampos Georgiadis
-_75r,Francis Doe
+_762,Francis Doe
 aoy,Athanasios Tsigas
 _3xq,Predrag Đorđević
-_5cw,Yiannis Okkas
+_5cx,Yiannis Okkas
 dak,Panagiotis Lagos
-_6jb,Stavros Giorgiopoulos
-_6ub,Alexandros Garpozis
-_754,Ricardo Bóvio
+_6je,Stavros Giorgiopoulos
+_6uf,Alexandros Garpozis
+_75f,Ricardo Bóvio
 9xv,Alexandros Tziolis
 9xl,Vangelis Mantzios
-_6u8,Indrit Fortuzi
-_5o2,Damián Manso
-_73h,Bruno Fogaça
+_6uc,Indrit Fortuzi
+_5o4,Damián Manso
+_73s,Bruno Fogaça
 6a3,Haruna Babangida
-_6tz,Charis Pappas
-_5dw,Stylianos Sfakianakis
+_6u3,Charis Pappas
+_5dx,Stylianos Sfakianakis
 j9t,Vasilios Torosidis
-_5dv,Ieroklis Stoltidis
-_7en,Weisheimer
+_5dw,Ieroklis Stoltidis
+_7ex,Weisheimer
 4pb,Zisis Vryzas
-_6u1,Ioannis Papapostolou
+_6u5,Ioannis Papapostolou
 bqr,Giannis Skopelitis
 qhg,Emanuel Perrone
 is6,Dimitrios Gikas
 zjk,Giannis Papadopoulos
 g94,Danijel Cesarec
-_7eo,Anderson
-_648,Christos Koutsospiros
-_7ep,Júnior
+_7ey,Anderson
+_64a,Christos Koutsospiros
+_7ez,Júnior
 em1,Dimitrios Orfanos
 a4k,Carlos Carneiro
-_6jc,Kostas Kapetanos
+_6jf,Kostas Kapetanos
 llw,Javito
-_64g,Metodi Dejanov
-_7eq,Nikos Arabatzis
+_64i,Metodi Dejanov
+_7f0,Nikos Arabatzis
 14u,Perica Ognjenovic
-_5uu,Antonios Natsouras
+_5uw,Antonios Natsouras
 g4n,Rafik Djebbour
 yfp,Manolis Papasterianos
 _3nk,Mario Hieblinger
-_570,Eddy Sonko
+_571,Eddy Sonko
 m0k,Marian Aliuta
-_63w,Georgios Poulopoulos
-_511,Sebastián Romero
-_7er,Adam Foti
+_63y,Georgios Poulopoulos
+_512,Sebastián Romero
+_7f1,Adam Foti
 is3,Marco Förster
-_6if,Ronald García
-_6ji,Sotirios Tsatsos
+_6ii,Ronald García
+_6jl,Sotirios Tsatsos
 419,Sándor Torghelle
 f5g,Panagiotis Kone
-_76c,Zvetomir Tchipev
-_7es,Giorgios Pelagias
-_6j0,Manolis Skoufalis
+_76n,Zvetomir Tchipev
+_7f2,Giorgios Pelagias
+_6j3,Manolis Skoufalis
 a4v,Guga
 hzb,Lourenço
 zji,Sotiris Ninis
 f7t,Goran Popov
-_5uv,Dimitrios Geladaris
+_5ux,Dimitrios Geladaris
 en3,Alexandre Dacol
-_5tw,Ioannis Chloros
+_5ty,Ioannis Chloros
 i1,Marino Biliskov
 _3ee,Sabin Ilie
 x5t,Vasilios Rovas
-_7et,Antonis Nikopolidis
+_7f3,Antonis Nikopolidis
 7ha,Efthymios Kouloucheris
 w7z,Mario Budimir
 j9s,Vance Sikov
-_7eu,Jozef Kožlej
-_5ua,Paraskevas Antzas
+_7f4,Jozef Kožlej
+_5uc,Paraskevas Antzas
 xhy,Lucas Favalli
 crk,Manolis Psomas
 jtg,Christos Melissis
 chr,Kendal Ucar
-_5c2,Yannis Goumas
+_5c3,Yannis Goumas
 bwo,Pantelis Kapetanos
-_62z,Henry Antchouet
+_631,Henry Antchouet
 crb,Georgios Fotakis
 elr,Sokratis Fytanidis
 6qm,Sekou Berthé
 9y0,Vlasis Kazakis
 _4ow,Levan Tskitishvili
-_764,Ilias Charalambous
-_7ev,Kleopas Giannou
+_76f,Ilias Charalambous
+_7f5,Kleopas Giannou
 x4u,Georgios Tzavellas
 mc6,Pierre Issa
 g0e,Christos Bourbos
-_6p4,Vladimir Ivić
+_6p8,Vladimir Ivić
 crj,Konstantinos Papoutsis
 kqk,Mirnes Sisic
 cra,Daniel Edusei
 _4p3,Kostas Konstantinidis
 d9v,Aleksandar Simic
-_6j7,Dimitris Arvanitis
+_6ja,Dimitris Arvanitis
 7h0,Pantelis Kafes
-_7ew,Levan Maghradze
+_7f6,Levan Maghradze
 j9r,Athanasios Prittas
 _1yn,Kenedy
-_7ex,Nikos Spyropoulos
+_7f7,Nikos Spyropoulos
 9xk,Grigoris Makos
-_5ub,Giasoumis Giasoumi
+_5ud,Giasoumis Giasoumi
 enn,Jean Marie Sylla
 loe,Hrvoje Jancetic
 qgb,Lazaros Christodoulopoulos
-_75n,Ioannis Katemis
+_75y,Ioannis Katemis
 7a0,Georgios Gougoulias
-_7ey,Fabinho
+_7f8,Fabinho
 7hn,Konstantinos Mendrinos
-_5u3,Ilias Poursanidis
+_5u5,Ilias Poursanidis
 j8l,Dimitrios Karamanlis
 
 20060819,335,713,1,5,,0;0,67,,1;0,86,,1

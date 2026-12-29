@@ -266,7 +266,7 @@ qm7,Adriano
 19ps,Miguel Lopes
 2f85,Rubén Pérez
 7i8b,Fabián Ruiz
-_9r3,Litri
+_9sa,Litri
 3ekv,Iñigo Martínez
 vwr,Ricky van Wolfswinkel
 1270,Roberto Rosales
@@ -318,7 +318,7 @@ yv4,Grzegorz Krychowiak
 yin,Aythami Artiles
 67w,Carl Medjani
 1gyt,Martín Montoya
-_9r4,Pichu Cuéllar
+_9sb,Pichu Cuéllar
 1an1,Jonathan dos Santos
 1j83,Ander Iturraspe
 645m,Federico Ricca

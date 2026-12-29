@@ -1,0 +1,123 @@
+8690,Daniel Mancini
+b5v4,David Gomis
+8ufq,Nathan Bizet
+35fl,Malek Chergui
+aiep,Ibrahima Niane
+2ym3,Mathias Autret
+5di3,Brendan Chardonnet
+8dzl,Mons Bassouamina
+5m6e,Jamal Thiaré
+a1nk,Malcom Edjouma
+6yme,Jérémy Livolant
+937s,Mathias Pereira Lage
+cr3j,Mohamed Bayo
+6r3z,Ousmane Sidibé
+k1k,Karim Ziani
+2q10,Anthony Rogie
+coq2,Warren Tchimbembé
+7dvk,Rayan Raveloson
+b919,Modibo Sagnan
+7ufx,Ablie Jallow
+3mgy,El-Hadji Ba
+3ufk,Cheick Diarra
+1arb,Samuel Souprayen
+a6tw,Jean Marcelin
+67bv,Yohan Demoncy
+4bh,Chaouki Ben Saada
+2l6g,Jonathan Tinhan
+1jnd,Johan Gastien
+8upb,Bryan Mbeumo
+9c10,Alimami Gory
+7t9p,Bevic Moussiti-Oko
+3x3v,Jean-Charles Castelletto
+3o9c,Gaëtan Courtet
+c7i6,Youssouf Fofana
+6r0c,Dimitri Liénard
+3yp3,Kalifa Coulibaly
+359x,Majeed Waris
+437g,Emiliano Sala
+7ydi,Myziane Maolida
+4mfa,Rémi Walter
+3qhs,Rémy Dugimont
+5gxg,Romain Philippoteaux
+d0oe,Abdoul Sakirou Bila
+1bk5,Emmanuel Rivière
+74ep,Juan Otero
+5udg,Jordan Tell
+52hq,Sheyi Ojo
+5obv,Victor Lekhal
+q5u,Alexandre Bonnet
+3x50,Wesley Saïd
+3ycr,Naïm Sliti
+5snf,Saîf-Eddine Khaoui
+1yjb,Robert Beric
+524t,Denis Bouanga
+1194,Edinson Cavani
+4dux,Joseph Lopy
+8h6k,Moussa Diaby
+2q3q,Jonas Martin
+82v,Luiz Gustavo
+bhyz,Giulian Biancone
+2qgq,Mexer
+189m,Damien Da Silva
+88cc,Tino Kadewere
+7dvj,Antonin Bobichon
+76cz,Toma Bašić
+4wp8,Moussa Dembélé
+2tuk,Bertrand Traoré
+9hqj,Martin Terrier
+5xtm,Jason Denayer
+93ph,Cheick Timite
+634q,Ludovic Ajorque
+18b0,Lamine Koné
+1goy,Neymar
+2dot,Yeni Ngbakoto
+6ts0,Marcus Thuram
+5piv,Benjamin Bourigeaud
+3qsm,Rony Lopes
+9377,Samuel Kalu
+5nn2,Aleksandr Golovin
+6875,Alexandre Mendy
+16r5,Younousse Sankharé
+95ll,Lebo Mothiba
+el9,Jimmy Briand
+
+20180814,14,44,0,41,,0;1,45+2,p,1;0,48,,0;0,90+3,,2
+20180814,15,39,1,17,,3;0,71,,4;0,90+3,p,4
+20180814,17,28,1,25,,5;0,73,c,6
+20180814,21,46,0,1,,7
+20180814,24,57,0,15,,8;0,63,p,8
+20180814,26,16,1,26,,9
+20180814,45,49,0,25,,a
+20180814,48,36,1,26,,b;1,51,,b;1,62,,c
+20180814,51,58,1,11,,d;0,80,p,e
+20180814,55,22,0,30,,f;1,42,,g;1,45+2,,h
+20180814,59,10,1,90+3,,i
+20180828,10,15,1,45,,j;0,87,,k
+20180828,14,45,1,23,,l;0,37,,m;0,54,,n
+20180828,21,51,1,61,,o;0,75,,7
+20180828,22,36,0,10,,p;0,49,,q;1,65,,r;0,66,,s
+20180828,24,28,0,21,,t;0,36,,t;0,50,,u;1,67,,6;1,67,,5;1,69,,v
+20180828,27,16,1,21,,w
+20181030,11,5,0,13,,x;0,82,,y
+20181030,12,9,1,58,,z;1,80,,10;1,90+4,,11
+20181031,6,14,0,17,,12;0,41,,13;1,57,,14;0,80,p,13;1,82,,15
+20181031,13,16,1,74,,16
+20181031,15,38,1,6,c,4;0,71,,17;1,72,,18
+20181031,23,51,1,61,,19;0,88,,1a
+20181031,24,22,0,25,,1b;0,30,p,1c
+20181031,30,19,0,4,,1d;0,7,,1e;1,50,,1f;0,79,,1d
+20181127,37,3,1,81,,1g;0,90,,1h
+20181218,51,2,1,41,,1i;0,69,,1j;1,81,,1k
+20181219,1,11,1,18,p,1l;0,80,,1m
+20181219,4,16,0,70,,1n
+20181219,8,9,1,49,,10;0,60,,1o;0,89,,1p
+20181219,24,37,0,33,,1q;1,38,,1r;0,58,,1c
+20181219,30,7,1,66,,1s
+20181219,38,0,1,20,p,1t;1,45+2,,1u;1,60,,1v;0,70,c,1w;0,90+1,,1x
+20190108,0,11,1,26,p,1y;0,49,,1u;1,52,,1z
+20190109,2,20,0,64,,20;1,83,p,21;1,90+3,p,22
+20190109,4,8,1,30,,23;0,55,,24
+20190109,7,24,0,70,,25
+20190129,20,4,1,18,,24;1,24,,26;0,46,,27;0,55,,22
+20190130,11,7,1,14,,28;0,49,,1y;0,55,,29;0,60,,29;1,82,,2a

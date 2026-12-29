@@ -6,9 +6,9 @@ tx,Michael Thurk
 9u,Josip Simunic
 28i,Christian Giménez
 d22,Kevin-Prince Boateng
-_6w9,Bechara
-_63d,Paulo Jorge
-_631,Wender
+_6wk,Bechara
+_63f,Paulo Jorge
+_633,Wender
 7ke,Marco Ferreira
 itj,Lasse Nilsson
 ewn,Danny Koevermans
@@ -18,50 +18,50 @@ ewn,Danny Koevermans
 dgo,Ragıp Başdağ
 5ts,Gustavo López
 x6s,Djiby Fall
-_7hc,Ralf Pedersen
-_56k,Mateja Kežman
+_7hm,Ralf Pedersen
+_56l,Mateja Kežman
 2lh,Kléberson
 q38,Gökhan Güleç
-_66b,Valdo
+_66d,Valdo
 hew,Juanlu
 5av,Gökdeniz Karadeniz
 7tr,Umut Bulut
 jmp,Zdravko Kuzmanovic
 27u,Mladen Petric
 eht,Daniel Majstorović
-_79p,Cristiano
-_7hd,Ivan Pejčić
+_79z,Cristiano
+_7hn,Ivan Pejčić
 _46m,Delron Buckley
 6b,Alexander Zickler
 2xh,Robbie Savage
 2dv,Benni McCarthy
 689,Marc Janko
 2o5,Jermaine Jenas
-_60g,Ireneusz Jeleń
-_7he,Eduardo
+_60i,Ireneusz Jeleń
+_7ho,Eduardo
 qmo,Daniel Niculae
 _4fn,Wolfgang Mair
-_7bm,Junior
+_7bw,Junior
 7fy,Dmitriy Loskov
 sez,Branislav Ivanovic
-_7hf,Jonas Vandermarliere
+_7hp,Jonas Vandermarliere
 j9r,Athanasios Prittas
 l0g,Nebojsa Marinkovic
-_7hg,Bojan Zajić
+_7hq,Bojan Zajić
 5ad,Mark-Jan Fledderus
 y80,Luis Suárez
 box,Dimitrios Salpingidis
 y22,Oleksiy Godin
 xda,Daniel Kolar
-_5ok,Miroslav Matušovič
-_7em,Diego Quintana
-_7hh,Claudiu Niculescu
+_5om,Miroslav Matušovič
+_7ew,Diego Quintana
+_7hr,Claudiu Niculescu
 ez1,Ionel Dănciulescu
 9y0,Vlasis Kazakis
 qu5,Cristian Pulhac
-_74q,Kepa
+_751,Kepa
 606,Duda
-_75z,Georgios Korakakis
+_76a,Georgios Korakakis
 r51,Tomas Frejlach
 rgb,Jan Blazek
 ivv,Yaniv Katan
@@ -70,65 +70,65 @@ _50,Antoine Sibierski
 2j9,Bosko Balaban
 49b,Viorel Moldovan
 n4a,Daniele Dessena
-_7hi,Luciano De Bruno
-_7hj,Tzvetan Genkov
+_7hs,Luciano De Bruno
+_7ht,Tzvetan Genkov
 3gr,Serginho Greene
-_7hk,Marcho Davchev
+_7hu,Marcho Davchev
 3ct,Theo Lucius
 3d1,Klaas-Jan Huntelaar
-_6mk,Marius Johnsen
+_6mo,Marius Johnsen
 l81,Markus Rosenberg
-_6wp,Geir Fevang
+_6x0,Geir Fevang
 3lt,Wesley Sneijder
-_7e6,Roger
+_7eg,Roger
 lze,Diego León
-_5m2,Eduardo
+_5m4,Eduardo
 qmw,Scott Sutter
 _43d,Édouard Cissé
 _3gw,Pauleta
 7el,Aruna Dindane
 o92,Issam Jemâa
 4tx,Daniel Cousin
-_7hl,Milan Belić
+_7hv,Milan Belić
 46u,Lionel Mathis
 qih,André Luiz
-_6yt,Gaston Curbelo
+_6z4,Gaston Curbelo
 xwm,Issiar Dia
 _4oy,Bordon
 2h1,David Bentley
 4gy,Obafemi Martins
-_7hm,Indrek Zelinski
+_7hw,Indrek Zelinski
 2fc,Robbie Keane
 eq2,Luís Fabiano
-_5uw,Dimitrios Ioannou
-_6f1,Fernando Baiano
-_6ai,Néstor Canobbio
+_5uy,Dimitrios Ioannou
+_6f4,Fernando Baiano
+_6al,Néstor Canobbio
 gqs,Simone Tiribocchi
-_686,Denis Godeas
+_688,Denis Godeas
 rnx,Daniele Paponi
-_6tj,Fábio Simplício
+_6tn,Fábio Simplício
 4os,David Di Michele
 tv,Andriy Voronin
 fht,Gelson Fernandes
 _2e4,Carsten Ramelow
 _2jf,Bernd Schneider
-_745,Juliano Spadacio
-_7hn,Ionuţ Rada
+_74g,Juliano Spadacio
+_7hx,Ionuţ Rada
 rcb,Lucian Burdujan
 59t,Zdenek Grygera
 cg7,Ryan Babel
-_6qp,Koen van de Laak
-_7ho,Róbert Rák
-_6zk,Tim Matthijs
+_6qt,Koen van de Laak
+_7hy,Róbert Rák
+_6zv,Tim Matthijs
 aqd,Tony Sergeant
 3dl,Thomas Buffel
 7wr,Barry Ferguson
 jq5,Jiri Bilek
-_7hp,Ailton
+_7hz,Ailton
 knn,Jan Holenda
-_79j,David Blumer
-_4z7,Roland Schwegler
-_5xt,Michel Renggli
+_79t,David Blumer
+_4z8,Roland Schwegler
+_5xv,Michel Renggli
 ktn,Aleksandar Vasoski
 hly,Martin Ericsson
 f4wc,Thomas Rasmussen
@@ -136,26 +136,26 @@ f4wc,Thomas Rasmussen
 5pe,Gökhan Ünal
 ey0,Mousa Dembélé
 iul,Nikola Mijailovic
-_5nf,Mauro Cantoro
+_5nh,Mauro Cantoro
 r7f,Valentin Iliev
 qr8,Aleksandar Tunchev
-_7dd,Deivid
+_7dn,Deivid
 5cm,Tuncay Şanlı
 4ds,Toifilou Maoulida
-_6q2,Luboš Pecka
+_6q6,Luboš Pecka
 mbe,Taye Taiwo
-_52p,Radim Holub
-_6q4,Tomáš Sedláček
+_52q,Radim Holub
+_6q8,Tomáš Sedláček
 4d4,Mile Sterjovski
 15b0,Dirceu
 2d3,Alain Masudi
-_7hq,Sandrinho
+_7i0,Sandrinho
 ivj,Roberto Colautti
 psw,Adrian Cristea
-_6jl,Jacques Paviot
-_7hr,Salim Toama
+_6jo,Jacques Paviot
+_7i1,Salim Toama
 ive,Elyaniv Barda
-_7hs,Gennadi Nizhegorodov
+_7i2,Gennadi Nizhegorodov
 2qe,Mads Timm
 7l8,Dimitrios Papadopoulos
 mda,Charlie Adam
@@ -166,27 +166,27 @@ u0,Albert Streit
 cg9,Franco Brienza
 4mh,Cristian Zaccardo
 3mi,Stijn Schaars
-_70d,Philippe Clement
+_70o,Philippe Clement
 5qw,Hossam Ghaly
 1t,Dimitar Berbatov
 bkv,Stein Huysegems
 66e,Luis García
 5ot,Albert Riera
 4v1,Andreas Lasnik
-_7ar,Wouter Vandendriessche
-_7ht,Tal Hen
-_511,Sebastián Romero
+_7b1,Wouter Vandendriessche
+_7i3,Tal Hen
+_512,Sebastián Romero
 ivi,Gustavo Boccoli
 hcj,Esben Hansen
 ezx,Igor Budan
 tqg,Razak Boukari
 1keg,Kim
 bi5,Pawel Brozek
-_7hu,Pascal Berenguer
+_7i4,Pascal Berenguer
 2uv,Tugay Kerimoğlu
 _47j,Francis Jeffers
 hm6,Ibrahim Salou
-_6as,Perera
+_6av,Perera
 4pj,Alexander Huber
 _111,Luque
 ejq,Ricardo Chaves
@@ -204,40 +204,40 @@ eq7,Demy de Zeeuw
 k4f,Nenad Mirosavljevic
 cyy,Marco Amelia
 ta0,Bobô
-_7hv,Ianis Zicu
+_7i5,Ianis Zicu
 _4m5,Walid Badir
-_7hw,Mugurel Buga
+_7i6,Mugurel Buga
 30d,Pierre-Alain Frau
 dbt,Steven Taylor
 4yc,Javier Chevantón
-_6by,Coro
+_6c1,Coro
 5xn,Walter Pandiani
 5al,Karel Adriaan Roby Korneel Dhaene
 jrl,Danijel Pranjic
-_5tp,Sven Vermant
+_5tr,Sven Vermant
 4lz,Stephen Appiah
 ao5,Diego Lugano
 28e,Scott Chipperfield
 gem,Tomáš Zápotočný
-_54t,Petr Papoušek
-_7hx,Xavier
+_54u,Petr Papoušek
+_7i7,Xavier
 gac,Jan Rajnoch
 qmf,Marius Constantin
-_5k1,Tobias Grahn
+_5k3,Tobias Grahn
 m8z,Zlatko Dedic
 5yz,Patxi Puñal
-_5oe,Bernardo Romeo
+_5og,Bernardo Romeo
 nds,Grétar Steinsson
 j6s,Julian Jenner
 d7n,İbrahim Akın
-_7dg,Ricardinho
+_7dq,Ricardinho
 cb3,Dani Alves
 4ct,Benoît Cheyrou
 9b0,Kanga Akalé
-_6op,Luigi Pieroni
+_6ot,Luigi Pieroni
 _2yv,Sergej Barbarez
 4df,Sébastien Puygrenier
-_6yo,Moncef Zerka
+_6yz,Moncef Zerka
 oty,Jean Paulista
 2tb,Tomas Repka
 37o,Bonaventure Kalou
@@ -262,20 +262,20 @@ _wd,Fabio Galante
 2yz,Jan-Ingwer Callsen-Bracker
 _2vk,Shabani Nonda
 56e,Per Mertesacker
-_6cg,Naldo
+_6cj,Naldo
 eo,Torsten Frings
 4pd,Fabrizio Miccoli
 5b3,Tümer Metin
 3c7,Nourdin Boukhari
-_603,Sammy Traoré
+_605,Sammy Traoré
 2uz,Bernard Mendy
 4d0,Marc-Antoine Fortuné
 bj2,Darijo Srna
-_6tq,Barukh Dego
+_6tu,Barukh Dego
 _2rf,Zé Carlos
 9tk,Frédéric Dindeleux
-_66j,Núñez
-_7hb,Maksim Kalinichenko
+_66l,Núñez
+_7hl,Maksim Kalinichenko
 143,Christian Poulsen
 2us,Frédéric Kanouté
 k9n,Fernandinho
@@ -286,18 +286,18 @@ _4cf,Egor Titov
 _4az,Lacruz
 izv,Javad Nekounam
 yjv,Diego Costa
-_56v,Leonardo
+_56w,Leonardo
 7kw,Hugo Almeida
 eax,Alex
 3ig,Barry Opdam
 ctj,Cătălin Munteanu
-_73i,Anderson
+_73t,Anderson
 7lo,Konstantinos Katsouranis
-_6i5,Simão
+_6i8,Simão
 4dt,Olivier Monterrubio
 dst,Karim Haggui
 2em,Kieron Dyer
-_6an,Martí
+_6aq,Martí
 7h4,Tomas Hübschman
 4ly,Matuzalém
 cuj,Enzo Maresca
@@ -312,19 +312,19 @@ zh,Clemens Fritz
 _2bo,De la Peña
 63f,Raúl Tamudo
 aql,Petit
-_7hy,Elano
-_7hz,Palop
+_7i8,Elano
+_7i9,Palop
 _4q2,Nélson
 2sq,Nuno Gomes
 csg,Carlos Cuéllar
 az1,Aaron Lennon
 j8,Tim Borowski
 a,Miroslav Klose
-_7dx,Diego
+_7e7,Diego
 c5w,Moisés Hurtado
 qwm,Roberto Soldado
-_755,Renato
-_6c4,Adriano
+_75g,Renato
+_6c7,Adriano
 y99,Jônatas
 
 20060914,1,824,0,31,,0

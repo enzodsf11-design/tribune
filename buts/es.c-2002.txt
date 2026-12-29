@@ -1,17 +1,17 @@
-_66e,Dwight Pezzarossi
+_66g,Dwight Pezzarossi
 1ipp,David Pérez
 _3tl,Alberto Méndez
-_66f,Lafuerza
+_66h,Lafuerza
 2ms,Martín Palermo
-_66g,Borge
+_66i,Borge
 _4fa,Rubén Suárez
-_5b9,Mateo
+_5ba,Mateo
 _12x,Palacios
-_5bp,Alfredo
+_5bq,Alfredo
 jj8,Rubén Castro
-_66h,Alberto Ruiz
+_66j,Alberto Ruiz
 _2ca,Gică Craioveanu
-_66i,Soriano
+_66k,Soriano
 _24b,De Pedro
 65n,Yordi
 63p,Goran Drulic
@@ -26,18 +26,18 @@ gpoh,Jorge Pérez
 rfr,Gaizka Garitano
 rfs,Mikel González
 _3gs,Kortina
-_5bt,Diego Jaume
-_66j,Núñez
+_5bu,Diego Jaume
+_66l,Núñez
 _tl,Julio Dely Valdés
 _4f6,Romerito
 _3d3,Moisés
-_5iw,Gallardo
-_5b7,Edu
-_66k,Keko
-_66l,Cristian
-_66m,Asier Garitano
+_5iy,Gallardo
+_5b8,Edu
+_66m,Keko
+_66n,Cristian
+_66o,Asier Garitano
 62l,Javi Guerrero
-_66n,Badiola
+_66p,Badiola
 62n,Mario Regueiro
 1don,Sergio Francisco
 _2c4,Ángel Luis
@@ -45,58 +45,58 @@ _4em,Míchel
 18pt,José Vega
 5xj,Álvaro Novo
 _4el,Martín Astudillo
-_66o,Arregi
+_66q,Arregi
 13sv,Iván Alonso
 mgj,Rubén Navarro
-_66p,Luis Roa
-_5it,Tote
-_5ts,Portillo
+_66r,Luis Roa
+_5iv,Tote
+_5tu,Portillo
 5t3,Santiago Solari
 _23v,Morientes
 _xv,Guerrero
-_66q,Jaba
+_66s,Jaba
 _12v,Urzáiz
 5vd,Geovanni
-_5lk,Madrigal
+_5lm,Madrigal
 2z2,Juan Román Riquelme
 1jb5,Sergio Vera
 5zr,Fernando Torres
 _4ez,Movilla
-_66r,Toño Fernández
-_66s,Sarabia
-_66t,Edu Aguilar
+_66t,Toño Fernández
+_66u,Sarabia
+_66v,Edu Aguilar
 3l8z,Mariano Armentano
 2piu,Benja
-_66u,Maxi
-_5bc,Ariel Zárate
-_5gt,Melo
+_66w,Maxi
+_5bd,Ariel Zárate
+_5gu,Melo
 5wy,Gastón Casas
 _111,Luque
-_66v,Simón
+_66x,Simón
 5rz,César Martín
 _2cm,Gómez
-_66w,Gallego
-_66x,Falín
+_66y,Gallego
+_66z,Falín
 13rt,Mario Bermejo
 5sg,Diego Tristán
 _236,Cuéllar
-_66y,Sotaro Yasunaga
+_670,Sotaro Yasunaga
 _yh,Pier
-_66z,Dot
-_670,Juan Carlos
-_5az,Pachón
-_5bq,Colsa
+_671,Dot
+_672,Juan Carlos
+_5b0,Pachón
+_5br,Colsa
 65r,Cani
-_671,Richi
+_673,Richi
 mip,Dani Pendín
 mi8,Katxorro
 bxg,Mista
-_672,Salcedo
+_674,Salcedo
 _3bz,Juan Sánchez
 1mip,Juli
 _2bj,Toni
-_5gv,Sukia
-_673,Etxarri
+_5gw,Sukia
+_675,Etxarri
 4qu,Fabricio Coloccini
 _3c1,Fernando Correa
 c4l,Melli
@@ -108,20 +108,20 @@ o5w,Varela
 1by8,Antoñito
 5y8,Tomás Hervás
 _4ax,Serrano
-_5bd,Laurenţiu Roşu
-_674,Morante
+_5be,Laurenţiu Roşu
+_676,Morante
 jbyw,Sergio González
 _1a7,Harold Lozano
 clc,Xavi Moré
 5xn,Walter Pandiani
 5y9,Gerardo Torrado
-_675,Miguel Pérez
+_677,Miguel Pérez
 5yd,José Antonio Reyes
-_5iu,Fredi
+_5iw,Fredi
 _v3,Demetrio Albertini
 6a3,Haruna Babangida
 5t6,Guti
-_676,Monty
+_678,Monty
 _239,Arteaga
 mi7,Gorka Brit
 5yt,Leonel Gancedo
@@ -130,31 +130,31 @@ _10a,Hierro
 _jg,Steve McManaman
 5zs,Javi Moreno
 _12r,Aguilera
-_677,Sestelo
+_679,Sestelo
 _3h1,Roberto Acuña
 mhe,Manolo Pérez
 _10o,Amavisca
-_5c0,Jusué
-_65x,Muñoz
-_5gr,David Karanka
-_5be,Setvalls
+_5c1,Jusué
+_65z,Muñoz
+_5gs,David Karanka
+_5bf,Setvalls
 _2bs,Carlitos
 616,Óscar González
 c6p,Raúl Molina
-_678,Javi Navarro
+_67a,Javi Navarro
 31u,Aldo Duscher
 _3iq,Viqueira
 _25a,Nadal
-_5bm,Fernando Niño
+_5bn,Fernando Niño
 3a9,Samuel Etoo
 5yz,Patxi Puñal
-_5is,Casquero
+_5iu,Casquero
 _11k,Juanma
-_679,Tito
+_67b,Tito
 5s4,Manuel Pablo
 bx8,Raúl Albiol
 32y,Roy Makaay
-_664,Benítez
+_666,Benítez
 _ys,Fran
 5xe,Ariel Ibagaza
 5z1,John Aloisi

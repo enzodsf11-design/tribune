@@ -4,16 +4,16 @@ cxtf,Dani Guerrero
 plbb,Adrián Pascual
 si7s,David Greciano
 3rqo,Marcos Iglesias
-_bdw,Fran González
+_bf9,Fran González
 jf3h,Kiko Carmona
-_bdx,Abdel-Lah
-_bdy,Abu
+_bfa,Abdel-Lah
+_bfb,Abu
 5avi,Basilio
 g13b,Sergio Oliva
 sijs,Iván Pérez
 shj5,Javi Trilles
 shin,Marc Cantero
-_bdz,Karachi
+_bfc,Karachi
 shiw,Champi
 f4j7,Martí Riera
 shkd,Gil Bertrana
@@ -80,7 +80,7 @@ djxr,Óscar Sanz
 c6f8,Jaume Jardí
 eclo,Alex Jiménez
 8acq,Jorge Bengoetxea
-_be0,Juanca Alarcón
+_bfd,Juanca Alarcón
 7meg,Luis Muñoz
 f5qn,Hugo González
 jsex,Fernando Peralta
@@ -96,7 +96,7 @@ cz6i,Iker Unzueta
 sjdm,Axel Bejarano
 crdp,Toni Abad
 axrq,Lucas Viña
-_be1,Daniel Torices
+_bfe,Daniel Torices
 j73z,Santiago Homenchenko
 mepv,Toni Paredes
 edmx,Jude Soonsup-Bell
@@ -155,7 +155,7 @@ iozc,Tadeo Allende
 b7sm,Anastasios Douvikas
 n2vj,Javi Rodríguez
 5ebw,Miguel Garci
-_7z6,Portilla
+_7zm,Portilla
 dlej,David González
 8mmt,Thomas Rodríguez
 94ye,Anderson Arroyo
@@ -291,8 +291,8 @@ cjsw,Jonny Arriba
 1vzb,James Rodríguez
 66gu,Adrián Embarba
 7rdy,Isi Palazón
-_b80,Adrià Alti
-_be2,Orobiogoikoetxea
+_b9d,Adrià Alti
+_bff,Orobiogoikoetxea
 n1ak,Álex Carrasco
 91z6,Javi Hernández
 i9yv,Diego García

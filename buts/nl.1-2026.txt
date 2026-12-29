@@ -9,7 +9,7 @@ h61v,Ro-Zangelo Daal
 8ruo,Calvin Stengs
 ieu3,Kees Smit
 cq74,Patrick Brouwer
-_bo0,Abdelnour Soualhia
+_bpd,Abdelnour Soualhia
 8bdo,Rui Mendes
 6r9v,Kaj Sierhuis
 rvv,Dušan Tadić
@@ -107,7 +107,7 @@ cpyn,Sem Steijn
 7z8r,Guus Til
 celw,Sven Mijnans
 jb59,Paul Wanner
-_bo1,Amir Bouhamdi
+_bpe,Amir Bouhamdi
 mkcb,Uriël van Aalst
 7wyv,Dylan Vente
 imkr,Oliver Braude
@@ -156,7 +156,7 @@ kiug,Kodai Sano
 bmve,Simon Graves
 ldzj,Givairo Read
 qmh3,Jivayno Zinhagel
-_bo2,Ágúst Þorsteinsson
+_bpf,Ágúst Þorsteinsson
 a1cl,Lucas Rosa
 5nzo,Viktor Tsygankov
 79bs,Alessandro Ciranni
@@ -164,8 +164,8 @@ crae,Lennard Hartjes
 e7ox,Marko Farji
 jai0,Philip Brittijn
 qmvu,Fabian Kvam
-_bo3,Sami Bouhoudane
-_bo4,Bárány Donát
+_bpg,Sami Bouhoudane
+_bph,Bárány Donát
 d84k,Mika Mármol
 d8x2,Max Bruns
 j9sr,Marcus Linday
@@ -202,7 +202,7 @@ on98,Wiebe Kooistra
 ldse,Lucas Vennegoor of Hesselink
 kg11,Clement Bischoff
 79u1,Armando Obispo
-_bo5,Shuryjano Cornecion
+_bpi,Shuryjano Cornecion
 g0dn,Sven Simons
 9ssz,Devid Eugene Bouah
 e7r9,Jacob Ondrejka

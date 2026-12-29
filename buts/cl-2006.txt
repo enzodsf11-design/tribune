@@ -14,11 +14,11 @@ es,Claudio Pizarro
 1xu,Bastian Schweinsteiger
 5y,Hasan Salihamidzic
 4te,Marco Caneira
-_5do,Michalis Konstantinou
+_5dp,Michalis Konstantinou
 _23v,Morientes
 7hr,Nery Castillo
 bx8,Raúl Albiol
-_6yp,Fred
+_6z0,Fred
 6l6,Tiago Mendes
 3d6,Jan Vennegoor of Hesselink
 33j,Louis Saha
@@ -32,10 +32,10 @@ elc,Yoann Gourcuff
 pnh,Boubacar Sanogo
 vup,Nicolás Pareja
 l2j,Nicolas Fauvergue
-_7h7,Sorin Ghionea
+_7hh,Sorin Ghionea
 _14a,Serhiy Rebrov
-_7h8,Valentin Badea
-_7h9,Nicolae Dică
+_7hi,Valentin Badea
+_7hj,Nicolae Dică
 2h3,Thierry Henry
 gl,Aleksandr Hleb
 2mn,Ruud van Nistelrooy
@@ -43,7 +43,7 @@ gl,Aleksandr Hleb
 5yd,José Antonio Reyes
 7k8,Artem Milevskyi
 3ny,Kenny Miller
-_70g,Nicolás Frutos
+_70r,Nicolás Frutos
 _2dp,Júlio César
 hpb,Dudu Cearense
 elm,Karim Benzema
@@ -60,15 +60,15 @@ czl,Ciprian Marica
 c8e,Denis Boyarintsev
 q0a,Nani
 310,Didier Drogba
-_7ha,Marian Ognyanov
+_7hk,Marian Ognyanov
 pyg,Mathieu Robail
-_6p4,Vladimir Ivić
+_6p8,Vladimir Ivić
 3tj,Daniel Gygax
 4cw,Jean Makoun
 2md,Paul Scholes
 2qc,John Oshea
 2qk,Kieran Richardson
-_73m,Lisandro López
+_73x,Lisandro López
 k90,Lucho González
 3zl,Hélder Postiga
 20v,Piotr Trochowski
@@ -81,8 +81,8 @@ jpx,Sergio Ramos
 byv,Robinho
 4mu,Julio Cruz
 bmo,Roman Pavlyuchenko
-_6cg,Naldo
-_7dx,Diego
+_6cj,Naldo
+_7e7,Diego
 7y2,Sasa Ilic
 3id,Jan Kromkamp
 6lk,Arouna Koné
@@ -115,7 +115,7 @@ a2q,Emmanuel Eboué
 cb4,Júlio Baptista
 2r6,John Carew
 44o,Mahamadou Diarra
-_7fq,Léo
+_7g0,Léo
 4pd,Fabrizio Miccoli
 38c,Ricardo Quaresma
 2f0,Florin Cernat
@@ -125,7 +125,7 @@ dyl,Julien Faubert
 2r4,Junichi Inamoto
 2mq,Hernán Crespo
 56e,Per Mertesacker
-_7hb,Maksim Kalinichenko
+_7hl,Maksim Kalinichenko
 7hi,Radoslav Kovac
 2pu,Andriy Shevchenko
 2ob,Shaun Wright-Phillips
@@ -135,7 +135,7 @@ _7hb,Maksim Kalinichenko
 psv,Carlos Bueno
 5ln,Stéphane Dalmat
 45i,Jean-Claude Darcheville
-_6qq,Alex
+_6qu,Alex
 _l0,Robbie Fowler
 5d1,Necati Ateş
 4gv,Okan Buruk
@@ -143,28 +143,28 @@ _l0,Robbie Fowler
 _4q2,Nélson
 f7y,Nemanja Vidic‎
 2mm,Ryan Giggs
-_6yy,Abdulkader Keïta
+_6z9,Abdulkader Keïta
 5qb,Ivica Olic
 dbd,Besart Berisha
 cxk,Yuriy Zhirkov
 c84,Anthony Vanden Borre
-_5eu,Vassilios Lakis
+_5ev,Vassilios Lakis
 4oe,Bruno Cirillo
 cf9,Atiba Hutchinson
 2f5,Jesper Grønkjær
 c0t,Jiri Jarosik
 7k6,Maksim Shatskikh
 _3c0,Ronaldo
-_55c,Lúcio
+_55d,Lúcio
 2pn,Mark van Bommel
 268,Édison Méndez
 2jl,Craig Bellamy
 2hg,John Arne Riise
 5sw,Esteban Cambiasso
-_7h4,Maicon
+_7he,Maicon
 rem,David Silva
 a5s,Raúl Meireles
-_6kk,Mancini
+_6kn,Mancini
 3d4,Arjen Robben
 2pm,Henrik Larsson
 4hl,Andrea Pirlo

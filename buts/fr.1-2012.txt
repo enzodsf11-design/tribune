@@ -71,7 +71,7 @@ ern,Jonathan Pitroipa
 q0m,François Marque
 tlk,Mevlüt Erdinç
 9bx,Sylvain Marchal
-1aql,Yann Gerard Mvila
+1aql,Yann Mvila
 zht,Moussa Sissoko
 q6f,Benjamin Nivet
 vm7,Marcos
@@ -191,14 +191,14 @@ yx2,Youssef Adnane
 13kl,Simon Zenke
 1koi,Anthony Lippini
 1pv1,Frédéric Sammaritano
-17tn,Cheikh Mbengue
+17tn,Cheikh Sidy Bouya Mbengue
 2n55,Djakaridja Koné
 2dv7,Cédric Cambon
 ve8,Fabrice Abriel
 fqy,Jussiê
 9k2,Grégory Bourillon
 9ng,Yann Jouffre
-16qh,Granddi Ngoyi Majundu
+16qh,Granddi Ngoyi
 qih,André Luiz
 20a6,Gaëtan Charbonnier
 182e,Anthony Mounier

@@ -1,10 +1,10 @@
 22ho,Alfredo Ortuño
 2tlf,Ramon Azeez
 ltp,Dani Pacheco
-_9xf,Guarrotxena
+_9yo,Guarrotxena
 5nic,Alberto Benito
 p66,Patrick Ebert
-_9xg,Matilla
+_9yp,Matilla
 up3,Alejandro Alfaro
 7tbv,José Manuel Arnáiz
 5nlg,Jason Remeseiro
@@ -18,7 +18,7 @@ xyz,Ikechukwu Uche
 2o40,Samuele Longo
 5as2,Rubén Alcaraz
 13qu,Ángel Rodríguez
-_9xh,Lanzarote
+_9yq,Lanzarote
 3s4n,Jesús Imaz
 2taj,Choco Lozano
 1gbk,Borja García
@@ -39,7 +39,7 @@ nrm,Óscar Díaz
 1i79,Ignasi Miquel
 18lc,Juli Cerdá
 7863,José Carrillo
-_9xi,Edgar Hernández
+_9yr,Edgar Hernández
 18m9,Jorge Molina
 4hnt,Igor Lichnovsky
 4vw9,Jaime Mata
@@ -52,7 +52,7 @@ _9xi,Edgar Hernández
 59z0,Salvi Sánchez
 1x8j,Iñigo Eguaras
 48g8,Maikel Mesa
-_9qc,Casado
+_9rg,Casado
 18pq,David Rodríguez
 35s6,Alexander Callens
 5bm2,Chema Rodríguez
@@ -63,14 +63,14 @@ _9qc,Casado
 6iqe,Ricardo Vaz
 1p88,Quique González
 5741,Pere Pons
-_9xj,Sandaza
+_9ys,Sandaza
 44zu,Álex Moreno
 4lhg,Aitor García
 1jhq,David Ferreiro
 1mi4,Juan Aguilera
 1wgu,Fran Pérez
-_9xk,J. Mejía
-_9xl,F. Vega
+_9yt,J. Mejía
+_9yu,F. Vega
 1jss,Tito
 18pk,Sergio Pelegrín
 1awb,Igor Martínez
@@ -88,7 +88,7 @@ v7e,Paco Montañés
 mii,Nino
 13o0,Natalio
 4wwf,Juanma Delgado
-_9xm,Aurtenetxe
+_9yv,Aurtenetxe
 1kc1,Ernesto Galán
 znr,Javi Guerra
 1k9r,Máyor
@@ -99,29 +99,29 @@ k6c,Juanjo Camacho
 hyv,Nacho
 49ss,Álvaro Bustos
 13r6,Suso Santana
-_9xn,H. Jouini
+_9yw,H. Jouini
 65bt,Ramón Folch
 1jhc,Antonio Amaya
 2713,Leandro Cabrera
 3h22,Álvaro Vadillo
-_9xo,Bernardo
+_9yx,Bernardo
 5e74,Brandon Thomas
 qo6,Carlos Pita
 18r5,Miku
 4d8i,Iván López
 5d6e,Iban Salvador
-_9xp,Regalón
+_9yy,Regalón
 5h6j,Fran Cruz
 3dz0,Néstor Salinas
 39vs,Nono
-_9xq,Albizua
+_9yz,Albizua
 1vyb,Alejandro Faurlín
-_8q3,Tejera
+_8qw,Tejera
 5gd3,Jean Luc Assoubre
-_9xr,Dorca
+_9z0,Dorca
 1kik,José Carlos
 61vn,Ivi López
-_9xs,Ansotegi
+_9z1,Ansotegi
 5mx0,Jefferson Lerma
 35uy,Alexander González
 4wsy,Borja Lázaro
@@ -146,10 +146,10 @@ yci,Federico Piovaccari
 rf7,Mehdi Lacen
 18ls,Natxo Insa
 5icm,Álvaro García
-_9xt,Verdés
+_9z2,Verdés
 1hr0,Jonás Ramalho
 nsu,Emmanuel Culio
-_9xu,José Enrique
+_9z3,José Enrique
 12f7,Dejan Lekic
 5nhr,Joan Jordán
 1frl,Juan Cala
@@ -158,59 +158,59 @@ _9xu,José Enrique
 26i6,Ángel Trujillo
 3fli,José Ángel
 1e04,Thierry Moutinho
-_9xv,Álex
-_9xw,Pablo Pérez
+_9z4,Álex
+_9z5,Pablo Pérez
 4ra9,Edu García
-_9xx,C. González
+_9z6,C. González
 4tyr,Carlos Hernández
 82hy,Marc Gual
 1imd,Michu
 152v,Jonathan Pereira
-_9xy,Bellvís
-_8fo,Collantes
+_9z7,Bellvís
+_8gg,Collantes
 7a4b,Cristo
 3klm,Jean Marie Dongou
 18pj,Aarón Ñíguez
 5u8,David Navarro
-_9xz,Toribio
+_9z8,Toribio
 4qrh,Óscar Plano
 1kix,Nagore
 2oo1,Nicolas Gorosito
-_9y0,F. Castillón
+_9z9,F. Castillón
 mir,Pedro Ríos
 61wm,Álvaro Jiménez
-_9y1,R. Abdullah
+_9za,R. Abdullah
 24rv,Rafael Martins
 6hb7,Toni Martínez
 74df,Franco Cristaldo
 1jfe,Aitor Sanz
 1zqn,Urko Vera
 4rx1,Srdjan Babic
-_9y2,J. Díaz
+_9zb,J. Díaz
 rf8,Víctor Casadesús
 2z3n,Francisco Portillo
 ewnm,Francisco Varela
 1j8b,Iñigo Pérez
 31l2,Marcelo Djaló
-_66l,Cristian
+_66n,Cristian
 2gzp,Juanpe
 9m5w,Javi Galán
 65ll,Borja Domínguez
 13ko,Khalifa Sankaré
 65o2,Nico Hidalgo
-_6sb,Juan Rodríguez
+_6sf,Juan Rodríguez
 1c7j,Álex Ortiz
 6be,Dani Güiza
 npd7,Armando
-_9y3,Fede
+_9zc,Fede
 5ebq,David Carmona
 13q8,Néstor Susaeta
 221n,Germán Sánchez
 35ls,Alberto Escassi
 4gfm,Luismi Sánchez
 31fv,Álvaro Vázquez
-_9y4,S. Emaná
-_9y5,A. Emaná
+_9zd,S. Emaná
+_9ze,A. Emaná
 4sr6,Rober Correa
 5g0w,David Querol
 3eiv,Sergio Postigo
@@ -230,7 +230,7 @@ _9y5,A. Emaná
 6vvj,Emiliano Buendía
 3dyh,Ager Aketxe
 41bj,Marko Bakic
-_9y6,Jairo Morilla
+_9zf,Jairo Morilla
 1lu2,Saúl Berjón
 3rur,Borja Valle
 65c1,Jordi Calavera
@@ -240,14 +240,14 @@ _z4,Cordero
 2rxn,Chuli
 11wq,Jon Erice
 1kge,César Soriano
-_9y7,L. Owona
+_9zg,L. Owona
 1ipe,Chechu Dorado
 1jpf,Juan Domínguez
 1p80,Daisuke Suzuki
-_9y8,V. Basha
+_9zh,V. Basha
 13v7,Kiko Olivas
 119i,Bolaño
-_9y9,M. Silva
+_9zi,M. Silva
 1ggs,Bruno Perone
 1jxg,Manu Barreiro
 1isa,Carlos Caballero
@@ -269,8 +269,8 @@ dko,Pawel Kieszek
 6li5,Alberto López
 15u7,Álex García
 2uc8,Xavi Molina
-_9ya,Lobato
-_9yb,Y. Eteki
+_9zj,Lobato
+_9zk,Y. Eteki
 6v9u,Tropi
 4u2h,Pere Milla
 z4s,Dominique Malonga
@@ -279,20 +279,20 @@ z4s,Dominique Malonga
 3x6b,Lass Bangoura
 7alv,Jorge Sáenz
 8apl,Róber Pier
-_9yc,C. de Pena
-_9yd,Ivi
+_9zl,C. de Pena
+_9zm,Ivi
 1zm5,Víctor Pérez
 4ee2,David Haro
 2v57,David Morillas
-_9ye,L. Balbi
-_9yf,Vítor
+_9zn,L. Balbi
+_9zo,Vítor
 7mg9,Sory Kaba
 2kau,Javi Lara
 5eck,Pablo Maffeo
 2s2l,Gaku Shibasaki
 3otb,Tyronne
 1lj1,Raúl Baena
-_6ae,Guti
+_6ah,Guti
 6ao,Felipe Sanchón
 
 20160819,150,151,1,61,,0;0,69,,1

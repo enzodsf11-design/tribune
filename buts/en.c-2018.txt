@@ -13,7 +13,7 @@
 a7gt,Steven Alzate
 7kwa,Keshi Anderson
 4jwq,Connor Jennings
-_adw,O. Banks
+_af7,O. Banks
 7f5p,Kabongo Tshimanga
 21ac,Joe Oastler
 34ln,Reece Fleet
@@ -54,7 +54,7 @@ umx,Nicky Maynard
 qht,Carl Dickinson
 dnh1,Matt Warburton
 7b68,Nyal Bell
-_adx,A. Thomas
+_af8,A. Thomas
 7csr,Frank Mulhern
 772t,Harry Anderson
 496c,Harry Toffolo
@@ -64,7 +64,7 @@ _adx,A. Thomas
 8k4s,Hakeem Odoffin
 3mw1,Bruno Andrade
 5lyi,Joseph Dodoo
-3py0,John Osullivan
+3py0,John Anthony James Osullivan
 2qm2,Mark Cullen
 6vtd,Jordan Thompson
 8s4c,Harry Pritchard
@@ -78,7 +78,7 @@ atm3,Jon Mellish
 790z,Laurence Maguire
 alyy,Joe Rowley
 1zeb,Moses Emmanuel
-_ady,S. Deering
+_af9,S. Deering
 1j02,Dean Winnard
 5mqj,Bradley Bauress
 6v8o,Jason Gilchrist
@@ -141,7 +141,7 @@ d9j7,Gerard Garner
 63ur,Paul Lewis
 sjl,Luke Summerfield
 28l5,Stuart Beavon
-1izf,Joshua Adam Okeefe
+1izf,Josh Okeefe
 2qxw,Adam Blakeman
 6qh9,Herbie Kane
 3w30,Courtney Meppen-Walter
@@ -248,7 +248,7 @@ jg1,Peter Clarke
 8w4s,George Miller
 2lo9,David Ball
 1azw,Paul Caddis
-2lo1,Anthony Oconnor
+2lo1,Anthony Dean Oconnor
 208u,Fraser Franks
 1fb9,Robbie Willmott
 11ry,Mark Carrington
@@ -385,7 +385,7 @@ r2z,Steven Fletcher
 20bc,Alexandre Lacazette
 3x3x,Anthony Martial
 cfjv,Luca Connell
-5ha7,Callum Odowda
+5ha7,Callum Joshua Ryan Odowda
 5eat,Niclas Eliasson
 52yt,Famara Diédhiou
 34ff,Danilo
@@ -457,7 +457,7 @@ zfl,Luke Daniels
 3xfc,Luke Shaw
 10uw,Alex Pearce
 18cm,Shaun Williams
-36wc,Aiden Anthony Obrien
+36wc,Aiden Obrien
 4hfg,Solly March
 2rwk,Gerard Deulofeu
 rem,David Silva

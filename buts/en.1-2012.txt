@@ -202,7 +202,7 @@ av5,Ben Watson
 rg3,José Enrique
 nfv,Kaspars Gorkss
 1pij,Sean Morrison
-_91n,José Bosingwa
+_92j,José Bosingwa
 12cd,Andreas Weimann
 nop,Ron Vlaar
 od7,Adam Johnson
@@ -210,7 +210,7 @@ mda,Charlie Adam
 2xb,Gary Caldwell
 2fs,John Terry
 2rx,Jamie Carragher
-qr4,Seosamh O Briain
+qr4,Joey Obrien
 6ur,Emmanuel Adebayor
 56e,Per Mertesacker
 1ljy,Sandro

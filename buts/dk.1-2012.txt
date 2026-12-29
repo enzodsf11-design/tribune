@@ -6,7 +6,7 @@ g30,Henrik Hansen
 1sq2,Quincy Antipas
 1cd4,Lasse Vibe
 blr,Jonas Kamper
-3gf0,Conor Stephen Obrien
+3gf0,Conor Obrien
 sb7,Jarl André Storbaek
 26qj,Sly
 30da,Rilwan Hassan
@@ -85,7 +85,7 @@ hcp,Frank Kristensen
 ugb,Clarence Goodson
 1hqm,Jens Stryger Larsen
 h40,Christian Keller
-20bv,Victor Cedric Nkoum
+20bv,Cedric Nkoum
 epe,Patrick Mtiliga
 i1p,Mikkel Beckmann
 ggq,Sölvi Ottesen

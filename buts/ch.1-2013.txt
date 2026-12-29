@@ -19,7 +19,7 @@ qmw,Scott Sutter
 1l5n,Yannis Tafer
 x9p,Oliver Bozanic
 3l06,Olivier Jäckle
-_7a0,Remo Staubli
+_7aa,Remo Staubli
 3om,Davide Callà
 24aw,Artur Ioniță
 2wfj,Fabian Schär
@@ -42,21 +42,21 @@ xu2,Benjamin Lüthi
 pq1,Goran Karanovic
 ha1,Stéphane Besle
 gk6,Florian Stahel
-_94y,Jérôme Sonnerat-Deschamps
+_95u,Jérôme Sonnerat-Deschamps
 fi8,Sébastien Méoli
 1mv9,Giovanni Sio
 101f,Milan Vilotic
-_9ab,Caio
+_9bd,Caio
 18db,Léo Itaperuna
 3dx4,Samuel Afum
 vq1,Jahmir Hyka
 2j20,Patrick Ekeng
-_94v,Cássio
+_95r,Cássio
 yuy,Valentin Stocker
 1a4v,Jorge Teixeira
 1eyd,Philippe Koch
 35gp,Salim Khelifi
-_9ac,Dario Vidošić
+_9be,Dario Vidošić
 hit,Vilmos Vanczák
 1j23,Anatole Ngamukol
 1sqf,Marcelo Díaz
@@ -65,11 +65,11 @@ l6w,Dante Senger
 5mla,Ebenezer Assifuah
 1eys,Ermir Lenjani
 1ble,Amine Chermiti
-_6xh,Matar Coly
+_6xs,Matar Coly
 5ih,Alain Schultz
 1bd3,Guillaume Katz
 30q,Pascal Feindouno
-_9ad,Mahmoud Kahraba
+_9bf,Mahmoud Kahraba
 4mut,Tomislav Puljic
 pyr,Kevin Fickentscher
 3ewo,Arlind Ajeti
@@ -80,7 +80,7 @@ pyr,Kevin Fickentscher
 1vc4,François Affolter
 2jrw,Ishmael Yartey
 1gh0,Nzuzi Toko
-_9ae,Igor N'Ganga
+_9bg,Igor N'Ganga
 k0d,Ovidiu Herea
 14p4,Sébastien Wüthrich
 uut,Yassine Chikhaoui
@@ -102,9 +102,9 @@ uz0,Kay Voser
 f8r,Thomas Reinmann
 25a8,Miha Mevlja
 28f,Philipp Degen
-_9af,Michael Lang
-_6xc,Vero Salatic
-_5xt,Michel Renggli
+_9bh,Michael Lang
+_6xn,Vero Salatic
+_5xv,Michel Renggli
 46fz,Leonardo Bertone
 1yw7,Andreas Wittwer
 1rml,Yoric Ravet
@@ -114,13 +114,13 @@ _5xt,Michel Renggli
 34ju,Munas Dabbur
 1cwo,Adrian Nikci
 f6f,Daniel Pavlovic
-_9ag,Dimitris Christofi
+_9bi,Dimitris Christofi
 1f9t,Pa Modou
 3tj,Daniel Gygax
 pqc,Enrico Schirinzi
 1edj,Nicolas Schindelholz
 4cqd,Gregory Wüthrich
-_9ah,Abdelouahed Chakhsi
+_9bj,Abdelouahed Chakhsi
 qni,Marek Suchy
 2m3o,Nauris Bulvitis
 53dq,Breel Embolo
@@ -134,7 +134,7 @@ xm1,Matias Vitkieviez
 46j,Stéphane Grichting
 if6,Vincent Rüfli
 6uu,Matías Delgado
-_6cj,Sandro Burki
+_6cm,Sandro Burki
 19l4,Steven Lang
 2cdp,Michael Siegfried
 2cnn,Bruno Martignoni

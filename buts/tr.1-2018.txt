@@ -38,7 +38,7 @@ ypd,Uğur Demirok
 5nf0,Arturo Mina
 114n,Danijel Aleksic
 3s2q,Sadık Çiftpınar
-_acl,M. Sincere
+_adw,M. Sincere
 136e,Ömer Şişmanoğlu
 1mw6,Tjaronn Chery
 o5w,Varela
@@ -150,7 +150,7 @@ z47,Mitchell Donald
 15s4,Adem Büyük
 2x3o,Eren Tozlu
 z6k,Márcio Mossoró
-_acm,Maicon Bolt
+_adx,Maicon Bolt
 1h41,Wallace
 56ni,Berkan Emir
 10ec,Iasmin Latovlevici

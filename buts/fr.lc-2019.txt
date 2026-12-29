@@ -1,0 +1,150 @@
+6d9g,Quentin Lacour
+7t9p,Bevic Moussiti-Oko
+96ze,Stéphane Diarra
+4d0w,Pierre-Yves Hamel
+d08x,Makhtar Gueye
+4jat,Kiki Kouyaté
+eseq,Cory Sène
+7e3p,Simon Banza
+686w,Qazim Laci
+a6tu,Matteo Tramoni
+3mm3,Joseph Mendes
+81kn,Emmanuel Ntim
+q47,Kevin Lejeune
+8hbn,Alan Dzabana
+61d4,Alassane Ndiaye
+be2i,Willy Semedo
+c1yx,Ayoub Ouhafsa
+a1au,Steeve Beusnard
+_ahb,Scot Kyei
+a851,Bryan Lasme
+7kqk,Oussama Abdeldjelil
+ern,Jonathan Pitroipa
+3ufk,Cheick Diarra
+8dw9,Brahim Konaté
+b978,Goduine Koyalipou
+a0pq,Antoine Leautey
+17uc,Jérémy Sorbon
+7kos,Gaëtan Perrin
+1qus,Nolan Roux
+8wvk,Hicham Benkaid
+7oml,Mehdi Chahiri
+2azg,Livio Nabab
+aws4,Lorenzo Rajot
+7lpi,Florian Sotoca
+5hiz,Mario González
+23uz,Walid Mesloub
+awp8,Malaly Dembélé
+anmf,Aurélien Scheidler
+3njh,Pierre Lemonnier
+3nwb,Adama Sarr
+bbrq,Ousmane Kanté
+etga,Léandro Morante
+9q68,Josh Maja
+2m84,Nicolas de Préville
+big7,Théo Sainte-Luce
+7e8h,Vlatko Stojanovski
+5ofw,Jean-Kévin Augustin
+4d7m,Ruben Aguilar
+2q4t,Benjamin Lecomte
+5w32,Moses Simon
+9zcj,Élie Youan
+66e9,Ludovic Blas
+dm88,Imrân Louza
+2doc,Mehdi Abeid
+4ryj,Florent Mollet
+2mr1,Andy Delort
+7kjf,Vágner Dias
+ddid,Joris Chotard
+21k8,Hervé Lybohy
+aiep,Ibrahima Niane
+7c2a,Irvin Cardona
+53dx,Dereck Kutesa
+6rxl,Moussa Doumbia
+9w63,Théo Ndicka Matam
+2e0t,Vincent Créhin
+3x49,Wylan Cyprien
+6r4n,Abou Kanté
+8375,Pierre Lees-Melou
+3nwp,Stéphane Bahoken
+74ep,Juan Otero
+544m,Quentin Cornette
+8h6r,Wilfried Kanga
+524p,Alexis Blin
+_ahc,Ibrahim Sissoko
+lpo,Max Gradel
+2q56,Yaya Sanogo
+8m4j,Victor Osimhen
+ytd,Loïc Rémy
+8k5z,Mathieu Cafaro
+2tuk,Bertrand Traoré
+cens,Jean Lucas
+de0i,Manu Koné
+9hqj,Martin Terrier
+6k8m,Nuno Da Costa
+99xg,Samuel Grandsir
+20a6,Gaëtan Charbonnier
+1l9y,Pablo Sarabia
+z8c,Eric-Maxim Choupo-Moting
+7c2d,Kylian Mbappé
+yyw,Ángel Di María
+5r7v,Harrison Manzala
+d2fw,Bilal Benkhedim
+flyv,Edmilson Correia
+5piv,Benjamin Bourigeaud
+55vg,Bongani Zungu
+2t5p,Stiven Mendoza
+4d0z,Adrien Hunou
+2q4u,Thomas Monconduit
+4wp8,Moussa Dembélé
+8hbh,Houssem Aouar
+1h4v,Mauro Icardi
+1goy,Neymar
+q6d,Jessy Moulin
+mpm,Yohan Cabaye
+9c0t,Luiz Araújo
+5j3f,Renato Sanches
+3w93,Marquinhos
+929u,Ghislain Konan
+bjw4,Tanguy Nianzou
+
+20190726,57,55,0,19,,0
+20190813,16,29,1,42,,1;1,62,,2;0,83,,3
+20190813,19,21,1,64,,4
+20190813,22,10,0,10,,5;1,75,,6;1,84,,7
+20190813,27,26,0,10,,8;0,42,,9;0,45+1,,a;1,59,,b;0,81,,c
+20190813,36,24,1,6,,d;0,22,p,e
+20190813,39,53,0,43,,f;1,77,,g
+20190813,44,70,0,5,p,h;0,89,,i
+20190813,47,17,1,36,,j;0,56,,k;0,77,p,l
+20190813,49,45,1,9,,m;0,45,,n;0,83,,o;0,90+1,,p
+20190813,51,20,0,27,c,q;0,34,,r;1,79,,s;0,84,,t;0,90,,t
+20190813,57,46,1,29,,u;1,42,,u;0,48,,v;0,76,,v
+20190827,10,36,1,12,,w;0,43,,x;1,47,,y;0,61,p,z
+20190827,21,27,0,67,,10
+20190827,29,51,1,7,,11;1,54,,11;0,85,,1;0,90,,12
+20190827,44,47,1,75,,13;0,89,c,14
+20190827,57,58,0,40,,v;1,90+2,,15
+20191029,7,30,0,8,,16;0,90+4,,17
+20191029,37,10,0,24,c,6;0,39,,18;0,87,p,19
+20191030,4,1,0,25,,1a;0,40,,1b;1,77,c,1c
+20191030,9,47,0,22,,1d;0,30,,1e;0,35,,1d;0,36,,1f;0,43,,1d;0,47,,1g;0,63,,1f;0,83,,1h
+20191030,12,21,0,13,,1i;0,21,,1j;1,59,,1k;0,76,,1l;1,90,,1m
+20191030,15,28,0,23,,1n;1,57,,1o
+20191030,23,57,0,14,,1p;0,36,,1q;1,74,,1r
+20191030,29,6,0,1,,1s;0,13,,12;1,15,p,1t;0,16,,1u;1,18,,1v
+20191030,38,25,1,44,,1w;0,47,,1x;0,50,,1y;1,83,,1z;0,90+5,,20
+20191030,49,13,0,11,p,21;1,52,,22;1,81,,23
+20191217,4,5,1,19,,24;1,45+2,,25;1,86,,25
+20191217,23,12,0,78,p,26
+20191218,0,13,0,2,,27;0,17,,28;1,47,,29;0,57,,27;0,90+1,,2a
+20191218,9,11,1,78,,2b
+20191218,28,7,0,50,,2c;0,63,,2d
+20191218,29,2,1,21,,2e;1,41,,2f;1,42,,2g;1,48,,2h;0,54,,2i
+20191218,37,3,1,38,,2j;1,49,,2k;0,67,,19
+20191218,38,8,1,27,p,2l;0,35,,2m;0,42,,2n;1,73,,2o;0,90+1,,2p
+20200108,0,28,0,19,,2q;0,55,,2r;1,85,,2c;0,90+1,,28
+20200108,2,3,0,2,,2s;0,39,,2t;0,44,c,2u;0,49,,2s;0,57,,2s;0,67,,2g;1,71,,2v
+20200108,5,38,0,50,,2w;0,58,,24
+20200121,0,5,1,13,,2x;0,17,p,2q;0,85,,2r,2q;1,90+3,p,25
+20200122,23,2,1,9,,2y;1,31,c,2z;1,77,,30

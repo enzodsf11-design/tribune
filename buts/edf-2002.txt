@@ -1,4 +1,4 @@
-_66c,Ioannis Okkas
+_66e,Ioannis Okkas
 326,Djibril Cissé
 2gk,Sylvain Wiltord
 2gf,Patrick Vieira
@@ -8,7 +8,7 @@ _32p,Steve Marlet
 _3of,Eric Carrière
 2ef,Zinédine Zidane
 376,David Trezeguet
-_66d,Omri Afek
+_66f,Omri Afek
 
 20020907,2875,2817,0,14,,0;1,39,,1;1,51,,2
 20021012,2817,2868,0,10,,3;0,35,,4;0,64,,4;0,79,,2;0,86,,5

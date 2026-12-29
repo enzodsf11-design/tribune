@@ -1,4 +1,4 @@
-_btp,A. Ueda
+_bv2,A. Ueda
 jd9u,Ethan Mbappé
 253m,Marc Bartra
 7o59,Pablo Fornals
@@ -18,7 +18,7 @@ fn4m,Georges Mikautadze
 5sr1,Serhou Guirassy
 au5x,Fábio Silva
 8yyo,Erling Haaland
-_bs6,E. Fernandez
+_btj,E. Fernandez
 ceaf,Rayan Aït-Nouri
 450c,John McGinn
 8kgw,Pau Torres
@@ -30,7 +30,7 @@ gnga,Nicolas Jackson
 fdht,Nicolò Tresoldi
 6brj,Răzvan Marin
 66ee,Ousmane Dembélé
-_bry,F. Torres
+_btb,F. Torres
 fz00,Maghnes Akliouche
 f5yo,Suleiman Camara
 5sst,Tigran Barseghyan
@@ -133,7 +133,7 @@ ega8,Herman Haugen
 7fce,Japhet Tanganga
 8g9j,Boubacar Kamara
 2tu2,Ross Barkley
-_btq,I. Mbaye
+_bv3,I. Mbaye
 73ym,Tammy Abraham
 ljwv,Alysson
 jloi,Désiré Doué
@@ -162,15 +162,15 @@ cw47,Luciano Valente
 jo9j,Anis Hadj Moussa
 qg5o,Gaoussou Diarra
 8n2n,Robert Sánchez
-_bt5,Tasos Douvikas
+_bui,Tasos Douvikas
 jkfz,Fredrik Sjøvold
 cge0,Sondre Auklend
 8aoy,Lovro Majer
-_btg,Stavros Pilios
+_but,Stavros Pilios
 b1jc,Pedrinho
 fxr7,Vinícius Tobias
 n7pa,Alisson
-_btr,R. Araujo
+_bv4,R. Araujo
 78uu,Konstantinos Tsimikas
 f6i1,Bradley Barcola
 jrry,Lewis Koumas
@@ -206,7 +206,7 @@ pge0,Ryan McAidoo
 arry,Odin Bjørtuft
 61ex,Mario Hermoso
 f1iz,Daniele Ghilardi
-_bts,N. Molina
+_bv5,N. Molina
 hff5,Niccolò Pisilli
 b42x,Jamie Leweling
 7z8r,Guus Til
@@ -217,9 +217,9 @@ c2zp,Oğuz Aydın
 69wr,Lukas Provod
 lc5h,Pavel Kacor
 l4ok,Emmanuel Ayaosi
-_btt,A. McCarthy
+_bv6,A. McCarthy
 7qzr,Tymoteusz Puchacz
-_bst,J. Veerman
+_bu6,J. Veerman
 8i98,Yunus Akgün
 pdl3,Soriba Diaoune
 dzar,Hákon Arnar Haraldsson
@@ -228,7 +228,7 @@ dzar,Hákon Arnar Haraldsson
 blup,Barış Alper Yılmaz
 gxr9,Henrik Heggheim
 cba7,Kristoffer Askildsen
-_bro,B. Silva
+_bt1,B. Silva
 kh88,Tidiam Gomis
 6y7q,Christoph Baumgartner
 1707,Henrikh Mkhitaryan
@@ -258,7 +258,7 @@ liee,Moses Usor
 3zst,Sascha Horvath
 f7t1,Álex Valle
 3g6i,Marc Oliver Kempf
-_btu,L. Milla
+_bv7,L. Milla
 l738,Mattia Liberali
 pyny,Matteo Papaccioli
 83rv,Aitor Ruibal
@@ -267,7 +267,7 @@ d97s,Castello Lukeba
 70ib,Ridle Baku
 j6iq,Antonio Nusa
 57is,Jan Bednarek
-_btv,S. Gimenez
+_bv8,S. Gimenez
 94n2,Jakub Kiwior
 7txu,In-beom Hwang
 kiug,Kodai Sano

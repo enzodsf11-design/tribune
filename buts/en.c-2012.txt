@@ -228,7 +228,7 @@ asy,Richard Cresswell
 1bil,Adam McGurk
 2okm,Michael Ohalloran
 3ogv,Matt Doherty
-2lo1,Anthony Oconnor
+2lo1,Anthony Dean Oconnor
 3fq2,Jeffrey Monakana
 adz,Lee Holmes
 qi3,Alan Sheehan
@@ -264,7 +264,7 @@ h5j,Darren Potter
 2i0f,Alex Smith
 c9l,Shaun Harrad
 3e6s,Jermaine McGlashan
-1izf,Joshua Adam Okeefe
+1izf,Josh Okeefe
 2lkk,Zac Thompson
 cep,Andy Bishop
 11u8,Sean Clohessy
@@ -473,7 +473,7 @@ ino,Martin Skrtel
 1bhp,Sean Scannell
 tdl,Martin Olsson
 7p8,Rob Hulse
-p64,Djombo Dany Gael Nguessan
+p64,Dany Nguessan
 3ejk,Jordan Obita
 afk,Phil Jagielka
 pyf,Kevin Mirallas

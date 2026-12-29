@@ -1,18 +1,18 @@
 4h1,Christian Vieri
 _19u,Gabriel Batistuta
 4mu,Julio Cruz
-_5fy,Luca Saudati
+_5fz,Luca Saudati
 4nj,Antonio Di Natale
 4hp,Filippo Inzaghi
 1yk,Dario Simic
 3b5,Alessandro Del Piero
 4fu,Salvatore Fresi
 _zg,Diego Simeone
-_5kh,Lorenzo D'Anna
+_5kj,Lorenzo D'Anna
 _2pu,Oliver Bierhoff
 4ij,Bernardo Corradi
-_680,Ivano Della Morte
-_5ke,Adriano
+_682,Ivano Della Morte
+_5kg,Adriano
 4jf,Alberto Valentim
 _3wh,Jonathan Bachini
 1t2e,Johnnier Montaño
@@ -28,7 +28,7 @@ _3ec,Tomas Locatelli
 4s3,Cristiano Doni
 _26a,Claudio Bellucci
 2t,Igli Tare
-_5kd,Federico Cossato
+_5kf,Federico Cossato
 4lr,Anthony Seric
 _1cl,Sabri Lamouchi
 4ol,Shunsuke Nakamura
@@ -37,14 +37,14 @@ cuj,Enzo Maresca
 _4bn,Hidetoshi Nakata
 4fs,Igor Tudor
 2my,Claudio López
-_5fv,Massimo Marazzina
+_5fw,Massimo Marazzina
 4mx,Luigi Della Rocca
 4je,Roberto Sensini
 2m5,Benny Carbone
 _u0,Roberto Baggio
 _1kz,Markus Schopp
 80eq,Marco Ferrante
-_5kk,Rahman Rezaei
+_5km,Rahman Rezaei
 4ne,Tommaso Rocchi
 4lk,Vincenzo Montella
 4oj,Alessandro Pierini
@@ -53,15 +53,15 @@ _v5,Fabio Pecchia
 4g7,Marcelo Zalayeta
 4hl,Andrea Pirlo
 _4ql,Serginho
-_681,Stefano Fattori
-_682,César
-_683,Daniele Franceschini
+_683,Stefano Fattori
+_684,César
+_685,Daniele Franceschini
 _26c,Eugenio Corini
 4jb,Adrian Mutu
 4j2,Massimo Donati
 647,Luigi Di Biagio
 2mq,Hernán Crespo
-_5g8,Emerson
+_5g9,Emerson
 4kz,Vincent Candela
 4lb,Damiano Tommasi
 4ih,Simone Inzaghi
@@ -73,7 +73,7 @@ _3du,Federico Magallanes
 4js,David Pizarro
 _2pt,Nicola Caccia
 cyz,Giuseppe Cardone
-_684,Andrea Fabbrini
+_686,Andrea Fabbrini
 4o5,Diomansy Kamara
 2mv,Marcelo Salas
 2pu,Andriy Shevchenko
@@ -90,16 +90,16 @@ _73,Zé Maria
 4na,Ighli Vannucchi
 4l0,Christian Panucci
 4ko,Sergio Pellissier
-_685,Gianluca Atzori
-_686,Denis Godeas
+_687,Gianluca Atzori
+_688,Denis Godeas
 56l,Giuseppe Colucci
 4nv,Stefano Mauri
 30g,Ousmane Dabo
 _4c7,Paolo Vanoli
 d17,Paolo Castellini
 4kl,Nicola Legrottaglie
-_687,Matteo Ferrari
-_5fz,Emiliano Bonazzoli
+_689,Matteo Ferrari
+_5g0,Emiliano Bonazzoli
 4ja,Alberto Gilardino
 w9,Javier Zanetti
 _3ww,Daniele Adani
@@ -112,20 +112,20 @@ _3ww,Daniele Adani
 2pt,Lilian Thuram
 _uz,Giuseppe Signori
 4ki,Simone Perrotta
-_688,Antonio Buscè
+_68a,Antonio Buscè
 4o6,Rubens Pasino
 4pe,Andrea Caracciolo
 _xb,Domenico Morfeo
 4gv,Okan Buruk
-_5kp,Emanuele Filippini
+_5kr,Emanuele Filippini
 4fy,Edgar Davids
 5m,Carsten Jancker
 2wud,Jorge Guerrero
 gtx,Nicola Corrent
 4fq,Mark Iuliano
 _2q2,Carmine Gautieri
-_689,Gianluca Savoldi
-_68a,Massimiliano Fusani
+_68b,Gianluca Savoldi
+_68c,Massimiliano Fusani
 4p2,Mauro Milanese
 _2qb,Eusebio Di Francesco
 4mj,Christian Amoroso
@@ -142,7 +142,7 @@ gio,Cristiano Lucarelli
 4jq,Mirko Pieri
 4mh,Cristian Zaccardo
 f0b,Damiano Zenoni
-_68b,Gaetano Grieco
+_68d,Gaetano Grieco
 _wi,Nicola Boselli
 4os,David Di Michele
 4g2,Mauro Camoranesi
@@ -153,27 +153,27 @@ _2qo,Luca Mezzano
 376,David Trezeguet
 _3dh,Francesco Cozza
 bu1,Paolo Foglio
-_5kt,Vittorio Tosto
-_68c,Sergei Gurenko
+_5kv,Vittorio Tosto
+_68e,Sergei Gurenko
 4xy,Paolo Tramezzani
 4pb,Zisis Vryzas
 _34b,Vedin Musić
 f08,Alex Pinardi
 gqt,Simone Vergassola
-_5kr,José María Franco
+_5kt,José María Franco
 4io,Daniele Bonera
-_5gd,Marco Di Loreto
+_5ge,Marco Di Loreto
 4m4,Luca Toni
-_68d,Massimo Scoponi
-_68e,Simone Barone
+_68f,Massimo Scoponi
+_68g,Simone Barone
 2q4,Marek Jankulovski
 d0o,Fausto Rossini
 37a,Nicola Amoruso
-_5e3,Traianos Dellas
+_5e4,Traianos Dellas
 4fo,Alessio Tacchinardi
 mub,Marco Carparelli
 _3x0,Aimo Diana
-_5g3,Mozart
+_5g4,Mozart
 35wh,Ciro De Cesare
 lm4,Juarez
 _3e5,Fabio Petruzzi
@@ -181,19 +181,19 @@ _3e5,Fabio Petruzzi
 4gr,Andrés Guglielminpietro
 _4qr,Vincenzo Sommese
 _x9,Paolo Negro
-_68f,Vince Grella
+_68h,Vince Grella
 4ht,Marco Borriello
-_5g1,Massimo Oddo
+_5g2,Massimo Oddo
 4if,Lucas Castromán
 _1aa,Pep Guardiola
-_68g,Jacopo Balestri
+_68i,Jacopo Balestri
 4gc,Iván Córdoba
 4mr,Mourad Meghni
 cvh,Gianluca Comotto
 d8h,Fabio Vignaroli
-_68h,Gianni Guigou
+_68j,Gianni Guigou
 4fx,Gianluca Zambrotta
-_68i,Claudio Ferrarese
+_68k,Claudio Ferrarese
 4n0,Stefano Lucchini
 gz2,Luigi Pagliuca
 gt2,Hugo Campagnaro
@@ -202,13 +202,13 @@ gt2,Hugo Campagnaro
 4kk,Ivone De Franceschi
 4me,Michele Paramatti
 4l7,Daniele De Rossi
-_68j,Gianmarco Frezza
+_68l,Gianmarco Frezza
 _vj,Giuseppe Favalli
 4t5,Luciano
 _25f,Siniša Mihajlović
 d8d,Simone Pavan
 58q,Cristian Zenoni
-_68k,Chris Obodo
+_68m,Chris Obodo
 nmj,Mirko Benin
 _3wl,Antonio Filippini
 4hg,Cristian Brocchi

@@ -1,0 +1,23 @@
+1sq6,Fernandão
+6f2,Lamine Sakho
+6ur,Emmanuel Adebayor
+45t,Sylvain Monsoreau
+_4tj,Hassan El-Fakiri
+431,Sébastien Squillaci
+_2vk,Shabani Nonda
+_4io,Marcelo Gallardo
+_6ae,Laurent Lanteri
+9cb,Grégory Proment
+30d,Pierre-Alain Frau
+4py,Mamadou Niang
+_4j6,Dado Pršo
+437,Ludovic Giuly
+_3o7,Niša Saveljić
+
+20030304,3,1,1,31,,0;1,50,,1
+20030305,9,15,1,81,p,2;1,85,,2
+20030305,17,5,0,104,,3
+20030305,41,4,1,14,,4;1,39,,5;1,47,,6;1,74,,7;1,83,,8
+20030415,17,15,1,27,,9;0,46,,a;0,69,,a;1,87,,b;0,98,,3
+20030416,1,4,1,49,,c
+20030517,17,4,1,56,,d;1,60,,5;1,66,,c;1,70,,d;0,87,p,e

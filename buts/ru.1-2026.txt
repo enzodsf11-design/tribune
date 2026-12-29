@@ -12,7 +12,7 @@ aah7,Nikita Glushkov
 37oo,Jubal
 fzr8,Nikita Krivtsov
 bwvx,Maksim Turishchev
-_bls,Alex Sutormin
+_bn5,Alex Sutormin
 jj8o,Egas Cacintura
 c9ly,Christopher Wooh
 9sbz,Esequiel Barco
@@ -33,7 +33,7 @@ ovst,Andrey Kasadzhikov
 8zyd,Ivan Oblyakov
 ch4q,Timur Suleymanov
 h939,Jacques Siwe
-_blt,Christian
+_bn6,Christian
 6nas,Artem Maksimenko
 7k2f,Stefan Loncar
 hkws,Benchimol
@@ -78,7 +78,7 @@ hj1v,Aleksandr Koksharov
 3k5i,Amar Rahmanovic
 86j6,Danil Prutsev
 efdm,Yaroslav Gladyshev
-_blu,Andrei Mostovoy
+_bn7,Andrei Mostovoy
 9l9i,Gedeon Guzina
 n847,Dudu
 fujz,Alexandre Jesus
@@ -99,12 +99,12 @@ bhk6,Konstantin Maradishvili
 ag3h,Juan Manuel Boselli
 dhsh,Kalidou Sidibé
 e133,Temirkan Sundukov
-_blv,Manuel Keliano
+_bn8,Manuel Keliano
 6fwa,Nikolay Komlichenko
 6d6y,Ilya Petrov
 74ls,Deiver Machado
 ivsw,Karlen Hovhannisyan
-_blw,Makhmudjon Makhamadjonov
+_bn9,Makhmudjon Makhamadjonov
 qmu9,Imran Firov
 gvhl,Ivan Komarov
 8b53,César Montes
@@ -116,7 +116,7 @@ l765,Jakhongir Urozov
 he6w,Aleksandr Kovalenko
 fq17,Clayton
 l8ss,Matvey Bardachev
-_blx,Mohammad Hosseinnezhad
+_bna,Mohammad Hosseinnezhad
 cthx,Roberto Fernández
 9r3c,Arsen Adamov
 9t73,Mohamed Konaté
@@ -130,7 +130,7 @@ c6im,German Onugkha
 j8zr,Artem Shumanskiy
 820h,Kristijan Bistrovic
 m5de,Maksim Boldyrev
-_bly,Felipe
+_bnb,Felipe
 ijra,Kirill Glebov
 e0px,Tamerlan Musaev
 fle9,Andrey Langovich
@@ -140,7 +140,7 @@ ead4,Olakunle Olusegun
 8fpx,Douglas Augusto
 cor9,Victor Parada
 qqdh,Ivan Belikov
-_blz,Ronald
+_bnc,Ronald
 etw0,Artem Karpukas
 cisn,Egor Teslenko
 dyrg,Matvey Kislyak

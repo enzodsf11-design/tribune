@@ -14,7 +14,7 @@ yw3,Morten Rasmussen
 hca,Martin Ørnskov
 5ujb,Paul Onuachu
 1wtg,Mads Hvilsom
-_9ep,L. Christensen
+_9fr,L. Christensen
 21vz,Kasper Larsen
 x50,Ari Freyr Skúlason
 1mb4,Viktor Lundberg
@@ -112,7 +112,7 @@ udp,Darko Bodul
 1yvd,Thomas Delaney
 1orl,Sören Frederiksen
 4bh5,Nicolaj Thomsen
-_9eq,D. Monberg
+_9fs,D. Monberg
 ht0,Peter Nymann
 4s1o,Andreas Bruhn
 147p,Marvin Pourié

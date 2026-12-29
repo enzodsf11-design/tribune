@@ -6,15 +6,15 @@ _1cx,Cédric Bardon
 310,Didier Drogba
 48z,Mario Yepes
 490,Mathieu Berson
-_50i,Aloísio
+_50j,Aloísio
 _3gw,Pauleta
 45f,Aleksey Smertin
-_5o3,Eduardo Costa
+_5o5,Eduardo Costa
 _2k6,Laurent Ciechelski
 4ar,Kaba Diawara
-_5zv,Olivier Fauconnier
-_5zw,Martial Robin
-_5zx,Xavier Collin
+_5zx,Olivier Fauconnier
+_5zy,Martial Robin
+_5zz,Xavier Collin
 _1cf,Franck Silvestre
 4b8,Michael Essien
 _50,Antoine Sibierski
@@ -24,7 +24,7 @@ _4io,Marcelo Gallardo
 326,Djibril Cissé
 9b3,Benjani
 30c,Henri Camara
-_50z,Caçapa
+_510,Caçapa
 30s,Péguy Luyindula
 1sq6,Fernandão
 _1dq,José Cobos
@@ -50,7 +50,7 @@ _32l,Christophe Le Roux
 4th,Nicolas Goussé
 46i,Jean-Alain Boumsong
 13f,Rigobert Song
-_5in,Hassan Ahamada
+_5io,Hassan Ahamada
 _3of,Eric Carrière
 438,Jérôme Rothen
 4ef,Valéry Mézague
@@ -58,17 +58,17 @@ _3of,Eric Carrière
 _1z,Teddy Bertin
 _43f,Danijel Ljuboja
 4dv,Frédéric Piquionne
-_50k,Cyril Chapuis
+_50l,Cyril Chapuis
 6f2,Lamine Sakho
 499,Frédéric Da Rocha
 48n,John Utaka
 48d,Papa Bouba Diop
 472,Olivier Kapo
-_5zy,Walter Guglielmone
+_600,Walter Guglielmone
 js,Everson
 a7w,Ulrich Le Pen
 4ck,Matthieu Delpierre
-_5zz,Héctor Tapia
+_601,Héctor Tapia
 45t,Sylvain Monsoreau
 _3o7,Niša Saveljić
 _1cj,Jocelyn Gourvennec
@@ -80,7 +80,7 @@ _4ir,José Pierre-Fanfan
 43b,Souleymane Camara
 6lq,Vladimir Manchev
 2lp,Ronaldinho
-_5nt,Adekanmi Olufade
+_5nv,Adekanmi Olufade
 45i,Jean-Claude Darcheville
 30d,Pierre-Alain Frau
 464,Jérémy Mathieu
@@ -91,23 +91,23 @@ ci5,Wagneau Eloi
 4as,Fabrice Fiorèse
 312,Marama Vahirua
 4em,Fodé Mansaré
-_5nx,Francileudo Dos Santos
+_5nz,Francileudo Dos Santos
 q6f,Benjamin Nivet
 igt,Jérémy Hénin
-_5lr,Dusko Djurisic
+_5lt,Dusko Djurisic
 _3yd,Cédric Mionnet
 _2s,Lilian Laslandes
 _1dg,Bruno Rodriguez
-_5ic,David Faderne
+_5id,David Faderne
 _336,Florent Laville
 4d4,Mile Sterjovski
-_5hp,Christophe Meslin
+_5hq,Christophe Meslin
 _43b,David Jemmali
 _3np,Dominique Arribagé
 4c5,Pascal Johansen
 _2vz,Fabio Celestini
-_585,Paulo César
-_600,Christophe Destruhaut
+_586,Paulo César
+_602,Christophe Destruhaut
 3no,Daniel Van Buyten
 4dg,Anthony Réveillère
 42t,Patrice Evra
@@ -120,7 +120,7 @@ _1dt,Vikash Dhorasoo
 ih7,Serge Alain Liri
 4cr,Philippe Brunel
 4ct,Benoît Cheyrou
-_601,Malek Cherrad
+_603,Malek Cherrad
 _32s,Valérien Ismaël
 vk15,Daniel Moreira
 dvx,David di Tommaso
@@ -153,11 +153,11 @@ _4y,Éric Sikora
 gc5,Marc-Éric Gueï
 28o,Rafa Márquez
 42u,Gaël Givet
-_602,Nicolas Sahnoun
+_604,Nicolas Sahnoun
 _1e0,David Sommeil
 498,Wilfried Dalmat
-_603,Sammy Traoré
-_50o,Christophe Landrin
+_605,Sammy Traoré
+_50p,Christophe Landrin
 4ab,Gabriel Heinze
 _3ho,André Luiz
 2px,Sylvain Armand
@@ -173,24 +173,24 @@ _38,Bruno Carotti
 4bh,Chaouki Ben Saada
 ih6,Jean-Michel Lesage
 44o,Mahamadou Diarra
-_5nw,Hakim Saci
-_604,Serge Ayeli
+_5ny,Hakim Saci
+_606,Serge Ayeli
 36q,Talal El Karkouri
-_605,Jean-Sébastien Jaurés
+_607,Jean-Sébastien Jaurés
 2be,Mamadou Bagayoko
 431,Sébastien Squillaci
 8aa4,Moussa Ndiaye
 9nb,Souleymane Diawara
 43j,Manuel dos Santos
-_5ny,Abdoulaye Cissé
+_5o0,Abdoulaye Cissé
 _4j6,Dado Pršo
 49d,Grégory Pujol
 4f0,Mamadou Seck
 30q,Pascal Feindouno
 _3fi,Laurent Batlles
-_606,Yassine Bezzaz
+_608,Yassine Bezzaz
 4eo,Bertrand Robert
-_607,Claude Michel
+_609,Claude Michel
 4ea,Cédric Barbosa
 4ex,Yohan Démont
 ekb,Pascal Chimbonda
@@ -200,10 +200,10 @@ _2kv,Nicolas Savinaud
 _1bv,Bernard Diomède
 32t,Dmitriy Sychev
 3of,Mauricio Pochettino
-_50u,Grégory Lacombe
+_50v,Grégory Lacombe
 _43e,Néstor Fabbri
 _4iv,Guillaume Beuzelin
-_608,David Martot
+_60a,David Martot
 ig1,Johann Charpenet
 49n,Noé Pamarot
 4bc,Cyril Jeunechamp
@@ -216,11 +216,11 @@ _2kw,Philippe Delaye
 9dg,Selim Benachour
 48f,Stéphane Pédron
 4eb,Geoffrey Doumeng
-_57l,Pena
-_609,Lionel Bah
+_57m,Pena
+_60b,Lionel Bah
 46l,Frédéric Jay
 3u9,Alexander Frei
-_50q,Khalilou Fadiga
+_50r,Khalilou Fadiga
 4bt,Yves Deroff
 4av,Alioune Touré
 45c,Camel Meriem
@@ -235,7 +235,7 @@ eq5,Marouane Chamakh
 q6e,Christian Nadé
 ifh,Nassim Akrour
 _4d7,Dagui Bakari
-_60a,Julio Colombo
+_60c,Julio Colombo
 _4dm,Olivier Quint
 
 20020802,20,0,1,3,,0;0,23,,1;1,38,,2;1,51,,3;0,88,,4;0,90,,5

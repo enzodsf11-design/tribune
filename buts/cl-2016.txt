@@ -410,7 +410,7 @@ l4t,Kévin Gameiro
 zku,Ljubomir Fejsa
 z8n,Cenk Tosun
 o26,Andreas Beck
-_9rj,Natanael Pimienta
+_9sq,Natanael Pimienta
 2prq,Layvin Kurzawa
 1wa2,Aleix Vidal
 2prw,Paco Alcácer

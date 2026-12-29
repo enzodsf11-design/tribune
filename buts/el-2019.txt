@@ -297,7 +297,7 @@ cunk,Cristian Dumitru
 4tos,Garry Buckley
 1bir,Karl Sheppard
 87a6,Conor McCarthy
-7tsi,Daire Oconchubhair
+7tsi,Daire Oconnor
 c5e5,Issa Bah
 ekjr,Halim Meddour
 en0s,Mehmet Arslan
@@ -552,7 +552,7 @@ ljo,Antonio Rukavina
 5dcd,Dorin Rotariu
 66ol,Jasir Asani
 6tzo,Theophilus Solomon
-20bs,Ousmane Ndiaye
+20bs,Ousmane Cardinal Ndiaye
 81z9,Cristiano
 4apb,Ofri Arad
 12on,Nikita Rukavytsya
@@ -1072,7 +1072,7 @@ apl5,Wendel
 8odm,Vitaliy Mykolenko
 3a8l,Arnór Ingvi Traustason
 24s6,Isael
-_aek,Pipa Ávila
+_afu,Pipa Ávila
 2901,Michal Skvarka
 4bh5,Nicolaj Thomsen
 699n,Karlo Bartolec
@@ -1113,7 +1113,7 @@ y04,Juan Mata
 23bk,Sotirios Papagiannopoulos
 1uys,Marco Aratore
 6gfp,Nicola Dalmonte
-_ael,H. Tsitaishvili
+_afv,H. Tsitaishvili
 678c,Andrei Burcă
 32db,Damjan Djokovic
 19mx,Gernot Trauner

@@ -785,14 +785,14 @@ a39i,Svetozar Markovic
 7enq,Jens Odgaard
 6t21,Patrick Joosten
 aj2o,Euclides Cabral
-_azi,Vá
+_b0t,Vá
 7vy0,Jesper Karlsson
 9izv,Lucas Paquetá
 1189,Marcus Danielson
 8udk,Giorgi Chakvetadze
 42hb,Aleksandar Cavric
 2dsf,Rangelo Janga
-_azj,Roger Junio
+_b0u,Roger Junio
 6lvb,Rolando Mandragora
 8nxg,Aleksa Terzic
 78l9,Christian Kouamé
@@ -907,7 +907,7 @@ fw22,Rasheed Akanbi
 67ck,Jurij Medvedev
 emui,Malik Abubakari
 3ut4,Antonio Milic
-_asv,A. Ba Loua
+_au7,A. Ba Loua
 ifmb,Ayoub Amraoui
 7nz2,Declan Rice
 3t87,Adnan Januzaj

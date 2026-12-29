@@ -46,7 +46,7 @@ tpd,Jeremain Lens
 1v2q,Fabrice Nsakala
 1x7w,Junior Fernandes
 5x5r,Yacine Bammou
-_ai7,E. Siopis
+_ajj,E. Siopis
 cg7,Ryan Babel
 1kw6,Steven Nzonzi
 36gz,Jens Jönsson
@@ -119,7 +119,7 @@ np2,Ismail Aissati
 4mco,Haris Hajradinovic
 3tti,Jean Michaël Seri
 1sh4,Muhammet Demir
-_ai8,Junior Maranhão
+_ajk,Junior Maranhão
 2xeq,Papy Djilobodji
 2df8,Fredrik Gulbrandsen
 qzv,Burak Yılmaz

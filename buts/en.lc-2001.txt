@@ -9,12 +9,12 @@ at5,Bruce Dyer
 296o,Ged Brannan
 2ch8,Simon Haworth
 _42x,David Graham
-_5s5,Chris Brandon
+_5s7,Chris Brandon
 4wiy,Kevin O'Connor
 _2s6,Mark Williams
 38t,Bobby Zamora
 _458,Mark Peters
-_5s6,Tarkan Mustafa
+_5s8,Tarkan Mustafa
 _17v,Alan Moore
 _3t6,Duane Darby
 7pn,Mark McGregor
@@ -40,7 +40,7 @@ _l9,Stuart Barlow
 _lf,Nigel Jemson
 _3sv,Tony Battersby
 110u,Phil Jevons
-_5a8,Jonathan Rowan
+_5a9,Jonathan Rowan
 _mi,Andy Scott
 atx,Marlon King
 91w,Iffy Onuora
@@ -54,7 +54,7 @@ aco,Paul McLaren
 w7c,Paul Reid
 _3er,David Hillier
 _402,Theodore Whitmore
-_5s7,Mark Greaves
+_5s9,Mark Greaves
 _3py,Craig Faulconbridge
 1185,Gary Alexander
 _3es,Kevin Russell
@@ -79,7 +79,7 @@ _282,Lee Glover
 _4m4,Stuart McCall
 6h9n,Jeff Minton
 2fd,Clinton Morrison
-_5s8,Scott Houghton
+_5sa,Scott Houghton
 aso,Tommy Black
 _27z,Tommy Mooney
 _2pr,Phil Whelan
@@ -101,7 +101,7 @@ _2rx,Tony Barras
 2zg,David Murphy
 2zb,Szilárd Németh
 2x3,Sam Parkin
-_5s9,Mark Wilson
+_5sb,Mark Wilson
 2rc,Jordão
 36n,David Thompson
 _3sf,Richard Forsyth
@@ -133,11 +133,11 @@ _36e,Andy Johnson
 _455,Michael Johnson
 _3ej,Bryan Hughes
 2n2,Luís Boa Morte
-_5sa,Kevin Townson
+_5sc,Kevin Townson
 _2po,Rufus Brevett
 83q,Matt Jansen
-_5sb,Darren Dunning
-_5sc,Jonathan Fortune
+_5sd,Darren Dunning
+_5se,Jonathan Fortune
 2jk,Paul Konchesky
 2o8,Deon Burton
 _2p5,Giorgi Kinkladze
@@ -151,7 +151,7 @@ afq,Jack Lester
 wot,Owen Morrison
 _2s,Lilian Laslandes
 44xe,Michele Di Piedi
-_5sd,Pablo Bonvín
+_5sf,Pablo Bonvín
 cdi,Simon Clist
 all,Tony Thorpe
 fh7l,Ramón Vega
@@ -176,7 +176,7 @@ _14a,Serhiy Rebrov
 _2nt,Martijn Reuser
 7p8,Rob Hulse
 _2s8,Alun Armstrong
-_5se,Dave Brammer
+_5sg,Dave Brammer
 _47k,Marians Pahars
 2wj,Dion Dublin
 2x7,Craig Hignett
@@ -188,34 +188,34 @@ _1dl,Sylvain Legwinski
 3me,Collins John
 33j,Louis Saha
 2r5,Steed Malbranque
-_5sf,Tresor Luntala
+_5sh,Tresor Luntala
 _3rk,Simon Rodger
 12l5,Ashley Westwood
-_5sg,Aki Riihilahti
+_5si,Aki Riihilahti
 5udn,Tony Crane
 2gk,Sylvain Wiltord
 2f1,Nwankwo Kanu
-_59c,Edu Gaspar
+_59d,Edu Gaspar
 36a,Kevin Davies
 _1za,Taher El-Khalej
 2k4,Laurent Robert
 _k2,Alan Shearer
 a7r,Darren Bent
-_595,Paolo Vernazza
+_596,Paolo Vernazza
 ac9,Steve Brown
-_5sh,Paul Robinson
+_5sj,Paul Robinson
 _2s5,John Robinson
 _4m9,Heiðar Helguson
 5p,Nils-Eric Johansson
 31g,Damien Johnson
 34o,Simon Davies
 _iw,Mark Hughes
-_5si,Anthony Barness
+_5sk,Anthony Barness
 _2rl,Steffen Iversen
 2g7,Jimmy Floyd Hasselbaink
 3in,Gerald Sibon
 ach,Matt Hamshaw
-32r,Philip Odonnell
+32r,Phil Odonnell
 2ch6,Trond Soltvedt
 2hy,Andy Cole
 2ij,Damien Duff

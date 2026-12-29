@@ -2,12 +2,12 @@
 2jvx,Loris Benito
 ru8,Miralem Sulejmani
 3xjq,Samuele Campo
-_9u3,E. Monteiro
+_9va,E. Monteiro
 2dza,Roman Buess
 1uys,Marco Aratore
 114n,Danijel Aleksic
 3l04,Joël Geissmann
-_9tu,S. Campo
+_9v1,S. Campo
 14or,Gonzalo Zárate
 1mq9,Andrea Maccoppi
 3oks,Tomi Juric
@@ -28,10 +28,10 @@ vwr,Ricky van Wolfswinkel
 2dzx,Matteo Tosetti
 1ehu,Dejan Sorgic
 35gj,Michael Frey
-_9go,P. Modou
+_9hq,P. Modou
 3td,Alain Nef
 gop,Marco Schneuwly
-_9h2,G. Karlen
+_9i4,G. Karlen
 4k4u,Dimitri Oberlin
 46fz,Leonardo Bertone
 igu,Guillaume Hoarau
@@ -39,8 +39,8 @@ igu,Guillaume Hoarau
 154t,Jeffrén
 45o2,Il-gwan Jong
 6bav,Shkelqim Demhasaj
-_9tv,T. Juric
-_9gu,A. Wittwer
+_9v2,T. Juric
+_9hw,A. Wittwer
 475u,Albian Ajeti
 5gqd,Sandro Lauper
 61zs,Roy Gelmi
@@ -49,19 +49,19 @@ _9gu,A. Wittwer
 5ox1,Younes Bnou Marzouk
 2b66,Davide Mariani
 43r2,Benjamin Kololli
-_9tx,N. Getaz
+_9v4,N. Getaz
 1w7o,Steve Rouiller
 3k03,Francesco Margiotta
-_9ts,G. Torres
+_9uz,G. Torres
 4n4n,Domen Crnigoj
 6988,Yannick Schmid
-_7y6,Francisco Rodríguez
+_7ym,Francisco Rodríguez
 1edm,Pascal Schürpf
 36go,Lucas Andersen
-_a1l,P. Pusic
+_a2u,P. Pusic
 1ghh,Roberto Rodriguez
-_9o8,S. Sarr
-_a1m,S. Kukuruzovic
+_9pb,S. Sarr
+_a2v,S. Kukuruzovic
 3qj,Alain Rochat
 don,Djamel Mesbah
 3bbf,Simone Rapp
@@ -81,27 +81,27 @@ b3ly,Matheus Cunha
 7t1r,Moussa Koné
 54l,Tranquillo Barnetta
 5njt,Kasim Adams
-_a1n,G. Taipi
+_a2w,G. Taipi
 5n2n,Roger Assalé
 5pu8,Nicolas Moumi Ngamaleu
-_a1o,N. Da Silva
+_a2x,N. Da Silva
 46g2,Daniel Follonier
 2se4,Pajtim Kasami
 31q8,Emil Bergström
 1zwg,Nabil Bahoui
-_9tw,L. Andersen
+_9v3,L. Andersen
 3pzs,Sékou Sanogo
 19pq,Luca Zuffi
 67o3,Jan Bamert
 1eys,Ermir Lenjani
 1eh6,Burim Kukeli
 3n1t,Vladimir Golemic
-_9np,Marko Bašić
-_a1p,Leandro Marín
-_a1q,M. Asllani
+_9os,Marko Bašić
+_a2y,Leandro Marín
+_a2z,M. Asllani
 dst,Karim Haggui
 1l5n,Yannis Tafer
-_9u1,N. Luchinger
+_9v8,N. Luchinger
 8d21,Petar Pusic
 jpi,Elsad Zverotic
 4g5l,Maxime Dominguez
@@ -122,8 +122,8 @@ vsn,Moreno Costanzo
 53dm,Michel Aebischer
 45uy,Yeltsin Tejeda
 3ov4,Marco Bürki
-_9nn,D. Lopar
-_a1r,C. Ledesma
+_9oq,D. Lopar
+_a30,C. Ledesma
 1nyk,Geoffroy Serey Dié
 13ma,Michael Lang
 8lz8,Blas Riveros
@@ -131,8 +131,8 @@ ino7,Lucas Alves
 3eop,Albion Avdijaj
 18vp,Alain Wiss
 228z,Ilombe Mboyo
-_a1s,I. Mboyo
-_a1t,A. Pinga
+_a31,I. Mboyo
+_a32,A. Pinga
 16vq,Thorsten Schick
 1lo5,Dragan Mihajlovic
 5okn,Éder Balanta
@@ -142,41 +142,41 @@ _a1t,A. Pinga
 tk0,Umaru Bangura
 pqf,Fulvio Sulmoni
 ygl,Stefan Glarner
-_9no,S. Rapp
+_9or,S. Rapp
 53mq,Chris Kablan
 63p6,Manuel Akanji
 6ig5,Nikola Sukacev
 3p5,Steve von Bergen
 ajjm,Stephen Odey
 6a9r,Stefan Knezevic
-_9hs,G. Zarate
-_9u4,Toko
+_9iu,G. Zarate
+_9vb,Toko
 1u75,Peter Tschernegg
-_a1u,S. Gonitzer
+_a33,S. Gonitzer
 48v8,Federico Dimarco
 7ftl,Aimery Pinga
 53dx,Dereck Kutesa
-_9nz,H. Kryeziu
+_9p2,H. Kryeziu
 38hf,Antonio Marchesano
 35t9,Numa Lavanchy
 1bfz,Alexandre Pasche
 9od7,Fabian Rohner
-_a1v,B. Lika
+_a34,B. Lika
 fi5,Claudio Lustenberger
 2afd,Enzo Zidane
 7evy,Rubén Vargas
 4cq3,Sven Joss
-_9gq,N. Ferreira
+_9hs,N. Ferreira
 1gz3,Stjepan Kukuruzovic
 5e70,Rifet Kapic
 76mv,Valeriane Gvilia
 689,Marc Janko
 6wuv,Jasper van der Werff
-_a1w,I. Aliu
+_a35,I. Aliu
 483q,Kenan Kodro
 de0,Carlitos
 5arb,Nicola Sutter
-_a1x,Timo Righetti
+_a36,Timo Righetti
 4de5,Jean-Pierre Rhyner
 yuy,Valentin Stocker
 3ewz,Simon Grether
@@ -186,25 +186,25 @@ yuy,Valentin Stocker
 1gh0,Nzuzi Toko
 4cpz,Nuno da Silva
 3nxu,Yrondu Musavu-King
-_a1y,Enzo
-_a1z,A. Cvetkovic
+_a37,Enzo
+_a38,A. Cvetkovic
 6co4,Souleyman Doumbia
 5m8d,Aleksandar Cvetkovic
-_a20,B. Toma
+_a39,B. Toma
 14kz,Fabian Frei
 4j5p,Neftali Manzambi
 44n1,Anto Grgic
 8d2b,Bastien Toma
 2moy,Elton Monteiro
-_a21,Y. Musavu-King
+_a3a,Y. Musavu-King
 3m5i,Marvin Schulz
-_a22,E. Yao
+_a3b,E. Yao
 8d0r,Carlo Manicone
 63o3,Jetmir Krasniqi
 8sux,Afimico Pululu
 1yw7,Andreas Wittwer
-_a23,Alexander Succar
-_9hl,S. Glarner
+_a3c,Alexander Succar
+_9in,S. Glarner
 8g70,Filip Ugrinic
 36q2,Adilson Goiano
 10o8,Marco Schönbächler

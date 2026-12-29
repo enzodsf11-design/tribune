@@ -74,7 +74,7 @@ k9pt,Marcos Moreno
 em0c,Nahuel Arroyo
 cz8n,Daniel Paraschiv
 9adq,Tomás Ribeiro
-_bjg,Pibe
+_bkt,Pibe
 fguv,Juan Madroño
 73sa,Jordi Mboula
 c5h1,Diego Collado
@@ -140,8 +140,8 @@ o2rr,Hamza Bellari
 dmur,Marcos Bustillo
 23t3,Mario Martos
 4tyv,Adri Paz
-_bkq,J. Labrada
-_bkr,Migui
+_bm3,J. Labrada
+_bm4,Migui
 j4zf,Alex Comparada
 k8uf,Marko Perovic
 mza5,Thalys
@@ -159,8 +159,8 @@ ldx2,Gonzalo Petit
 kqmz,Adrián Álvarez
 2re8,David Cubillas
 c1cg,Chechu Martínez
-_bks,A. Novials
-_bkt,Paki
+_bm5,A. Novials
+_bm6,Paki
 o3ax,Adrián Roncal
 f6oj,Juan Sebastián
 f8l5,Samed Bazdar
@@ -175,7 +175,7 @@ fn4m,Georges Mikautadze
 85o6,Santi Comesaña
 sjcq,Hugo López
 66ks,Ernesto Gómez
-_bku,J. Lorente
+_bm7,J. Lorente
 mthq,Iker Perera
 fdqg,Álex Altube
 gshn,Álvaro García
@@ -216,12 +216,12 @@ b69d,Carlos Redru
 mt3f,Kevin Sánchez
 6yd7,Carlos Calderón
 6iqe,Ricardo Vaz
-_bkv,A. Serrano
+_bm8,A. Serrano
 q9sy,Adnane Ghailan
 dm8t,Raúl Caballero
 3a1l,Adrián Lois
 dvd0,Alagy Oliveira
-_aio,Miguelón
+_ak0,Miguelón
 fhdn,Larry Opara
 92is,José Manuel Alonso
 mtdm,Adam Boayar
@@ -258,7 +258,7 @@ k9r4,Carlos Ballestero
 bl2w,Carlos Vicente
 fe1e,Abde Rebbach
 m6qc,Diego Morcillo
-_bkw,L. Pinillos Wilson
+_bm9,L. Pinillos Wilson
 6hb7,Toni Martínez
 jyyu,Juanmi Durán
 gthu,Jaume Tovar

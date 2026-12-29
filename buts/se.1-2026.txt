@@ -119,7 +119,7 @@ j2ch,Max Andersson
 5hco,Nahom Girmai Netabay
 g0do,Jesper Uneken
 j431,William Hofvander
-_blf,Viggo Elfstrom
+_bms,Viggo Elfstrom
 k1q6,Alexander Simmelhack
 l5q3,Jens Magnusson
 n1hb,Mamadou Ousmane Diagne
@@ -137,7 +137,7 @@ at2r,Rasmus Wikström
 486d,Jacob Une
 ebgp,Omar Faraj
 u6d0,Malte Persson
-_blg,Joackim Åberg
+_bmt,Joackim Åberg
 asi0,Nikola Vasic
 qwy2,Noah Tolf
 27sd,Simon Strand
@@ -171,7 +171,7 @@ l5tp,Gustav Lundgren
 pd4i,Charlie Pavey
 h93c,Eskil Edh
 tlmk,Marvin Illary
-_5vg,Amara Camara
+_5vi,Amara Camara
 ar0g,Villiam Granath
 h1my,Mayckel Lahdo
 4rjk,Sebastian Holmén

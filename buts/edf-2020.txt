@@ -13,7 +13,7 @@ t72,Dejan Lovren
 581u,Kingsley Coman
 2nti,Sergiy Sydorchuk
 66ee,Ousmane Dembélé
-_ar8,Serhiy Malyi
+_ask,Serhiy Malyi
 
 20200905,2819,2817,1,41,,0
 20200908,2817,2857,1,17,,1;0,43,,2;0,45,c,3;1,55,,4;0,65,,5;0,77,p,6

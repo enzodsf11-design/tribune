@@ -59,7 +59,7 @@ ffye,Roberto Fernández
 1iaf,David Simão
 42qx,Marcelo
 bvp8,Madson
-_bcx,R. Ramos
+_bea,R. Ramos
 l25r,Gustavo Sá
 brm6,Gonçalo Inácio
 cspr,Lucas Áfrico
@@ -261,7 +261,7 @@ kamb,Iván Fresneda
 kwau,Ousmane Diomande
 9w5q,Issiar Dramé
 a92l,Diogo Travassos
-_bcy,M. Keliano
+_beb,M. Keliano
 cb68,Chico Banza
 mno,João Moutinho
 625q,Gerson Rodrigues
@@ -310,7 +310,7 @@ l259,Karem Zoabi
 bi7z,Cedric Teguia
 p9bf,Mohamed Bamba
 mq3g,Theofanis Bakoulas
-_b83,I. Mendes
+_b9g,I. Mendes
 asy1,Eduardo Quaresma
 3wik,Seba Pérez
 36i4,Abdoulay Diaby

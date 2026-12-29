@@ -1,10 +1,10 @@
 _3dq,Amoroso
-_55c,Lúcio
+_55d,Lúcio
 i6,Markus Feldhoff
 _355,Arie van Lent
 bf,Levan Kobiashvili
 _1uy,Ibrahim Tanko
-_55f,Soumaila Coulibaly
+_55g,Soumaila Coulibaly
 o,Jeff Strasser
 f,Olaf Marschall
 g,Jörgen Pettersson
@@ -57,16 +57,16 @@ _333,Adel Sellimi
 _19j,Dorinel Munteanu
 _4kd,Ionel Ganea
 l7,Marek Nikl
-_5o4,Timo Wenzel
+_5o6,Timo Wenzel
 _9x,Jens Todt
-_55b,Adhemar
+_55c,Adhemar
 _26y,Sunday Oliseh
 qh,Marcelinho Paraíba
 uw,Vragel da Silva
 12w,Brasília
-_5o5,Bernd Korzynietz
+_5o7,Bernd Korzynietz
 72,Andreas Jakobsson
-_55a,Rayk Schröder
+_55b,Rayk Schröder
 _3yn,Victor Agali
 5y,Hasan Salihamidzic
 5z,Roque Santa Cruz
@@ -75,7 +75,7 @@ _4p4,Sven Benken
 5f,Antonio Di Salvo
 _2y0,Vidar Riseth
 _1wv,Andrzej Juskowiak
-_5o6,Dusan Petković
+_5o8,Dusan Petković
 jh,Joshua Kennedy
 z,Carsten Cullmann
 18,Dirk Lottner
@@ -83,7 +83,7 @@ ed,Ivica Banovic
 a,Miroslav Klose
 _tc,Andreas Möller
 _2ii,Marcel Rath
-_5o7,Collin Benjamin
+_5o9,Collin Benjamin
 _a5,Markus Münch
 mc,Peter Van Houdt
 yv,Marcin Mieciel
@@ -110,12 +110,12 @@ _g2,Frank Greiner
 _2dg,Steffen Baumgart
 ddc,Paulo Sérgio
 29,Oliver Neuville
-_5as,Igor Demo
+_5at,Igor Demo
 _4oy,Bordon
 gl,Aleksandr Hleb
 _2yv,Sergej Barbarez
 8p,Marcel Ketelaer
-_5o8,Marcão
+_5oa,Marcão
 _306,Toralf Konetzke
 7,Dimitrios Grammozis
 f3,Daniel Bierofka
@@ -128,9 +128,9 @@ _4k7,Robson Ponte
 fh,Simon Jentzsch
 2h,Zé Roberto
 2m,Boris Zivkovic
-_5o9,Nico Patschinski
+_5ob,Nico Patschinski
 9c,Pál Dárdai
-_4vc,Bart Goor
+_4vd,Bart Goor
 _3p1,Marko Rehmer
 en,Dieter Frey
 _34u,Yasser Radwan
@@ -140,11 +140,11 @@ h1,Christian Tiffert
 _4p5,Jochen Endress
 _uo,Thomas Häßler
 _2zp,Torben Hoffmann
-_5oa,Diego Placente
+_5oc,Diego Placente
 lc,Frank Wiblishauser
 j0,Andrew Sinkala
 _407,Ebbe Sand
-_5ob,Cory Gibbs
+_5od,Cory Gibbs
 _1k6,Harald Cerny
 j6,Ivan Klasnic
 _sr,Dick van Burik
@@ -152,13 +152,13 @@ _4ow,Levan Tskitishvili
 _35f,Vladimir But
 46,Silvio Meißner
 _359,Viktor Skrypnyk
-_5oc,Hans Sarpei
+_5oe,Hans Sarpei
 8u,Ronald Maul
 _2la,Marc Zellweger
 _3uu,Tomislav Marić
 4a,René Rydlewicz
 _g6,Andreas Zeyer
-_5ag,Marco Küntzel
+_5ah,Marco Küntzel
 _4ra,Milan Fukal
 _1oi,André Trulsen
 _2e7,Andreas Neuendorf
@@ -185,7 +185,7 @@ _h2,Michael Wiesinger
 _4ox,Kai Oswald
 _2ob,Marco van Hoogdalem
 _38e,Niels Oude Kamphuis
-_5od,Marcelo Pletsch
+_5of,Marcelo Pletsch
 _3p7,Ingo Hertzsch
 jo,Jochen Kientz
 b2,Florian Bruns
@@ -194,7 +194,7 @@ _4p1,Roman Týce
 _bp,Christian Wörns
 4w,János Mátyus
 xb,Marko Topic
-_5oe,Bernardo Romeo
+_5og,Bernardo Romeo
 4g,Markus Weissenberger
 sz7,Alex Alves
 _1tx,Jörg Heinrich
@@ -204,7 +204,7 @@ _1oa,Stefan Effenberg
 13c,Tommy Svindal Larsen
 5x,Willy Sagnol
 8i,Marek Heinz
-_5of,Oliver Reck
+_5oh,Oliver Reck
 _2e4,Carsten Ramelow
 6q,Timo Lange
 1d,Moses Sichone
@@ -229,10 +229,10 @@ z1,Tobias Rau
 6r,Marcus Lantz
 _1ea,Tomasz Wałdoch
 1u,Thomas Brdaric
-_5og,Denis Lapaczinski
+_5oi,Denis Lapaczinski
 1c,Matthias Scherz
 4o,Franklin Bittencourt
-_556,Evanilson
+_557,Evanilson
 _2dr,Sean Dundee
 122,Matias Cenci
 _34z,Giuseppe Reina
@@ -252,7 +252,7 @@ md,Benjamin Auer
 _2ls,Raphaël Wicky
 nb,Delano Hill
 17g,Kevin Hansen
-_5oh,Junior
+_5oj,Junior
 ci,Thomas Reichenberger
 
 20010728,218,247,0,12,,0;0,33,,0

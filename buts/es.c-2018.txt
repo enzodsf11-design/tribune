@@ -8,7 +8,7 @@
 1jpf,Juan Domínguez
 78m6,Ángel Bastos
 45iw,Carlos Clerc
-_8ni,Xisco Jiménez
+_8ob,Xisco Jiménez
 4lbn,Giorgi Papunashvili
 7ave,Carlos Nieto
 77u3,Jorge Pombo
@@ -42,7 +42,7 @@ ctjm,Javi Gómez
 4ruv,Juan Carlos Menudo
 2hjr,Ton Alcover
 4l0z,Juanto Ortuño
-_adt,Carlos Leto
+_af4,Carlos Leto
 624x,Santiago Magallán
 13px,Miquel Robusté
 3tka,Manuel Raillo
@@ -81,7 +81,7 @@ azvh,Marcos Isla
 mii,Nino
 5ebq,David Carmona
 4s8f,Quique Rivero
-_adu,Jorge Ortiz
+_af5,Jorge Ortiz
 7m5w,Adrián Mancebo
 bed1,Dani Escriche
 4h69,Paco Aguza
@@ -95,7 +95,7 @@ bed1,Dani Escriche
 cdvx,Ruly García
 2r5a,Ángel Pajuelo
 d69e,Juan Losantos
-_adv,Eztieder
+_af6,Eztieder
 6dj3,Leandro Martínez
 ct1g,Sergio Pérez
 5a04,Sergio Aguza
