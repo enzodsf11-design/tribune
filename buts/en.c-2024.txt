@@ -102,14 +102,14 @@ ih7h,Danny Imray
 cvmy,Manny Duku
 4r45,Dan Trickett-Smith
 42f2,Omar Holness
-_bfg,D. McHale
+_c9r,D. McHale
 4luc,Dominic McHale
 p4f8,Declan Howe
-_91r,J. Clarke
-_bfh,William Lancaster
-_bfi,O. Holness
+_9wu,J. Clarke
+_c9s,William Lancaster
+_c9t,O. Holness
 sqbz,Javelle Clarke
-_bfj,S. Tuntulwana
+_c9u,S. Tuntulwana
 2ab8,Will Grigg
 fz70,Devan Tanton
 2n7c,Michael Jacobs
@@ -221,7 +221,7 @@ cdwn,Bez Lubala
 8dss,Matt Butcher
 98w1,Jack Roles
 hzzz,Ade Adeyemo
-7svs,Paudie Oconnor
+7svs,Padhraic John Oconnor
 3egc,Tendayi Darikwa
 eilu,Erik Ring
 98gf,Jeremy Kelly
@@ -347,7 +347,7 @@ hedf,Alejandro Garnacho
 9bwq,Gabriel Magalhães
 aadb,Eberechi Eze
 8zk3,Luke Molyneux
-_9xu,J. Sbarra
+_as7,J. Sbarra
 k2z9,Gustavo Puerta
 7jet,Kalvin Phillips
 bzxu,Jack Clarke

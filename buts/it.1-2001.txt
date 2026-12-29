@@ -24,20 +24,20 @@ _26x,Giovanni Tedesco
 _3wg,Dario Hübner
 _4cn,Kakha Kaladze
 4og,Giovanni Morabito
-_5ke,Paulo Costa
+_5m3,Paulo Costa
 _uz,Giuseppe Signori
 3b5,Alessandro Del Piero
 4pb,Zisis Vryzas
 2my,Claudio López
 4ly,Matuzalém
 4ki,Simone Perrotta
-_5fw,Massimo Marazzina
+_5hm,Massimo Marazzina
 _wd,Fabio Galante
 _4by,Yksel Osmanovski
 4jw,Roberto Muzzi
 raa,Carlos Pavón
 4ky,Walter Samuel
-_5g2,Massimo Oddo
+_5hs,Massimo Oddo
 4yc,Javier Chevantón
 4hg,Cristian Brocchi
 2pu,Andriy Shevchenko
@@ -49,17 +49,17 @@ _4ql,Serginho
 gio,Cristiano Lucarelli
 _u0,Roberto Baggio
 4ij,Bernardo Corradi
-_5kf,Federico Cossato
+_5m4,Federico Cossato
 4gi,Marco Materazzi
 _2oz,Savo Milošević
 4h2,Nicola Ventola
-_5g0,Emiliano Bonazzoli
+_5hq,Emiliano Bonazzoli
 _2q2,Carmine Gautieri
 4yk,Guillermo Giacomazzi
 4fs,Igor Tudor
 2mv,Marcelo Salas
 5m3,Filippo Maniero
-_5kg,Adriano
+_5m5,Adriano
 78gn,Alessandro Rinaldi
 4mu,Julio Cruz
 4ie,Fabio Liverani
@@ -79,7 +79,7 @@ _4qm,Marcos Assunção
 4jk,Samuel Caballero
 4ja,Alberto Gilardino
 _3pz,Davor Vugrinec
-_5fv,Natale Gonnella
+_5hl,Natale Gonnella
 _2qg,Luigi Sala
 gqb,Gianni Comandini
 70h,Fabio Bazzani
@@ -90,7 +90,7 @@ _x3,Riccardo Maspero
 4fu,Salvatore Fresi
 _56,Martin Djetou
 _y2,Predrag Mijatović
-_5kh,Andrea Sussi
+_5m6,Andrea Sussi
 4hc,Cosmin Contra
 4kz,Vincent Candela
 4k0,Vincenzo Iaquinta
@@ -109,14 +109,14 @@ _4c7,Paolo Vanoli
 _26z,Leonardo Colucci
 4g2,Mauro Camoranesi
 _1cl,Sabri Lamouchi
-_5ki,Salvatore Lanna
+_5m7,Salvatore Lanna
 4oe,Bruno Cirillo
 _73,Zé Maria
 2kh,Pierre Womé
 gqt,Simone Vergassola
-_5kj,Lorenzo D'Anna
+_5m8,Lorenzo D'Anna
 er7,Arturo Di Napoli
-_5kk,Axel Konan
+_5m9,Axel Konan
 _3di,Federico Giunti
 _3wl,Antonio Filippini
 2s3,Pavel Nedved
@@ -127,9 +127,9 @@ _tx,Francesco Statuto
 _2vg,Karel Poborský
 gdr,Corrado Colombo
 4jp,Giampiero Pinzi
-_5kl,Sebastjan Cimirotič
+_5ma,Sebastjan Cimirotič
 _3wk,Ronaldo
-_5km,Rahman Rezaei
+_5mb,Rahman Rezaei
 4fp,Ciro Ferrara
 _26l,Daniele Berretta
 _1b,Johan Micoud
@@ -140,14 +140,14 @@ d1n,Fabian Natale Valtolina
 _3wy,Alessandro Conticchio
 4fl,Antonio Chimenti
 4mh,Cristian Zaccardo
-_5g9,Emerson
+_5hz,Emerson
 4hm,Massimo Ambrosini
 4iq,Paolo Cannavaro
 cvh,Gianluca Comotto
 4fy,Edgar Davids
 4tyu,José Mari
 4fx,Gianluca Zambrotta
-_5ge,Marco Di Loreto
+_5i4,Marco Di Loreto
 4p7,Fabio Grosso
 _3e5,Fabio Petruzzi
 _3dc,Carlo Nervo
@@ -157,16 +157,16 @@ _3dc,Carlo Nervo
 _2qe,Emanuele Brioschi
 4fq,Mark Iuliano
 4h0,Álvaro Recoba
-_5g7,Andrés Yllana
+_5hx,Andrés Yllana
 4je,Roberto Sensini
 _26t,Stefano Fiore
 _x9,Paolo Negro
-_5kn,Luigi Beghetto
+_5mc,Luigi Beghetto
 2lf,Hakan Şükür
-_5ko,Gennaro Scarlato
-_5kp,Piá
-_5kq,Fabio Moro
-_5kr,Emanuele Filippini
+_5md,Gennaro Scarlato
+_5me,Piá
+_5mf,Fabio Moro
+_5mg,Emanuele Filippini
 2ox,Jung-hwan Ahn
 4fz,Antonio Conte
 _xb,Domenico Morfeo
@@ -187,10 +187,10 @@ ma1,Massimo Tarantino
 f08,Alex Pinardi
 4pe,Andrea Caracciolo
 _4qr,Vincenzo Sommese
-2sj6,Fabian Alberto Oneill Dominguez
+2sj6,Fabian Oneill
 4m8,Mario Salgado
 _3wv,Massimo Carrera
-_5ks,Ezequiel González
+_5mh,Ezequiel González
 _od,Gheorghe Popescu
 _3xc,Alessio Scarchilli
 4hl,Andrea Pirlo
@@ -198,8 +198,8 @@ cyz,Giuseppe Cardone
 fn0f,Marcos Paulo
 _3wh,Jonathan Bachini
 _1aa,Pep Guardiola
-_5kt,José María Franco
-_5ku,Patrizio Balleello
+_5mi,José María Franco
+_5mj,Patrizio Balleello
 4p2,Mauro Milanese
 _3x0,Aimo Diana
 4kk,Ivone De Franceschi
@@ -207,10 +207,10 @@ _3x0,Aimo Diana
 _3ws,Sergio Volpi
 4h9,José Chamot
 4if,Lucas Castromán
-_5kv,Vittorio Tosto
+_5mk,Vittorio Tosto
 4g1,Davide Baiocco
 2qt,Jaap Stam
-_5gd,Michele Cossato
+_5i3,Michele Cossato
 gv1,Adaílton
 5ln,Stéphane Dalmat
 4gc,Iván Córdoba

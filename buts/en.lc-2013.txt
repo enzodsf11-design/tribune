@@ -2,7 +2,7 @@
 1azs,Scott Allan
 15cx,Lewis Alessandra
 1g0t,Kyle Bartley
-1bin,Eunan Charles Okane
+1bin,Eunan Okane
 543v,Ben Nugent
 44q6,Farid El Alagui
 rl5,Martin Fillo
@@ -190,7 +190,7 @@ cb8,Jesús Navas
 1vge,Valentin Roberge
 5zr,Fernando Torres
 15sq,Ramires
-_9eo,Acuña
+_a92,Acuña
 1l1i,Davide Faraoni
 49yg,Josh Murphy
 wsx,Gary Hooper

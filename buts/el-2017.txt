@@ -747,7 +747,7 @@ uun,Leonardo Bonucci
 ga5,Milan Petrzela
 2jwf,Jan Kopic
 3rsk,Anthony Nwakaeme
-_a1u,D. Elo
+_aw7,D. Elo
 297,Andreas Ivanschitz
 1ca2,Martin Zeman
 1uqc,Mattia Bottani
@@ -903,7 +903,7 @@ f72,Dusan Basta
 4s39,Fábio Martins
 2sf2,Michalis Bakakis
 4o47,Patrik Hrosovsky
-_a1v,Alves
+_aw8,Alves
 ru8,Miralem Sulejmani
 4rxq,Danilo Pantic
 35b0,Kerim Frei
@@ -1041,6 +1041,8 @@ ux6,Stefan Ilsanker
 53ui,Duje Caleta-Car
 3rn4,André Ramalho
 65lb,Fedor Chalov
+561r,Clinton N'Jie
+l2c,Rolando
 hq1,Gabi
 
 20170629,330,889,0,37,,0,1
@@ -1467,6 +1469,8 @@ hq1,Gabi
 20180412,263,124,0,28,,s9,ra
 20180412,342,171,1,55,,j4,lx;0,56,,gy,sv;0,72,,hd,hc;0,74,,gx,sw;0,76,,h1,sx
 20180412,367,71,0,39,,sy,sd;0,50,,sd,sb;1,75,,sf,pl;1,90+2,,s6,pl
+20180426,1,342,0,15,,ce,ck;0,63,,sz,ck
 20180426,71,124,0,61,,ss,pj;1,82,,r1
 20180503,124,71,0,45+2,,s4,r1
-20180516,1,124,1,21,,r1,sz;1,49,,r1,s5;1,89,,sz,s5
+20180503,342,1,0,53,,hd,sw;0,65,c,su;1,116,,t0,ck
+20180516,1,124,1,21,,r1,t1;1,49,,r1,s5;1,89,,t1,s5

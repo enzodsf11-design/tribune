@@ -6,9 +6,9 @@ bsb,Geoffrey Dernis
 4do,Olivier Sorlin
 3u9,Alexander Frei
 _3gw,Pauleta
-_6on,Richard Socrier
+_6z5,Richard Socrier
 45t,Sylvain Monsoreau
-_5nt,Fabrice Jau
+_5r8,Fabrice Jau
 _3ge,Mickaël Pagis
 _2k8,Tony Vairelles
 8aa4,Moussa Ndiaye
@@ -18,15 +18,15 @@ hh0,Cyrille Watier
 4as,Fabrice Fiorèse
 hgo,Cédric Hengbart
 48z,Mario Yepes
-_690,Kordoba Sarr
+_6d9,Kordoba Sarr
 2ph,Mohamed Kallon
-_6oo,Maicon
+_6tf,Maicon
 eb3,Víctor Montaño
 43h,Damien Grégorini
 eq5,Marouane Chamakh
 dmz,Florian Jarjat
 _2s,Lilian Laslandes
-_5io,Hassan Ahamada
+_5ke,Hassan Ahamada
 1d99,André André
 48e,Seydou Keita
 4tx,Daniel Cousin
@@ -37,17 +37,17 @@ bte,Rene Bolf
 37o,Bonaventure Kalou
 28j,Hervé Tum
 9a6,Babacar Guèye
-_50l,Cyril Chapuis
+_52y,Cyril Chapuis
 30o,Habib Bamogo
 _32p,Steve Marlet
-_5o5,Eduardo Costa
+_5ri,Eduardo Costa
 395,Anthony Le Tallec
 7wv,Alexander Farnerud
 466,Benoît Pedretti
 aol,Serge Dié
-_6es,Eduardo
-_6en,Reinaldo
-_5nz,Francileudo Dos Santos
+_6kc,Eduardo
+_6k7,Reinaldo
+_5rd,Francileudo Dos Santos
 9gz,Jean-Pascal Mignot
 3pn,Hilton
 48n,John Utaka
@@ -57,21 +57,21 @@ dnh,Sébastien Roudet
 30d,Pierre-Alain Frau
 30s,Péguy Luyindula
 9c1,Stéphane Borbiconi
-_50t,Cyril Rool
+_536,Cyril Rool
 egd,Julio Cáceres
-_6op,Mamadou Bagayoko
+_6z6,Mamadou Bagayoko
 46v,Pantxi Sirieix
 _2kv,Nicolas Savinaud
 _43c,Nicolas Gillet
 46u,Lionel Mathis
-_6oq,Marcelinho Carioca
+_6z7,Marcelinho Carioca
 4dv,Frédéric Piquionne
 4au,Bartholomew Ogbeche
 6ur,Emmanuel Adebayor
 5vf,Javier Saviola
 hjy,Nilmar
 hpb,Dudu Cearense
-_6or,Nabil Taïder
+_6z8,Nabil Taïder
 _3np,Dominique Arribagé
 4b6,Anthar Yahia
 hgu,Sébastien Mazure
@@ -81,8 +81,8 @@ ilu,Rafik Saïfi
 a7w,Ulrich Le Pen
 _3of,Eric Carrière
 30q,Pascal Feindouno
-_6os,Lucas Pereira
-_5w5,Milenko Ačimovič
+_6z9,Lucas Pereira
+_5pl,Milenko Ačimovič
 _4iy,Fabien Boudaréne
 312,Marama Vahirua
 _3yn,Victor Agali
@@ -91,7 +91,7 @@ _3yn,Victor Agali
 47p,Florent Malouda
 dg8,Hérita Ilunga
 473,Nicolas Marin
-_6fm,Florin Bratu
+_6im,Florin Bratu
 2nj,Pontus Farnerud
 9dh,Lorik Cana
 4u3,Fabrice Pancrate
@@ -111,7 +111,7 @@ hgr,Reynald Lemaître
 45c,Camel Meriem
 4cx,Sylvain Ndiaye
 44t,Sidney Govou
-_6ot,Luigi Pieroni
+_6za,Luigi Pieroni
 44o,Mahamadou Diarra
 l2h,Mathieu Bodmer
 4bh,Chaouki Ben Saada
@@ -121,7 +121,7 @@ _43i,Philippe Violeau
 ha6,Dino Djiba
 db0,Ilan
 4py,Mamadou Niang
-_6ou,Koke
+_6zb,Koke
 4dt,Olivier Monterrubio
 4bt,Yves Deroff
 e71,Salim Arrache
@@ -131,7 +131,7 @@ hgi,Salah Bakour
 9ac,Sébastien Renouard
 9c9,Grégory Leca
 _43g,Nenad Džodić
-_6ov,Stéphane Porato
+_6zc,Stéphane Porato
 4f9,Abdelnasser Ouadah
 47y,Charles Itandje
 5e2,Thibault Giresse
@@ -140,26 +140,26 @@ _6ov,Stéphane Porato
 _43d,Édouard Cissé
 3np,Teemu Tainio
 9no,Peter Odemwingie
-_5nx,Stéphane Pichot
+_5rb,Stéphane Pichot
 46t,Yann Lachuer
 hab,Laurent Courtois
 _4iw,David Hamed
-_4zl,David Hellebuyck
-_50p,Christophe Landrin
+_51z,David Hellebuyck
+_532,Christophe Landrin
 d41,Jérémy Ménez
 dfw,Lilian Compan
-_68s,Olivier Thomert
-_50n,Nicolas Dieuze
+_63d,Olivier Thomert
+_530,Nicolas Dieuze
 _3ho,André Luiz
 2gk,Sylvain Wiltord
 4ct,Benoît Cheyrou
 43n,Abdoulaye Méïté
 a41,Gilles Yapi
-_6ow,Steven Pelé
+_6zd,Steven Pelé
 9ck,Mehdi Méniri
 dgh,Julien Sablé
 9cb,Grégory Proment
-_6ox,Vincent Hognon
+_6ze,Vincent Hognon
 1zx2,Demba Traoré
 9nb,Souleymane Diawara
 30i,Pape Sarr
@@ -174,26 +174,26 @@ _1dv,François Grenet
 4by,Cédric Kanté
 _32c,Olivier Echouafni
 kx8,Benjamin Psaume
-_6et,Emerse Faé
+_6kd,Emerse Faé
 elz,Samir Nasri
-_6oy,Gérald Cid
+_6zf,Gérald Cid
 eq9,Juan Pablo Francia
-_6l8,Bryan Bergougnoux
+_6qk,Bryan Bergougnoux
 43b,Souleymane Camara
 6ut,Jaroslav Plasil
 l2i,Mathieu Debuchy
 jdn,Claudiu Keșerü
 9b0,Kanga Akalé
 4f0,Mamadou Seck
-_50k,Nicolas Bonnal
+_518,Nicolas Bonnal
 iir,Mamadou Diallo
-_6oz,Franck Chaussidière
+_6zg,Franck Chaussidière
 49v,Romain Pitau
-_6p0,Hélder
+_6zh,Hélder
 _329,Ibrahima Bakayoko
-_6ek,Abdeslam Ouaddou
+_6k4,Abdeslam Ouaddou
 432,Lucas Bernardi
-_6p1,Bocoundji Cá
+_6zi,Bocoundji Cá
 ekb,Pascal Chimbonda
 430,Julien Rodriguez
 el1,Jérémy Clément
@@ -201,7 +201,7 @@ el1,Jérémy Clément
 9ca,Ludovic Obraniak
 9dg,Selim Benachour
 lzz,David Gigliotti
-_6p2,Ederson
+_6zj,Ederson
 hgl,Anthony Deroin
 _4dm,Olivier Quint
 471,Arnaud Gonzalez
@@ -210,11 +210,11 @@ _4dm,Olivier Quint
 4am,Romain Rocchi
 52x,Kalu Uche
 eb2,François Modesto
-_607,Jean-Sébastien Jaurés
+_64x,Jean-Sébastien Jaurés
 hgm,Yohann Eudeline
 _2kw,Philippe Delaye
 hah,Brahim Thiam
-_6f1,Kamel Larbi
+_6kl,Kamel Larbi
 kx6,Younès Kaboul
 15my,Marcos Tamandaré
 l8f,Koji Nakata
@@ -227,25 +227,25 @@ l2j,Nicolas Fauvergue
 438,Jérôme Rothen
 bv1,Sergey Semak
 2px,Sylvain Armand
-_6p3,Cris
+_6td,Cris
 431,Sébastien Squillaci
 2c1c,Julien Valero
 pyf,Kevin Mirallas
 6f2,Lamine Sakho
 fqy,Jussiê
 4c5,Pascal Johansen
-_510,Caçapa
+_53c,Caçapa
 4co,Rafael
 hh1,Ronald Zubar
-_6p4,Azzedine Ourahou
-_5zy,Martial Robin
+_6zk,Azzedine Ourahou
+_64o,Martial Robin
 4dk,Étienne Didot
-_6p5,Aziz Ben Askar
+_6zl,Aziz Ben Askar
 9c5,Franck Signorino
 _4ir,José Pierre-Fanfan
 ha4,Alexis Thébaux
 3pz,Mohamed Kader
-_6p6,Laurent Merlin
+_6zm,Laurent Merlin
 
 20040806,6,0,1,77,,0
 20040807,1,7,0,90,,1

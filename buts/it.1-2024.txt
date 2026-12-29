@@ -78,7 +78,7 @@ dkxw,Giovanni Fabbian
 9av4,Sam Beukema
 7800,Giuseppe Pezzella
 9b7l,Nikola Krstović
-_bf8,Kialonda Gaspar
+_c9j,Kialonda Gaspar
 1g4k,Milan Djuric
 6r11,Pedro Pereira
 bjzy,Daniel Maldini
@@ -305,7 +305,7 @@ agip,Randal Kolo Muani
 bf7t,Johan Vásquez
 515p,Maxwel Cornet
 9ak0,Alessio Zerbin
-_awz,. Helgason
+_bra,. Helgason
 5coy,Guillermo Maripán
 pwj,Lorenzo De Silvestri
 1muq,Christian Gytkjær

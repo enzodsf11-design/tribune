@@ -5,17 +5,17 @@ gio,Cristiano Lucarelli
 f08,Alex Pinardi
 m9j,Raffaele Palladino
 376,David Trezeguet
-_5kg,Adriano
+_5m5,Adriano
 9oz,Goran Pandev
 d7t,Sulley Muntari
 g5p,Christian Terlizzi
-_6kj,Mark Bresciano
+_6pz,Mark Bresciano
 fzz,Mauro Esposito
 _26b,Enrico Chiesa
-_6kn,Mancini
+_6q3,Mancini
 4l7,Daniele De Rossi
 _2vk,Shabani Nonda
-_75i,Mirko Cudini
+_7jg,Mirko Cudini
 2pu,Andriy Shevchenko
 4hm,Massimo Ambrosini
 4fs,Igor Tudor
@@ -23,7 +23,7 @@ _75i,Mirko Cudini
 _26c,Eugenio Corini
 d8a,Stephen Makinwa
 4mu,Julio Cruz
-_5g0,Emiliano Bonazzoli
+_5hq,Emiliano Bonazzoli
 _3dh,Francesco Cozza
 _3ws,Sergio Volpi
 g6f,Andrea Gasbarroni
@@ -40,17 +40,17 @@ erm,Marco Zoro
 2n8,Dejan Stanković
 4ij,Bernardo Corradi
 3b5,Alessandro Del Piero
-_75j,Alfredo Cariello
+_7jh,Alfredo Cariello
 4ne,Tommaso Rocchi
 _4qw,Pinga
-_5g2,Massimo Oddo
+_5hs,Massimo Oddo
 4yj,Marco Donadel
 4k0,Vincenzo Iaquinta
 4ja,Alberto Gilardino
 4z3,Max Tonetto
 4j2,Massimo Donati
 _3ec,Tomas Locatelli
-_685,Daniele Franceschini
+_6cp,Daniele Franceschini
 4li,Francesco Totti
 4iq,Paolo Cannavaro
 4l0,Christian Panucci
@@ -61,9 +61,9 @@ _685,Daniele Franceschini
 4or,Erjon Bogdani
 80eq,Marco Ferrante
 _25z,Marco Delvecchio
-_75k,Simone Cavalli
+_7ji,Simone Cavalli
 4pe,Andrea Caracciolo
-_6th,Mariano González
+_73r,Mariano González
 4ii,Christian Manfredini
 _260,Francesco Flachi
 rnw,Victor Obinna
@@ -79,7 +79,7 @@ _3dv,Francesco Colonnese
 f07,Giampaolo Pazzini
 _wd,Fabio Galante
 56q,Stefano Morrone
-_5kk,Axel Konan
+_5m9,Axel Konan
 4yu,Cristian Ledesma
 4ht,Marco Borriello
 4r1,Gaetano Dagostino
@@ -93,18 +93,18 @@ d93,Pasquale Foggia
 4gc,Iván Córdoba
 4h0,Álvaro Recoba
 59s,Luciano Zauri
-_6tn,Fábio Simplício
+_73x,Fábio Simplício
 bwa,Dino Fava
 4t6,Amauri
 73xp,Gianmarco Tedesco
-_5kv,Vittorio Tosto
+_5mk,Vittorio Tosto
 4n9,Vincenzo Grella
-_6tc,Riccardo Zampagna
+_73m,Riccardo Zampagna
 cvh,Gianluca Comotto
 4hh,Gennaro Gattuso
 4hp,Filippo Inzaghi
 gqt,Simone Vergassola
-_5kj,Lorenzo D'Anna
+_5m8,Lorenzo D'Anna
 2nz,Zlatan Ibrahimović
 4jb,Adrian Mutu
 4g7,Marcelo Zalayeta
@@ -117,7 +117,7 @@ nne,Zlatan Muslimovic
 h4c,Massimo Bonanni
 g6u,Massimo Mutarelli
 g54,Michele Ferri
-_5kn,Luigi Beghetto
+_5mc,Luigi Beghetto
 i10,Francesco Parravicini
 h1e,Michele Fini
 _2ax,Vidigal
@@ -133,7 +133,7 @@ _xb,Domenico Morfeo
 d7r,Felipe
 2nq,Luís Figo
 4z4,Mirko Vucinić
-_75l,Giuseppe Cozzolino
+_7jj,Giuseppe Cozzolino
 37a,Nicola Amoruso
 _3hf,Nelson Abeijón
 25jv,Juan Carlos Paredes
@@ -142,27 +142,27 @@ cg9,Franco Brienza
 4lb,Damiano Tommasi
 i0h,Barreto
 30g,Ousmane Dabo
-_75m,Riccardo Bonetto
+_7jk,Riccardo Bonetto
 2t,Igli Tare
 4ie,Fabio Liverani
 _4cn,Kakha Kaladze
 gqs,Simone Tiribocchi
 2ur,Paolo Di Canio
-_684,César
+_6co,César
 _2qj,Angelo Peruzzi
-_68m,Chris Obodo
+_6d6,Chris Obodo
 4lm,Antonio Cassano
 fzu,Daniele Conti
 gwg,Francesco Bega
 cyz,Giuseppe Cardone
 h22,Gaetano De Rosa
-_75n,Fabio Vignati
+_7jl,Fabio Vignati
 2qt,Jaap Stam
 g4x,Giuseppe Biava
 _3x7,Diego De Ascentis
 1tld,Alberto Filippini
 qeb,Cristiano Del Grosso
-_75o,Mattia Biso
+_7jm,Mattia Biso
 gcl,Marc Pfertzel
 n4a,Daniele Dessena
 4js,David Pizarro
@@ -175,50 +175,50 @@ lme,Alessandro Lucarelli
 4m0,Roberto Guana
 alx,Gaby Mudingayi
 h1c,Gennaro Delvecchio
-_5gc,Andrea Zanchetta
+_5i2,Andrea Zanchetta
 4je,Roberto Sensini
-_6te,Antonio Langella
+_73o,Antonio Langella
 4lh,Alberto Aquilani
 70h,Fabio Bazzani
 nel,Marco Motta
 mbr,Paolo Dellafiore
-_6tf,Ivan Franceschini
+_73p,Ivan Franceschini
 58p,Angelo Palombo
 5hh,Andrea Barzagli
-_6ts,Rafael
+_742,Rafael
 lmc,Massimo Gobbi
 3bu,Cristian Chivu
-_75p,Marco Rossi
-_75q,Reginaldo
+_7jn,Marco Rossi
+_7jo,Reginaldo
 50q,Vitaliy Kutuzov
-_688,Denis Godeas
+_6cs,Denis Godeas
 ppx,Gustavo Lazzaretti
-_68g,Simone Barone
+_6d0,Simone Barone
 4hg,Cristian Brocchi
-_75r,Luis Jiménez
-_75s,Giuseppe Scurto
+_7jp,Luis Jiménez
+_7jq,Giuseppe Scurto
 4n6,Manuel Belleri
-_75t,Salvatore Foti
+_7jr,Salvatore Foti
 nn2,Sergio Floccari
 gwh,Valon Behrami
 15on,Roberto Volpato
 ezx,Igor Budan
-_5g9,Emerson
+_5hz,Emerson
 23,Robert Kovac
-_5kr,Emanuele Filippini
+_5mg,Emanuele Filippini
 4nv,Stefano Mauri
 4yk,Guillermo Giacomazzi
 _329,Ibrahima Bakayoko
 4j0,Matteo Brighi
 4z0,Erminio Rullo
 lm0,Babù
-_75u,Roberto Nanni
+_7js,Roberto Nanni
 lmi,Massimo Paci
 7ee,Walter Baseggio
 bu1,Paolo Foglio
-_75v,Marco Malagó
+_7jt,Marco Malagó
 gu6,Houssine Kharja
-_68a,Antonio Buscè
+_6cu,Antonio Buscè
 5t3,Santiago Solari
 4l5,Leandro Cufré
 d0m,Cesare Natali

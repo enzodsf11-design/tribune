@@ -117,7 +117,7 @@ sds,Jeppe Brandrup
 3ydy,Alexander Ludwig
 1ifu,Nicholas Gotfredsen
 blx,Niki Zimling
-_a1w,I. Amankwah
+_aw9,I. Amankwah
 20r9,Erik Marxen
 1h80,Pierre Kanstrup
 1ku6,Joni Kauko
@@ -212,7 +212,7 @@ ah5c,Magnus Kofod Andersen
 5lfj,Kasper Pedersen
 hm3,Thomas Kortegaard
 5fq8,Pascal Gregor
-_a1x,Douglas Mineiro
+_awa,Douglas Mineiro
 610k,Mads Thychosen
 9ys8,Tobias Damsgaard
 1bnn,Michael Lüftner

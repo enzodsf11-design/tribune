@@ -1,6 +1,6 @@
 2h3,Thierry Henry
 2gh,Robert Pirès
-_5c9,Tomasz Radzinski
+_514,Tomasz Radzinski
 39v,David Dunn
 3b4,Lorenzo Amoruso
 36n,David Thompson
@@ -24,7 +24,7 @@ _ib,Les Ferdinand
 2jf,Gareth Barry
 2hm,Nicolas Anelka
 _50,Antoine Sibierski
-_62r,Jihai Sun
+_67f,Jihai Sun
 _k2,Alan Shearer
 _42y,Mark Viduka
 2wo,Alan Smith
@@ -99,13 +99,13 @@ _4m8,Malcolm Christie
 _4ct,Seth Johnson
 _1a0,Dino Baggio
 2oe,Sami Hyypiä
-_5se,Jonathan Fortune
+_5vn,Jonathan Fortune
 2ld,Gustavo Poyet
 2fc,Robbie Keane
 39s,Colin Cameron
 31q,Kevin Nolan
 2g8,Eidur Gudjohnsen
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 2ob,Shaun Wright-Phillips
 2l8,Sylvain Distin
 _2ch,Iván Campo
@@ -136,7 +136,7 @@ _mz,Graham Stuart
 2el,Jonatan Johansson
 344,Sean Davis
 3bo,Dejan Stefanovic
-32z,Gary Paul Oneil
+32z,Gary Oneil
 2ko,Hayden Foxe
 2zt,Glen Johnson
 741,Jordan Stewart
@@ -156,7 +156,7 @@ _n3,Nathan Blake
 7wr,Barry Ferguson
 2uv,Tugay Kerimoğlu
 83p,Paul Gallagher
-_62q,Facundo Sava
+_67e,Facundo Sava
 2gr,Jermaine Pennant
 2x7,Craig Hignett
 2i8,Paul Ince
@@ -259,7 +259,7 @@ _2s4,Martin Grainger
 lcb,Martin Cranie
 2sk,Leon Osman
 5yd,José Antonio Reyes
-_6hd,Matthew Taylor
+_6mv,Matthew Taylor
 36z,Nigel Quashie
 2f5,Jesper Grønkjær
 _2rr,Lee Bowyer

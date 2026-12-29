@@ -284,7 +284,7 @@ ab7g,Marcos André
 8tvr,Jules Koundé
 4tmk,Mariano Díaz
 2z73,Daniel Carvajal
-_ab5,Josema Sánchez
+_b5h,Josema Sánchez
 3ykf,Ximo Navarro
 amfh,Hugo Guillamón
 72hg,Jota
@@ -361,7 +361,7 @@ ffp,Papu Gómez
 78re,Jairo Izquierdo
 20df,Facundo Ferreyra
 624m,Augusto Solari
-_al3,Ilaix Kourouma
+_bff,Ilaix Kourouma
 1eby,Sergio Busquets
 7vje,Thierry Correia
 6zv4,Dani Calvo

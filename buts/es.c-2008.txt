@@ -3,26 +3,26 @@ ygz,Bojan Krkic
 2rvo,David López
 18pq,David Rodríguez
 1b9h,José Callejón
-_66d,Valdo
+_6ax,Valdo
 dhv,Roberto Lago
 g4p,Esteban Solari
-_6av,Perera
-_7gj,Cheli
+_6f3,Perera
+_7y0,Cheli
 48km,Alhassane Keita
 htq,Riki
 62j,Rodolfo Bodipo
-_7zl,Omar
+_8l1,Omar
 1los,Edu Bedia
 zpq,Boubacar Dialiba
-_60v,Adrian Sikora
+_65l,Adrian Sikora
 59y,Henok Goitom
 yyp,Damián Escudero
 4au,Bartholomew Ogbeche
 1jlg,Dani Carril
 13sz,Pedro León
-_5b8,Edu
+_5dd,Edu
 _11k,Juanma
-_7zm,Portilla
+_8l2,Portilla
 18m9,Jorge Molina
 1caz,Gregory
 _23v,Morientes
@@ -30,14 +30,14 @@ _23v,Morientes
 1zqn,Urko Vera
 f81,Nikola Zigic
 2mo,Diego Forlán
-_7yv,Domínguez
+_8kd,Domínguez
 u7l,Gonzalo Higuaín
 1jvs,Iosu Villar
 5vf,Javier Saviola
 _248,Goikoetxea
-_7zn,Abasolo
+_8l3,Abasolo
 bx8,Raúl Albiol
-_674,Salcedo
+_6bo,Salcedo
 yzb,Alberto Bueno
 mgq,Eneko Romo
 llv,Lionel Messi
@@ -45,17 +45,17 @@ llv,Lionel Messi
 642,Sergio García
 mgr,Igor Angulo
 _4em,Míchel
-_7l4,Pablo Hernández
+_81p,Pablo Hernández
 sza,Guillermo Franco
 xy8,Pablo Álvarez
 o8x,Omar Bravo
-_779,Jarque
-_7zo,Renan
-_6sh,Navarro
+_7l3,Jarque
+_8l4,Renan
+_72s,Navarro
 _243,Víctor
 nnu,Haris Medunjanin
-_6bx,Sendoa
-_7zp,Lillo
+_6g5,Sendoa
+_8l5,Lillo
 152v,Jonathan Pereira
 fp6,David Barral
 kumm,Ortiz
@@ -68,39 +68,39 @@ eq2,Luís Fabiano
 cuj,Enzo Maresca
 5xn,Walter Pandiani
 91,Tomas Ujfalusi
-_5br,Colsa
+_5dw,Colsa
 rf7,Mehdi Lacen
 xza,Carmelo
-_6al,Néstor Canobbio
-_75a,Damiá
+_6eu,Néstor Canobbio
+_7j8,Damiá
 c5w,Moisés Hurtado
 1mip,Juli
 14zy,Román Martínez
-_7ys,Chico
-_7ld,Cléber Santana
+_8kb,Chico
+_81y,Cléber Santana
 o5w,Varela
 394,Florent Sinama-Pongolle
 2g8,Eidur Gudjohnsen
-_65s,Arzu
+_6ac,Arzu
 5wv,Joaquín
 cb8,Jesús Navas
-_7yw,Jorge
+_8ke,Jorge
 179f,Pablo Piatti
 k3z,Juan Arango
-_5bz,Gabilondo
+_5e4,Gabilondo
 65o,David Villa
-_6c7,Adriano
+_6gf,Adriano
 _yu,Rubén Baraja
 y04,Juan Mata
 em8,Gerard Piqué
-_6c1,Coro
+_6g9,Coro
 5uc,Carlos Marchena
 431,Sébastien Squillaci
 31u,Aldo Duscher
 yyj,Lautaro Acosta
 2h3,Thierry Henry
 28o,Rafa Márquez
-_7ga,Javi Martínez
+_7xr,Javi Martínez
 1jfk,Gaizka Toquero
 mc3,Gonzalo Castro
 a3n,Yaya Touré

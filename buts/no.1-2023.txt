@@ -47,7 +47,7 @@ ntph,El Hadji Malick Diouf
 54g4,Ulrik Yttergård Jenssen
 j4b1,Niklas Jensen Wassberg
 27xq,Thomas Lehne Olsen
-_8i6,Alexander Tveter
+_9a4,Alexander Tveter
 ql1,Birkir Bjarnason
 ilt,Espen Ruud
 7lik,Diogo Tomas
@@ -69,7 +69,7 @@ vw7,Ruben Yttergård Jenssen
 2lt5,Mushaga Bakenga
 5oi8,Jens Martin Gammelby
 bawd,Aleksander Damnjanovic Nilsson
-_at1,Keanin Ayer Boya
+_bnc,Keanin Ayer Boya
 7yxk,David Brekalo
 7wst,Erlend Segberg
 e66u,Seedy Jatta
@@ -110,7 +110,7 @@ jlyu,Henrik Meister
 cl3q,Aune Heggebø
 e6d0,Elias Hoff Melkersen
 a09y,Vegard Kongsro
-_9nb,Steffen Skålevik
+_ahp,Steffen Skålevik
 98jl,Rasmus Wiedesheim-Paul
 7end,Carlo Holse
 ar25,Leo Cornic
@@ -131,14 +131,14 @@ c76b,Brynjar Ingi Bjarnason
 2df8,Fredrik Gulbrandsen
 ftbh,Sondre Langås
 5rc9,Bent Sørmo
-_9n9,Martin Ramsland
+_ahn,Martin Ramsland
 cidv,Andrej Ilic
 c51m,Elias Hagen
 asbc,Sakarias Opsahl
 8b6m,Oliver Kjaergaard
 99vd,Sander Christiansen
 1kkr,Jo Inge Berget
-_b0s,Kaloyan Kostadinov
+_bv3,Kaloyan Kostadinov
 2rpw,Torgeir Børven
 3i9m,Yann-Erik de Lanlay
 7ms7,Samuel Adegbenro
@@ -164,7 +164,7 @@ cge0,Sondre Auklend
 92c4,Niklas Vesterlund
 8eoj,Martin Ove Roseth
 1u23,Mathis Bolly
-_afn,Amidou Diop
+_b9z,Amidou Diop
 ba55,Moses Ebiye
 96l8,Peter Therkildsen
 7enk,Julius Eskesen

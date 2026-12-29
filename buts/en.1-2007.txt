@@ -29,7 +29,7 @@ es,Claudio Pizarro
 34l,Anthony Gardner
 2og,Alan Stubbs
 j0c,Paul McShane
-c4c,Garry Oconnor
+c4c,Garry Lawrence John Oconnor
 2xd,Stern John
 _4m9,Heiðar Helguson
 45f,Aleksey Smertin
@@ -43,7 +43,7 @@ _1ok,Brian McBride
 3c9,Mido
 stv,Lee Cattermole
 2f1,Nwankwo Kanu
-_6hd,Matthew Taylor
+_6mv,Matthew Taylor
 se7,Stephen Hunt
 2r5,Steed Malbranque
 2o5,Jermaine Jenas
@@ -106,7 +106,7 @@ aci,James Harper
 _2ch,Iván Campo
 3as,Carlos Tevez
 6bq,Cristiano Ronaldo
-_7i8,Elano
+_78k,Elano
 2z8,Hermann Hreidarsson
 cx6,Niko Kranjcar
 ss8,Shane Long
@@ -121,7 +121,7 @@ ekb,Pascal Chimbonda
 2kk,Wayne Rooney
 3at,Philippe Senderos
 65f,Salomon Kalou
-_597,Chris Riggott
+_5bc,Chris Riggott
 tdk,Ben Hutchinson
 2qf,Nicky Butt
 _36e,Andy Johnson
@@ -134,11 +134,11 @@ r5l,Kevin Doyle
 2uv,Tugay Kerimoğlu
 2oe,Sami Hyypiä
 33e,Dirk Kuyt
-_7pj,Alex
+_836,Alex
 2zt,Glen Johnson
 2gb,Carlton Cole
 9pp,Craig Gordon
-_510,Caçapa
+_53c,Caçapa
 2kl,James Milner
 352,Liam Ridgewell
 2zo,Joe Cole
@@ -154,7 +154,7 @@ _3ri,Lee Carsley
 nif,James Vaughan
 49n,Noé Pamarot
 2gu,Sol Campbell
-_65x,Belletti
+_6ah,Belletti
 2wv,George McCartney
 31q,Kevin Nolan
 qvq,Stephen Ireland
@@ -194,10 +194,10 @@ sqc,Giles Barnes
 2y9,Jay McEveley
 2mk,Phil Neville
 ae1,Tom Huddlestone
-_6ly,Ryan Taylor
+_6ra,Ryan Taylor
 ma6,Ryan Nelsen
 c7p,Carlos Bocanegra
-_7pk,Eduardo
+_832,Eduardo
 2qk,Kieran Richardson
 o5s,Daryl Murphy
 hbh,Kalifa Cissé
@@ -214,12 +214,12 @@ afk,Phil Jagielka
 5ua,Fábio Aurélio
 354,Peter Crouch
 18q,Rade Prica
-_62r,Jihai Sun
+_67f,Jihai Sun
 10bu,Daniel Sturridge
 15om,Emanuel Villa
 _3y0,Kevin Kilbane
 2rg,Aaron Hughes
-_5vz,Jimmy Bullard
+_5yx,Jimmy Bullard
 2ba,Robert Huth
 3ci,Wilfred Bouma
 iga,Lassana Diarra
@@ -234,9 +234,9 @@ _4wu,Morten Pedersen
 3jk,Ji-sung Park
 2ge,Ashley Cole
 2uk,Jussi Jääskeläinen
-_7pl,Tamir Cohen
+_891,Tamir Cohen
 2gr,Jermaine Pennant
-_7pm,Gilberto
+_892,Gilberto
 j0a,David Jones
 rgi,Fabrice Muamba
 kre,Marek Matejovsky
@@ -248,7 +248,7 @@ m8a,Nedum Onuoha
 2hk,Jonathan Woodgate
 atx,Marlon King
 kew,Mauro Zárate
-te2,Jamie Darryl Ohara
+te2,Jamie Ohara
 kng,Bacary Sagna
 2ml,Wes Brown
 34z,Jlloyd Samuel
@@ -273,7 +273,7 @@ ue,Emanuel Pogatetz
 2zg,David Murphy
 g6n,Leroy Lita
 od7,Adam Johnson
-_5ir,Fábio Rochemback
+_5kh,Fábio Rochemback
 
 20070811,72,96,1,31,c,0;0,85,p,1;1,87,,2
 20070811,77,101,1,11,,3;1,21,,4;1,27,,4;0,50,,5

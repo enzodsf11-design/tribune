@@ -76,7 +76,7 @@ r5z,Marco Reus
 7824,Florent Muslija
 7cx5,Fiete Arp
 1825,Patrick Herrmann
-_aw3,T. Paetow
+_bqe,T. Paetow
 8bp5,Philipp Sander
 7p1s,Jonah Gieseler
 4v8e,Fabian Reese
@@ -147,7 +147,7 @@ p8n,Patrick Herrmann
 2k9p,Marvin Wanitzek
 12de,Sebastian Jung
 1599,Timo Brauer
-_aw4,N. Stettin
+_bqf,N. Stettin
 4zaw,Lucas Cueto
 zxw,Andrej Kramaric
 29zt,Simon Handle
@@ -214,7 +214,7 @@ b8jh,Luca Netz
 7evy,Rubén Vargas
 2o2t,Sebastian Kerk
 ceag,Maximilian Beier
-_at9,S. Ernst
+_bnk,S. Ernst
 72sv,Hendrik Weydandt
 2aqb,Leart Paçarada
 5ubv,Daniel-Kofi Kyereh

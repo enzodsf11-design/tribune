@@ -1,31 +1,31 @@
 5w4,Fran Yeste
 rfw,Fernando Llorente
-_6si,Luis Prieto
+_72t,Luis Prieto
 2mr,Pablo Aimar
-_751,Kepa
+_7iz,Kepa
 5ts,Gustavo López
-_6f4,Fernando Baiano
+_6ko,Fernando Baiano
 bxh,Jaime Gavilán
 htq,Riki
 _11k,Juanma
-_5og,Bernardo Romeo
+_5rt,Bernardo Romeo
 2mo,Diego Forlán
 _3c0,Ronaldo
-_6cb,Matías Pavoni
+_6gj,Matías Pavoni
 5o5,Raúl
 b7c,Pablo Contreras
 cb4,Júlio Baptista
-_66l,Núñez
-_6al,Néstor Canobbio
-_6ai,Ricardo Oliveira
+_6b5,Núñez
+_6eu,Néstor Canobbio
+_6er,Ricardo Oliveira
 _4ex,Capdevila
 3a9,Samuel Etoo
-_6c7,Adriano
+_6gf,Adriano
 5i5,Luciano Figueroa
 5rg,José Javier Barkero
 _4av,De Lucas
-_5by,Güiza
-_752,Casas
+_5e3,Güiza
+_7j0,Casas
 mgr,Igor Angulo
 12s,Ewerthon
 65r,Cani
@@ -43,15 +43,15 @@ c3x,Xabi Prieto
 k3z,Juan Arango
 7gy,Lampros Choutos
 5zr,Fernando Torres
-_56l,Mateja Kežman
+_50y,Mateja Kežman
 2sl,Edgar
 _4az,Lacruz
 lcp,Antonio Hidalgo
-_5iu,Casquero
+_5kk,Casquero
 c5y,Dani Jarque
 2rvo,David López
 z9x,Nenê
-_669,Mariano Pernía
+_6at,Mariano Pernía
 4tyu,José Mari
 _24h,Oli
 437,Ludovic Giuly
@@ -60,7 +60,7 @@ _24h,Oli
 _2pb,Darko Kovačević
 52h,Nihat Kahveci
 6be,Dani Güiza
-_753,Fernando Navarro
+_7j1,Fernando Navarro
 h4q,Diego Milito
 642,Sergio García
 65k,Sávio
@@ -78,7 +78,7 @@ cuj,Enzo Maresca
 2ul,Salva Ballesta
 606,Duda
 5yv,Moha
-_6ah,Guti
+_6eq,Guti
 65c,Gabriel Milito
 2lp,Ronaldinho
 cto,Pablo Redondo
@@ -87,10 +87,10 @@ _1yy,Roberto Carlos
 634,Frédson
 c5w,Moisés Hurtado
 _25d,Etxeberria
-_65z,Muñoz
-_754,Wesley
+_6aj,Muñoz
+_7j2,Wesley
 1iw4,Juanjo
-_755,Carpintero
+_7j3,Carpintero
 4dm,Andrés Fleurquín
 1ler,William Arboleda
 5sd,Juan Carlos Valerón
@@ -100,7 +100,7 @@ _2bu,Roger
 cb3,Dani Alves
 5u5,Roberto Ayala
 _zo,Salva
-_6s7,Vicente
+_6tc,Vicente
 _2oz,Savo Milošević
 cst,Pierre Webó
 _yu,Rubén Baraja
@@ -109,13 +109,13 @@ rem,David Silva
 _3cm,Veljko Paunović
 hq4,Rubén Pulido
 5zn,José María Movilla
-_6af,Maximiliano Rodríguez
+_6eo,Maximiliano Rodríguez
 5zy,Fernando Sanz
 a7u,Pablo Couñago
-_6uu,Enrique
+_750,Enrique
 2pm,Henrik Larsson
 645,Juan Pablo Sorín
-_5j6,Javi Venta
+_5kw,Javi Venta
 u3,Julian de Guzmán
 4s3,Cristiano Doni
 5vz,Carlos Gurpegui
@@ -126,17 +126,17 @@ ns9,Marco Ruben
 65m,Luciano Galletti
 eq2,Luís Fabiano
 5rf,Mikel Aranburu
-_756,Sarriegi
+_7j4,Sarriegi
 619,David Aganzo
 13qu,Ángel Rodríguez
 cu2,Álvaro Mejía
 5uy,Carles Puyol
-_757,Zahínos
+_7j5,Zahínos
 5uf,David Albelda
 rf8,Víctor Casadesús
 qm6,Kepa Blanco
 csg,Carlos Cuéllar
-_6c1,Coro
+_6g9,Coro
 b7q,Jonathan Aspas
 _4el,Martín Astudillo
 5v6,Thiago Motta
@@ -156,18 +156,18 @@ _4qm,Marcos Assunção
 mhe,Manolo Pérez
 2wr,Raúl Bravo
 2ef,Zinédine Zidane
-_6sf,Juan Rodríguez
+_72q,Juan Rodríguez
 5yz,Patxi Puñal
 5z1,John Aloisi
 5vf,Javier Saviola
 5w1,Pablo Orbaiz
-_5b8,Edu
+_5dd,Edu
 _243,Víctor
 2y8k,Juanfri
 4fq,Mark Iuliano
 5rm,Mikel Alonso
 605,Alexis Ruano
-_66d,Valdo
+_6ax,Valdo
 61v,Antonio Guayre
 2us,Frédéric Kanouté
 jpx,Sergio Ramos
@@ -195,41 +195,41 @@ jlv,Javier Arizmendi
 adp,Ivica Dragutinovic
 kej,Jonás Gutiérrez
 bna,Robert
-_5it,Capi
+_5kj,Capi
 62n,Mario Regueiro
 5vj,Aitor Ocio
 1ttu,Oscar
 62f,Sergio Matabuena
-_758,Alexander Medina
+_7j6,Alexander Medina
 2f7,David Beckham
 mh0,Aritz Aduriz
 233,Morten Skoubo
 l67,Yoshito Okubo
-_5iz,Orbaiz
+_5kp,Orbaiz
 mh7,Raúl López
 _214,Patrick Kluivert
 5os,Matías Lequi
-_759,Cicinho
+_7j7,Cicinho
 5wg,Luis Fernández
 qqb,Dalibor Stevanovic
 601,Litos
 61u,Javier Calleja
 kmw,Leonardo Pisculichi
 gs6,Mark González
-_6av,Perera
+_6f3,Perera
 65v,Leonardo Ponzio
-_6s9,Puerta
-_75a,Damiá
+_72k,Puerta
+_7j8,Damiá
 hu2,Ángel Vivar Dorado
 c4l,Melli
 4fo,Alessio Tacchinardi
 k7q,Héctor Font
 5xc,Alejandro Campano
-_75b,Lucas Lobos
-_75c,Valera
+_7j9,Lucas Lobos
+_7ja,Valera
 _4bd,Robert
 5u8,David Navarro
-_5gl,Nano
+_5ib,Nano
 4r4,Mauricio Pinilla
 498,Wilfried Dalmat
 4lm,Antonio Cassano
@@ -238,41 +238,41 @@ sza,Guillermo Franco
 mhd,Abraham Paz
 _4fd,Tiko
 5wi,David Rivas
-_6sb,Guillermo Pereyra
+_72m,Guillermo Pereyra
 61b,Sergio Pachón
 qo4,Xisco
-_6au,Ayoze
-_61c,Aníbal Matellán
+_6f2,Ayoze
+_662,Aníbal Matellán
 5ti,Juanfran
-_661,Héctor
+_6al,Héctor
 bxj,Jordi López
 t8k,Ion Ansotegi
 c9i,Daniël de Ridder
 o5w,Varela
-_6sh,Navarro
-_75d,Iago
+_72s,Navarro
+_7jb,Iago
 hq1,Gabi
 5xn,Walter Pandiani
-_65u,Bodipo
+_6ae,Bodipo
 kcl,Óscar Serrano
 5zl,Jorge Larena
 bxg,Mista
-_75e,Tena
+_7jc,Tena
 css,Richard Morales
 c9p,Jesús Perera
-_75f,Ricardo Bóvio
+_7jd,Ricardo Bóvio
 cb8,Jesús Navas
-_6aq,Martí
+_6ey,Martí
 5ru,Gari Uranga
-_67a,Javi Navarro
+_6bu,Javi Navarro
 qny,Iván Carril
 ref,Fabián Estoyanoff
-_75g,Renato
+_7je,Renato
 612,Fernando Sales
-_75h,Pulido
+_7jf,Pulido
 _131,Pablo Alfaro
-_65s,Arzu
-_6ag,Xisco Nadal
+_6ac,Arzu
+_6ep,Xisco Nadal
 4gp,Javier Farinós
 _4bj,Felipe
 63w,Oleguer

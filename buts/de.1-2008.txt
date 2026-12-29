@@ -45,12 +45,12 @@ tt,Manuel Friedrich
 eyh,Karim Matmour
 cpm,Alexander Baumjohann
 es,Claudio Pizarro
-_7e7,Diego
+_7og,Diego
 g7,Ioannis Amanatidis
-_6zb,Grafite
+_7dl,Grafite
 asb,Ashkan Dejagah
 ue8,Faton Toski
-_7w5,Chris Katongo
+_8hq,Chris Katongo
 _3v2,Bastian Reinhardt
 5qb,Ivica Olic
 lh,David Jarolím
@@ -59,7 +59,7 @@ lh,David Jarolím
 a,Miroslav Klose
 mtn,Pável Pardo
 cuh,Jefferson Farfán
-_7eb,Rafinha
+_7vx,Rafinha
 3u9,Alexander Frei
 pnh,Boubacar Sanogo
 27u,Mladen Petric
@@ -72,21 +72,21 @@ e57,Szabolcs Huszti
 2ei,Jan Schlaudraff
 2ev,Mikael Forssell
 j7,Simon Rolfes
-_6cj,Naldo
+_6gr,Naldo
 rio,Mesut Özil
-_6r9,Patrick Ochs
+_71l,Patrick Ochs
 blr,Jonas Kamper
 hdf,Dennis Sørensen
 4b6,Anthar Yahia
 mop,Sami Khedira
-_7mw,Carlos Eduardo
+_86j,Carlos Eduardo
 15wo,Felipe Santana
 24v,Alexander Madlung
 gf6,Youssef Mohamad
 7c,Tamás Hajnal
 3m7,Aaron Hunt
 77g,Marvin Compper
-_7ot,Branko Jelić
+_88b,Branko Jelić
 t2a,Arturo Vidal
 14xu,Renato Augusto
 5ax,Sinan Kaloğlu
@@ -109,10 +109,10 @@ fbl,Steve Gohouri
 v0,Thomas Kleine
 _47c,Frank Baumann
 unk,Mats Hummels
-_6pe,Mohamed Zidan
+_6zt,Mohamed Zidan
 1t5,Maximilian Nicu
 13m,Cacau
-_7ec,Alexander Laas
+_7vy,Alexander Laas
 182,Christian Schulz
 179,Jiri Stajner
 w5b,Chinedu Obasi
@@ -167,8 +167,8 @@ n9,Thorben Marx
 _3bq,Diego Klimowicz
 d7y,Lukas Sinkiewicz
 167,Angelos Charisteas
-_7w6,Wellington
-_5o9,Collin Benjamin
+_8hr,Wellington
+_5rm,Collin Benjamin
 1aq,Giovanni Federico
 brh,Stanislav Angelov
 _46j,Frank Fahrenhorst
@@ -179,13 +179,13 @@ l9,Jacek Krzynowek
 xxs,Daniel Brosinski
 29,Oliver Neuville
 izt,Andre Mijatovic
-_7ou,Caio
+_88c,Caio
 7y4,Ivica Iliev
 cts,Marcell Jansen
 9c,Pál Dárdai
-_5tv,Joël Epalle
+_5wt,Joël Epalle
 3cy,Arnold Bruggink
-_7w7,Élson
+_8hs,Élson
 10p,Jermaine Jones
 1ds,Hamit Altıntop
 o34,Tobias Levels
@@ -197,10 +197,10 @@ mv,Hanno Balitsch
 183,Mario Eggimann
 ern,Jonathan Pitroipa
 qox,Serdar Taşçı
-_55d,Lúcio
+_57l,Lúcio
 7gf,Nemanja Vucicevic
 cg8,Dante
-_7e8,Vlad Munteanu
+_7bf,Vlad Munteanu
 25x,Christian Pander
 5f8,Filip Daems
 omd,Toni Kroos
@@ -209,7 +209,7 @@ omd,Toni Kroos
 u5y,Sebastian Langkamp
 hmd,Leon Andreasen
 vzm,Robert Tesche
-_7w8,Habib Bellaïd
+_8ht,Habib Bellaïd
 4ck,Matthieu Delpierre
 tax,Ümit Korkmaz
 ivj,Roberto Colautti
@@ -217,7 +217,7 @@ maz,Adil Chihi
 p1v,Ivan Rakitic
 9xv,Alexandros Tziolis
 hf,Paul Freier
-_7e9,Tinga
+_7vv,Tinga
 8h,Vahid Hashemian
 3gp,Khalid Boulahrouz
 f0,Mladen Krstajic

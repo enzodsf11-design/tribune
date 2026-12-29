@@ -8,7 +8,7 @@ ut0,Antony Robic
 1md9,Maurice Dalé
 8bic,Vincent Leca
 5obv,Victor Lekhal
-_95u,Jérôme Sonnerat-Deschamps
+_a0a,Jérôme Sonnerat-Deschamps
 52yt,Famara Diédhiou
 3vy8,Wesley Jobello
 5cwt,Angelo Fulgini
@@ -26,22 +26,22 @@ cjg,Christian Kinkela
 2q4p,Gaëtan Bussmann
 188t,Hassane Alla
 188w,Romain Armand
-_6l8,Bryan Bergougnoux
-_7i4,Pascal Berenguer
+_6qk,Bryan Bergougnoux
+_7rm,Pascal Berenguer
 yhb,Johan Cavalli
 2e20,Anthony Gonçalves
 450q,Rachid Alioui
 7wfk,Mamadou Thiam
 88yj,Fabien Centonze
-_9ru,Altolaguirre
+_am8,Altolaguirre
 5g6h,Aaron Appindangoyé
 2dox,Idriss Saadi
 2yiv,Haris Belkebla
 4xn1,Christian Kouakou
-_9rv,Adama Guidiala
-_8jq,Pierre Bouby
+_am9,Adama Guidiala
+_9bn,Pierre Bouby
 2q4z,Abdoulaye Doucouré
-_6ev,Julien Viale
+_6kf,Julien Viale
 27zu,Campanharo
 61aj,Adrien Monfray
 8509,Kevin Hoggas
@@ -51,7 +51,7 @@ _6ev,Julien Viale
 5sr1,Serhou Guirassy
 4wpc,Samed Kılıç
 35ba,Wissam Ben Yedder
-_9qw,Sohny Sefil
+_ala,Sohny Sefil
 686d,Yann Bodiger
 2doo,Benjamin Jeannot
 687d,Mamadou Ndiaye
@@ -71,7 +71,7 @@ _9qw,Sohny Sefil
 52f2,Valentin Lavigne
 1pn9,Yannis Salibur
 19du,Claudio Beauvue
-_9rw,Birahima Tandia
+_ama,Birahima Tandia
 1194,Edinson Cavani
 8l0l,Adam Ounas
 45n6,Diego Rolán

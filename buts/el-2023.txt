@@ -295,7 +295,7 @@ b50z,Danilo
 7ae9,Yoan Severin
 1w7o,Steve Rouiller
 6bgn,Chris Bedia
-_a5b,Oscar Dorley
+_azn,Oscar Dorley
 ebv1,Maksym Taloverov
 5orr,Abdoulaye Seck
 iw4,Lior Refaelov
@@ -324,7 +324,7 @@ ddoq,Ross McCausland
 76c2,Jan Kuchta
 4rgv,Marko Jankovic
 63zr,Bahlul Mustafazada
-_b90,E. Cəfərquliyev
+_c3b,E. Cəfərquliyev
 2s1j,Jan Boril
 9hqj,Martin Terrier
 acpy,Josip Stanisic

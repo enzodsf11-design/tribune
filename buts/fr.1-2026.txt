@@ -19,12 +19,12 @@ fxlm,Malick Fofana
 ee7e,Kamory Doumbia
 925z,Dame Gueye
 9wbi,Louis Mafouta
-_bta,Adil Bourabaa
+_cr0,Adil Bourabaa
 6vho,Sebastian Szymański
 4mnd,Adrien Thomasson
 9w6f,Estéban Lepaul
 54zj,Przemyslaw Frankowski
-_btb,F. Torres
+_chp,F. Torres
 7i8b,Fabián Ruiz
 3rl6,Eric Dier
 ebvv,Nazinho
@@ -55,7 +55,7 @@ hb6t,Antoine Mille
 enhl,Jacen Russell-Rowe
 9xq5,Yann Gboho
 ee7d,Mamady Diambou
-_btc,C. Tape
+_cr1,C. Tape
 a0ts,Cristian Cásseres Jr.
 634q,Ludovic Ajorque
 a692,Hugo Magnetti
@@ -86,9 +86,9 @@ ovou,Rayan Fofana
 fz79,Luca Koleosho
 hdbf,Pablo Pagis
 7zl3,Amine Harit
-_btd,Anis Ouzenadji
-_bte,Jacobo Ortega Conde
-_btf,Diogo Sousa
+_cr2,Anis Ouzenadji
+_cr3,Jacobo Ortega Conde
+_cr4,Diogo Sousa
 at1z,Giovanni Reyna
 k0lo,Samuel Amo-Ameyaw
 edj1,Dário Essugo
@@ -136,7 +136,7 @@ ioyz,Lucas Beraldo
 fz00,Maghnes Akliouche
 hd2k,Warren Zaïre-Emery
 fyze,Edan Diop
-_btg,S. Oppong
+_cr5,S. Oppong
 bjw4,Tanguy Nianzou
 qw76,Gabin Bernardeau
 7l3w,Lucas Tousart
@@ -161,7 +161,7 @@ k00r,Mouhamed Diop
 ed1s,Tanner Tessmann
 etx2,Noah Cadiou
 fxoo,Kévin Danois
-_bth,Hakim Dongopandji
+_cr6,Hakim Dongopandji
 hsc2,Lilian Raolisoa
 7y5a,Timothy Weah
 oynq,Nouhoum Kamissoko
@@ -169,7 +169,7 @@ jq8m,Tochukwu Nnadi
 e0bu,Igor Paixão
 26vm,Thorgan Hazard
 cgth,CJ Egan-Riley
-8hcv,Lamine Massouba Ndiaye
+8hcv,Lamine Ndiaye
 eizm,Kaito Mizuta
 pdl3,Soriba Diaoune
 dfq9,Boulaye Dia

@@ -8,7 +8,7 @@ dfq9,Boulaye Dia
 3nvd,Florian David
 4n38,Nicolas Verdier
 7oml,Mehdi Chahiri
-_akp,Gérard Hubert
+_bf1,Gérard Hubert
 3nwt,Stéphan Raheriharimanana
 ft1l,Ryan Ponti
 4wp8,Moussa Dembélé
@@ -22,35 +22,35 @@ fmuu,Clidis da Silva
 516a,Renaud Ripart
 fqss,Alhassane Camara
 c22u,Théo Bloudeau
-_akq,Stive Mendy
+_bf2,Stive Mendy
 3yp3,Kalifa Coulibaly
 2doc,Mehdi Abeid
 ft9o,Carnejy Antoine
 9ly5,Ashley Moke Ndedi
-_akr,Hugo Connan
+_bf3,Hugo Connan
 6r3a,Lucas Franco
 88t7,Kévin Zinga
-_aks,Benjamin Louvet
+_bf4,Benjamin Louvet
 fr96,Reda Lamrabette
 7ydk,Jad Mouaddib
 c6t9,Lamine Gueye
 6rto,Idrissa Ba
-_akt,Julien Legendre
-_aku,Benjamin Riclin
+_bf5,Julien Legendre
+_bf6,Benjamin Riclin
 fmun,Mohamed Bentahar
 fvoi,Esli Mukendi
 3frm,Ludovic Saline
 3ayj,Benjamin Corgnet
-_akv,Gaetan Bultel
+_bf7,Gaetan Bultel
 b91d,Kévin Zohi
 8hay,Adrien Lebeau
 188w,Romain Armand
 amgl,Lamine Diaby-Fadiga
 f3bw,Nicholas Gioacchini
 23tu,Jonathan Rivierez
-_akw,Predea Manounou
+_bf8,Predea Manounou
 b8if,Sander Benbachir
-_akx,Mouloud Meghezel
+_bf9,Mouloud Meghezel
 567h,Edwin Maanane
 c0k1,Hicham Boudaoui
 8l0l,Adam Ounas
@@ -60,7 +60,7 @@ usl,Sylvain Marveaux
 1pv1,Frédéric Sammaritano
 18dm,Teddy Chevalier
 3azb,Wesley Lautoa
-_afc,Abdoulaye Diaby
+_b9o,Abdoulaye Diaby
 t1r,Dimitri Payet
 9c0t,Luiz Araújo
 q3p,José Fonte
@@ -69,7 +69,7 @@ dvfg,Kévin Duminy
 6o2x,Omar Hassidou
 18cb,Romain Thomas
 4lj8,Pierrick Capelle
-_8gz,Alain Etame
+_95o,Alain Etame
 7omr,Jean-Philippe Krasso
 d08x,Makhtar Gueye
 fvwr,Quentin Canales
@@ -77,8 +77,8 @@ fvwr,Quentin Canales
 6ymj,Arnaud Nordin
 a6tv,Wesley Fofana
 3pn,Hilton
-_aky,Matthieu Houlot
-_akz,Mamadou Thioune
+_bfa,Matthieu Houlot
+_bfb,Mamadou Thioune
 c3f5,Michel Adopo
 c7c9,Adil Aouchiche
 9vf9,Colin Dagba
@@ -87,10 +87,10 @@ c7c9,Adil Aouchiche
 1l9y,Pablo Sarabia
 z8c,Eric-Maxim Choupo-Moting
 a0s3,Fred Dembi
-_al0,Adama Sidibé
-_al1,Albert Archi Fataki
+_bfc,Adama Sidibé
+_bfd,Albert Archi Fataki
 fu9t,Yapo Kader Nchobi
-_al2,Mahamadou Diarra
+_bfe,Mahamadou Diarra
 ckd2,Moustapha Name
 2pmo,Maxime Poundjé
 7ufz,Yankuba Jarju

@@ -1,6 +1,6 @@
-_82o,Barbier
+_8s4,Barbier
 1mxc,Antony Lopez Peralta
-_82p,Didier Paass
+_8s5,Didier Paass
 bjf,Jérôme Lafourcade
 10i9,Robin Previtali
 dfi,Fabrice Do Marcolino
@@ -9,21 +9,21 @@ sxz,Ludovic Genest
 q74,Papiss Demba Cissé
 ndq,André Buengo
 1ow5,Julien Faussurier
-_82q,Vieillot
+_8s6,Vieillot
 1891,Jonathan Ayité
-_6ev,Julien Viale
+_6kf,Julien Viale
 18a0,Rémi Fournier
 17th,Lynel Kitambala
-_6us,Stéphane Mangione
+_74y,Stéphane Mangione
 1010,Samir Henaini
 1aq5,Yohann Lasimant
 4ef,Valéry Mézague
-_82r,Benoit Haaby
+_8s7,Benoit Haaby
 shb,Fabrice Begeorgi
 1yyc,Magaye Gueye
-_82s,Ciaravino
+_8s8,Ciaravino
 23uz,Walid Mesloub
-_82t,Nouri
+_8s9,Nouri
 u2a,Cédric Bockhorni
 _43c,Nicolas Gillet
 1rm2,Olivier Giroud
@@ -32,37 +32,37 @@ _43c,Nicolas Gillet
 _3of,Eric Carrière
 13m6,Alexis Allart
 3gwd,Djibril Sidibé
-_82u,Tiberi
+_8sa,Tiberi
 ihj,Marcus Mokaké
-_82v,Chafik Najih
-_82w,Chakhir Belghazouani
-_82x,Thibaut Bourgeois
-_82y,Dujeux
+_8sb,Chafik Najih
+_8sc,Chakhir Belghazouani
+_8sd,Thibaut Bourgeois
+_8se,Dujeux
 l4t,Kévin Gameiro
 1841,Nicolas Haquin
 1ar0,Abdoul Camara
 14dk,Gonzalo Bergessio
 pnh,Boubacar Sanogo
-_50p,Christophe Landrin
+_532,Christophe Landrin
 ytd,Loïc Rémy
 1o1u,Ryad Boudebouz
 usi,Romain Danzé
 3p8,Kader Mangane
 4ds,Toifilou Maoulida
-_50v,Grégory Lacombe
+_538,Grégory Lacombe
 188p,Karim Aït-Fana
 9cw,Romain Sartre
 tqg,Razak Boukari
 4c5,Pascal Johansen
-_7ns,Cheikh Gueye
+_87c,Cheikh Gueye
 luw,Julien Féret
 xwm,Issiar Dia
 r17,Roland Lamah
-_6z7,Badara Sène
+_7dh,Badara Sène
 104v,Modibo Maïga
 9gz,Jean-Pascal Mignot
 1859,Damien Tibéri
-_82z,Jean-Eudes Maurice
+_8sf,Jean-Eudes Maurice
 495,Jérémy Toulalan
 lcd,Lisandro López
 103r,Bakary Sako
@@ -74,8 +74,8 @@ hlw,Túlio de Melo
 12qi,Eden Hazard
 9bx,Sylvain Marchal
 urv,Morgan Amalfitano
-_830,Eduardo Ribeiro
-_7dd,Damián Macaluso
+_8sg,Eduardo Ribeiro
+_7v5,Damián Macaluso
 men,Paulo Machado
 17t8,Kévin Dupuis
 10td,Mamadou Sakho
@@ -86,7 +86,7 @@ avy,João Paulo
 6ut,Jaroslav Plasil
 k90,Lucho González
 ve7,Mathieu Valbuena
-_7dc,Albin Ebondo
+_7v4,Albin Ebondo
 xvn,André-Pierre Gignac
 1mut,Laurent Koscielny
 fqt,Wendel

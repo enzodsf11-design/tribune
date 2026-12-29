@@ -1,8 +1,8 @@
-_6sl,Marcos António
+_72w,Marcos António
 ark,Liedson
-_6sm,Fábio
+_72x,Fábio
 l2c,Rolando
-_631,Henry Antchouet
+_67p,Henry Antchouet
 hzb,Lourenço
 a61,Martelinho
 9jp,Azar Karadas
@@ -14,28 +14,28 @@ dei,Albert Meyong
 _4qe,Auri
 b3r,Zé Rui
 arr,Igor
-_57w,Ricardo Fernandes
-_63f,Paulo Jorge
-_633,Wender
+_5a1,Ricardo Fernandes
+_683,Paulo Jorge
+_67r,Wender
 a57,Moreno
 _48h,Elpidio Silva
-_6sn,Luciano Fonseca
-_58s,Zé Manel
-_6i8,Simão
+_72y,Luciano Fonseca
+_5ax,Zé Manel
+_6nq,Simão
 _48y,Maniche
 _sn,Mitchell van der Gaag
-_6so,Krum Bibishkov
+_72z,Krum Bibishkov
 2ssi,Joel
 jo2,Hugo Santos
-_636,João Paulo
+_67u,João Paulo
 avh,Edson Canhão
 b1h,João Paulo
 e2o,Stephen McPhee
-_5q9,Alexandre Goulart
+_5q7,Alexandre Goulart
 _48v,Gouveia
 _3it,Jorginho
 1jui,Saulo
-_6sp,Zé Gomes
+_730,Zé Gomes
 2pdn,Ricardo Nascimento
 12w,Brasília
 ecg,Zé Pedro
@@ -46,78 +46,78 @@ awk,Pepe
 a5h,Filipe Anunciação
 3eag,Manoel
 jdr,Marcelo Costa
-_63k,Cleomir
+_688,Cleomir
 _490,Petar Krpan
-_6i7,Sunny Ekeh
+_6np,Sunny Ekeh
 _3at,Franco
-_6sq,Wesley
-_6ih,Manduca
+_731,Wesley
+_6nz,Manduca
 a5a,João Tomás
 38c,Ricardo Quaresma
-_5q6,Costinha
-_63l,Cadú
+_5tj,Costinha
+_689,Cadú
 as4,Tonel
-_5qp,Alan
+_5u1,Alan
 _29q,Carlitos
 _3a8,Luís Vouzela
 b2k,Paulo Alves
-_5q3,Serginho Baiano
+_5tg,Serginho Baiano
 _3hz,Ferreira
 _1xl,Folha
-_635,Clayton
+_67t,Clayton
 bx1,Renato
 2dv,Benni McCarthy
 5vd,Geovanni
 13hi,Fernando
 apa,Zé António
 dcc,Joeano
-_6sr,Rogério
+_732,Rogério
 fz5,Fábio Felicio
 az8,Fernando Ávalos
 fpu3,Santiago Silva
-_6ss,Bruno Tiago
+_733,Bruno Tiago
 2oo,Hugo Viana
 awn,Wênio
 azk,Miguel Fidalgo
 _3a4,Eric Gaúcho
-_6st,Nuno Silva
+_734,Nuno Silva
 jnb,André Barreto
 _48i,Rudolphe Douala
 a4i,Manuel José
 ejq,Ricardo Chaves
 _4r5,Tomo Šokota
 _2dp,Júlio César
-_63v,Paulo Adriano
-_6iq,Diego
+_68i,Paulo Adriano
+_6o7,Diego
 a5s,Raúl Meireles
-_62w,Adriano
+_67k,Adriano
 ap2,Custódio
 b3t,Nandinho
 b14,Augusto Gama
-_586,Paulo César
-_637,Arrieta
-_6su,Dorival
+_5ab,Paulo César
+_67v,Arrieta
+_735,Dorival
 hbo,Yuri
 6l6,Tiago Mendes
-_6sv,Léo Lima
-_6sw,Heitor
-_6sx,Attila Dragóner
-_6ia,Jaime Júnior
+_6iq,Léo Lima
+_736,Heitor
+_737,Attila Dragóner
+_6ns,Jaime Júnior
 _3ix,Castanheira
-_6im,Carlos Alberto
-_6sy,Rafael Gaúcho
-_57m,Pena
-_58w,Neca
-_6i1,Rodolfo Lima
+_6j5,Carlos Alberto
+_738,Rafael Gaúcho
+_59r,Pena
+_5b1,Neca
+_6nj,Rodolfo Lima
 _1ym,Amaral
 a6x,Fernando Aguiar
 eym,Paul Murray
 1qao,Felipe Flores
 4r4,Mauricio Pinilla
 1567,Evandro
-_62z,Alex
+_67n,Alex
 4kx,Cafu
-_6sz,Ribeiro
+_739,Ribeiro
 b1c,Jacques
 ejs,João Alves
 maj,Cícero
@@ -125,7 +125,7 @@ avj,Caíco
 b1x,Lito
 _2b4,Afonso Martins
 _3iw,Dário
-_6t0,Jorge Tavares
+_73a,Jorge Tavares
 11r6,Pelé
 b73,Carlos Martins
 dmi,Delson
@@ -134,37 +134,37 @@ a4g,Nuno Assis
 b1y,Luís Coentrão
 a4x,Carlos Fangueiro
 _3ag,Jorge Costa
-_58v,Braíma
+_5b0,Braíma
 _2bh,Tonanha
 bq7k,João Pinto
-_6t1,Eusébio
+_73b,Eusébio
 _207,Hugo
-_57n,Éder Gaucho
+_59s,Éder Gaucho
 _3gh,Karim Fellahi
 b2f,Nuno Amaro
-_62y,Armando Silva
+_67m,Armando Silva
 _3i7,Romeu
 jaz,Luís Mário
-_6t2,Edgar Marcelino
+_73c,Edgar Marcelino
 a79,Argel Fuchs
 b1z,Luís Loureiro
 f1r,Nabil Baha
-_6t3,Sidraílson
+_73d,Sidraílson
 _1yb,Bino
 b2d,Niquinha
 hba,Yohanna Buba
 _4qh,Nélson Veríssimo
 2sq,Nuno Gomes
 hye,Diogo Valente
-_6t4,Danilo
+_73e,Danilo
 4uoe,Cesinha
 q94,Tiago Targino
 a7l,Mantorras
 _2as,Idalécio
 _3ir,Vargas
-_6t5,Emerson Nunes
-_5ql,Juninho Petrolina
-_57s,Marco Paulo
+_73f,Emerson Nunes
+_5tx,Juninho Petrolina
+_59x,Marco Paulo
 _4q2,Nélson
 1ms5,Bruno Ribeiro
 7km,Bruno Moraes
@@ -174,32 +174,32 @@ _1ww,Sá Pinto
 jxd,Grégory Arnolin
 a4k,Carlos Carneiro
 7kw,Hugo Almeida
-_6t6,Wendel
+_73g,Wendel
 _1x0,Pedro Barbosa
-_5q4,Cléber
+_5th,Cléber
 7kl,Bosingwa
 lxqz,Alonso
 ddc,Paulo Sérgio
 2z9k,Silas
-_6t7,Orlando
+_73h,Orlando
 mpw,Marcel
 _3jp,Toñito
 b3b,Sérgio Lomba
 7l2,César Peixoto
 b0x,Fábio Januário
-_6t8,Eriverton
+_73i,Eriverton
 _1yn,Kenedy
 ao7,Marius Niculae
-_5ir,Fábio Rochemback
+_5kh,Fábio Rochemback
 a4w,Ednilson
-_587,Ivan Đurđjević
+_5ac,Ivan Đurđjević
 ayc,Hélder Rosário
 _39r,Pedro Emanuel
 _1x9,Barroso
 azm,Nuno Viveiros
-_5q7,Bruno
+_5tk,Bruno
 q3p,José Fonte
-_5io,Hassan Ahamada
+_5ke,Hassan Ahamada
 a4v,Guga
 a50,Rogério Matias
 cyf,Manuel Fernandes
@@ -208,7 +208,7 @@ hwr,Carlos Fernandes
 3zl,Hélder Postiga
 _3il,Sousa
 as7,Éder Bonfim
-_6i6,Vandinho
+_6no,Vandinho
 4sfy,Fernando Silva
 b28,Miguelito
 hj6,Sarmento
@@ -216,12 +216,12 @@ b2n,Paulo Sousa
 a7i,Luisão
 16oh,Nei
 2mt,Rodrigo Tello
-_6t9,Leandro
+_73j,Leandro
 deb,Hélio Sousa
 b06,Amoreirinha
 mo1,Ibson
 b77,Luís Filipe
-_6i2,Junas Naciri
+_6nk,Junas Naciri
 a62,Rui Lima
 j77,Tininho
 

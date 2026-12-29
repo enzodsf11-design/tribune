@@ -18,9 +18,9 @@ aeo,Gonzalo Sorondo
 4jo,Martin Jørgensen
 5o5,Raúl
 5sd,Juan Carlos Valerón
-_5w4,Javier de Pedro
-_5kl,Sebastjan Cimirotič
-_5w5,Milenko Ačimovič
+_5z2,Javier de Pedro
+_5ma,Sebastjan Cimirotič
+_5pl,Milenko Ačimovič
 _1an,Fernando Hierro
 _19u,Gabriel Batistuta
 2fb,Juan Sebastián Verón
@@ -30,7 +30,7 @@ _3ea,Niclas Alexandersson
 5z,Roque Santa Cruz
 _3zw,Francisco Arce
 3o4,Aaron Mokoena
-_5w6,MacDonald Mukasi
+_5z3,MacDonald Mukasi
 2qd,Quinton Fortune
 4h1,Christian Vieri
 4li,Francesco Totti
@@ -46,13 +46,13 @@ a1l,Takayuki Suzuki
 3dn,Shinji Ono
 2r4,Junichi Inamoto
 57n,Atsushi Yanagisawa
-_5w7,Peter Van Der Heyden
+_5z4,Peter Van Der Heyden
 _1a8,Hwang Sun-hong
-_5w8,Lee Eul-yong
+_5z5,Lee Eul-yong
 _401,Yoo Sang-chul
 rak,Rónald Gómez
-_5w9,Mauricio Wright
-_5wa,Yegor Titov
+_5z6,Mauricio Wright
+_5z7,Yegor Titov
 32t,Dmitriy Sychev
 5rk,Valeriy Karpin
 2fc,Robbie Keane
@@ -65,7 +65,7 @@ r6y,Beto
 nlr,Jeff Agoos
 2lq,Njitap Geremi
 2s0,Salif Diao
-_50r,Khalilou Fadiga
+_534,Khalilou Fadiga
 bil,Julius Aghahowa
 2iu,Joseph Yobo
 2pm,Henrik Larsson
@@ -86,19 +86,19 @@ mt0,Robert Jarni
 mth,Jared Borgetti
 mtl,Ramón Morales
 5y9,Gerardo Torrado
-_5wb,Johan Rodríguez
+_5z8,Johan Rodríguez
 4gm,Emre Belözoğlu
-_5wc,Winston Parks
-_5wd,Steven Bryce
-_5we,Clint Mathis
+_5z9,Winston Parks
+_5za,Steven Bryce
+_5zb,Clint Mathis
 2ox,Jung-hwan Ahn
 2sn,Pauleta
 _3b7,João Pinto
 2nq,Luís Figo
 _25x,Rui Costa
-_5wf,Nuno Capucho
+_5zc,Nuno Capucho
 _4m7,Branko Strupar
-_5wg,Raouf Bouzaiene
+_5zd,Raouf Bouzaiene
 _ed,Marco Bode
 2sv,Gary Kelly
 2zm,Gary Breen
@@ -119,21 +119,21 @@ _3xt,Lucas Radebe
 k9,Dzoni Novak
 k9f,Nelson Cuevas
 ln96,Jorge Campos
-_5wh,Denis Caniza
+_5ze,Denis Caniza
 3b5,Alessandro Del Piero
 4lk,Vincenzo Montella
 _2mr,Ümit Davala
 _1p7,Bülent Korkmaz
 268,Édison Méndez
 1lxn,Edílson
-_5wi,Edmílson
-_5wj,Jenílson Ângelo de Souza
+_5zf,Edmílson
+_5zg,Jenílson Ângelo de Souza
 2hq,Paulo Wanchope
 2si8,Hiroaki Morishima
 _4bn,Hidetoshi Nakata
-_5wk,Daisuke Ichikawa
+_5zh,Daisuke Ichikawa
 3jk,Ji-sung Park
-_5wl,Lee Young-pyo
+_5zi,Lee Young-pyo
 _3wt,Johan Walem
 _140,Vladimir Beschastnykh
 16k,Wesley Sonck

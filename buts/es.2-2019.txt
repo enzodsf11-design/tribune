@@ -9,18 +9,18 @@ agaw,Alberto Soro
 y09,Adrián González
 2jay,Renato Santos
 5a04,Sergio Aguza
-_ajl,A. Nkaka
+_bdx,A. Nkaka
 1jpl,Hugo Fraile
 rg1,David Prieto
 7j90,José Fran
 3o2l,Mamadou Koné
 3dyh,Ager Aketxe
 1jp9,Álex Bergantiños
-_aej,M. Somma
+_b8v,M. Somma
 b7bz,Samuel Obeng
 483v,Marco Sangalli
-_ae9,C. Santos
-_ajm,K. Lambropoulos
+_b8l,C. Santos
+_bdy,K. Lambropoulos
 4lhg,Aitor García
 5471,Pablo Pérez
 1gbk,Borja García
@@ -29,16 +29,16 @@ _ajm,K. Lambropoulos
 1jhq,David Ferreiro
 5bm9,Pablo Trigueros
 7rdy,Isi Palazón
-_67a,Javi Navarro
+_6bu,Javi Navarro
 24tj,Alberto Perea
 59z0,Salvi Sánchez
 6k2s,Nano Mesa
 5tgb,Dani Romera
-_ajn,J. Harper
+_bdz,J. Harper
 13v3,Pedro Alcalá
 22ho,Alfredo Ortuño
 53ch,Cristian Herrera
-_ajo,K. Yoda
+_be0,K. Yoda
 1ckd,Jordi Figueras
 7832,Sekou Gassama
 jj8,Rubén Castro
@@ -49,7 +49,7 @@ ennk,Pedri
 3ykr,Gonzalo Verdú
 375b,Fidel
 4lpu,Borja López
-_ajp,Molinero
+_be1,Molinero
 bdxp,Andrés Martín
 46xh,José Pozo
 4s4h,Eugeni
@@ -71,7 +71,7 @@ bed1,Dani Escriche
 1r3t,Shinji Kagawa
 7tvl,Pablo Valcarce
 1k5n,Álvaro Cejudo
-_ajq,J. Drole
+_be2,J. Drole
 84um,José Corpas
 22hn,Marc Mateu
 5w01,Carlos Gutiérrez
@@ -95,7 +95,7 @@ hbo,Yuri
 ayaf,Kaxe
 4934,Richard Boateng
 5t4d,Stoichkov
-_9ys,Sandaza
+_at5,Sandaza
 fp6,David Barral
 13q8,Néstor Susaeta
 9bdw,Chema Núñez
@@ -105,7 +105,7 @@ mii,Nino
 3ms9,Juan Cruz
 65ll,Borja Domínguez
 crph,Jimmy Suárez
-_ajr,Kijera
+_be3,Kijera
 5bdh,Mario Barco
 5g7m,Raphael Dwamena
 zfc,Sergio Álvarez
@@ -113,14 +113,14 @@ zfc,Sergio Álvarez
 1x8j,Iñigo Eguaras
 55go,Esteban Saveljich
 3adv,Bebé
-_9cd,Romera
+_a6r,Romera
 5ecr,Gaspar Panadero
 4tm4,Valentín Vada
 35ls,Alberto Escassi
 66ks,Ernesto Gómez
 3036,Armando Sadiku
-_aek,B. Boulhroud
-_ajs,Maranhão
+_b8w,B. Boulhroud
+_be4,Maranhão
 3h10,Diego Caballo
 20c3,Yacine Qasmi
 a5i7,Álex Bermejo
@@ -129,18 +129,18 @@ a5i7,Álex Bermejo
 91z0,Dani Gómez
 5z0b,Gerard Valentín
 2ps2,Edu Campabadal
-_ajt,Canella
+_be5,Canella
 5wzh,Nuha Marong
 9i1m,Enzo Lombardo
-_a6n,David Rodríguez
+_b0z,David Rodríguez
 wz0,Ritchie Kitoko
-_aju,Cifuentes
+_be6,Cifuentes
 5chr,Saúl García
 61wq,José Carlos Lazo
 67yu,Reko
 au6h,Víctor Mollejo
 2rwr,Derik Osede
-_ajv,I. Zlatanović
+_be7,I. Zlatanović
 4k8h,Iván Calero
 1jxg,Manu Barreiro
 13r3,Iriome González
@@ -151,7 +151,7 @@ _ajv,I. Zlatanović
 9onm,Rui Costa
 5b1b,Paris Adot
 85o6,Santi Comesaña
-_ajw,L. Ulloa
+_be8,L. Ulloa
 5rj2,Juan Muñoz
 6lva,Rey Manaj
 ayb1,Manu Fuster
@@ -193,9 +193,9 @@ pt4,Cristian Rodríguez
 71si,Álex Blanco
 154l,Marc Valiente
 yx4,Jean-Sylvain Babin
-_ajx,R. Petrović
+_be9,R. Petrović
 5jfv,Nikola Maras
-_ajy,A. Ćorić
+_bea,A. Ćorić
 a07z,Asier Benito
 66kr,Luis Valcarce
 1dnv,Dani Castellano
@@ -212,15 +212,15 @@ _10x,Óscar
 18no,Laure
 5qzd,Isma Cerro
 5407,Caye Quintana
-_ajz,Antoñín Cortés
+_beb,Antoñín Cortés
 1f0g,Keko Gontán
 61vn,Ivi López
 2e4l,Dani Ojeda
 70h3,Juanjo Nieto
-_a6z,Delmás
+_b1b,Delmás
 c0gz,Randy Nteka
-_a6r,Fali Jiménez
-_ak0,Miguelón
+_b13,Fali Jiménez
+_bec,Miguelón
 2do2,Mathieu Peybernes
 4ul1,César de la Hoz
 6lxv,Mikel Villanueva
@@ -241,7 +241,7 @@ bppr,Darwin Núñez
 9m5w,Javi Galán
 5ava,Marcos Mauro
 17ba,Javi Fuego
-_ak1,Clavería
+_bed,Clavería
 7ave,Carlos Nieto
 639,Jonathan Soriano
 78re,Jairo Izquierdo
@@ -255,7 +255,7 @@ _ak1,Clavería
 ne9,Oscar Trejo
 21ow,Miguel Linares
 54b5,Eddy Israfilov
-_9zg,L. Owona
+_att,L. Owona
 4njr,Ale Díez
 8v26,Óscar Pinchi
 2zil,Josué Sá
@@ -274,13 +274,13 @@ ltp,Dani Pacheco
 15s5,Jonathan
 4y5r,Alberto Guitián
 34ff,Danilo
-_ak2,Chiqui Castellano
+_bee,Chiqui Castellano
 1r98,José Ríos Reina
 azuv,Antonio Sánchez
 5g0w,David Querol
 6240,Benito Ramírez
-_aem,S. Srnić
-_ak3,D. Pérez
+_b8y,S. Srnić
+_bef,D. Pérez
 9ky4,Peru Nolaskoain
 axsx,Carlos Cordero
 qo6,Carlos Pita
@@ -291,7 +291,7 @@ fk7i,Jorge Padilla
 77e0,Shaq Moore
 8209,James Igbekeme
 61wm,Álvaro Jiménez
-_ak4,Barri
+_beg,Barri
 b9je,Pathé Ciss
 4de5,Jean-Pierre Rhyner
 3ky1,Odei Onaindia
@@ -305,10 +305,10 @@ b9je,Pathé Ciss
 5ksm,Moi Delgado
 54bc,Carlos Pomares
 96eq,Samuel Sosa
-_a7a,S. Leuko
+_b1m,S. Leuko
 7qqu,Rafa Mir
 31l2,Marcelo Djaló
-_8qw,Tejera
+_9ip,Tejera
 c0gh,Emmanuel Lomotey
 3thn,Álex Alegría
 9z1l,Hicham Boussefiane
@@ -344,7 +344,7 @@ jlw,Pedro López
 4gfm,Luismi Sánchez
 bnu2,Óscar Gil
 7cvd,Joni Montiel
-_a73,Dani Lasure
+_b1f,Dani Lasure
 18pb,Álvaro Giménez
 
 20190817,138,538,1,11,,0,1;0,16,p,2;0,26,p,2;1,71,,3,4

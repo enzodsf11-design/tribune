@@ -229,7 +229,7 @@ ey0z,Kyle McAdam
 5zmq,Matty Virtue
 br7a,Teden Mengi
 fe3o,Louis Britton
-be8t,Dishon Joel Bernard
+be8t,Dishon Bernard
 hi0z,Tom Bloxham
 csid,Scott Banks
 5wyq,Emil Hansson

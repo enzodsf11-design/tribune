@@ -239,7 +239,7 @@ dwln,Wilfried Singo
 5hc0,Samir Caetano
 5u2t,Antonín Barák
 cba7,Kristoffer Askildsen
-_app,P. Leris
+_bk1,P. Leris
 8i2y,Luca Gagliano
 4agy,Federico Mattiello
 8dqx,Hamed Traoré
@@ -368,7 +368,7 @@ a39m,Ivan Ilić
 936y,Nahuel Molina
 1l1z,Alessandro Tuia
 37lx,Miha Zajc
-_apq,S. Ebongue
+_bk2,S. Ebongue
 a7rk,Christian Pastina
 8af7,Gianluca Frabotta
 8j83,Gonzalo Villar

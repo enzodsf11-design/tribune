@@ -203,7 +203,7 @@ y1m,André Schembri
 2oo1,Nicolas Gorosito
 1r96,Jakub Podany
 2q3,Róbert Vittek
-2okm,Michael Ohalloran
+2okm,Michael Francis Ohalloran
 saa,Frazer Wright
 1pm7,Norayr Gyozalyan
 13i3,Ararat Arakelyan
@@ -952,7 +952,7 @@ h2z,Abdoulay Konko
 2rgk,Nathaniel Chalobah
 zre,Stojan Vranjes
 llx,Joan Verdú
-_9ne,I. Mystakidis
+_ahs,I. Mystakidis
 3qyr,Islam Slimani
 37j5,João Mário
 1ngq,Teófilo Gutiérrez

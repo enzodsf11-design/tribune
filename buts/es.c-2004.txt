@@ -4,112 +4,112 @@ _23v,Morientes
 5sg,Diego Tristán
 _3d9,Farinós
 htq,Riki
-_6ut,Irurzun
+_74z,Irurzun
 _4fa,Rubén Suárez
 _3d3,Moisés
-_5iw,Fredi
+_5km,Fredi
 mhe,Manolo Pérez
-_6uu,Enrique
+_750,Enrique
 mhn,Jonathan Sesma
 b7c,Pablo Contreras
-_66m,Keko
-_6uv,Gavilán
+_6b6,Keko
+_751,Gavilán
 lcp,Antonio Hidalgo
-_6uw,Juan Úbeda
+_752,Juan Úbeda
 _yw,Pinilla
 _2c0,Fernando
-_6ux,Zapater
+_753,Zapater
 5zr,Fernando Torres
 _zo,Salva
-_5gl,Nano
-_5bg,Bravo
+_5ib,Nano
+_5dl,Bravo
 _2pb,Darko Kovačević
 c3x,Xabi Prieto
 5rm,Mikel Alonso
 65w,Jesús Muñoz
 _4ba,Martín Posse
-_663,Aranda
+_6an,Aranda
 o0e2,Javi Rodríguez
 5vc,Dani García
-_674,Salcedo
-_6uy,Vázquez
-_6uz,Sebastián Trigo
+_6bo,Salcedo
+_754,Vázquez
+_755,Sebastián Trigo
 _4bd,Robert
 1cmg,Txitxo
-_6v0,Solaun
+_756,Solaun
 30v,Pape Thiaw
 45y2,Roberto
 ctk,Iván Díaz
-_6v1,Ollés
-_6v2,Crusat
-_6ar,Cristian Álvarez
+_757,Ollés
+_758,Crusat
+_6ez,Cristian Álvarez
 62e,Mehdi Nafti
 1je1,Kali Garrido
 4oj,Alessandro Pierini
-_5az,Morán
-_6v3,Calvillo
-_6v4,Gustavo García
-_5lb,Maciot
+_5d4,Morán
+_759,Calvillo
+_75a,Gustavo García
+_5n0,Maciot
 13rt,Mario Bermejo
-_6sa,Moreno
-_6v5,Jorge Sánchez
-_6v6,Alexandre
-_6v7,Huegún
+_72l,Moreno
+_75b,Jorge Sánchez
+_75c,Alexandre
+_75d,Huegún
 ctj,Cătălin Munteanu
 5w4,Fran Yeste
-_5g6,Aldo Osorio
-_5bk,Pablo Sanz
+_5hw,Aldo Osorio
+_5dp,Pablo Sanz
 _23x,Pineda
 13po,Paco Esteban
-_6sf,Juan Rodríguez
+_72q,Juan Rodríguez
 2y8k,Juanfri
-_6v8,Caballero
+_75e,Caballero
 1khy,Eloi Amagat
 suv,Manu del Moral
-_65z,Muñoz
-_6v9,Oriol
+_6aj,Muñoz
+_75f,Oriol
 _3il,Sousa
 mh0,Aritz Aduriz
-_6ai,Ricardo Oliveira
+_6er,Ricardo Oliveira
 _257,Cañas
-_5gg,Peragón
-_5l5,Txiki
+_5i6,Peragón
+_5mu,Txiki
 5vx,Carlos Merino
-_6va,Cristo Marrero
+_75g,Cristo Marrero
 5t3,Santiago Solari
-_6vb,Arnal
+_75h,Arnal
 1mir,Abraham
-_678,Monty
-_5l7,Nakor
+_6bs,Monty
+_5mw,Nakor
 _2bs,Carlitos
 1by8,Antoñito
-_6s6,Nano Rivas
+_72i,Nano Rivas
 3avf,Charles
-_5iz,Orbaiz
-_6vc,Paulino
+_5kp,Orbaiz
+_75i,Paulino
 _3hj,Ezquerro
 _3hx,Jofre
 _3d5,Alexis Suárez
-_6vd,Miki Albert
-_6sb,Guillermo Pereyra
-_4za,Geijo
+_75j,Miki Albert
+_72m,Guillermo Pereyra
+_51o,Geijo
 1don,Sergio Francisco
-_6ve,Perona
+_75k,Perona
 7py,García Calvo
 cb4,Júlio Baptista
 1iqr,Mario Carrizosa
 156b,Dimas Delgado
 5yv,Moha
-_5lc,Rodri
-_5b8,Edu
+_5n1,Rodri
+_5dd,Edu
 5iiw,Israel
 _11f,Alejandro
 cxtm,Antonio López
 69g,Pablo Ibáñez
 _3a2,Bráulio
 1698,Xavi Jiménez
-_6vf,Pablo Ruiz
-_6vg,Santos
+_75l,Pablo Ruiz
+_75m,Santos
 clc,Xavi Moré
 rfw,Fernando Llorente
 _25d,Etxeberria
@@ -125,9 +125,9 @@ cb8,Jesús Navas
 60j,Juanito
 _4qm,Marcos Assunção
 _4fh,Rivas
-_6vh,Rubén Blaya
+_75n,Rubén Blaya
 1fgr,Aarón Bueno
-_66d,Valdo
+_6ax,Valdo
 csg,Carlos Cuéllar
 49a,Ariza Makukula
 _2ce,Dani

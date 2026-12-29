@@ -12,11 +12,11 @@ ru8,Miralem Sulejmani
 5pu8,Nicolas Moumi Ngamaleu
 3xg9,Kevin Mbabu
 10o8,Marco Schönbächler
-_a35,I. Aliu
+_axi,I. Aliu
 1a1t,Adrian Winter
 7dxl,Toni Domgjoni
 1ehu,Dejan Sorgic
-_aag,D. Salanovic
+_b4s,D. Salanovic
 1lo5,Dragan Mihajlovic
 390q,Bálint Vécsei
 1f0d,Fabio Daprelà
@@ -29,13 +29,13 @@ ajjm,Stephen Odey
 67z3,Raphael Rossi
 coms,Moussa Djitté
 2se4,Pajtim Kasami
-_9i9,Y. Tafer
+_acn,Y. Tafer
 cjnn,Philippe Costa
 cjnm,Baltazar
 2dza,Roman Buess
 5da2,Christian Fassnacht
 igu,Guillaume Hoarau
-_7ym,Francisco Rodríguez
+_8k5,Francisco Rodríguez
 8g70,Filip Ugrinic
 1p9c,Mickaël Facchinetti
 44nh,Marvin Spielmann
@@ -48,7 +48,7 @@ vwr,Ricky van Wolfswinkel
 1zwg,Nabil Bahoui
 1xg8,Rúnar Már Sigurjónsson
 1zr1,Marco Djuricin
-_9v3,L. Andersen
+_apg,L. Andersen
 5r8u,Eloge Yao
 6bav,Shkelqim Demhasaj
 1edm,Pascal Schürpf
@@ -57,13 +57,13 @@ _9v3,L. Andersen
 7gp1,Blessing Eleke
 7evy,Rubén Vargas
 4tnj,Jean-Pierre Nsame
-_a39,B. Toma
+_axm,B. Toma
 3j1i,André Neitzke
 de0,Carlitos
 1gz3,Stjepan Kukuruzovic
-_a2v,S. Kukuruzovic
+_ax8,S. Kukuruzovic
 6bfa,Dennis Salanovic
-_9i4,G. Karlen
+_aci,G. Karlen
 8boe,Assan Ceesay
 270p,Jonathan Sabbatini
 6bgu,Nathan
@@ -77,7 +77,7 @@ _9i4,G. Karlen
 4k4z,Djibril Sow
 76mv,Valeriane Gvilia
 evj,Mustafa Sejmenovic
-_aah,M. Veloso
+_b4t,M. Veloso
 5n2n,Roger Assalé
 53dm,Michel Aebischer
 3es4,Marcis Oss
@@ -86,20 +86,20 @@ _aah,M. Veloso
 1f9t,Pa Modou
 35gp,Salim Khelifi
 7byq,Idriz Voca
-_aai,M. Maric
+_b4u,M. Maric
 46fz,Leonardo Bertone
 2jvx,Loris Benito
 44mg,Ulisses Garcia
 1an8,Miroslav Covilo
 28ke,Raphael Holzhauser
-_aaj,B. Eleke
+_b4v,B. Eleke
 53dx,Dereck Kutesa
 7ftl,Aimery Pinga
 6co4,Souleyman Doumbia
-_aak,M. Gomes
+_b4w,M. Gomes
 3qwj,Adryan
 5vsy,Quentin Maceiras
-_9hs,N. Ferreira
+_ac6,N. Ferreira
 959f,Mohamed Camara
 16vq,Thorsten Schick
 43r2,Benjamin Kololli
@@ -108,17 +108,17 @@ zeh,Alexander Gerndt
 ajln,Kenan Fatkic
 1nyk,Geoffroy Serey Dié
 4mjh,Samir Ramizi
-_9hq,P. Modou
+_ac4,P. Modou
 d2rv,Itaitinga
 54l,Tranquillo Barnetta
 1lbk,Nassim Ben Khalifa
-_9hw,A. Wittwer
+_aca,A. Wittwer
 8d2b,Bastien Toma
 1eys,Ermir Lenjani
 7cke,Yassin Fortuné
 5ozm,Carlinhos Junior
 3m5i,Marvin Schulz
-_aal,C. Schwegler
+_b4x,C. Schwegler
 6a9r,Stefan Knezevic
 7pvw,Majeed Ashimeru
 8lz8,Blas Riveros
@@ -132,17 +132,17 @@ _aal,C. Schwegler
 4de5,Jean-Pierre Rhyner
 874e,Cédric Zesiger
 586f,Charles Pickel
-_aam,I. Voca
+_b4y,I. Voca
 7len,Djibril Diani
-_9v2,T. Juric
+_apf,T. Juric
 38hf,Antonio Marchesano
-_9v9,M. Facchinetti
+_apm,M. Facchinetti
 64ol,Julien Ngoy
 8d29,Nedim Bajrami
 2kaz,Max Veloso
 3mdv,Hekuran Kryeziu
-_9id,L. Kouassi
-_aan,C. Zock
+_acr,L. Kouassi
+_b4z,C. Zock
 6edz,Eray Cömert
 2vve,Freddy Mveng
 3jvo,Kevin Bigler
@@ -151,25 +151,25 @@ aeaj,Kalifa Manneh
 752h,Kemal Ademi
 586e,Raoul Petretta
 67o3,Jan Bamert
-_a38,A. Cvetkovic
+_axl,A. Cvetkovic
 3kwz,Lazar Cirkovic
-_aao,Y. Kaiser
-_9in,S. Glarner
+_b50,Y. Kaiser
+_ad1,S. Glarner
 18vp,Alain Wiss
-_9v8,N. Luchinger
+_apl,N. Luchinger
 yuy,Valentin Stocker
 3bbf,Simone Rapp
-_aap,L. Kharabadze
+_b51,L. Kharabadze
 35t9,Numa Lavanchy
 4fhp,Mario Piccinocchi
 7lua,Axel Bakayoko
 8udi,Levan Kharabadze
 5fdi,Andreas Maxsø
-_9ih,A. Nef
+_acv,A. Nef
 19l6,Heinz Lindner
 23qv,Valon Fazliu
 53kf,Birama Ndoye
-_aaq,G. Serey Die
+_b52,G. Serey Die
 6t1r,Bruno Morgado
 3036,Armando Sadiku
 2hhx,Dejan Stojanovic
@@ -177,26 +177,26 @@ ino7,Lucas Alves
 3ewo,Arlind Ajeti
 44n4,Robin Kamber
 1rml,Yoric Ravet
-_aar,A. Sadiku
+_b53,A. Sadiku
 67s0,Jérémy Guillemenot
 46i3,Gianluca Gaudino
 8sux,Afimico Pululu
-_aas,M. Oss
-_aat,F. Dixon
+_b54,M. Oss
+_b55,F. Dixon
 1en4,Pietro Di Nardo
 3si,David Zibung
 qni,Marek Suchy
 jmp,Zdravko Kuzmanovic
 pyr,Kevin Fickentscher
 vsn,Moreno Costanzo
-_a2u,P. Pusic
-_aau,A. Bakayoko
+_ax7,P. Pusic
+_b56,A. Bakayoko
 5gqd,Sandro Lauper
 3ftj,Petar Brlek
-_9p0,S. Joss
+_aje,S. Joss
 15b1,Carlos Zambrano
-_aav,Y. Kasai
-_aaw,J. Khasa
+_b57,Y. Kasai
+_b58,J. Khasa
 8d21,Petar Pusic
 6pl2,Jordan Lotomba
 5fnq,Tsiy Ndenge
@@ -206,11 +206,11 @@ a8kx,Musah Nuhu
 16ww,Jérémy Huyghebaert
 aqe2,Julian Von Moos
 3p5,Steve von Bergen
-_aax,A. Malle
+_b59,A. Malle
 p78,Stefan Maierhofer
-_aay,L. Obexer
-_aaz,V. Tasar
-_ab0,P. Misic
+_b5a,L. Obexer
+_b5b,V. Tasar
+_b5c,P. Misic
 jpi,Elsad Zverotic
 
 20180721,338,358,1,56,,0,1;0,66,c,2;1,90+4,,3,4

@@ -1023,7 +1023,7 @@ ajjm,Stephen Odey
 7eih,Nicolas Careca
 2f6z,Jakub Povazanec
 3k2f,Jody Lukoki
-_9sq,Natanael Pimienta
+_an4,Natanael Pimienta
 4wpp,Ali Ghorbani
 2jxq,Mislav Orsic
 j9t,Vasilios Torosidis
@@ -1039,7 +1039,7 @@ ybb,Søren Rieks
 ve7,Mathieu Valbuena
 ab9x,Mady Camara
 3yls,Ahmed Hassan
-_a95,I. Fetfatzidis
+_b3h,I. Fetfatzidis
 5l9m,Andrej Kadlec
 40dn,Vakhtang Chanturishvili
 3q9d,Davit Skhirtladze
@@ -1065,7 +1065,7 @@ tl0,Ivelin Popov
 2j30,Ivan Maevskiy
 384l,Evgeniy Postnikov
 771p,Shapi Suleymanov
-_a96,Wamberto
+_b3i,Wamberto
 5296,Wanderson
 2vim,Georgi Milanov
 35yp,Vinícius

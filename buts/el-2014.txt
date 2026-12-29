@@ -756,7 +756,7 @@ h8i,Laurent Ciman
 16a2,Facundo Parra
 bj0,Răzvan Raț
 7l8,Dimitrios Papadopoulos
-_9f9,I. Skondras
+_a9n,I. Skondras
 1n0w,Hernán Figueredo
 4ylr,Theofanis Tzandaris
 box,Dimitrios Salpingidis
@@ -853,7 +853,7 @@ iw4,Lior Refaelov
 1izt,Stefan Scepovic
 1bug,Stefan Johansen
 ung,Mehmet Ekici
-_92j,José Bosingwa
+_9xk,José Bosingwa
 3zpw,Yuya Kubo
 46fz,Leonardo Bertone
 35c9,Peter Ankersen
@@ -928,7 +928,7 @@ zk3,Domagoj Vida
 126z,Georginio Wijnaldum
 5p13,Gideon Baah
 2nd7,Valtteri Moren
-_9fa,E. Zeneli
+_a9o,E. Zeneli
 zx4,Kamil Glik
 40v4,Ayanda Patosi
 359x,Majeed Waris
@@ -969,13 +969,13 @@ wrg,Ivan Perišić
 18gj,Sergey Kontsevoy
 665b,Simone Minelli
 1exk,Renan Bressan
-_9fb,Koka
+_a9p,Koka
 z8n,Cenk Tosun
 5e2,Thibault Giresse
 16r5,Younousse Sankharé
 2ajv,Marcel Sabitzer
 4ewk,Marko Pjaca
-_9fc,N. Biton
+_a9q,N. Biton
 zcy,Josip Pivaric
 2o8b,Nikola Maksimović
 426k,Gastón Silva

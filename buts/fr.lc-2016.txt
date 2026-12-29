@@ -3,7 +3,7 @@
 8tz3,Ihsan Sacko
 7co8,Alexandre Vincent
 3o9c,Gaëtan Courtet
-_9ye,Heinry
+_asr,Heinry
 6k9b,Jason Berthomier
 6w6n,Grejohn Kyei
 3vy5,Antoine Conte
@@ -25,8 +25,8 @@ pyg,Mathieu Robail
 688n,Thomas Robinet
 902q,Jean-Philippe Mateta
 ytw,Ghislain Gimbert
-4956,Yannick Mbone
-_9yf,Abdoul Boukari
+4956,Joseph Yannick Mbone
+_ass,Abdoul Boukari
 2e1z,Mathieu Duhamel
 7wfk,Mamadou Thiam
 3vy8,Wesley Jobello

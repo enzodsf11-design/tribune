@@ -133,10 +133,10 @@ b83k,Jordan Ponticelli
 2k8x,Jack Grimmer
 7lon,Jodi Jones
 2vmd,Jayden Stockley
-_a8e,L. James
+_b2q,L. James
 adz,Lee Holmes
-_a8f,Sam Bantick
-_a8g,L. Godbold
+_b2r,Sam Bantick
+_b2s,L. Godbold
 3kbz,Liam McAlinden
 118g,Jabo Ibehre
 227h,Michael Smith
@@ -147,17 +147,17 @@ vzw,Sammy Moore
 4uji,Billy Bricknell
 6vkm,Timi Max Elsnik
 9os3,Harry Smith
-_9yk,D. McDermott
+_asx,D. McDermott
 742,Matthew Taylor
 1wd0,Amine Linganzi
 5yw5,Paul Mullin
 28k0,Ben Purkiss
-_a8h,Richard Sho-Silva
-_a8i,T. Murphy
+_b2t,Richard Sho-Silva
+_b2u,T. Murphy
 9mb1,Nick Freeman
 14ra,Craig Mackail-Smith
 4gda,Marcus Carver
-1izf,Josh Okeefe
+1izf,Joshua Adam Okeefe
 408c,Devante Cole
 5hbn,Wes Burns
 7fks,Jack Sowerby
@@ -167,7 +167,7 @@ _a8i,T. Murphy
 3mv3,Kane Ferdinand
 5gux,Hakeeb Adelakun
 2n5y,Sean McConville
-_a8j,M. Leacock-McLeod
+_b2v,M. Leacock-McLeod
 1np8,John Rooney
 3mu8,Danny Lloyd
 dbt,Steven Taylor
@@ -179,7 +179,7 @@ bysl,Yannis Ambroisine
 2ab8,Will Grigg
 2lks,Nathan Byrne
 yt2,Romain Vincelot
-_905,A. McMahon
+_9v8,A. McMahon
 23j2,Nathaniel Knight-Percival
 2rle,Jake Jervis
 ceq,Richard Duffy
@@ -201,7 +201,7 @@ xf2,Danny Grainger
 58d9,Hiram Boateng
 bfyx,Jordan Stevens
 4db1,Alex Samuel
-_a8k,L. Wilkinson
+_b2w,L. Wilkinson
 720l,Tom Pett
 4geh,Danny Newton
 4d8o,Dominic Samuel
@@ -308,7 +308,7 @@ te3,Adam Hammill
 67n8,Josh Harrop
 5y9t,Alan Browne
 62bf,Luke O'Nien
-_a8l,M. Bean
+_b2x,M. Bean
 3tgb,Daryl Horgan
 2shh,Billy Bodin
 2g19,Greg Cunningham
@@ -370,7 +370,7 @@ v75,Alexis Sánchez
 549l,Florent Hadergjonaj
 pur,Lukas Jutkiewicz
 6qyj,Jarrod Bowen
-_a8m,K. Stewart
+_b2y,K. Stewart
 3q2e,Nouha Dicko
 2o27,Apostolos Vellios
 5a33,Zach Clough

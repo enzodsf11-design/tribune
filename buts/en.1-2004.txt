@@ -26,7 +26,7 @@ _3ri,Lee Carsley
 2zo,Joe Cole
 _2p0,Jason Euell
 2he,Patrik Berger
-_6r2,Mark Hudson
+_71e,Mark Hudson
 8d,Thomas Gravesen
 _2sy,Marcus Bent
 2hy,Andy Cole
@@ -68,7 +68,7 @@ _3ep,Andy O'Brien
 2tt,Scott Dobie
 2id,Trevor Sinclair
 2ob,Shaun Wright-Phillips
-_67w,Tony Popovic
+_6cg,Tony Popovic
 36a,Kevin Davies
 2hr,Eyal Berkovic
 6lr,Yakubu Aiyegbeni
@@ -95,7 +95,7 @@ _45z,Stephen Carr
 2qc,John Oshea
 351,Lee Hendrie
 2er,Muzzy Izzet
-_5c9,Tomasz Radzinski
+_514,Tomasz Radzinski
 2ge,Ashley Cole
 2kl,James Milner
 2xc,Geoff Horsfield
@@ -108,7 +108,7 @@ _3xf,Stylianos Giannakopoulos
 2o5,Jermaine Jenas
 2ix,Matthew Upson
 2qf,Nicky Butt
-_5si,Aki Riihilahti
+_5vr,Aki Riihilahti
 2la,George Boateng
 5ro,Xabi Alonso
 2s1,Igor Biscan
@@ -139,7 +139,7 @@ m89,Willo Flood
 2j1,Darren Anderton
 2z9,Mathias Svensson
 9sz,Robert Earnshaw
-_5sj,Paul Robinson
+_5vs,Paul Robinson
 _3zp,Shaun Bartlett
 2qw,Jerome Thomas
 2r5,Steed Malbranque
@@ -160,8 +160,8 @@ lzf,Dexter Blackstock
 2ea,Darren Purse
 2mm,Ryan Giggs
 2md,Paul Scholes
-_597,Chris Riggott
-32z,Gary Paul Oneil
+_5bc,Chris Riggott
+32z,Gary Oneil
 _p3,Paul Bosvelt
 39v,David Dunn
 5nm,Steven Reid
@@ -172,7 +172,7 @@ _p3,Paul Bosvelt
 35c,Jon Macken
 2s5,Neil Mellor
 2i1,Harry Kewell
-_56l,Mateja Kežman
+_50y,Mateja Kežman
 6bq,Cristiano Ronaldo
 3bo,Dejan Stefanovic
 2o2,Lomana LuaLua
@@ -220,7 +220,7 @@ au1,Mikele Leigertwood
 2s5q,Tal Ben Haim
 5t7,Fernando Morientes
 _4m8,Malcolm Christie
-_6hd,Matthew Taylor
+_6mv,Matthew Taylor
 5xn,Walter Pandiani
 2oy,Robbie Blake
 30c,Henri Camara
@@ -242,19 +242,19 @@ cff,Jon Stead
 _2pe,Chris Perry
 _1ok,Brian McBride
 60b,Kiki Musampa
-_5se,Jonathan Fortune
+_5vn,Jonathan Fortune
 5qz,Mikel Arteta
 nif,James Vaughan
 3e2,Erik Edman
 mct,Steven Davis
-_6r3,Youssef Safri
+_71f,Youssef Safri
 2o3,Gary Speed
 2ml,Wes Brown
 2l8,Sylvain Distin
 2x4,Matt Oakley
 2fp,Graeme Le Saux
 7q0,Andy Reid
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 2ya,Lucas Neill
 386,Claude Makélélé
 4h2,Nicola Ventola

@@ -1,69 +1,69 @@
 mgr,Igor Angulo
-_5bc,Diego Cagna
+_5dh,Diego Cagna
 1gd7,Victor
 _yg,Pablo
 _4b3,Gerard
 _124,Luis Enrique
 _1aa,Pep Guardiola
 _zo,Salva
-_5gg,Peragón
-_5gh,Roa
-_5b4,Guayre
-_5gi,Adauto
+_5i6,Peragón
+_5i7,Roa
+_5d9,Guayre
+_5i8,Adauto
 _253,Tabuenca
 _ya,Aragón
-_5gj,Mauricio López
-_5gk,Mena
+_5i9,Mauricio López
+_5ia,Mena
 1juq,Juan Jesús
 lcp,Antonio Hidalgo
 61r,Rubén Reyes
 _2by,Velamazán
-_5gl,Nano
-_5gm,Luis Tonelotto
+_5ib,Nano
+_5ic,Luis Tonelotto
 _11k,Juanma
-_5gn,Artigas
+_5id,Artigas
 mi8,Katxorro
 _23x,Pineda
-_5go,Antoñito
-_5gp,Jubera
+_5ie,Antoñito
+_5if,Jubera
 4rpl,Romano Sion
 _13q,Mirosław Trzeciak
 _2c4,Ángel Luis
 5iiw,Israel
-_5gq,Cidoncha
+_5ig,Cidoncha
 65k,Sávio
-_5gr,Sierra
+_5ih,Sierra
 _236,Cuéllar
 c3c,Alberto
 _23g,Luis Márquez
 65z,Julio Álvarez
-_5az,Morán
+_5d4,Morán
 _3hc,Ismael
-_5gs,David Karanka
-_5gt,Macanás
+_5ii,David Karanka
+_5ij,Macanás
 2sl,Edgar
-_5gu,Melo
+_5ik,Melo
 _4er,Rufete
 2z9k,Silas
 _4eu,Pedro Ojeda
-_5gv,Aitor Bouzo
+_5il,Aitor Bouzo
 _12v,Urzáiz
 5sg,Diego Tristán
-_5gw,Sukia
+_5im,Sukia
 cjel,Dmitriy Khokhlov
-_5b8,Edu
-_5gx,Javi
+_5dd,Edu
+_5in,Javi
 _38p,Magno
-_5gy,Epitié
-_5gz,Uribarri
+_5io,Epitié
+_5ip,Uribarri
 _1yz,Sérgio Cruz
 18mo,Pedro
 _yd,Carreras
 _111,Luque
-_5h0,Soldevilla
+_5iq,Soldevilla
 _4ax,Serrano
 3jbp,Nacho Sierra
-_5h1,Ángel Castro
+_5ir,Ángel Castro
 5w4,Fran Yeste
 ts0,Juanito Gómez
 _3c1,Fernando Correa
@@ -71,21 +71,21 @@ _3c1,Fernando Correa
 _z9,Merino
 5fxs,Trigueros
 5sb,Lionel Scaloni
-_5h2,Hugo Morales
+_5is,Hugo Morales
 kpv,Igor Simutenkov
 5xn,Walter Pandiani
 3a9,Samuel Etoo
 _2bs,Carlitos
 _ov,Finidi George
 2dv,Benni McCarthy
-_5h3,Matías Biscay
+_5it,Matías Biscay
 5rk,Valeriy Karpin
-_5b0,Pachón
+_5d5,Pachón
 gpoh,Jorge Pérez
 _3zs,Leider Preciado
-_5h4,Javi Pineda
+_5iu,Javi Pineda
 _2cv,Pepelu
-_5h5,Ciani
+_5iv,Ciani
 _xy,Alfonso
 _214,Patrick Kluivert
 65n,Yordi
@@ -94,8 +94,8 @@ _214,Patrick Kluivert
 _11w,Chili
 3y8i,Eloy Jiménez
 1mo9,Pollo
-_5h6,Pichi
-_5h7,Samuel
+_5iw,Pichi
+_5ix,Samuel
 1ly2,Vicente
 _yu,Rubén Baraja
 a7m,Zlatko Zahovic
@@ -103,10 +103,10 @@ a7m,Zlatko Zahovic
 _11t,Morales
 5tf,Eduardo Berizzo
 5vl,Asier del Horno
-_5h8,Federico Basavilbaso
+_5iy,Federico Basavilbaso
 _120,José Ignacio
-_5h9,Luis Gil
-_5ha,Raymond Kalla
+_5iz,Luis Gil
+_5j0,Raymond Kalla
 2lo,Rivaldo
 _zl,Quevedo
 _3ca,De Quintana
@@ -120,7 +120,7 @@ _4ej,Ferrón
 5tg,Fernando Cáceres
 _4as,Claudio Arzeno
 _2ce,Dani
-_5hb,Puntas
+_5j1,Puntas
 _rn,Frank de Boer
 _2bu,Roger
 _25a,Nadal

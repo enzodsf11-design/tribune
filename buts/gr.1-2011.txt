@@ -11,7 +11,7 @@ o6s,Sotiris Balafas
 1746,Sergio Leal
 w7z,Mario Budimir
 jko,Njazi Kuqi
-_756,Sarriegi
+_7j4,Sarriegi
 hfe,Toché
 _329,Ibrahima Bakayoko
 qyo,Konstantinos Mitroglou
@@ -47,17 +47,17 @@ rs7,Zeljko Kalajdzic
 2xij,Tomás De Vincenti
 kqk,Mirnes Sisic
 1nmv,William Edjenguélé
-_930,Leandro Becerra
+_9y0,Leandro Becerra
 14fg,Andreas Lampropoulos
 qe4,Themistoklis Tzimopoulos
 28ts,Konstantinos Manolas
-_8d0,Leonardo
+_8o7,Leonardo
 29n7,Athanasios Karagounis
 7,Dimitrios Grammozis
 aop,Anestis Agritis
 22pd,Andreas Tatos
 b87,Quincy Owusu-Abeyie
-_7xp,Edimar
+_8ja,Edimar
 1sl0,Panagiotis Vlachodimos
 13ko,Khalifa Sankaré
 46i,Jean-Alain Boumsong
@@ -77,15 +77,15 @@ y1m,André Schembri
 is1,Cleyton
 1frl,Juan Cala
 j4l,Giorgi Shashiashvili
-_931,Nikos Katsikokeris
+_9y1,Nikos Katsikokeris
 eb2,François Modesto
-_8ga,Juan Toja
+_8ri,Juan Toja
 4cw,Jean Makoun
 q75,Ricardo Faty
 qhg,Emanuel Perrone
 2t7d,Zeca
 eo5,Ilias Ioannou
-_74g,Juliano Spadacio
+_7ie,Juliano Spadacio
 2xfn,Giannis Gianniotas
 f5i,Christos Lisgaras
 1gcc,Stelios Vasiliou
@@ -98,7 +98,7 @@ llw,Javito
 2uf0,Fotis Papoulis
 bxj,Jordi López
 hmt,Francis Dickoh
-_8db,Neto
+_92h,Neto
 2qrv,Petros Mantalos
 z11,Mauro Poy
 yi2,Costin Lazar
@@ -109,25 +109,25 @@ jxt,Eduardo Brito
 7ih,Anastasios Pantos
 1433,Petros Kanakoudis
 mfl,Fernando Usero
-_5dx,Stylianos Sfakianakis
+_5fn,Stylianos Sfakianakis
 crb,Georgios Fotakis
 1vf9,Javier Umbides
 dah,Konstantinos Kapetanos
 3h79,Dimitrios Kolovos
-_6p8,Vladimir Ivić
+_62n,Vladimir Ivić
 xku,Stefano Napoleoni
-_8q0,Juan Martín
-_7r9,Dimitris Sialmas
+_9ht,Juan Martín
+_8ao,Dimitris Sialmas
 qe0,Christos Pipinis
 7hr,Nery Castillo
 e7x,Denis Epstein
 cmv,Panagiotis Kormpos
 16a1,Vasilios Koutsianikoulis
 xhy,Lucas Favalli
-_5d8,Ilias Solakis
-_932,Ambrosius Papadopoulos
+_5ey,Ilias Solakis
+_9y2,Ambrosius Papadopoulos
 3d28,Noé Acosta
-_6tx,Wellington
+_745,Wellington
 2e2,Olof Mellberg
 2rhf,Giannis Fetfatzidis
 9ze,Leonidas Kampantais
@@ -147,10 +147,10 @@ cr5,Antonis Petropoulos
 elr,Sokratis Fytanidis
 9zt,Georgios Kousas
 t5j,Leonidas Kyvelidis
-_933,Simão
+_9y3,Simão
 2xfr,Charalampos Mavrias
 1h0n,Diogo
-_7l6,Jorge López
+_81r,Jorge López
 1q6v,David Addy
 alo,Patrick Dimbala
 lje,Zdravko Popovic
@@ -170,25 +170,25 @@ phj,Vangelis Ikonomou
 4oe,Bruno Cirillo
 yhn,Antunes
 448s,Vasilios Triantafyllakos
-_5iz,Orbaiz
+_5kp,Orbaiz
 5yx,Pablo García
-_7rk,Lefteris Gialousis
+_8az,Lefteris Gialousis
 qiu,Gergely Rudolf
 12iw,Borislav Jovanovic
 1479,Abdul Osman
 aoy,Athanasios Tsigas
 264m,Vandinho
-_8q3,Emanuel Fernández Francou
+_9hw,Emanuel Fernández Francou
 2xil,Amiri Kurdi
 qgb,Lazaros Christodoulopoulos
 3dk0,Angelos Chanti
-_934,Aristides Soiledis
+_9y4,Aristides Soiledis
 17sp,Vanderson
 3ot0,Konstantinos Panagiotoudis
 uww,Frédéric Nimani
-_5o6,Timo Wenzel
+_5rj,Timo Wenzel
 2sf9,Giannis Pasas
-_57w,Ricardo Fernandes
+_5a1,Ricardo Fernandes
 pjg,Suleiman Omo
 2u1g,Dimitrios Macheras
 1fra,Christos Tzanis

@@ -3,9 +3,9 @@ k95,Cristian Nasuti
 1gfn,Marcelinho
 326,Djibril Cissé
 uag,Sebastián Leto
-_8cz,Siniša Dobrašinović
-_7hj,Nicolae Dică
-_6zh,Dan Mitu
+_8dq,Siniša Dobrašinović
+_6xd,Nicolae Dică
+_7dp,Dan Mitu
 15kf,Javier Cámpora
 qth,Victoras Iacob
 e7x,Denis Epstein
@@ -13,16 +13,16 @@ g94,Danijel Cesarec
 s8a,Bennard Kumordzi
 1hja,Diego Romano
 r73,Vieirinha
-_7rb,Lucio Filomeno
+_8aq,Lucio Filomeno
 16a1,Vasilios Koutsianikoulis
 7lo,Konstantinos Katsouranis
 np7,Ismael Blanco
 co1,Ilias Kotsios
-_8d0,Leonardo
+_8o7,Leonardo
 cuj,Enzo Maresca
 62e,Mehdi Nafti
 5b3,Tümer Metin
-_8d1,Romeu
+_927,Romeu
 jtm,Christos Kalantzis
 xhy,Lucas Favalli
 7h0,Pantelis Kafes
@@ -31,8 +31,8 @@ cr7,Georgios Barkoglou
 crb,Georgios Fotakis
 4ajv,Shimon Abuhatzira
 m9e,Benjamin Onwuachi
-_8d2,Nikolaos Soultanidis
-_8d3,Éder
+_928,Nikolaos Soultanidis
+_929,Éder
 pjg,Suleiman Omo
 1h0n,Diogo
 a0j,Avraam Papadopoulos
@@ -40,39 +40,39 @@ a0j,Avraam Papadopoulos
 _3hd,Sebastián Abreu
 _3nk,Mario Hieblinger
 w7z,Mario Budimir
-_8d4,Zdeno Štrba
+_92a,Zdeno Štrba
 118m,Krisztián Németh
-_8d5,Evangelos Kontogoulidis
+_92b,Evangelos Kontogoulidis
 j9t,Vasilios Torosidis
 46d,Jaouad Zairi
 box,Dimitrios Salpingidis
 16mv,Douglão
-_7ez,Júnior
-_8d6,Beto
+_7wi,Júnior
+_92c,Beto
 xku,Stefano Napoleoni
-_7z9,Adrián Bastía
+_8kr,Adrián Bastía
 1ttu,Oscar
 hpb,Dudu Cearense
 j2j,Fajardo
-_8d7,Flávio
-_8d8,Georgios Saitiotis
+_92d,Flávio
+_92e,Georgios Saitiotis
 eo5,Ilias Ioannou
-_6p8,Vladimir Ivić
+_62n,Vladimir Ivić
 cp6,Loukas Vyntra
 z11,Mauro Poy
 bvw,Maris Verpakovskis
-_7q5,Marcelão
+_89k,Marcelão
 em1,Dimitrios Orfanos
 ccp,Deividas Cesnauskis
-_6j3,Manolis Skoufalis
+_6oj,Manolis Skoufalis
 qhg,Emanuel Perrone
 2e2,Olof Mellberg
 qyo,Konstantinos Mitroglou
 k4z,Lino
-_7f0,Nikos Arabatzis
+_7wj,Nikos Arabatzis
 ut8,Bédi Buval
 eht,Daniel Majstorović
-_8d9,Željko Đokić
+_92f,Željko Đokić
 13f4,Ignacio Scocco
 4eo,Bertrand Robert
 2j9,Bosko Balaban
@@ -80,7 +80,7 @@ juh,Giannis Maniatis
 1mdb,Ilias Anastasakos
 lje,Zdravko Popovic
 j4l,Giorgi Shashiashvili
-_5fn,Vangelis Kaounos
+_5hd,Vangelis Kaounos
 alo,Patrick Dimbala
 juf,Fanouris Goundoulakis
 ntk,Carlos Casteglione
@@ -88,23 +88,23 @@ k6q,Athanasios Moulopoulos
 7in,Spyros Vallas
 jtg,Christos Melissis
 d9v,Aleksandar Simic
-_7i1,Salim Toama
+_7ri,Salim Toama
 1l9x,Koke
 6jk,Sito Riera
 la5,Stefanos Siontis
-_6ih,Manduca
+_6nz,Manduca
 da4,Paraskevas Andralas
 2o27,Apostolos Vellios
 5yx,Pablo García
-_8da,Nikolaos Karakostas
+_92g,Nikolaos Karakostas
 iur,Marek Zienczuk
 13ha,Apostolos Giannou
 7f1,Michal Zewlakow
 _329,Ibrahima Bakayoko
 nne,Zlatan Muslimovic
 1fre,Vitolo
-_8db,Neto
-_8dc,Shaloze Chigozie
+_92h,Neto
+_92i,Shaloze Chigozie
 jxt,Eduardo Brito
 ref,Fabián Estoyanoff
 5wy,Gastón Casas
@@ -121,14 +121,14 @@ coz,Giannis Taralidis
 ki1,Achilleas Sarakatsanos
 _4r6,Luciano
 14fi,Mauro Milano
-_6ku,Diogo Rincón
+_6j1,Diogo Rincón
 1596,Gustavo Balvorín
 1467,Toni Calvo
 j6j,Michalis Fragoulakis
 4pm,Georgios Karagounis
 elt,Stelios Iliadis
 1adf,Dimitrios Souanis
-_5e2,Kostas Nebegleras
+_5fs,Kostas Nebegleras
 1020,Savvas Gentsoglou
 g4n,Rafik Djebbour
 aff,Nathan Ellington
@@ -145,21 +145,21 @@ kqk,Mirnes Sisic
 13rg,Kike Sola
 tx1,Eddie Johnson
 9y0,Vlasis Kazakis
-_5f2,Panagiotis Kordonouris
-_8dd,Manuel Lopes
+_5gs,Panagiotis Kordonouris
+_92j,Manuel Lopes
 10ct,Filip Arsenijevic
 bpj,Matt Derbyshire
-_7i6,Mugurel Buga
+_7al,Mugurel Buga
 nh8,Nikolaos Lazaridis
-_8de,Sebastián Carrera
+_92k,Sebastián Carrera
 rgb,Jan Blazek
 37e,Youssouf Hersi
 2xii,Steve Beleck
-_574,Ebi Smolarek
+_599,Ebi Smolarek
 6km,Freddy Adu
-_5dx,Stylianos Sfakianakis
+_5fn,Stylianos Sfakianakis
 2o2,Lomana LuaLua
-_5dw,Ieroklis Stoltidis
+_5fm,Ieroklis Stoltidis
 1g74,Ignacio González
 znh,Edin Cocalic
 7hn,Konstantinos Mendrinos
@@ -179,16 +179,16 @@ elr,Sokratis Fytanidis
 4tx,Daniel Cousin
 b7c,Pablo Contreras
 x0o,Sander Puri
-_7ew,Diego Quintana
+_7r7,Diego Quintana
 e71,Salim Arrache
 1wvy,Sebastián Bartolini
 4oe,Bruno Cirillo
 1vrd,Christos Chrysofakis
 1jxm,Manolis Bertos
 184c,Giannis Karalis
-_7z8,Gabriel
-_8df,Serginho
-_7re,Ilias Kiriakidis
+_8kq,Gabriel
+_92l,Serginho
+_8at,Ilias Kiriakidis
 
 20090822,391,736,0,68,,0
 20090822,713,749,1,35,,1;0,58,,2

@@ -3,7 +3,7 @@ gio,Cristiano Lucarelli
 2n8,Dejan Stanković
 4qy,Franco Semioli
 4ko,Sergio Pellissier
-_5kg,Adriano
+_5m5,Adriano
 4lk,Vincenzo Montella
 f07,Giampaolo Pazzini
 4yk,Guillermo Giacomazzi
@@ -18,7 +18,7 @@ fzz,Mauro Esposito
 4pe,Andrea Caracciolo
 h4b,Sasa Bjelanovic
 4ih,Simone Inzaghi
-_5g0,Emiliano Bonazzoli
+_5hq,Emiliano Bonazzoli
 4pd,Fabrizio Miccoli
 4lu,Dario Dainelli
 g0d,David Suazo
@@ -29,18 +29,18 @@ g0d,David Suazo
 4os,David Di Michele
 bwa,Dino Fava
 _261,Igor Protti
-_5kf,Federico Cossato
+_5m4,Federico Cossato
 _260,Francesco Flachi
 gqt,Simone Vergassola
 gqo,Daniele Portanova
-_6ta,Alessandro Parisi
-_6tb,Salvatore Sullo
+_73k,Alessandro Parisi
+_73l,Salvatore Sullo
 er8,Domenico Giampà
-_6tc,Riccardo Zampagna
+_73m,Riccardo Zampagna
 4i1,Giuseppe Pancaro
 d3j,Marco Cassetti
 4lm,Antonio Cassano
-_6kn,Mancini
+_6q3,Mancini
 ezx,Igor Budan
 4h0,Álvaro Recoba
 3b5,Alessandro Del Piero
@@ -63,13 +63,13 @@ _uq,Stefano Sacchetti
 4lq,Marius Stankevicius
 gqi,Daniele Mannini
 _2q2,Carmine Gautieri
-_6td,Luca Vigiani
+_73n,Luca Vigiani
 4p5,Roberto Baronio
 gqs,Simone Tiribocchi
 4z4,Mirko Vucinić
 2g9,Gianfranco Zola
-_6te,Antonio Langella
-_6tf,Ivan Franceschini
+_73o,Antonio Langella
+_73p,Ivan Franceschini
 5sw,Esteban Cambiasso
 2fb,Juan Sebastián Verón
 4l7,Daniele De Rossi
@@ -92,7 +92,7 @@ f06,Riccardo Montolivo
 4g2,Mauro Camoranesi
 4p7,Fabio Grosso
 4je,Roberto Sensini
-_6kj,Mark Bresciano
+_6pz,Mark Bresciano
 3b7,Samuele Dalla Bona
 37t,Jon Dahl Tomasson
 2na,Kakhaber Kaladze
@@ -107,18 +107,18 @@ _2ax,Vidigal
 25jv,Juan Carlos Paredes
 cuj,Enzo Maresca
 hps,Leonardo Talamonti
-_5e4,Traianos Dellas
+_5fu,Traianos Dellas
 4ki,Simone Perrotta
 4jo,Martin Jørgensen
-_68m,Chris Obodo
+_6d6,Chris Obodo
 mks,Giorgio Chiellini
-_6tg,Alessandro Doga
+_73q,Alessandro Doga
 _26b,Enrico Chiesa
 _1kz,Markus Schopp
 4no,Marco Zamboni
 d0l,Massimo Loviso
 4k0,Vincenzo Iaquinta
-_6th,Mariano González
+_73r,Mariano González
 4g8,Rubén Olivera
 _25f,Siniša Mihajlović
 4js,David Pizarro
@@ -129,14 +129,14 @@ gbl,Christian Riganò
 4t6,Amauri
 3150,Vinicio Angulo
 9oz,Goran Pandev
-_5g2,Massimo Oddo
+_5hs,Massimo Oddo
 2mq,Hernán Crespo
 _3x2,Lamberto Zauli
-_6ti,Luca Ariatti
-_6tj,Dimitrios Eleftheropoulos
+_73s,Luca Ariatti
+_73t,Dimitrios Eleftheropoulos
 d1f,Biagio Pagano
 4z0,Erminio Rullo
-_6tk,Tomas Danilevičius
+_73u,Tomas Danilevičius
 4lt,Gilberto Martínez
 lm0,Babù
 2dl,Tore André Flo
@@ -153,29 +153,29 @@ lmc,Massimo Gobbi
 gcj,Matteo Melara
 f03,Michele Marcolini
 30g,Ousmane Dabo
-_5gc,Andrea Zanchetta
+_5i2,Andrea Zanchetta
 rkl,Francesco Pisano
-_5g4,Mozart
+_5hu,Mozart
 4j2,Massimo Donati
 h2r,Jaime Valdés
-_6tl,Gigi Di Pasquale
+_73v,Gigi Di Pasquale
 m8p,Davide Sinigaglia
-_5g9,Emerson
+_5hz,Emerson
 gdr,Corrado Colombo
 gqh,Davide Mandelli
 57i,Maurizio Domizzi
 4ht,Marco Borriello
 2pt,Lilian Thuram
-_5kk,Axel Konan
-_684,César
-_5kq,Fabio Moro
+_5m9,Axel Konan
+_6co,César
+_5mf,Fabio Moro
 _3cx,Diego López
 fzq,Rolando Bianchi
-_5kh,Andrea Sussi
-_6tm,Tonino Sorrentino
+_5m6,Andrea Sussi
+_73w,Tonino Sorrentino
 17w9,Francesco Della Rocca
 _2qg,Luigi Sala
-_6tn,Fábio Simplício
+_73x,Fábio Simplício
 4gc,Iván Córdoba
 d8a,Stephen Makinwa
 4ie,Fabio Liverani
@@ -193,15 +193,15 @@ g6f,Andrea Gasbarroni
 4io,Daniele Bonera
 gdu,Dario Passoni
 2v5,Massimo Maccarone
-_6to,Carmine Coppola
+_73y,Carmine Coppola
 4mu,Julio Cruz
 gbj,Christian Maggio
-_6tp,Filippo Cristante
+_73z,Filippo Cristante
 4r1,Gaetano Dagostino
 4fs,Igor Tudor
 4s3,Cristiano Doni
 d0m,Cesare Natali
-_6tq,Victor Mareco
+_740,Victor Mareco
 _25x,Rui Costa
 2kh,Pierre Womé
 3bu,Cristian Chivu
@@ -211,12 +211,12 @@ lmi,Massimo Paci
 4lz,Stephen Appiah
 _73,Zé Maria
 _3di,Federico Giunti
-_6tr,Mattia Marchesetti
+_741,Mattia Marchesetti
 _3dh,Francesco Cozza
-_5kr,Emanuele Filippini
+_5mg,Emanuele Filippini
 g5p,Christian Terlizzi
 4kx,Cafu
-_6ts,Rafael
+_742,Rafael
 f02,Andrea Lazzari
 jjf,Andrea Pisanu
 6bh,Souleymane Diamoutene
@@ -225,7 +225,7 @@ ezw,Antonino Bernardini
 gt8,Mark Edusei
 azr,Ricardo Esteves
 4m6,Simone Del Nero
-_6tt,Marco Pisano
+_743,Marco Pisano
 cx4,Giandomenico Mesto
 pnw,Bruno Silva
 lly,Édgar Álvarez

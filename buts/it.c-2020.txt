@@ -28,7 +28,7 @@ besf,Samuele Maurizi
 73jz,Tommaso Dorazio
 7c5h,Leonardo Candellone
 2k3f,Matteo Ciofani
-_asq,S. Santoro
+_bn1,S. Santoro
 55ey,Matteo Bruzzone
 8s26,Lorenzo Pinzauti
 61hs,Claudio Santini
@@ -41,7 +41,7 @@ rk5,Daniele Buzzegoli
 18h4,Giacomo Casoli
 3com,Francesco Corapi
 xc6,Massimiliano Carlini
-_asr,A. Aldè
+_bn2,A. Aldè
 27sn,Adriano Marzeglia
 65or,Alessandro Mastalli
 1c0u,Umberto Eusepi

@@ -5,7 +5,7 @@ j7po,Ole Enersen
 4ofa,Amahl Pellegrino
 3gi1,Kristoffer Løkberg
 7x82,Mohamed Ofkir
-_8i6,Alexander Tveter
+_9a4,Alexander Tveter
 6c2c,Stefano Holmquist Vecchia
 79gw,Ifeanyi Mathew
 6uy6,Vetle Dragsnes
@@ -17,13 +17,13 @@ b027,Alioune Ndour
 5p1g,Lasse Nilsen
 8a99,Sigurd Haugen
 5kks,Torbjørn Kallevåg
-_b0m,Jacob Eng
+_bux,Jacob Eng
 54g6,Ivan Näsberg
 3uxp,Pål Alexander Kirkevold
 4j3h,Aleksander Melgalvis
 3nkt,Felix Schröter
 e8qx,Ole Sæter
-_afn,Amidou Diop
+_b9z,Amidou Diop
 e66t,Daniel Karlsbakk
 55i0,Samúel Fridjónsson
 32f1,Søren Reese
@@ -45,12 +45,12 @@ g030,Isak Helstad Amundsen
 ilt,Espen Ruud
 avfy,Adrian Pereira
 5ow9,Mikkel Maigaard
-_9st,Deyver Vega
+_an7,Deyver Vega
 36d7,Serge-Junior Ngouali
 3wkg,Bendik Bye
 d0e2,Akor Adams
 37qk,Hólmbert Aron Fridjónsson
-_9nb,Steffen Skålevik
+_ahp,Steffen Skålevik
 apm6,Hugo Vetlesen
 4brd,Ulrik Saltnes
 e2p5,Victor Boniface
@@ -65,11 +65,11 @@ c62i,Igoh Ogbu
 4h68,Amor Layouni
 asbe,Bilal Njie
 5kpd,Mats Haakenstad
-_b0n,Nenass
+_buy,Nenass
 45ou,Dario Canadjija
-_b0o,Amadou Diallo
+_buz,Amadou Diallo
 gv1y,Lars Markmanrud
-_afo,Quint Jansen
+_ba0,Quint Jansen
 7cpk,Magnus Grødem
 4s4y,Kevin Kabran
 6pc3,Niklas Sandberg
@@ -90,13 +90,13 @@ cg1d,Osame Sahraoui
 apm7,Ola Brynhildsen
 4xkt,Andreas Hopmark
 ez7k,Filip Jørgensen
-_at1,Keanin Ayer Boya
+_bnc,Keanin Ayer Boya
 7end,Carlo Holse
 h0wo,Abel Stensrud
 cvj0,August Mikkelsen
 5p74,Kristoffer Ødemarksbakken
 2x2e,Christoffer Aasbak
-_8t6,Jonatan Tollås
+_9kz,Jonatan Tollås
 8yyk,Mikael Ugland
 26ta,Mathias Wichmann
 b1af,Aral Şimşir
@@ -113,7 +113,7 @@ wel,Lars Christopher Vilsvik
 f7et,Ernest Boahene
 6m09,Nikolas Walstad
 516f,Martin Samuelsen
-_b0p,Youssef Chaib
+_bv0,Youssef Chaib
 iq0p,Vebjörn Hagen
 cge1,Bryan Fiabema
 40f8,Kristoffer Barmen
@@ -151,7 +151,7 @@ arry,Odin Bjørtuft
 csdr,Kobe Hernández-Foster
 9yd8,Brynjólfur Willumsson
 1ye6,Liridon Kalludra
-_b0q,Fredrik Flo
+_bv1,Fredrik Flo
 ed27,Dennis Gjengaar
 gqty,Lasse Nordås
 anh9,Nino Zugelj
@@ -216,7 +216,7 @@ hfbv,Sory Diarra
 6mqu,Frederik Børsting
 8nhm,Japhet Sery Larsen
 cl3q,Aune Heggebø
-_b0r,Fede Bikoro
+_bv2,Fede Bikoro
 81nv,Kristoffer Tønnessen
 58fz,Curtis Edwards
 bmvx,Kasper Høgh
@@ -258,7 +258,7 @@ kl6j,Jones El-Abdellaoui
 vs3,Steffen Hagen
 js9y,Faniel Tewelde
 h93c,Eskil Edh
-_b0s,Kaloyan Kostadinov
+_bv3,Kaloyan Kostadinov
 7ilm,Ole Erik Midtskogen
 isyj,Bjørn Martin Kristensen
 b556,Markus Karlsbakk

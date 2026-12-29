@@ -1,32 +1,32 @@
 7kh,Derlei
 ark,Liedson
 as4,Tonel
-_7fs,Szabolcs Gyano
+_7xa,Szabolcs Gyano
 mno,João Moutinho
 38c,Ricardo Quaresma
 bq7k,João Pinto
 49a,Ariza Makukula
 16n0,Ediglê
-_7q0,Dédé
+_89f,Dédé
 aql,Petit
-_7q1,Udochukwu Nwoko
+_89g,Udochukwu Nwoko
 j2j,Fajardo
-_7q2,Matheus
+_89h,Matheus
 13hi,Fernando
 yho,Paulão
 7l2,César Peixoto
-_6i6,Vandinho
+_6no,Vandinho
 a5s,Raúl Meireles
-_740,Kanu
-_743,Édson
+_7hy,Kanu
+_7i1,Édson
 jim,Marco Cadete
-_6i4,Marcelinho
+_6nm,Marcelinho
 17rr,Cardoso
-_7q3,Wagnão
+_89i,Wagnão
 17ta,Mateus Borges
-_636,João Paulo
+_67u,João Paulo
 dcc,Joeano
-_5ck,Marcelo Lipatín
+_5ea,Marcelo Lipatín
 _3j8,Paulinho
 men,Paulo Machado
 r73,Vieirinha
@@ -35,12 +35,12 @@ nkf,Alberto Rodríguez
 2a4,Roland Linz
 _498,Cristiano
 ad9,Sambégou Bangoura
-_5q7,Bruno
+_5tk,Bruno
 ze1,Óscar Cardozo
 _25x,Rui Costa
 _4ol,Tarik Sektioui
-_73x,Lisandro López
-_7g1,Elias
+_78o,Lisandro López
+_7xi,Elias
 mnq,Edinho
 pt4,Cristian Rodríguez
 2sq,Nuno Gomes
@@ -57,22 +57,22 @@ qjp,Milan Purovic
 hef,Nuno Diogo
 p4o,Pedro Geromel
 z1r,Fellype Gabriel
-_7g4,Cássio
-_7q4,Roncatto
+_7xl,Cássio
+_89j,Roncatto
 a7a,Tiago Gomes
 4sfy,Fernando Silva
 jdv,Hugo Morais
 b1x,Lito
 7fx,Marat Izmailov
 k90,Lucho González
-_63l,Cadú
-_7fp,Zé Pedro
-_7q5,Marcelão
+_689,Cadú
+_7x7,Zé Pedro
+_89k,Marcelão
 2z9k,Silas
 18rf,Gabriel Gómez
 u5t,Furtado
-_630,Renato Queirós
-_748,Anselmo
+_67o,Renato Queirós
+_7i6,Anselmo
 17ar,Rabiola
 _4qe,Auri
 2s1y,Luíz Carlos
@@ -89,11 +89,11 @@ hwf,Jorge Gonçalves
 fqa,Gladstone
 ytk,David Fleurival
 dc6,Jorge Ribeiro
-_7g6,Pitbull
+_7xn,Pitbull
 _29v,Maurício
-_74g,Juliano Spadacio
+_7ie,Juliano Spadacio
 udm,Juninho Arcanjo
-_586,Paulo César
+_5ab,Paulo César
 18mi,Maxi Pereira
 _3i4,Ricardo Silva
 _48u,Frechaut
@@ -102,21 +102,21 @@ _48u,Frechaut
 awn,Wênio
 a7i,Luisão
 a4y,Abel Ferreira
-_6sq,Wesley
+_731,Wesley
 a5z,Fary Faye
-_7q6,Siniša Radanović
-_7q7,Felipe Conceição
-_6zc,Weldon
+_89l,Siniša Radanović
+_89m,Felipe Conceição
+_7dm,Weldon
 jd9,Rúben Amorim
 _3jp,Toñito
-_633,Wender
+_67r,Wender
 y2y,Zé Vítor
 10ok,Elivélton
 z75,João Ribeiro
-_7q8,Miloš Pavlović
-_6od,Rafał Grzelak
-_73s,Bruno Fogaça
-_7q9,Cris
+_89n,Miloš Pavlović
+_6yv,Rafał Grzelak
+_7hr,Bruno Fogaça
+_89o,Cris
 hye,Diogo Valente
 c3y,Leandro Romagnoli
 q3r,Modou Sougou
@@ -134,30 +134,30 @@ eaz,Ernesto Farías
 dei,Albert Meyong
 lxqz,Alonso
 l2c,Rolando
-_63e,Nuno Laranjeiro
+_682,Nuno Laranjeiro
 2sl,Edgar
 qum,Vítor Moreno
-_7qa,Bosingwa
+_89p,Bosingwa
 1548,Marquinho
-_6ip,Ricardinho
+_6o6,Ricardinho
 18ut,Laionel
 18xg,Marinho
 19sr,Bruno Severino
-_7qb,Fabiano Oliveira
-_7qc,Charles Obi
+_89q,Fabiano Oliveira
+_89r,Charles Obi
 17xj,Robson
 ejq,Ricardo Chaves
-_7qd,Jaílson
+_89s,Jaílson
 a4g,Nuno Assis
 l5k,Harison
 vhi,Yves Desmarets
-_6th,Mariano González
-_73y,Marcinho
+_73r,Mariano González
+_7hw,Marcinho
 _3hz,Ferreira
-_5qf,Mendonça
+_5tr,Mendonça
 as7,Éder Bonfim
 2f7l,Zé Manuel
-_7qe,Kaká
+_89t,Kaká
 ta3,Mateus
 14pt,Willian
 erm,Marco Zoro
@@ -165,8 +165,8 @@ y2z,Serge N'Gal
 11r7,Sereno
 b1z,Luís Loureiro
 adj,Cândido Costa
-_7qf,Fabricio Lopes
-_7qg,Giancarlo
+_89u,Fabricio Lopes
+_89v,Giancarlo
 1im8,Ytalo
 xtx,Yannick Djaló
 pyo,Fábio Coentrão
@@ -176,19 +176,19 @@ jfb,Miguel Pedro
 3ly,Markus Berger
 13pa,Luis Aguiar
 11r1,Chico Silva
-_7qh,Fernando Cardozo
+_89w,Fernando Cardozo
 1ewu,Anderson Gomes
 1dvf,João Luiz
 w40,Mourtala Diakité
-_62w,Adriano
-_57n,Éder Gaucho
+_67k,Adriano
+_59s,Éder Gaucho
 _3ix,Castanheira
 _3is,Delfim
 a5a,João Tomás
 18q2,Ivan Santos
 mkh,Rodrigo Tiuí
-_5qp,Alan
-_7qi,Andrezinho
+_5u1,Alan
+_89x,Andrezinho
 
 20070817,263,286,0,25,,0;0,44,,1;0,67,,2;1,82,,3;0,89,,4
 20070818,264,262,1,33,,5;0,48,,6;1,83,,5

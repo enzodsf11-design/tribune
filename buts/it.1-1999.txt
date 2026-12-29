@@ -14,7 +14,7 @@ gio,Cristiano Lucarelli
 _vu,Giovanni Stroppa
 _3cx,Diego López
 4ih,Simone Inzaghi
-2sj6,Fabian Alberto Oneill Dominguez
+2sj6,Fabian Oneill
 5qg,Paolo Poggi
 _3ec,Tomas Locatelli
 3fl4,Aldo Firicano

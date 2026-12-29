@@ -15,10 +15,10 @@ a317,Jorris Romil
 8rpd,Teddy Teuma
 7zl5,Florian Ayé
 3o9c,Gaëtan Courtet
-_a64,Pereira
+_b0g,Pereira
 7kos,Gaëtan Perrin
 4mf0,Grégory Berthier
-_6ry,Hameur Bouazza
+_72a,Hameur Bouazza
 7dvk,Rayan Raveloson
 3nl3,Romain Bayard
 29bs,Romain Grange
@@ -34,7 +34,7 @@ k1k,Karim Ziani
 8hnn,Aly Ndom
 5uat,Tony Mauricio
 3qhs,Rémy Dugimont
-_9aq,Alassane N'Diaye
+_a54,Alassane N'Diaye
 4xn1,Christian Kouakou
 43b,Souleymane Camara
 8f3e,Casimir Ninga
@@ -55,7 +55,7 @@ s5w,Ola Toivonen
 efi,Julien Ielsch
 37b8,Saliou Ciss
 5o53,Baptiste Guillaume
-_a65,Patrik Eler
+_b0h,Patrik Eler
 awp8,Malaly Dembélé
 1hks,Mateo Pavlovic
 1pv1,Frédéric Sammaritano

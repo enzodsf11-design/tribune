@@ -9,7 +9,7 @@ mdq,Ross McCormack
 1288,Cleveland Taylor
 h3m,Neill Collins
 2bb,Chris Iwelumo
-_750,Sylvain Ebanks-Blake
+_7iy,Sylvain Ebanks-Blake
 1wz7,Michael Rankine
 w72,Michael Coulson
 a7s,Chris Brown
@@ -33,14 +33,14 @@ a8q,Dean Bowditch
 1g0l,Andy Fleming
 cus,Alex Baptiste
 3j5d,Jordan Slew
-16qd,Jean Yves Mvoto
+16qd,Jean Yves Mvoto Owono
 ch5,Jermaine Johnson
 czo,Christopher James Ogrady
 28cc,Michail Antonio
 534l,Jack King
 w7g,Nicky Wroe
 lzf,Dexter Blackstock
-_7s1,Jonathan Nurse
+_8bd,Jonathan Nurse
 atx,Marlon King
 2o6,Steven Caldwell
 35i,Darren Ambrose
@@ -103,7 +103,7 @@ ceo,Mark Roberts
 12uy,Fabian Delph
 1bic,Chris Herd
 a7r,Darren Bent
-_7f9,Robbie Williams
+_7wr,Robbie Williams
 250u,Cody McDonald
 j0d,Jonathan Spector
 15p5,Carl Baker
@@ -167,7 +167,7 @@ pnk,Billy Clarke
 1r41,Tadanari Lee
 1286,Billy Sharp
 1117,Jason Puncheon
-_98y,Michael Thalassitis
+_a3d,Michael Thalassitis
 3o4i,Ben Reeves
 pyf,Kevin Mirallas
 2sk,Leon Osman
@@ -256,7 +256,7 @@ gl4,Brett Holman
 12cd,Andreas Weimann
 1bif,Eric Lichaj
 10wv,Seb Hines
-_98z,J. Thomas
+_a3e,J. Thomas
 sez,Branislav Ivanovic
 2fv,Frank Lampard
 x97,Rory McArdle

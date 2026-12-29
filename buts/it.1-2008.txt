@@ -1,5 +1,5 @@
 4nj,Antonio Di Natale
-_6kj,Mark Bresciano
+_6pz,Mark Bresciano
 eox,Gökhan Inler
 2nz,Zlatan Ibrahimović
 h1c,Gennaro Delvecchio
@@ -12,7 +12,7 @@ ts1,Marek Hamsik
 2s3,Pavel Nedved
 4ja,Alberto Gilardino
 d1i,Alessandro Rosina
-_7hf,Paolo Zanetti
+_7yv,Paolo Zanetti
 fzq,Rolando Bianchi
 4ij,Bernardo Corradi
 f03,Michele Marcolini
@@ -38,7 +38,7 @@ j3mf,José Castillo
 h6k,Emanuele Calaiò
 1mye,Abdelkader Ghezzal
 37a,Nicola Amoruso
-_5ge,Marco Di Loreto
+_5i4,Marco Di Loreto
 4l0,Christian Panucci
 4ki,Simone Perrotta
 vvj,Michele Paolucci
@@ -47,10 +47,10 @@ vvj,Michele Paolucci
 szv,Alexandre Pato
 2li,Kaká
 2zyr,Matías Pisano
-_7he,Maicon
+_7yu,Maicon
 hvf,Elvis Abbruscato
-_685,Daniele Franceschini
-_6te,Antonio Langella
+_6cp,Daniele Franceschini
+_73o,Antonio Langella
 ir6,Daniele Ficagna
 4l6,Cesare Bovo
 4mu,Julio Cruz
@@ -69,7 +69,7 @@ ntl,Germán Denis
 h88,Fabio Quagliarella
 gu6,Houssine Kharja
 4yk,Guillermo Giacomazzi
-_5kg,Adriano
+_5m5,Adriano
 7lm,Vangelis Moras
 gqs,Simone Tiribocchi
 4ih,Simone Inzaghi
@@ -96,13 +96,13 @@ gxb,Andrea Mantovani
 hln,Ferreira Pinto
 57i,Maurizio Domizzi
 v75,Alexis Sánchez
-_7qu,Jorge Martínez
+_8a9,Jorge Martínez
 4li,Francesco Totti
 _26a,Claudio Bellucci
 h1e,Michele Fini
-_6tn,Fábio Simplício
+_73x,Fábio Simplício
 gqt,Simone Vergassola
-_5fu,Roberto Stellone
+_5hk,Roberto Stellone
 5v6,Thiago Motta
 h1y,Paolo Bianco
 4ko,Sergio Pellissier
@@ -113,10 +113,10 @@ _3dh,Francesco Cozza
 cg9,Franco Brienza
 4gc,Iván Córdoba
 fzu,Daniele Conti
-_5gf,Jeda
+_5i5,Jeda
 11p7,Simon Kjær
-_7qx,Cicinho
-_6na,Jürgen Säumel
+_8ac,Cicinho
+_6tu,Jürgen Säumel
 gqi,Daniele Mannini
 rf5,Felipe Melo
 4k0,Vincenzo Iaquinta
@@ -201,18 +201,18 @@ czg,Alessandro Potenza
 2mq,Hernán Crespo
 4gx,Giovanni Pasquale
 i13,Alessio Sestu
-_5g0,Emiliano Bonazzoli
+_5hq,Emiliano Bonazzoli
 d8a,Stephen Makinwa
-_53l,Lukáš Jarolím
+_55t,Lukáš Jarolím
 g6u,Massimo Mutarelli
 5y,Hasan Salihamidzic
 4or,Erjon Bogdani
-_7z4,Nicholas Sebastian Frey
+_8km,Nicholas Sebastian Frey
 4hl,Andrea Pirlo
 g05,Simone Loria
 5h9,Paolo Sammarco
 4t5,Luciano
-_5fw,Massimo Marazzina
+_5hm,Massimo Marazzina
 zko,Stevan Jovetić
 xqi,Mauricio Isla
 58p,Angelo Palombo
@@ -221,7 +221,7 @@ hys,Manuel Pasqual
 nlk,Juan Manuel Vargas
 1f7c,Daniele Ragatzu
 gqo,Daniele Portanova
-_6tf,Ivan Franceschini
+_73p,Ivan Franceschini
 7l8,Dimitrios Papadopoulos
 rkv,Fabio Ceravolo
 1d0r,Kwadwo Asamoah
@@ -235,12 +235,12 @@ d0p,Claudio Terzi
 uqc,Antonino Barillà
 hht,Emil Hallfredsson
 4gn,Cristiano Zanetti
-_5kk,Axel Konan
+_5m9,Axel Konan
 gt2,Hugo Campagnaro
 73xp,Gianmarco Tedesco
-_5kp,Piá
+_5me,Piá
 n4a,Daniele Dessena
-_5gc,Andrea Zanchetta
+_5i2,Andrea Zanchetta
 59s,Luciano Zauri
 qi0,Cristian Zapata
 ken,Maximiliano Pellegrino

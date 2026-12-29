@@ -21,14 +21,14 @@ _9u,Oliver Freund
 e7g,Christophe Lauwers
 _41w,Jürgen Saler
 _3nd,Helgi Kolviðsson
-_5mj,Roman Stary
-_5mk,Stanko Bubalo
+_5o8,Roman Stary
+_5o9,Stanko Bubalo
 _4fq,György Korsos
 _3ng,George Datoru
 _4y9,Muhammet Akagündüz
 _af,Hannes Reinmayr
 2ub,Ivica Vastić
-_5ml,Mario Prišč
+_5oa,Mario Prišč
 _1u2,Heiko Laeßig
 26p,Kliton Bozgo
 _3n0,Manfred Rothbauer
@@ -42,7 +42,7 @@ _1ks,Alfred Hörtnagl
 _2f8,Gerald Strafner
 _4g2,Charles Amoah
 _1k9,Michael Hatz
-_5cz,Vladimír Janočko
+_5ep,Vladimír Janočko
 _1kw,Peter Stöger
 2cp,Axel Lawarée
 _2f2,Richard Kitzbichler
@@ -62,8 +62,8 @@ _7q,Pascal Thüler
 2d3,Alain Masudi
 _2ew,Herwig Drechsel
 _4yd,Juan Cárcamo
-_5mm,Michael Vonbrül
-_5mn,Heimo Vorderegger
+_5ob,Michael Vonbrül
+_5oc,Heimo Vorderegger
 297,Andreas Ivanschitz
 _1kq,Markus Scharrer
 29h,Florian Sturm
@@ -71,13 +71,13 @@ _1ju,Thomas Zingler
 _z7,Nikola Milinković
 _2yc,René Aufhauser
 _4ys,Markus Kiesenebner
-_5mo,Almedin Hota
+_5od,Almedin Hota
 2a4,Roland Linz
 _14n,Walter Kogler
-_5mp,Mario Bazina
-_5mq,Goran Tomić
-_5mr,Jürgen Friedl
-_5ms,Éric Akoto
+_5oe,Mario Bazina
+_5of,Goran Tomić
+_5og,Jürgen Friedl
+_5oh,Éric Akoto
 _2xt,Boban Dmitrović
 2ck,Oliver Mattle
 g3l,Lars Winde
@@ -97,8 +97,8 @@ _4fr,Skelley Adu Tutu
 _4yh,Robert Früstük
 _2sp,Sigurd Rushfeldt
 _1m1,Stefan Marasek
-_5mt,Wolfgang Stockinger
-_5mu,David Mujiri
+_5oi,Wolfgang Stockinger
+_5oj,David Mujiri
 _1lq,Jürgen Panis
 _1l4,Zoran Barišić
 8ta9,Michael Wagner
@@ -114,7 +114,7 @@ _3v4,Dennis Ibrahim
 2a1,Paul Scharner
 2cu,Robert Golemac
 _2fb,Klaus Rohseano
-_5mv,Christian Sablatnig
+_5ok,Christian Sablatnig
 4vg,Manuel Ortlechner
 _2di,Thomas Sobotzik
 3v5,Roland Kollmann
@@ -123,7 +123,7 @@ _dw,Andreas Herzog
 _1jd,Hans Kogler
 _42i,Jürgen Pichorner
 _2xv,Ewald Brenner
-_5mw,Gregor Pötscher
+_5ol,Gregor Pötscher
 _4yp,Thomas Eller
 _4yz,Harald Suchard
 _41v,Thomas Hickersberger
@@ -131,14 +131,14 @@ _2yg,Wolfgang Hopfer
 _3p5,Andrej Panadić
 _2y1,René Wagner
 _1jt,Herbert Grassler
-_5mx,Patrick Wunderbaldinger
+_5om,Patrick Wunderbaldinger
 26i,Markus Katzer
 _2f9,Günter Schießwald
 _2eq,Roman Mählich
-_5my,Milan Oraze
+_5on,Milan Oraze
 _4yr,Peter Hlinka
-_5mz,Martin Pregelj
-_5n0,Mario Konrad
+_5oo,Martin Pregelj
+_5op,Mario Konrad
 
 20010710,1031,1015,1,4,,0;1,21,,1
 20010711,344,343,1,43,c,2;0,53,,3;0,57,,4;0,63,c,5

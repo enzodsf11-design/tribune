@@ -202,7 +202,7 @@ av5,Ben Watson
 rg3,José Enrique
 nfv,Kaspars Gorkss
 1pij,Sean Morrison
-_92j,José Bosingwa
+_9xk,José Bosingwa
 12cd,Andreas Weimann
 nop,Ron Vlaar
 od7,Adam Johnson
@@ -221,7 +221,7 @@ acy,Nicky Shorey
 18d8,César Azpilicueta
 csg,Carlos Cuéllar
 so5,Stéphane Sessègnon
-32z,Gary Paul Oneil
+32z,Gary Oneil
 2ofr,Bryan Oviedo
 q73,Sébastien Bassong
 cah,Jamie Mackie

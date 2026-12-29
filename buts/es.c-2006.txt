@@ -1,37 +1,37 @@
 mf9,Javi Baraja
 _2cd,Turiel
 18t8,Piti
-_773,N.
+_7kx,N.
 _4ax,Serrano
-_7ia,Goiria
-_7ib,Mauricio Romero
-_754,Wesley
+_7yx,Goiria
+_7yy,Mauricio Romero
+_7j2,Wesley
 13pu,Mikel Rico
-_7ic,Lezaun
-_7id,Ángel Sánchez
+_7yz,Lezaun
+_7z0,Ángel Sánchez
 1itg,Alberto Merino
 mii,Nino
-_5bz,Gabilondo
+_5e4,Gabilondo
 k9j,Maxi López
 ref,Fabián Estoyanoff
-_7ie,Diego Torres
+_7z1,Diego Torres
 66e,Luis García
 mfy,Álvaro Antón
 tgx,Iñigo Díaz de Cerio
 _zo,Salva
-_7if,Ernesto
+_7z2,Ernesto
 _4en,Valcarce
-_7ig,Perico Pinazo
+_7z3,Perico Pinazo
 cto,Pablo Redondo
-_5b0,Pachón
+_5d5,Pachón
 1b3g,Juanlu Hens
 2np,Andres Nicolas Dalessandro
 52h,Nihat Kahveci
 2mo,Diego Forlán
-_751,Kepa
+_7iz,Kepa
 2g8,Eidur Gudjohnsen
-_7ih,Tarradellas
-_7ii,Ocaña
+_7z4,Tarradellas
+_7z5,Ocaña
 mgr,Igor Angulo
 4lm,Antonio Cassano
 1iqe,Nolito
@@ -54,13 +54,13 @@ f7g,Boško Janković
 5w4,Fran Yeste
 rf8,Víctor Casadesús
 cst,Pierre Webó
-_5og,Bernardo Romeo
+_5rt,Bernardo Romeo
 qwm,Roberto Soldado
 5ym,Josetxo
 12s,Ewerthon
-_6ar,Cristian Álvarez
+_6ez,Cristian Álvarez
 2z3n,Francisco Portillo
-_7ij,Óscar Sánchez
+_7z6,Óscar Sánchez
 st5,Mario Suárez
 2f7,David Beckham
 _3c0,Ronaldo
@@ -80,12 +80,12 @@ _4f0,Llorente
 13wk,Wellington Paulista
 j9mk,Arthur
 up3,Alejandro Alfaro
-_65y,Cubillo
+_6ai,Cubillo
 2us,Frédéric Kanouté
 bx8,Raúl Albiol
 hyv,Nacho
-_5by,Güiza
-_5iu,Casquero
+_5e3,Güiza
+_5kk,Casquero
 jbyw,Sergio González
 5yz,Patxi Puñal
 ik0,Bratislav Ristic

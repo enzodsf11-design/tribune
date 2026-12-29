@@ -92,7 +92,7 @@ _4km,Cato Guntveit
 32m,Paul Lambert
 _qe,Regi Blinker
 9wl,John Paul McBride
-8vc,John Thomas Oneil
+8vc,John Oneil
 _30k,Paul Wright
 57dl,Andy Smith
 _4kn,Hicham Zerouali

@@ -72,7 +72,7 @@ ocg,Scott Sinclair
 94jr,Tom Bayliss
 4veb,Luke Leahy
 cvmy,Manny Duku
-_a8e,L. James
+_b2q,L. James
 e8sl,Armando Dobra
 7x5n,Liam Mandeville
 n36t,Danny Waldron
@@ -295,7 +295,7 @@ bg29,Alexis Mac Allister
 79te,Deniz Undav
 4hfg,Solly March
 eate,Kelvin Abrefa
-_8b3,S. Hutchinson
+_90b,S. Hutchinson
 ss8,Shane Long
 79r7,Tom McIntyre
 7khn,Dennis Adeniran

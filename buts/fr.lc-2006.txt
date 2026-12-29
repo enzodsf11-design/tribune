@@ -1,12 +1,12 @@
-_6kp,Fernando Menegazzo
+_6q5,Fernando Menegazzo
 47p,Florent Malouda
-_6yz,Moncef Zerka
+_7da,Moncef Zerka
 44t,Sidney Govou
 10v,Alou Diarra
 5dm,Cédric Fauré
-_7kj,Mamadou Samassa
-_6zb,Grafite
-_7kk,Michael Isabey
+_815,Mamadou Samassa
+_7dl,Grafite
+_816,Michael Isabey
 q6u,Florian Marange
 45i,Jean-Claude Darcheville
 _43b,David Jemmali

@@ -36,7 +36,7 @@ _1vx,Duncan Ferguson
 _1w3,Alf-Inge Håland
 2ez,Kevin Phillips
 _3rf,Carl Cort
-_594,Daniel Cordone
+_5b9,Daniel Cordone
 _30o,Stephen Glass
 _4ct,Seth Johnson
 2jl,Craig Bellamy
@@ -61,7 +61,7 @@ _1za,Taher El-Khalej
 _14c,Luc Nilis
 2fm,Marcel Desailly
 _1w1,Stephen Howey
-_595,Gerard Wiekens
+_5ba,Gerard Wiekens
 2qd,Quinton Fortune
 2m8,Teddy Sheringham
 2j4,Julio Arca
@@ -90,7 +90,7 @@ _n7,Steve Watson
 _465,Claus Jensen
 2gu,Sol Campbell
 2gk,Sylvain Wiltord
-_596,Paolo Vernazza
+_5bb,Paolo Vernazza
 2yo,Mustapha Hadji
 2w0,Gareth Southgate
 2qf,Nicky Butt
@@ -115,13 +115,13 @@ _u1,Dennis Bergkamp
 2iw,David Unsworth
 2ia,Paul Merson
 2kj,Alan Wright
-_597,Chris Riggott
+_5bc,Chris Riggott
 5z1,John Aloisi
 _28i,John McGreal
 _42y,Mark Viduka
 _2pe,Chris Perry
 _ub,Dan Petrescu
-_598,Sander Westerveld
+_5bd,Sander Westerveld
 2g8,Eidur Gudjohnsen
 _1w8,Jason Dodd
 _3rj,Michael Ball
@@ -133,7 +133,7 @@ ai7,David Wetherall
 31e,Jamie Clapham
 2z9,Mathias Svensson
 2hj,Dwight Yorke
-_599,Matty Jones
+_5be,Matty Jones
 2oc,Kevin Campbell
 2gh,Robert Pirès
 2hv,Rio Ferdinand
@@ -231,10 +231,10 @@ _3ri,Lee Carsley
 ae7,Youl Mawéné
 _me,Craig Burley
 2x5,Scott Parker
-_59a,Christian Bassedas
+_5bf,Christian Bassedas
 2f5,Jesper Grønkjær
 2zf,Colin Cooper
-_59b,Idan Tal
+_5bg,Idan Tal
 2hw,Darius Vassell
 _364,Gary Rowett
 31b,Steve Vickers
@@ -252,10 +252,10 @@ _3ea,Niclas Alexandersson
 ucu,Andy Todd
 3a3,Callum Davidson
 2i1,Harry Kewell
-_59c,Jeff Whitley
+_5bh,Jeff Whitley
 2k0,David Weir
 34o,Simon Davies
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 2t5,Stephen Clemence
 18g,Thórdur Gudjónsson
 adc,Paul Boertien

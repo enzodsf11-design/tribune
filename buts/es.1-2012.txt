@@ -131,7 +131,7 @@ yzb,Alberto Bueno
 1tsa,Mikel Balenziaga
 jlv,Javier Arizmendi
 19tb,David Zurutuza
-_8qn,José Ángel
+_9ig,José Ángel
 5rg,José Javier Barkero
 4gy,Obafemi Martins
 24vk,Cicinho
@@ -187,7 +187,7 @@ llk,Luka Modrić
 2ab,Martín Demichelis
 l6l,Diego Colotto
 13dy,Héctor Moreno
-_8do,C. Valeron
+_92t,C. Valeron
 1d5b,Dani Benítez
 2prw,Paco Alcácer
 407f,Álex Martínez
@@ -258,7 +258,7 @@ tj2,Sergio Sánchez
 9g9,Éver Banega
 1an0,Thiago Alcántara
 cb3,Dani Alves
-_9ad,Illarra
+_a4s,Illarra
 38h0,Recio
 61t,Carlos Aranda
 3h0t,Javier Manquillo

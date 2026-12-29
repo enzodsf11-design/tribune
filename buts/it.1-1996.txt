@@ -196,7 +196,7 @@ _3e5,Fabio Petruzzi
 4oj,Alessandro Pierini
 _3e6,Giovanni Cornacchini
 4h7,Paolo Maldini
-2sj6,Fabian Alberto Oneill Dominguez
+2sj6,Fabian Oneill
 _3e7,Massimo Minetti
 57g,Mirko Conte
 _3e8,Filippo Galli

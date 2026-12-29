@@ -277,7 +277,7 @@ ak4a,Henok Teklab
 9pmp,Koen Kostons
 bnu2,Óscar Gil
 v8e,Roman Neustädter
-_bdg,Kiki
+_c7r,Kiki
 arj3,Michel-Ange Balikwisha
 8w8r,Koki Machida
 e1e2,Bram Lagae
@@ -298,7 +298,7 @@ j0qx,Kadan Young
 hktu,Check Keita
 bvrt,Apostolos Konstantopoulos
 7h3o,Leonardo Lopes
-_bdh,M. Soumah
+_c7s,M. Soumah
 iiya,Alexandre Stanic
 8ne8,Stephen Welsh
 

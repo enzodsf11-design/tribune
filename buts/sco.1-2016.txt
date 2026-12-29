@@ -41,7 +41,7 @@ are,Steven MacLean
 3spt,Souleymane Coulibaly
 5162,Darren Lyon
 en3,Alexandre Dacol
-2okm,Michael Ohalloran
+2okm,Michael Francis Ohalloran
 6g18,Kieran Tierney
 414d,Ryan Christie
 1gpt,Niall McGinn

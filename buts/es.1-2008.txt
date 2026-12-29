@@ -19,19 +19,19 @@ eq2,Luís Fabiano
 1iw4,Juanjo
 y23,Juan Albín
 18lb,Diego Castro
-_5iu,Casquero
+_5kk,Casquero
 ldd,Mario
 llv,Lionel Messi
 152v,Jonathan Pereira
 hu2,Ángel Vivar Dorado
 mf9,Javi Baraja
 kdb,Sergio Agüero
-_6sa,Moreno
-_6ah,Guti
+_72l,Moreno
+_6eq,Guti
 5rg,José Javier Barkero
 u7l,Gonzalo Higuaín
 38g,Rafael van der Vaart
-_7yp,Cisma
+_8k8,Cisma
 65l,Mate Bilic
 4yc,Javier Chevantón
 2us,Frédéric Kanouté
@@ -49,12 +49,12 @@ c70,Andoni Iraola
 req,Rubén de la Red
 5vb,Xavi
 3a9,Samuel Etoo
-_7yq,Maldonado
+_8k9,Maldonado
 5v4,Andrés Iniesta
 mi7,Gorka Brit
 5rs,Joseba Llorente
 3d4,Arjen Robben
-_7yr,Kike Mateo
+_8ka,Kike Mateo
 bx8,Raúl Albiol
 1frg,Fabián Monzón
 4tyu,José Mari
@@ -69,7 +69,7 @@ nnu,Haris Medunjanin
 2rvo,David López
 4ab,Gabriel Heinze
 642,Sergio García
-_6c1,Coro
+_6g9,Coro
 2h3,Thierry Henry
 eqo,Giuseppe Rossi
 4fv,Emiliano Moretti
@@ -81,14 +81,14 @@ o5w,Varela
 y09,Adrián González
 13sz,Pedro León
 28o,Rafa Márquez
-_6af,Maximiliano Rodríguez
+_6eo,Maximiliano Rodríguez
 llu,Damià Abella
 ffi,Gonzalo Rodríguez
 63f,Raúl Tamudo
-_75g,Renato
-_6c7,Adriano
+_7je,Renato
+_6gf,Adriano
 xyz,Ikechukwu Uche
-_7ys,Chico
+_8kb,Chico
 xza,Carmelo
 18l5,Roberto Canella
 csz,Juan Valera
@@ -96,8 +96,8 @@ cyf,Manuel Fernandes
 ay8,Eliseu
 f1r,Nabil Baha
 606,Duda
-_7l5,Simão
-_75a,Damiá
+_81q,Simão
+_7j8,Damiá
 l6u,Mariano Pavone
 5f0,Achille Emaná
 ns9,Marco Ruben
@@ -121,13 +121,13 @@ hee,Weligton
 htq,Riki
 cb8,Jesús Navas
 mhn,Jonathan Sesma
-_6al,Néstor Canobbio
+_6eu,Néstor Canobbio
 1b3e,Asier Goiria
 18ma,Luis Morán
 18rh,Apoño
 _4f0,Llorente
 ftm,Andrés Guardado
-_7ld,Cléber Santana
+_81y,Cléber Santana
 k3z,Juan Arango
 3otb,Tyronne
 60j,Juanito
@@ -144,9 +144,9 @@ ayc,Hélder Rosário
 48e,Seydou Keita
 apc,Zé Castro
 llx,Joan Verdú
-_7ga,Javi Martínez
+_7xr,Javi Martínez
 k42,Iván Ramis
-_7yt,Josemi
+_8kc,Josemi
 5xn,Walter Pandiani
 qbo,Krisztián Vadócz
 kcl,Óscar Serrano
@@ -160,7 +160,7 @@ _111,Luque
 5xe,Ariel Ibagaza
 y01,Esteban Granero
 bxh,Jaime Gavilán
-_7yu,Sebastián Eguren
+_85n,Sebastián Eguren
 c74,Romaric
 u22,Fernando Gago
 o8x,Omar Bravo
@@ -176,14 +176,14 @@ g4p,Esteban Solari
 jlw,Pedro López
 rqb,Ezequiel Garay
 nkz,Santiago Acasiete
-_66d,Valdo
+_6ax,Valdo
 65r,Cani
-_7l3,Sergio González
+_81o,Sergio González
 62j,Rodolfo Bodipo
 6ut,Jaroslav Plasil
 5ti,Juanfran
 k7q,Héctor Font
-_75c,Valera
+_7ja,Valera
 61t,Carlos Aranda
 a3n,Yaya Touré
 rem,David Silva
@@ -191,27 +191,27 @@ f81,Nikola Zigic
 64p,Miguel Ángel Corona
 _2c6,Aitor
 9nd,Fabricio Fuentes
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 l73,Diego Capel
 cxtm,Antonio López
 1800,Koikili
-_7yv,Domínguez
+_8kd,Domínguez
 52x,Kalu Uche
 vup,Nicolás Pareja
 jpx,Sergio Ramos
-_663,Aranda
-_5bz,Gabilondo
+_6an,Aranda
+_5e4,Gabilondo
 5t7,Fernando Morientes
 _4ex,Capdevila
 bxl,Xisco Muñoz
-_6si,Luis Prieto
-_7yw,Jorge
+_72t,Luis Prieto
+_8ke,Jorge
 mf4,César Navas
 cb7,Josep Lluís Martí
 18n0,Joseba del Olmo
 15ut,Markel Susaeta
 gs6,Mark González
-_6ai,Ricardo Oliveira
+_6er,Ricardo Oliveira
 13sv,Iván Alonso
 5w1,Pablo Orbaiz
 2ul,Salva Ballesta
@@ -221,31 +221,31 @@ c4l,Melli
 yc5,Marcelo
 13rk,Albert Crusat
 679,Iván de la Peña
-_7yx,Piscu
+_8kf,Piscu
 ki6,Masoud Shojaei
 16ql,Pedro Oldoni
 hyv,Nacho
 5rj,Igor Gabilondo
 5uc,Carlos Marchena
-_7yy,Joffre Guerrón
+_8kg,Joffre Guerrón
 3jbo,José Rodríguez
 1eby,Sergio Busquets
 19x2,Jesús Berrocal
-_65s,Arzu
+_6ac,Arzu
 mc3,Gonzalo Castro
-_5kx,Camuñas
-_7l4,Pablo Hernández
+_5mm,Camuñas
+_81p,Pablo Hernández
 t9a,Matías Fernández
-_7yz,Javier Venta
+_8kh,Javier Venta
 1b9h,José Callejón
 _2bo,De la Peña
 z9x,Nenê
 5tv,Peter Luccin
 1vhp,Cote
 ygz,Bojan Krkic
-_7z0,Fabian Canobbio
+_8ki,Fabian Canobbio
 yyu,Cristian Maidana
-_5it,Capi
+_5kj,Capi
 13rv,Mané
 69g,Pablo Ibáñez
 25xz,Lassad Nouioui
@@ -253,23 +253,23 @@ pxy,Laszlo Sepsi
 324o,Callum Morris
 5vj,Aitor Ocio
 _3cb,Sergio Fernández
-_5b8,Edu
+_5dd,Edu
 9g9,Éver Banega
 xy8,Pablo Álvarez
-_7z1,Xavi Hernandez
+_8kj,Xavi Hernandez
 2r9,Julien Escudé
 1jfk,Gaizka Toquero
 119i,Bolaño
 epd,Hedwiges Maduro
 65x,Fernando Soriano
-_7z2,Pinillos
+_8kk,Pinillos
 52h,Nihat Kahveci
 13wh,Sisi González
 5uy,Carles Puyol
 em8,Gerard Piqué
-_6sh,Navarro
+_72s,Navarro
 _4l7,Ersen Martin
-_7z3,Nieto
+_8kl,Nieto
 mho,Gerard Autet
 1j7r,Xabi Etxeita
 16fc,Diego Perotti

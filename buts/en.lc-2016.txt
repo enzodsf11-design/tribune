@@ -1,7 +1,7 @@
 3x2y,Josh Scowen
 te3,Adam Hammill
 2lk6,Adam Davies
-180t,John Joseph Otoole
+180t,John Joe Otoole
 742,Matthew Taylor
 1nuq,Liam Sercombe
 11vw,Joe Skarz
@@ -48,12 +48,12 @@ axu,David Vaughan
 13vi,Chris Whelpdale
 27un,Dean Parrett
 3zz9,Tom Nichols
-_9yg,H. White
+_ast,H. White
 2wb6,Paul Taylor
 28mn,Lyle Taylor
 3teb,Stephen McLaughlin
 250u,Cody McDonald
-_9yh,B. Knott
+_asu,B. Knott
 lkx,Jay Emmanuel-Thomas
 6528,Tahvon Campbell
 6zpy,Ryan Hedges
@@ -63,7 +63,7 @@ lkx,Jay Emmanuel-Thomas
 4knq,Cole Stockton
 wge,Greg Halford
 3w1h,Jack Dunn
-_9yi,L. Conlan
+_asv,L. Conlan
 7j19,Jerry Yates
 351a,Anthony Forde
 2rgv,Tom Thorpe
@@ -86,7 +86,7 @@ ogi,Anthony Grant
 2oz9,Luke Berry
 rgj,Anthony Stokes
 3xbz,Darragh Lenihan
-_9yj,Mitchell Rose
+_asw,Mitchell Rose
 43jq,James Baxendale
 2k11,Shane Duffy
 b8u,Craig Conway
@@ -100,7 +100,7 @@ qi2,Louis Dodds
 1gpz,Jay O'Shea
 90m,Ian Henderson
 7bsq,Andy Cannon
-_9yk,D. McDermott
+_asx,D. McDermott
 2orl,Nathaniel Méndez-Laing
 pu3,Calvin Andrew
 38br,Harry Pell
@@ -112,24 +112,24 @@ pu3,Calvin Andrew
 4lq0,Paul McCallum
 sx8,Dean Cox
 2lym,Marlon Jackson
-_9yl,S. Rigg
+_asy,S. Rigg
 ykf,Mark Randall
 a8q,Dean Bowditch
 7ctp,Ben Tilney
-_946,George Williams
+_9ym,George Williams
 2blu,Jordan Ayew
 58hu,Jake Gray
 58j6,Pelly Ruddock Mpanzu
 3l29,Cameron McGeehan
 2rlp,Jores Okore
 2dot,Yeni Ngbakoto
-_9x7,C. Washington
-_9ym,Jordan Stewart
+_ark,C. Washington
+_asz,Jordan Stewart
 5crb,Conor Washington
 1mw6,Tjaronn Chery
 8a89,James Brophy
 4k0v,Callum Reilly
-_9wy,S. Beavon
+_arb,S. Beavon
 11sa,Tom Pope
 2ac4,Danny Mayor
 28l5,Stuart Beavon
@@ -214,7 +214,7 @@ r5l,Kevin Doyle
 2pe9,Tom Naylor
 10bu,Daniel Sturridge
 2kl,James Milner
-_9yn,Jake Taylor
+_at0,Jake Taylor
 1zvd,Adama Diomande
 7c4,Shaun Maloney
 hg6,Robert Snodgrass
@@ -237,7 +237,7 @@ q7f,David Nugent
 3t87,Adnan Januzaj
 27wt,Wahbi Khazri
 lpo,Max Gradel
-_91j,R. Edwards
+_9wm,R. Edwards
 ni0,Marc Wilson
 2lo3,Matty Pearson
 1v96,Simon Makienok

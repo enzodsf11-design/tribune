@@ -1,44 +1,44 @@
 mpz,Hamdi Salihi
 158c,Atdhe Nuhiu
-_6dc,Thomas Burgstaller
-_8jl,Thomas Reifeltshammer
+_6hk,Thomas Burgstaller
+_9bi,Thomas Reifeltshammer
 19j5,Jörg Siebenhandl
-_6d6,Michael Mörz
+_6he,Michael Mörz
 csq,Tomas Simkovic
 5vx,Carlos Merino
 vx1,Julius Perstaller
 k58,Miran Burgic
-_7to,Marc Sand
+_8d0,Marc Sand
 2kr1,Michael Gregoritsch
 14bx,Jakob Jantscher
 1kok,Alan
 5q0,Roman Kienast
 m82,Patrick Bürger
 1790,Manuel Seidl
-_6df,Samir Muratović
+_6hn,Samir Muratović
 265,Patrik Jezek
-_6qd,Michal Ordoš
+_70r,Michal Ordoš
 z1n,Christopher Drazan
 _4yr,Peter Hlinka
-_8vy,Casanova
+_9r6,Casanova
 obe,Markus Suttner
-_8vz,Benjamin Sulimani
-_8w0,René Seebacher
+_9r7,Benjamin Sulimani
+_9r8,René Seebacher
 ux9,Danijel Micic
-_7ti,Markus Felfernig
-_7lp,Haris Bukva
+_8cu,Markus Felfernig
+_82a,Haris Bukva
 7h8,Tomas Jun
 2a4,Roland Linz
-_8w1,Issiaka Ouédraogo
+_9r9,Issiaka Ouédraogo
 eg7,Alexander Pöllhuber
 127a,Daniel Drescher
-_8w2,Leonardo
+_9of,Leonardo
 r2e,Maximilian Karner
 281,Florian Mader
 13wi,Iñaki Bea
-_6xd,Emin Sulimani
-_8w3,Rene Felix
-_8jk,Thomas Helly
+_78x,Emin Sulimani
+_9ra,Rene Felix
+_9bh,Thomas Helly
 298,Roman Wallner
 yk3,Nacer Barazite
 nxb,Zlatko Junuzovic
@@ -54,14 +54,14 @@ t5o,Philipp Hosiner
 13lb,Anel Hadzic
 1mkx,Christopher Trimmel
 z19,Daniel Beichler
-_8jb,Jan Marc Riegler
-_8w4,Bernhard Schachner
+_9b9,Jan Marc Riegler
+_9rb,Bernhard Schachner
 2de,Imre Szabics
 rb2,Dieter Elsneg
 p78,Stefan Maierhofer
 qnj,Dusan Svento
 fq5,Michael Madl
-_6m9,Matej Mavrič
+_6rl,Matej Mavrič
 149o,Robert Gucher
 bft,René Gartler
 299,Steffen Hofmann
@@ -72,16 +72,16 @@ qtn,Alexander Grünwald
 138s,Dario Tadic
 d5t,Michael Liendl
 wes,Deni Alar
-_82e,Mario Reiter
-_8jc,Guillem
+_8rv,Mario Reiter
+_9ba,Guillem
 14or,Gonzalo Zárate
 1ni5,Christopher Wernitznig
-_7tc,David Sencar
-_6n6,Jürgen Patocka
+_8co,David Sencar
+_6tq,Jürgen Patocka
 taz,Nedeljko Malic
 1r1e,Georg Teigl
-_7te,Nacho Rodríguez
-_5yc,Ilčo Naumoski
+_8cq,Nacho Rodríguez
+_617,Ilčo Naumoski
 16wv,Patrick Wolf
 _1km,Mario Haas
 t61,Dario Dakovic
@@ -93,10 +93,10 @@ csr,Manuel Weber
 l78,Peter Hackmair
 14b9,Daniel Schütz
 13lp,Georg Margreitter
-_8w5,Serkan Ciftci
+_9rc,Serkan Ciftci
 9xz,Günter Friesenbichler
 26i,Markus Katzer
-_7td,Stefan Erkinger
+_8cp,Stefan Erkinger
 oh9,Martin Ehrenreich
 re7,Thomas Hinum
 1g1e,Lukas Rath
@@ -110,11 +110,11 @@ d70,Andreas Schrott
 t08,Harald Pichler
 2ch,Alexander Hauser
 2ajv,Marcel Sabitzer
-_6qw,David Mendes da Silva
+_719,David Mendes da Silva
 9uv,Markus Heikkinen
 oat,Rubin Okotie
-_7tu,Thomas Schönberger
-_6nj,René Schicker
+_8d5,Thomas Schönberger
+_6y1,René Schicker
 639,Jonathan Soriano
 o2k,Andreas Ulmer
 29zy,Florian Kainz
@@ -127,16 +127,16 @@ _ej,Matthias Lindner
 2vd,Marcel Schreter
 113g,Boris Prokopic
 gha,Michal Hanek
-_5y9,Sanel Kuljić
-_7tg,Matthias Koch
+_614,Sanel Kuljić
+_8cs,Matthias Koch
 3v1,Joachim Standfest
 d5e,Marko Stankovic
 1mid,Lukas Grozurek
 e49,Mario Sonnleitner
 4v4,Franz Schiemer
-_8w6,Cristiano
+_9rd,Cristiano
 19l6,Heinz Lindner
-_7lf,Christoph Saurer
+_820,Christoph Saurer
 
 20110716,344,1135,0,67,,0;0,90,,1
 20110716,1291,343,1,47,,2;0,63,,3

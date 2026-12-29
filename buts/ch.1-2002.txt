@@ -4,25 +4,25 @@
 3qf,Thomas Häberli
 _ei,Stéphane Chapuisat
 1fur,Francisco Arrué
-_5m4,Eduardo
+_5nt,Eduardo
 27v,Antonio Barijho
-_4zo,Felix Mordeku
+_522,Felix Mordeku
 _4g3,Ricardo Cabanas
-_4zj,Richard Núñez
-_4zp,Patrick Baumann
+_51x,Richard Núñez
+_523,Patrick Baumann
 _6j,Alexandre Rey
 28i,Christian Giménez
-_4z2,Samuel Ojong
+_51g,Samuel Ojong
 3rq,Emanuele Di Zenzo
 _70,Sébastien Fournier
 3ps,Thierno Bah
-_4zm,Mate Baturina
+_520,Mate Baturina
 _8m,Patrick Koch
 28b,Sébastien Barberis
 _2lj,Leandro
 _4h7,Milaim Rama
 3qs,Artur Petrosyan
-_5md,Yao Aziawonou
+_5o2,Yao Aziawonou
 304,Mauro Lustrinelli
 out,Naldo
 _4h2,Dusan Pavlovic
@@ -30,7 +30,7 @@ _1b0,Urs Fischer
 _sx,Wilco Hellinga
 28e,Scott Chipperfield
 _4ge,Ionel Gane
-_4z0,Alex Tachie-Mensah
+_51e,Alex Tachie-Mensah
 fil,Nicola Colacino
 _2ll,Jerren Nixon
 27u,Mladen Petric
@@ -44,7 +44,7 @@ _40r,Yacouba Bamba
 3at,Philippe Senderos
 28k,Julio Hernán Rossi
 _4gc,Fabinho
-_4z5,Zenun Selimi
+_51j,Zenun Selimi
 306,Umberto Romano
 3tj,Daniel Gygax
 3sl,Diango Malacarne
@@ -63,59 +63,59 @@ _4h0,Guido Alves
 3sp,David Andreoli
 _66,Frédéric Chassot
 38r,Harlington Shereni
-_5lw,Alexandre Monteiro
+_5nl,Alexandre Monteiro
 fl1,Silvio Enrique
 _4g7,Augustine Simo
-_5m9,Ursal Yasar
+_5ny,Ursal Yasar
 3s6,Lamine Diarra
-_5xk,Christophe Jaquet
+_60g,Christophe Jaquet
 3pu,Paulo Diogo
 3px,Massimo Lombardo
 _4gg,Stephan Keller
 28j,Hervé Tum
 3rh,Adrian Moser
 _2vs,Sascha Müller
-_5m3,Daniel Imhof
+_5ns,Daniel Imhof
 3tc,Luca Iodice
 25z,Mario Cantaluppi
 r,Murat Yakin
 _8q,Alain Vernier
 3rp,David Casasnovas Blanco
-_5mb,Pascal Cerrone
+_5o0,Pascal Cerrone
 3qt,Gürkan Sermeter
 3pz,Mohamed Kader
 3qx,Joël Magnin
 27s,Aleksandar Mitreski
 3q1,Goran Obradovic
 _7w,Alexandre Comisetti
-_5mc,Ivano Biancavilla
+_5o1,Ivano Biancavilla
 _2pq,Mikhail Kavelashvili
 3qy,Avi Tikva
 3qo,Joël Descloux
-_5xl,Daniel Hasler
+_60h,Daniel Hasler
 _2lz,Gerardo Seoane
 _2lt,Sébastien Zambaz
 27h,Boris Smiljanic
-_5xm,Miroslav König
+_60i,Miroslav König
 _1b9,Patrick Winkler
 _4gr,Saidou Kebe
 _4gj,Nenad Savić
 6g,Christian Brand
 3pp,Oscar Londono
-_5xn,Simon Hofer
+_60j,Simon Hofer
 27n,Mihai Tararache
 28d,Ivan Ergic
 3rj,Marco Streller
-_4zf,Jefferson
-_4zi,Remo Buess
+_51t,Jefferson
+_51w,Remo Buess
 3sc,Rainer Bieli
 ckt,Ivan Previtali
-_4z8,Roland Schwegler
+_51m,Roland Schwegler
 _8c,Francesco di Jorio
-_5xo,Gil
+_60k,Gil
 7ew5,Stefan Wolf
 3ta,Sergio Bastida
-_5xp,Nevzet Zukic
+_60l,Nevzet Zukic
 3pe,André Wiederkehr
 27r,Christoph Spycher
 _4gt,Lulzim Hushi
@@ -126,7 +126,7 @@ _4kq,Sebastián Rozental
 evl,Daniel Senn
 cxm,Dmitriy Michkov
 3mc,Johan Vonlanthen
-_5xq,Leo Lerinc
+_5pj,Leo Lerinc
 3pi,Bruno Valente
 3p8,Kader Mangane
 ue,Emanuel Pogatetz
@@ -134,21 +134,21 @@ _2lh,Moreno Merenda
 _3c5,Fernando Gamboa
 288,Bernt Haas
 _409,Matteo Vanetta
-_5xr,Roland Vieira
-_5xs,Christophe Andrey
+_60m,Roland Vieira
+_60n,Christophe Andrey
 y5j,Ronny Büchel
-_5xt,Marius Zarn
-_5xu,Christof Ritter
+_60o,Marius Zarn
+_60p,Christof Ritter
 _40v,Neri
-_5xv,Michel Renggli
+_60q,Michel Renggli
 _4h8,Roger Stilz
 3sq,Adrián Giampietri
 fbc,Franz Burgmeier
-_5xw,Patrick Bettoni
+_60r,Patrick Bettoni
 62l,Javi Guerrero
 _5x,Luís Carlos
 122,Matias Cenci
-_5xx,Michael Stocklasa
+_60s,Michael Stocklasa
 3td,Alain Nef
 289,Benjamin Huggel
 3rn,Benson Owusu
@@ -159,32 +159,32 @@ fgx,Vaidotas Slekys
 f80,Paulo Ramos Vogt
 fi8,Sébastien Méoli
 _2la,Marc Zellweger
-_5xy,Aleksandar Bratic
-_5xz,Daniel Parra
+_60t,Aleksandar Bratic
+_60u,Daniel Parra
 _4gz,Eric Baubonne
-_5y0,Massimo Colomba
-_4zh,Pascal Oppliger
+_60v,Massimo Colomba
+_51v,Pascal Oppliger
 pk0,Vahid Gjuraj
 _1bj,Patrick Isabella
-_5y1,Massimo Rizzo
+_60w,Massimo Rizzo
 _2h5,Marek Citko
-_5y2,Henry Ekubo
+_60x,Henry Ekubo
 7ow,Ivan Dal Santo
 3om,Davide Callà
-_5y3,Roberto Verhagen
-_5mf,Salvatore Calo
+_60y,Roberto Verhagen
+_5o4,Salvatore Calo
 _40s,Jairo
 _6p,Yvan Quentin
-_5mg,Nicolas Marazzi
-_5y4,Busula Kikunda
-_5y5,Daniele Polverino
+_5o5,Nicolas Marazzi
+_60z,Busula Kikunda
+_610,Daniele Polverino
 fbr,Michele Polverino
 3p4,Miguel Alfredo Portillo
 1ar7,Fernando Screpis
-_5y6,Olivier Boumelaha
+_611,Olivier Boumelaha
 _40k,Marco Pérez
-_5y7,Thomas Beck
-_5y8,Gerardo Morales
+_612,Thomas Beck
+_613,Gerardo Morales
 
 20020703,358,341,1,29,,0;1,36,,1;1,81,,1
 20020706,339,357,1,27,,2;0,56,,3;0,88,,4;1,90,,5

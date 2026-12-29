@@ -43,10 +43,10 @@ tpd,Jeremain Lens
 1333,Efecan Karaca
 3ht9,Mame Thiam
 43of,Yusuf Erdoğan
-1v2q,Fabrice Nsakala
+1v2q,Mayele Fabrice Nsakala
 1x7w,Junior Fernandes
 5x5r,Yacine Bammou
-_ajj,E. Siopis
+_bdv,E. Siopis
 cg7,Ryan Babel
 1kw6,Steven Nzonzi
 36gz,Jens Jönsson
@@ -119,7 +119,7 @@ np2,Ismail Aissati
 4mco,Haris Hajradinovic
 3tti,Jean Michaël Seri
 1sh4,Muhammet Demir
-_ajk,Junior Maranhão
+_bdw,Junior Maranhão
 2xeq,Papy Djilobodji
 2df8,Fredrik Gulbrandsen
 qzv,Burak Yılmaz

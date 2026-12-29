@@ -1,14 +1,14 @@
 hh,Marijo Maric
 _2di,Thomas Sobotzik
-_737,Sven Schaffrath
-_6f6,Rodrigo Costa
+_7h6,Sven Schaffrath
+_6kq,Rodrigo Costa
 _5o,Paul Agostino
-_738,Michael Bemben
+_7h7,Michael Bemben
 ym,Danko Boskovic
-_65i,Francis Kioyo
+_6a2,Francis Kioyo
 4r5,Sergiu Radu
-_5tg,Ronny Hebestreit
-_6kg,Paulinho
+_5wp,Ronny Hebestreit
+_6pw,Paulinho
 11y,Björn Brunnemann
 8h,Vahid Hashemian
 1u,Thomas Brdaric
@@ -16,54 +16,54 @@ cs6,Chavdar Yankov
 179,Jiri Stajner
 289,Benjamin Huggel
 g7,Ioannis Amanatidis
-_739,Dalibor Gatarić
-_73a,Ioannis Masmanidis
+_7h8,Dalibor Gatarić
+_7h9,Ioannis Masmanidis
 e2w,Edmond Kapllani
 pa,Jiri Kaufman
 _4a2,Ersin Demir
-_73b,Alexander Thamm
+_7ha,Alexander Thamm
 4q,Sebastian Helbig
-_73c,Jörg Emmerich
+_7hb,Jörg Emmerich
 k3x,Dennis Grote
 _4jr,Sebastian Wojcik
-_73d,Dennis Tornieporth
+_7hc,Dennis Tornieporth
 2u7,Robert Paul
-_73e,Marek Krejci
+_7hd,Marek Krejci
 2rs,Felix Luz
 20l,András Tölcséres
-_714,Gunter Thiebaut
+_5pc,Gunter Thiebaut
 13o,Mike Hanke
 _3bq,Diego Klimowicz
 j6,Ivan Klasnic
-_56u,Daniel Jensen
+_512,Daniel Jensen
 3m7,Aaron Hunt
 _2yz,Lars Toborg
-_73f,Reiner Plaßhenrich
+_7he,Reiner Plaßhenrich
 1k1,Kristjan Glibo
 7p,Sérgio da Silva Pinto
 2ei,Jan Schlaudraff
 _4p8,Pavel Drsek
-_617,Momo Diabang
-_6pa,Edu
+_65x,Momo Diabang
+_6zp,Edu
 _1uv,Dariusz Wosz
 1s5,Zvjezdan Misimovic
-_6f7,Martin Meichelbeck
+_6kr,Martin Meichelbeck
 1j6,Markus Feulner
 28z,Oualid Mokhtari
 3vs,Suat Türker
 kq,Christian Rahn
 _2yv,Sergej Barbarez
-_73g,Mirnes Mesic
+_7hf,Mirnes Mesic
 287,Thimothée Atouba
 280,Naohiro Takahara
 8t,Mehdi Mahdavikia
 iqi,Søren Larsen
 kw,Zlatan Bajramovic
-_5of,Marcelo Pletsch
+_5rs,Marcelo Pletsch
 5m,Carsten Jancker
-_6ka,Ferydoon Zandi
+_6pq,Ferydoon Zandi
 17u,Zsolt Löw
-_73h,David D'Incau
+_7hg,David D'Incau
 5f,Antonio Di Salvo
 6e,Magnus Arvidsson
 bt0,Miso Brecko
@@ -73,22 +73,22 @@ _2jf,Bernd Schneider
 tv,Andriy Voronin
 4vk,Danko Lazovic
 je,Arne Friedrich
-_5so,Salif Keïta
+_5vx,Salif Keïta
 qh,Marcelinho Paraíba
 8r,Niko Kovač
-_657,Thomas Ollhoff
+_69r,Thomas Ollhoff
 46,Silvio Meißner
-_73i,Sandro Cescutti
+_7hh,Sandro Cescutti
 37t,Jon Dahl Tomasson
 ppe,Mario Carevic
 13m,Cacau
-_73j,Matthias Örüm
+_7hi,Matthias Örüm
 1f,Christian Timm
 i6,Markus Feldhoff
 r7,Marcus Feinbier
-_73k,Dave de Jong
+_7hj,Dave de Jong
 5ou,Dennis Cagara
-_73l,Tino Semmer
+_7hk,Tino Semmer
 tx,Michael Thurk
 md,Benjamin Auer
 o1,Petr Ruman
@@ -96,7 +96,7 @@ bc,Alexander Iashvili
 e45,Klemen Lavric
 4tb,Marek Mintál
 ed,Ivica Banovic
-_73m,Jaouhar Mnari
+_7hl,Jaouhar Mnari
 5oe,Javier Pinola
 8i,Marek Heinz
 _4tj,Hassan El-Fakiri
@@ -104,7 +104,7 @@ _4tj,Hassan El-Fakiri
 _32s,Valérien Ismaël
 61,Mehmet Scholl
 bgo,Andreas Ottl
-_6zd,Sibusiso Zuma
+_5pd,Sibusiso Zuma
 3wj,Michael Fink
 w5,Jan Koller
 _ex,Jürgen Rische
@@ -112,22 +112,22 @@ _ex,Jürgen Rische
 17h,Alexander Meier
 27r,Christoph Spycher
 k8,Francisco Copado
-_6r9,Patrick Ochs
+_71l,Patrick Ochs
 _32p,Steve Marlet
 a,Miroslav Klose
 _2zm,Michél Mazingu-Dinzey
 4qa,Florian Lechner
-_6r8,Khvicha Shubitidze
+_71k,Khvicha Shubitidze
 _3mz,Samuel Koejoe
 121,Roda Antar
 1v,Markus Daun
 t7,Marius Ebbers
 2yo,Mustapha Hadji
-_656,Christoph Teinert
+_69q,Christoph Teinert
 114,Babacar Ndiaye
 pnh,Boubacar Sanogo
 yt,Pavel David
-_73n,Joseph Mensah
+_7hm,Joseph Mensah
 zi,Marco Engelhardt
 1dr,Halil Altıntop
 3no,Daniel Van Buyten
@@ -135,8 +135,8 @@ _2ls,Raphaël Wicky
 2y1,Malik Fathi
 3jr,Ellery Cairo
 n9,Thorben Marx
-_73o,Daniel Gómez
-_5ah,Marco Küntzel
+_7hn,Daniel Gómez
+_5cm,Marco Küntzel
 2ay,Jiayi Shao
 va,Matthias Lehmann
 174,Markus Anfang
@@ -146,32 +146,32 @@ va,Matthias Lehmann
 1ci,Marcel von Walsleben-Schied
 18q,Rade Prica
 _43f,Danijel Ljuboja
-_73p,Rômulo
+_7ho,Rômulo
 ci,Thomas Reichenberger
 1r,Michael Ballack
-_73q,Thomas Wörle
+_7hp,Thomas Wörle
 63o,Wilfried Sanou
 _4gn,Remo Meyer
-_5t9,Márcio Borges
-_6ph,Radomir Đalović
+_5wi,Márcio Borges
+_6zw,Radomir Đalović
 1hb,Antônio da Silva
 5l,Owen Hargreaves
 4t9,Stefan Kießling
 f7r,Marko Pantelic
-_6p7,Gilberto
+_6zn,Gilberto
 9at,Robert Palikuca
-_6cj,Naldo
+_6gr,Naldo
 eo,Torsten Frings
 a63,Ricardo Sousa
 mv,Hanno Balitsch
-_6pe,Mohamed Zidan
+_6zt,Mohamed Zidan
 es,Claudio Pizarro
 2b1,Paolo Guerrero
 _1b,Johan Micoud
 41t,Fabian Boll
 g6,Timo Schultz
 _2ec,Thorsten Judt
-_6pf,Isaac Boakye
+_6zu,Isaac Boakye
 17k,Stefan Reisinger
 
 20050819,240,260,1,50,,0;1,87,,1

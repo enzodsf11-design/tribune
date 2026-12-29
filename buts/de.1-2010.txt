@@ -2,7 +2,7 @@
 lws,Edin Džeko
 1xu,Bastian Schweinsteiger
 13hc,Jens Hegeler
-_86d,J. Judt
+_8vn,J. Judt
 17q,Mohamadou Idrissou
 r5z,Marco Reus
 2mn,Ruud van Nistelrooy
@@ -38,14 +38,14 @@ t2a,Arturo Vidal
 10on,Eren Derdiyok
 sk5,Sami Allagui
 16tw,Lewis Holtby
-_8pe,Morten 'Duncan' Rasmussen
+_9h7,Morten 'Duncan' Rasmussen
 bjy,Bo Svensson
 1brh,Mohammed Abdellaoue
 10p,Jermaine Jones
 g7,Ioannis Amanatidis
 3ir,Joris Mathijsen
 2b1,Paolo Guerrero
-_8pf,F. Rost
+_9h8,F. Rost
 vxk,Marko Arnautovic
 es,Claudio Pizarro
 bpt,Lukas Podolski
@@ -53,7 +53,7 @@ wz7,Kevin Pezzoni
 7kw,Hugo Almeida
 zh,Clemens Fritz
 4x,Kevin McKenna
-_8pg,M. Lanig
+_9h9,M. Lanig
 148n,Isaac Vorsah
 qoc,Mario Mandžukić
 3a0,Diego
@@ -64,9 +64,9 @@ u6a,Ádám Szalai
 j6g,Radoslav Zabavník
 18uk,Julian Schieber
 ung,Mehmet Ekici
-_856,J. Jager
+_8uh,J. Jager
 p8n,Patrick Herrmann
-_854,M. Idrissou
+_8uf,M. Idrissou
 3jz,Roel Brouwers
 k3z,Juan Arango
 4t9,Stefan Kießling
@@ -80,7 +80,7 @@ o26,Andreas Beck
 nzr,Nuri Şahin
 be,Sebastian Kehl
 1r3t,Shinji Kagawa
-_86i,T. Gekas
+_8vs,T. Gekas
 cnm,Theofanis Gekas
 b7p,Pirmin Schwegler
 1dr,Halil Altıntop
@@ -91,13 +91,13 @@ u5n,Felix Bastians
 n1l,Julian Schuster
 15k,Heiko Butscher
 182,Christian Schulz
-_8ph,P. Helmes
+_9ha,P. Helmes
 4vm,Patrick Helmes
 14t7,Taner Yalçın
 jw9,Erwin Hoffer
 n7a,Niko Bungert
 o1x,Jan Rosenthal
-_85t,M. Nicu
+_8v4,M. Nicu
 ocy,Georg Niedermeier
 4g2,Mauro Camoranesi
 a26,Arthur Boka
@@ -108,7 +108,7 @@ czl,Ciprian Marica
 z2,Miroslav Karhan
 13fg,Peter Pekarík
 14tq,Josué
-_8pi,D. Ba
+_9hb,D. Ba
 h1,Christian Tiffert
 1xsy,Gylfi Sigurdsson
 n0r,Jakub Blaszczykowski
@@ -130,7 +130,7 @@ n6z,Lars Bender
 b2,Florian Bruns
 z8c,Eric-Maxim Choupo-Moting
 ern,Jonathan Pitroipa
-_6zb,Grafite
+_7dl,Grafite
 6f1,Marcel Schäfer
 1rcp,Joel Matip
 10nt,Mato Jajalo
@@ -148,15 +148,15 @@ mv,Hanno Balitsch
 u66,Sidney Sam
 120,Guy Demel
 3m7,Aaron Hunt
-_8pj,Wesley
+_9hc,Wesley
 cl3,Rouwen Hennings
-_85y,L. Barrios
+_8v9,L. Barrios
 t7,Marius Ebbers
 158d,Bastian Oczipka
 bm4,Thomas Kahlenberg
 uaj,Makoto Hasebe
 m4r,Gojko Kacar
-_86c,P. Cissé
+_8vm,P. Cissé
 gf6,Youssef Mohamad
 14ri,Adam Matuszczyk
 nvi,Mike Frantz
@@ -171,27 +171,27 @@ wrj,Timo Gebhart
 2u1b,Jurado
 o1j,Martin Harnik
 j7,Simon Rolfes
-_8pk,N. Jørgensen
+_9hd,N. Jørgensen
 13mk,Raúl Bobadilla
 1om1,Bamba Anderson
-_85z,M. Bradley
+_8va,M. Bradley
 17h,Alexander Meier
 12de,Sebastian Jung
 56e,Per Mertesacker
 1cmm,Jan Moravek
 17k,Stefan Reisinger
 31i,Martin Lanig
-_867,M. Novakovic
+_8vi,M. Novakovic
 15di,İlkay Gündoğan
 1hb,Antônio da Silva
 297,Andreas Ivanschitz
-_86b,T. Gebhart
+_8vl,T. Gebhart
 2ab,Martín Demichelis
 jrl,Danijel Pranjic
-_8pl,A. Putsila
+_9he,A. Putsila
 bj4,Anatoliy Tymoshchuk
 cwr,Edson Braafheid
-_85b,M. Marin
+_8um,M. Marin
 7gdr,Caio César
 1yv9,Heung-min Son
 bt0,Miso Brecko
@@ -208,7 +208,7 @@ p4o,Pedro Geromel
 3ub,Florian Dick
 xe2,Stefan Reinartz
 eqw,Christian Gentner
-_6y9,Ilian Micanski
+_7cm,Ilian Micanski
 1am,Mathias Abel
 18vn,Boris Vukcevic
 r60,Marcel Schmelzer
@@ -217,9 +217,9 @@ lj0,Mensur Mujdza
 183,Mario Eggimann
 13o,Mike Hanke
 fng,Stiven Rivic
-_8pm,S. Rivic
+_9hf,S. Rivic
 1z4k,Robert Mak
-_85s,A. Wolf
+_8v3,A. Wolf
 20g,Markus Thorandt
 vn,Nikolce Noveski
 vmr,Neven Subotic
@@ -228,7 +228,7 @@ ua7,Tunay Torun
 lh,David Jarolím
 2ei,Jan Schlaudraff
 10r,Martin Amedick
-_8pn,F. Dick
+_9hg,F. Dick
 14d6,Said Husejinovic
 maj,Cícero
 u3w,Benedikt Höwedes
@@ -238,23 +238,23 @@ mc3,Gonzalo Castro
 yi1,Christian Clemens
 35l,Christian Eigler
 1eb,Oliver Barth
-_8po,M. Fenin
+_9hh,M. Fenin
 2y1,Malik Fathi
 va,Matthias Lehmann
 4un,Marco Caligiuri
 113,Steven Cherundolo
 bgo,Andreas Ottl
 gyc,Cristian Molinaro
-_869,G. Demel
-_8pp,K. Yano
+_8vk,G. Demel
+_9hi,K. Yano
 16i9,Oliver Baumann
 1a6,Sascha Riether
 v8e,Roman Neustädter
 rog,Änis Ben-Hatira
 3d4,Arjen Robben
 1nq,Oliver Kirch
-_85h,F. Ehret
-_8pq,Andrezinho
+_8us,F. Ehret
+_9hj,Andrezinho
 d30,Slawomir Peszko
 tn3,Johannes Flum
 oat,Rubin Okotie
@@ -270,14 +270,14 @@ eyh,Karim Matmour
 cg8,Dante
 vdq,Patrick Funk
 12d7,Timothy Chandler
-_8pr,C. Takyi
-_8ps,M. Silvestre
+_9hk,C. Takyi
+_9hl,M. Silvestre
 1rjz,Petar Sliskovic
-_8pt,F. Boll
+_9hm,F. Boll
 4tb,Marek Mintál
 1d6,Ralph Gunesch
 exm,Dennis Aogo
-_8pu,T. Sanli
+_9hn,T. Sanli
 7c,Tamás Hajnal
 uf,Peer Kluge
 1cgg,Adam Hlousek
@@ -287,7 +287,7 @@ cts,Marcell Jansen
 1lp,Florian Heller
 unz,Sandro Wagner
 aql,Petit
-_865,A. Chihi
+_8vg,A. Chihi
 167,Angelos Charisteas
 dbf,Manuel Neuer
 dys,Per Nilsson
@@ -298,17 +298,17 @@ a1p,Logan Bailly
 g7x,Martin Fenin
 1ty,Patrick Owomoyela
 cg7,Ryan Babel
-_8pv,F. Bruns
+_9ho,F. Bruns
 wl6,Håvard Nordtveit
 qox,Serdar Taşçı
 2tot,Roberto Firmino
-_8pw,R. Babel
+_9hp,R. Babel
 14d9,Deniz Naki
-_8px,D. Daube
+_9hq,D. Daube
 2q2,Jan Polak
 1yv5,Ja-cheol Koo
-_85g,C. Eigler
-_8py,A. Lala
+_8ur,C. Eigler
+_9hr,A. Lala
 yb6,Sebastian Rode
 jng,Sebastian Freis
 hcn,Leon Jessen
@@ -320,7 +320,7 @@ wfl,Philipp Bargfrede
 4q9,Marcel Eger
 206v,Julian Wießmeier
 dst,Karim Haggui
-_8pz,P. De Wit
+_9hs,P. De Wit
 
 20100820,217,235,0,9,,0;1,55,,1;0,90+1,,2
 20100821,224,247,1,15,,3,4;0,31,,5,6

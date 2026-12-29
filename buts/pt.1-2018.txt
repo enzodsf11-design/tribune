@@ -73,7 +73,7 @@ bp0j,Damien Furtado
 3a7r,William
 4h9w,Avto
 3du1,Leandro Barrera
-_adt,Fabio China
+_b85,Fabio China
 cspr,Lucas Áfrico
 2pyk,Edgar Costa
 9woa,João Félix
@@ -88,7 +88,7 @@ en9,Rodrigo Defendi
 83d1,Hamdou Elhouni
 5inj,João Palhinha
 1goj,Claudemir
-_adu,Jota Garces
+_b86,Jota Garces
 3xxl,Éber Bessa
 9qeh,Galeno
 4tcw,Sergio Peña
@@ -120,7 +120,7 @@ b9bb,Carlos Vinícius
 4kaj,Paulinho
 2o3q,Ola John
 583r,Xavier
-_adv,Eduardo Teixeira
+_b87,Eduardo Teixeira
 5j2s,Rúben Dias
 3wza,João Teixeira
 27rp,Tiquinho Soares

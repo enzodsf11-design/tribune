@@ -43,7 +43,7 @@ och,Danny Fox
 q0e,Semedo
 q3r,Modou Sougou
 58e2,Ryan Tafazolli
-_9rx,A. Chapman
+_amb,A. Chapman
 12x3,Kieran Lee
 27od,Jérémy Hélan
 114h,Alex Nicholls
@@ -54,16 +54,16 @@ _9rx,A. Chapman
 sfv,Leon Clarke
 2p4j,Chris Hussey
 1lp5,Scott Boden
-_9ry,D. Holmes
+_amc,D. Holmes
 3q2e,Nouha Dicko
 52hq,Sheyi Ojo
 2dje,Benik Afobe
 1hth,John Akinde
 28t1,Steve Morison
-_9ej,S. Williams
+_a8x,S. Williams
 419c,Andy Yiadom
 5crb,Conor Washington
-_9rz,H. Anderson
+_amd,H. Anderson
 4qyh,Marcus Maddison
 14kg,Kazenga LuaLua
 1fuz,Sam Baldock
@@ -89,7 +89,7 @@ au3,Dean Lewington
 13ds,Alexander Kacaniklic
 mtx,Ben Pringle
 118g,Jabo Ibehre
-_9s0,K. Osei
+_ame,K. Osei
 5r4z,Emmanuel Dieseruvwe
 2nn9,Kevin Osei
 z4i,Jacques Maghoma
@@ -99,7 +99,7 @@ z4i,Jacques Maghoma
 24ql,Donal McDermott
 5ox5,Callum Camps
 aer,Marcus Tudgay
-_9s1,C. Stokes
+_amf,C. Stokes
 3ank,Christopher Routis
 qi3,Alan Sheehan
 sjl,Luke Summerfield
@@ -110,7 +110,7 @@ ajp,Chris Hackett
 6k4o,Dominic Calvert-Lewin
 49fx,Sam Hoskins
 h3m,Neill Collins
-_9s2,J. Wallace
+_amg,J. Wallace
 48i2,Chuba Akpom
 ae1,Tom Huddlestone
 3mq0,Matt Crooks
@@ -126,7 +126,7 @@ sgp,Billy Paynter
 17wn,Diego Fabbrini
 3l5t,James Husband
 14as,Danny Philliskirk
-_8zd,L. Croft
+_9ug,L. Croft
 1bil,Adam McGurk
 2vmd,Jayden Stockley
 92k,Jason Shackell
@@ -136,7 +136,7 @@ _8zd,L. Croft
 68yg,Jordan Hugill
 2jgn,Will Keane
 3mu6,Adam King
-_9lt,B. Inman
+_ag7,B. Inman
 6aip,Josh Brownhill
 1c33,Chris Humphrey
 5c75,Lewis Cook
@@ -161,7 +161,7 @@ mdq,Ross McCormack
 1n40,Abel Hernández
 2ju,Jonathan Walters
 qvq,Stephen Ireland
-_9s3,S. Griffiths
+_amh,S. Griffiths
 3ynw,Florian Thauvin
 z45,Siem de Jong
 3v8,Marc Richards
@@ -190,10 +190,10 @@ t5n,Marvin Emnes
 7ess,Bright Enobakhare
 zkq,Adam Le Fondre
 1apd,Bira Dembélé
-_9s4,E. Johnson
-_9s5,C. Evina
+_ami,E. Johnson
+_amj,C. Evina
 11a0,Brett Pitman
-_9s6,L. Touré
+_amk,L. Touré
 4s9p,James Alabi
 5dem,Mikhail Kennedy
 1kf4,Ahmed Kashi
@@ -243,7 +243,7 @@ kew,Mauro Zárate
 2wtp,Manuel Lanzini
 17vs,Andy King
 54c,Christian Fuchs
-_9s7,C. De Pena
+_aml,C. De Pena
 2o3q,Ola John
 kdb,Sergio Agüero
 1whf,Kevin De Bruyne
@@ -256,10 +256,10 @@ si3,Marc Pugh
 3mh0,Daniel Johnson
 wq3,Fraizer Campbell
 4d1o,Naby Sarr
-_9km,J. Guðmunds­son
+_af0,J. Guðmunds­son
 2vme,Danny Ings
 xl6,Adam Lallana
-_9s8,B. Héry
+_amm,B. Héry
 2kk,Wayne Rooney
 9h6,Daley Blind
 4cxu,Andreas Pereira
@@ -269,7 +269,7 @@ _9s8,B. Héry
 ca9,Matt Jarvis
 yfk,Dieumerci Mbokani
 sgk,Kyle Lafferty
-32z,Gary Paul Oneil
+32z,Gary Oneil
 dqk,Sébastien Pocognoli
 df8,Mathieu Flamini
 4lzi,Calum Chambers
@@ -290,9 +290,9 @@ q73,Sébastien Bassong
 3o9s,Riyad Mahrez
 7c5,Ross Wallace
 rgf,Daniel Pudil
-_9r8,R. Wallace
+_alm,R. Wallace
 vc9,Sam Hutchinson
-_8za,T. Lees
+_9ud,T. Lees
 9cs,Glenn Whelan
 3dj9,Kurt Zouma
 1tq1,Nathaniel Clyne

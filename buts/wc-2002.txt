@@ -25,16 +25,16 @@ _2mr,Ümit Davala
 _341,Ergün Penbe
 4h1,Christian Vieri
 4li,Francesco Totti
-_5wm,Seol Ki-hyeon
+_5py,Seol Ki-hyeon
 2ox,Jung-hwan Ahn
-_5wl,Lee Young-pyo
+_5zi,Lee Young-pyo
 1r,Michael Ballack
 _dn,Christian Ziege
 5az,İlhan Mansız
 2gq,Gilberto Silva
 2lf,Hakan Şükür
-_5w8,Lee Eul-yong
-_5wn,Song Chong-gug
+_5z5,Lee Eul-yong
+_5zj,Song Chong-gug
 _401,Yoo Sang-chul
 
 20020615,2827,2859,0,88,,0,1

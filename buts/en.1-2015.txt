@@ -88,7 +88,7 @@ lb2,James Morrison
 1pvp,Salomón Rondón
 18d8,César Azpilicueta
 1bm7,Callum McManaman
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 ocg,Scott Sinclair
 564t,Jordan Amavi
 s5w,Ola Toivonen
@@ -177,7 +177,7 @@ jv2,Nikica Jelavic
 17ua,Morgan Schneiderlin
 27sz,Chris Smalling
 1zw8,Marcos Rojo
-1bin,Eunan Charles Okane
+1bin,Eunan Okane
 q3p,José Fonte
 12mh,Aaron Ramsey
 43jl,Héctor Bellerín

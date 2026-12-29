@@ -22,7 +22,7 @@ htl0,Matías González
 5xtq,Manu García
 78l9,Christian Kouamé
 483q,Kenan Kodro
-_buk,Christopher Nuñez
+_cs3,Christopher Nuñez
 e7rg,Jota Silva
 9nty,Benny
 9bvc,Giannis Kosti
@@ -39,7 +39,7 @@ c4jy,Mahala Opoku
 7kor,Samuel Moutoussamy
 8mxm,Dimitrios Stavropoulos
 62q9,Yoel Bárcenas
-_9zm,Ivi
+_atz,Ivi
 eojq,Kings Kangwa
 cyps,Dimitrios Theodoridis
 bndl,Elmin Rastoder
@@ -48,7 +48,7 @@ bndl,Elmin Rastoder
 aawx,Cherif Ndiaye
 cpxm,Azzedine Ounahi
 5mkb,Davide Calabria
-_bul,Erik Hamza
+_cs4,Erik Hamza
 j7aa,Dimitrios Laskaris
 d34a,Julián Bartolo
 77u3,Jorge Pombo
@@ -83,11 +83,11 @@ j6u6,Joel Roca
 43bx,Ángelo Sagal
 9x8h,Benjamín Garré
 671v,Oleksandr Zubkov
-_bum,Sofian Chakla
+_cs5,Sofian Chakla
 cqjl,Jeremy Antonisse
 ctq7,Marius Mouandilmadji
 8b3e,Leon Bailey
-_8df,Serginho
+_92l,Serginho
 bf5m,Jérémy Petris
 44gp,Taxiarchis Fountas
 73sa,Jordi Mboula
@@ -96,22 +96,22 @@ e51d,Gerson Sousa
 9alw,Benjamin Kimpioka
 rznz,Santino Andino
 besm,Georgios Nikas
-_bun,Panagiotis Vichos
+_cs6,Panagiotis Vichos
 edm4,Alexandru Pantea
-_buo,Juan Perea
+_cs7,Juan Perea
 k42c,Panagiotis Tsantilas
 2xfn,Giannis Gianniotas
 9u97,Jan Hurtado
 fio4,Apostolos Christopoulos
-_bup,Armando González
+_cs8,Armando González
 jj40,Moses David Cobnan
 oq65,Adam Zulevic
 lnrl,Lorenzo Scipioni
 7lln,Levi García
 lycd,Adriano Jagusic
 lmcz,Adriano Bregou
-_buq,Konstantinos Chrisopoulos
-_bur,Kristian Kushta
+_cs9,Konstantinos Chrisopoulos
+_csa,Kristian Kushta
 6r4d,Djibril Diarra
 j70b,Giannis Theodosoulakis
 6xss,Aitor Cantalapiedra
@@ -119,10 +119,10 @@ c9e3,Marcelino Carreazo
 qay6,Mahamadou Balde
 d6ro,Nikola Stajic
 7chk,Panagiotis Symelidis
-_bus,Stefanos Strougis
+_csb,Stefanos Strougis
 dwsr,Youssouph Badji
 dqle,Milán Vitális
-_but,Stavros Pilios
+_chs,Stavros Pilios
 3dk3,Konstantinos Fortounis
 ctjd,Dimitrios Tsakmakis
 cp6a,Tiago Manso

@@ -49,13 +49,13 @@ d2rv,Itaitinga
 6nh5,Varol Tasar
 a9t0,Marco Burch
 357a,Martin Frydek
-_ao2,M. Araz
+_bie,M. Araz
 9adq,Tomás Ribeiro
-_a2u,P. Pusic
+_ax7,P. Pusic
 3klz,Jordi Quintillà
 2wfk,Denis Simani
 g1fq,Sofyan Chader
-_aok,A. Abubakar
+_biw,A. Abubakar
 5axv,Chadrac Akolo
 67s0,Jérémy Guillemenot
 53do,Boris Babic
@@ -64,15 +64,15 @@ efop,Mohamed Belhadj Mahmoud
 92wu,Meschack Elia
 44j0,Jordan Lefort
 bgbc,Donat Rrudhani
-_7ym,Francisco Rodríguez
+_8k5,Francisco Rodríguez
 4j5p,Neftali Manzambi
 9od7,Fabian Rohner
 dcyr,Bogdan Viunnyk
 7ae9,Yoan Severin
 7fo2,Alexis Antunes
-_aog,T. Valls
+_bis,T. Valls
 2t1w,Boubacar Fofana
-_b1o,S. Diba
+_bvz,S. Diba
 1ehu,Dejan Sorgic
 eqw,Christian Gentner
 7ekc,Andi Zeqiri
@@ -124,11 +124,11 @@ avjz,Lewin Blum
 avgx,Leonidas Stergiou
 7ygd,Guilherme Schettine
 7pbl,Dominik Schmid
-_avb,C. Herc
+_bpm,C. Herc
 19pq,Luca Zuffi
 3nfs,Jérémy Frick
 35gd,Musa Araz
-_b1p,K. Halabaku
+_bw0,K. Halabaku
 6bgx,Souleymane Diaby
 91hb,Matteo Di Giusto
 8t12,Adrian Gantenbein
@@ -149,7 +149,7 @@ c2hm,Boubacar Fofana
 8ost,Ayumu Seko
 5ryu,Basil Stillhart
 cyiw,Ignacio Aliseda
-_avd,K. Sene
+_bpo,K. Sene
 ck4e,Nathanaël Saintini
 5gqd,Sandro Lauper
 91nn,Nikola Katic
@@ -162,7 +162,7 @@ e4rd,Filipe de Carvalho
 3xjs,Michael Kempter
 alcs,Andy Pelmard
 9p74,Ismajl Beka
-_b1q,M. Meyer
+_bw1,M. Meyer
 5njt,Kasim Adams
 9alw,Benjamin Kimpioka
 5omx,Noah Loosli
@@ -183,34 +183,34 @@ ffe0,Noe Holenstein
 e0t6,Anton Kade
 ag3d,Liam Millar
 d987,Hussayn Touati
-_ava,Sergio López
+_bpl,Sergio López
 f63z,Lars Villiger
 8bjw,Sayfallah Ltaief
 3xg1,Michael Gonçalves
 chv6,Severin Ottiger
 79gw,Ifeanyi Mathew
-_b1r,G. Sio
+_bw2,G. Sio
 ejsv,Luuk Breedijk
 6bav,Shkelqim Demhasaj
 wkb,Fabian Lustenberger
 3xg9,Kevin Mbabu
 b0wc,Jhon Espinoza
 cjnm,Baltazar
-_9p2,H. Kryeziu
+_ajg,H. Kryeziu
 dmgt,Aurèle Amenda
 7cke,Yassin Fortuné
 5qx,Gaël Clichy
 9y66,Lindrit Kamberi
-_av9,Adrián Guerrero
+_bpk,Adrián Guerrero
 8d20,Kreshnik Hajrizi
-_b1s,R. Simic
+_bw3,R. Simic
 91gd,Liridon Mulaj
-_aay,L. Obexer
-_b1t,G. Bamba
+_b5a,L. Obexer
+_bw4,G. Bamba
 asdb,Teddy Okou
 aywp,Alban Ajdini
-_b1u,M. Qarri
-_b1v,F. Danho
+_bw5,M. Qarri
+_bw6,F. Danho
 
 20220716,339,341,0,62,,0,1;0,77,,2,3;0,81,,4,5;0,85,,5,0
 20220716,1543,338,0,3,,6,7;1,70,,8,9

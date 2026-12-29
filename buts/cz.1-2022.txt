@@ -1,12 +1,12 @@
 8p5r,Mojmír Chytil
 68pr,Juraj Chvatal
-_aqb,Jan Sedlák
+_bkm,Jan Sedlák
 9qrv,Jakub Urbanec
 4ofv,Jan Kliment
 54ie,Jhon Mosquera
 dyvn,Michal Sevcik
 498r,Daniel Holzer
-_9wg,Jakub Přichystal
+_aqt,Jakub Přichystal
 42bs,Michal Travnik
 79ml,Christian Frydek
 31qj,Jaroslav Zelený
@@ -19,11 +19,11 @@ byx5,Daniel Vasulin
 3ly9,Martin Kralik
 ah7q,Tomas Solil
 5m3d,Milan Havel
-_b2z,Mohamed Doumbia
+_bxa,Mohamed Doumbia
 ebv1,Maksym Taloverov
 41vh,Mick van Buren
 1a4c,Jakub Reznicek
-_aa7,Nemanja Kuzmanović
+_b4j,Nemanja Kuzmanović
 60pk,Petr Hronek
 7vol,Antonin Krapka
 5kna,Jiri Klima
@@ -96,14 +96,14 @@ ddpo,Daniel Smekal
 dz4s,Denis Visinsky
 40o2,Jan Sykora
 6acw,Jakub Martinec
-_av4,Filip Žák
+_bpf,Filip Žák
 76c3,Tomas Ladra
 bdcv,Merchas Doski
 75bq,Jakub Pokorny
 6tgg,Antonin Rusek
 6u9k,Jakub Jankto
 8gv7,Joss Didiba
-_aab,Jakub Janetzký
+_b4n,Jakub Janetzký
 c0b6,Youba Dramé
 50o9,Lukas Masopust
 3uaw,Roman Potocny
@@ -115,7 +115,7 @@ d3hl,Lukas Cerv
 56sk,Lukas Sadilek
 fm75,Vojtech Stransky
 b7xv,Robert Jukl
-_b30,Wale Musa Alli
+_bxb,Wale Musa Alli
 462k,Tomas Kucera
 4ysq,Denis Ventura
 21x6,Jan Navratil
@@ -132,14 +132,14 @@ cjfw,Aiham Ousou
 1d6v,Tomas Vondrasek
 35i3,Ludek Pernica
 88z3,Vaclav Jemelka
-_apr,Ladislav Krejčí
+_bk3,Ladislav Krejčí
 1i5t,Jakub Rada
 e9j6,Adam Gabriel
-_b31,Ondřej Ševčík
+_bxc,Ondřej Ševčík
 9kkt,Erik Prekop
 1ii7,Petr Reinberk
 asuz,Jiri Slama
-_av6,Jan Silný
+_bph,Jan Silný
 34il,Lukas Bartosak
 b7jl,Dominik Janosek
 ab8o,Martin Minchev
@@ -154,7 +154,7 @@ hko0,Modou N'Diaye
 1r9j,Stanislav Hofmann
 8hqe,Filip Kaloc
 1dct,Michael Rabusic
-_a56,Rudolf Reiter
+_azi,Rudolf Reiter
 k63p,Dominik Mares
 3zt8,Jakub Hromada
 dz4j,Filip Vecheta
@@ -173,8 +173,8 @@ dc3o,Jiri Spacil
 rl5,Martin Fillo
 40dn,Vakhtang Chanturishvili
 498v,Lukas Hulka
-_b32,Jan Hlavica
-_ap1,Jakub Hora
+_bxd,Jan Hlavica
+_bjd,Jakub Hora
 9y56,Imad Rondic
 7doh,Michal Tomic
 5551,Lukas Haraslin
@@ -192,7 +192,7 @@ g1v0,Cadu
 9y8h,Jiri Boula
 76cm,David Lischka
 6x7x,Kaan Kairinen
-_au9,Filip Balaj
+_bok,Filip Balaj
 g400,Tadeas Vachousek
 60ps,Michal Leibl
 97ze,Jan Vodhanel
@@ -201,11 +201,11 @@ g400,Tadeas Vachousek
 fint,Matej Sin
 8hqj,Vasil Kusej
 ga5,Milan Petrzela
-_b33,Neđeljko Kovinić
+_bxe,Neđeljko Kovinić
 2mb7,Benjamin Colic
-_b34,Babacar Sy
+_bxf,Babacar Sy
 rlf,Vaclav Prochazka
-_b35,Filip Novotný
+_bxg,Filip Novotný
 8l59,Jan Matousek
 fm7v,Filip Prebsl
 g8i,Michal Kadlec
@@ -214,7 +214,7 @@ atih,Dominik Plestil
 357b,Martin Hala
 3w4u,Ondrej Karafiat
 35ut,Lukas Vrastil
-_b36,Zdeněk Říha
+_bxh,Zdeněk Říha
 7uym,Marcel Cermak
 26bg,Matej Vydra
 6acu,Daniel Köstl
@@ -236,12 +236,12 @@ c62i,Igoh Ogbu
 bt0t,Matej Kovar
 jynr,Ondrej Coudek
 6vuh,Daniel Soucek
-_apx,Bartosz Pikul
+_bk8,Bartosz Pikul
 k21c,Rafiu Durosinmi
 jw2u,Tom Sloncik
 2nhx,Alois Hycka
 5hbl,Awer Mabil
-_8it,Dominik Simerský
+_9ar,Dominik Simerský
 g8g,Josef Jindrisek
 62u6,Patrik Cavos
 dak9,Robin Hranac
@@ -255,7 +255,7 @@ ctj8,Marios Pourzitidis
 dzmi,Matej Trusa
 afh6,Matej Radosta
 f5d5,Denis Darmovzal
-_8o9,Leandro Lima
+_9g3,Leandro Lima
 
 20220730,891,953,1,38,,0;1,51,,1;1,79,,2
 20220730,1001,347,0,23,,3;0,47,,3;1,58,,4;1,71,,5

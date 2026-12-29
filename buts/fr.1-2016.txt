@@ -112,7 +112,7 @@ s5w,Ola Toivonen
 2pnc,Loïs Diony
 52yt,Famara Diédhiou
 ely,Thomas Mangani
-61my,Cheikh Tidiane Ndoye
+61my,Cheikh Ndoye
 7cp8,Nicolas Pépé
 6r52,Karl Toko Ekambi
 yu2,Mario Balotelli
@@ -335,7 +335,7 @@ yhc,Gilles Cioni
 4n1v,Fouad Chafik
 yha,Yannick Cahuzac
 3ayj,Benjamin Corgnet
-17tn,Cheikh Sidy Bouya Mbengue
+17tn,Cheikh Mbengue
 9hqj,Martin Terrier
 4tpe,Gonçalo Guedes
 7h4r,Giovani Lo Celso

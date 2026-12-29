@@ -99,7 +99,7 @@ r0c,Balázs Dzsudzsák
 txu,Pavel Mamaev
 zms,Zoran Tosic
 32t,Dmitriy Sychev
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 jb3,Petr Nemov
 34lb,Arsen Khubulov
 j80,Aleksey Kozlov

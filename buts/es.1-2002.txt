@@ -5,7 +5,7 @@ _3c1,Fernando Correa
 5ts,Gustavo López
 1gd7,Victor
 cxtm,Antonio López
-_65r,Pablo García
+_6ab,Pablo García
 5rk,Valeriy Karpin
 5vz,Carlos Gurpegui
 52h,Nihat Kahveci
@@ -13,7 +13,7 @@ _2pb,Darko Kovačević
 _4qm,Marcos Assunção
 _xy,Alfonso
 32y,Roy Makaay
-_65s,Arzu
+_6ac,Arzu
 5wv,Joaquín
 5sg,Diego Tristán
 _3h3,Gonzalo de los Santos
@@ -29,25 +29,25 @@ _jg,Steve McManaman
 5vf,Javier Saviola
 1ly2,Vicente
 2r6,John Carew
-_65t,Manuel Vidrio
+_6ad,Manuel Vidrio
 _1pu,Elvir Bolić
 _tl,Julio Dely Valdés
 _3d3,Moisés
 5zr,Fernando Torres
 5tz,Catanha
 5u0,Jesuli
-_5bn,Fernando Niño
+_5ds,Fernando Niño
 _4be,Aranburu
 63f,Raúl Tamudo
-_65u,Bodipo
-_5br,Colsa
+_6ae,Bodipo
+_5dw,Colsa
 5t6,Guti
 5o5,Raúl
 5z0,Gerardo Rivero
 _214,Patrick Kluivert
 5yd,José Antonio Reyes
 _25d,Etxeberria
-_5it,Capi
+_5kj,Capi
 _4fh,Rivas
 5zl,Jorge Larena
 _4at,Munitis
@@ -61,7 +61,7 @@ o5w,Varela
 5ry,Joan Capdevila
 _4eq,Nico Olivera
 66e,Luis García
-_65v,Robles
+_6af,Robles
 _23l,Larraínzar
 5tf,Eduardo Berizzo
 5tg,Fernando Cáceres
@@ -69,7 +69,7 @@ _23l,Larraínzar
 _4an,Jáuregui
 cjel,Dmitriy Khokhlov
 61s,Marcos Senna
-_65w,Moratón
+_6ag,Moratón
 _4fd,Tiko
 bxl,Xisco Muñoz
 2ef,Zinédine Zidane
@@ -78,11 +78,11 @@ _3c0,Ronaldo
 5v6,Thiago Motta
 5yt,Leonel Gancedo
 60j,Juanito
-_5bw,Vágner
+_5e1,Vágner
 62l,Javi Guerrero
 _1a7,Harold Lozano
 3a9,Samuel Etoo
-_65x,Belletti
+_6ah,Belletti
 mgm,Bolo
 5zy,Fernando Sanz
 4tyu,José Mari
@@ -114,16 +114,16 @@ ddfv,Maximiliano Rodríguez
 7py,García Calvo
 vm7,Marcos
 5xn,Walter Pandiani
-_5b8,Edu
+_5dd,Edu
 _12v,Urzáiz
 _2c0,Fernando
-_65y,Cubillo
+_6ai,Cubillo
 5ux,Fernando Navarro
 2z2,Juan Román Riquelme
 _111,Luque
 _4b8,Azkoitia
 _1yy,Roberto Carlos
-_5iu,Casquero
+_5kk,Casquero
 _120,José Ignacio
 5xe,Ariel Ibagaza
 _27g,Adrian Ilie
@@ -137,10 +137,10 @@ _3hc,Ismael
 2ms,Martín Palermo
 62m,Pablo Sierra
 _2cu,Àlex Fernández
-_65z,Muñoz
+_6aj,Muñoz
 _4f3,Karmona
 5tv,Peter Luccin
-_660,Espínola
+_6ak,Espínola
 2wr,Raúl Bravo
 5ye,Mariano Toedtli
 _14j,Viktor Onopko
@@ -154,42 +154,42 @@ jbyw,Sergio González
 612,Fernando Sales
 616,Óscar González
 5u5,Roberto Ayala
-_5tu,Portillo
-_5ir,Fábio Rochemback
+_5qf,Portillo
+_5kh,Fábio Rochemback
 _p1,Phillip Cocu
-_5bj,Unai
+_5do,Unai
 7q2,Santi Denia
 _234,Jordi Cruyff
-_5h0,Soldevilla
+_5iq,Soldevilla
 _3d2,Aranzábal
 _3d9,Farinós
 _2cd,Turiel
-_5ba,Mateo
+_5df,Mateo
 8541,Imanol Etxeberría
 _2bs,Carlitos
 _4er,Rufete
 _v3,Demetrio Albertini
-_661,Héctor
+_6al,Héctor
 _103,Donato
 _241,Karanka
 _2md,Tayfun Korkut
 5vl,Asier del Horno
-_662,Denilson
-_663,Aranda
+_6am,Denilson
+_6an,Aranda
 2lb,Sylvinho
 5eyt,José Luis Morales
 _11k,Juanma
-_5bq,Alfredo
-_5b9,Dragan Ćirić
+_5dv,Alfredo
+_5de,Dragan Ćirić
 _3ca,De Quintana
 61q,Josico
-_5gg,Peragón
+_5i6,Peragón
 62g,Pedro Munitis
 13s4,Chema
 1j2b,Marcelo Romero
 _4b7,Gerardo
 5w4,Fran Yeste
-_664,Germán Burgos
+_6ao,Germán Burgos
 5yw,Iñaki Muñoz
 _4em,Míchel
 62e,Mehdi Nafti
@@ -198,38 +198,38 @@ _3bz,Juan Sánchez
 _4ez,Movilla
 _3q5,Iulian Filipescu
 4ii,Christian Manfredini
-_5bo,Ivan Tomić
+_5dt,Ivan Tomić
 5t8,Javier Portillo
 5rm,Mikel Alonso
-_665,Koke
+_6ap,Koke
 3p1a,Quique Romero
-_666,Benítez
+_6aq,Benítez
 _10x,Óscar
-_5b4,Guayre
+_5d9,Guayre
 _3c3,Luis Cembranos
-_667,Antonio De Nigris
+_6ar,Antonio De Nigris
 5tq,Edú
 _2c5,Torres Gómez
-_668,Roberto Bonano
+_6as,Roberto Bonano
 _12r,Aguilera
 5s5,Noureddine Naybet
 _235,David García
 3c9,Mido
 15s5,Jonathan
 5ot,Albert Riera
-_669,Mariano Pernía
+_6at,Mariano Pernía
 _23v,Morientes
 61u,Javier Calleja
 _4ex,Capdevila
 _ys,Fran
 _393,Nikos Machlas
 62x,Alberto Lopo
-_66a,Mirsad Hibić
+_6au,Mirsad Hibić
 5ro,Xabi Alonso
-_66b,Hélder
+_6av,Hélder
 60f,Manuel Canabal
 s1q,Javi García
-_5iy,Gallardo
+_5ko,Gallardo
 4dg,Anthony Réveillère
 5uk,Francisco Rufete
 5sd,Juan Carlos Valerón
@@ -238,16 +238,16 @@ _2b7,Arriaga
 4gp,Javier Farinós
 5ti,Juanfran
 62k,Diego Alonso
-_66c,Mauro
+_6aw,Mauro
 5yv,Moha
-_5b1,Rodolfo Arruabarrena
+_5d6,Rodolfo Arruabarrena
 _2ce,Dani
 _4ey,Llorens
-_5bz,Gabilondo
+_5e4,Gabilondo
 1kxj,Joãozinho
 _116,Romero
 _12x,Palacios
-_66d,Valdo
+_6ax,Valdo
 628,Pablo Casar
 
 20020831,146,143,1,89,,0

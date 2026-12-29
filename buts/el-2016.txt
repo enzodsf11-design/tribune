@@ -887,9 +887,9 @@ j09,Eduardo
 4dam,Andriy Boryachuk
 1x2a,Marko Momcilovic
 5bh,Gabriel Tamaș
-_9sr,Rick Boldrin
+_an5,Rick Boldrin
 zwv,Daniel Florea
-_9ss,E. Aloneftis
+_an6,E. Aloneftis
 1awg,Marin Anicic
 jy8,Vitaliy Kaleshin
 3cuh,Marcelo Brozović

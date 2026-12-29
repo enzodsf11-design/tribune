@@ -6,7 +6,7 @@ o5w,Varela
 9nd,Fabricio Fuentes
 rfr,Gaizka Garitano
 65o,David Villa
-_7l2,Víctor López
+_81n,Víctor López
 tgx,Iñigo Díaz de Cerio
 _4b7,Gerardo
 4fv,Emiliano Moretti
@@ -14,24 +14,24 @@ cto,Pablo Redondo
 30o,Habib Bamogo
 5os,Matías Lequi
 63f,Raúl Tamudo
-_75d,Iago
-_7l3,Sergio González
+_7jb,Iago
+_81o,Sergio González
 htq,Riki
-_6af,Maximiliano Rodríguez
+_6eo,Maximiliano Rodríguez
 3o8g,Alexander Milosevic
 x6j,Nacho Monreal
-_5b8,Edu
+_5dd,Edu
 62l,Javi Guerrero
 h4q,Diego Milito
 5uy,Carles Puyol
 llv,Lionel Messi
 2lp,Ronaldinho
-_5k3,Tobias Grahn
+_5ls,Tobias Grahn
 4fx,Gianluca Zambrotta
 kdb,Sergio Agüero
 5o5,Raúl
 3lt,Wesley Sneijder
-_7l4,Pablo Hernández
+_81p,Pablo Hernández
 cb8,Jesús Navas
 eq2,Luís Fabiano
 2us,Frédéric Kanouté
@@ -44,21 +44,21 @@ edw,Álvaro Negredo
 13rk,Albert Crusat
 5rs,Joseba Llorente
 5xe,Ariel Ibagaza
-_5by,Güiza
+_5e3,Güiza
 cu2,Álvaro Mejía
-_6ai,Ricardo Oliveira
-_6f4,Fernando Baiano
+_6er,Ricardo Oliveira
+_6ko,Fernando Baiano
 394,Florent Sinama-Pongolle
-_6s6,Nano Rivas
+_72i,Nano Rivas
 kcl,Óscar Serrano
 15ut,Markel Susaeta
 a3n,Yaya Touré
-_669,Mariano Pernía
+_6at,Mariano Pernía
 66e,Luis García
 _2c0,Fernando
 l4g,Rafael Sóbis
 2mn,Ruud van Nistelrooy
-_6ah,Guti
+_6eq,Guti
 suv,Manu del Moral
 7py,García Calvo
 qg7,Sebastián Taborda
@@ -74,11 +74,11 @@ ftm,Andrés Guardado
 639,Jonathan Soriano
 52h,Nihat Kahveci
 62g,Pedro Munitis
-_5iy,Gallardo
+_5ko,Gallardo
 5ot,Albert Riera
 qp5,Raúl García
 2mo,Diego Forlán
-_7l5,Simão
+_81q,Simão
 _3hv,Miguel
 5wv,Joaquín
 mh0,Aritz Aduriz
@@ -122,19 +122,19 @@ _yu,Rubén Baraja
 5w8,Joseba Etxeberria
 _3il,Sousa
 k42,Iván Ramis
-_5j6,Javi Venta
+_5kw,Javi Venta
 qvb,Dady
 16ds,Diego Godín
-_574,Ebi Smolarek
+_599,Ebi Smolarek
 emd,Mémé Tchité
 61s,Marcos Senna
 ygz,Bojan Krkic
 qo4,Xisco
 62j,Rodolfo Bodipo
 63b,Maxi Rodríguez
-_7l6,Jorge López
+_81r,Jorge López
 qm6,Kepa Blanco
-_5iu,Casquero
+_5kk,Casquero
 k3y,Tuni
 byv,Robinho
 143,Christian Poulsen
@@ -163,15 +163,15 @@ t9a,Matías Fernández
 65c,Gabriel Milito
 p3e,Antonio Barragán
 2rvo,David López
-_66d,Valdo
+_6ax,Valdo
 2z3n,Francisco Portillo
-_65s,Arzu
+_6ac,Arzu
 4lb,Damiano Tommasi
 3f5,Riga Mustapha
 17ba,Javi Fuego
 618,David Sousa
-_6zm,Sergio Sánchez
-_6c1,Coro
+_7dt,Sergio Sánchez
+_6g9,Coro
 nkz,Santiago Acasiete
 5w4,Fran Yeste
 rfw,Fernando Llorente
@@ -179,9 +179,9 @@ rfw,Fernando Llorente
 jj8,Rubén Castro
 17du,Iñigo Vélez
 cst,Pierre Webó
-_66n,Cristian
+_6b7,Cristian
 cuj,Enzo Maresca
-_5it,Capi
+_5kj,Capi
 mia,Javier Camuñas
 lcz,Jesús Vázquez
 ffr,Pablo Zabaleta
@@ -191,10 +191,10 @@ ffr,Pablo Zabaleta
 4qu,Fabricio Coloccini
 59y,Henok Goitom
 4yc,Javier Chevantón
-_6c7,Adriano
-_7l7,Mora
+_6gf,Adriano
+_81s,Mora
 f81,Nikola Zigic
-_7l8,Lucas Licht
+_81t,Lucas Licht
 req,Rubén de la Red
 1800,Koikili
 k7q,Héctor Font
@@ -202,15 +202,15 @@ k7q,Héctor Font
 cb3,Dani Alves
 hu2,Ángel Vivar Dorado
 5sk,Pablo Amo
-_5br,Colsa
+_5dw,Colsa
 xy8,Pablo Álvarez
 _4ex,Capdevila
 adp,Ivica Dragutinovic
 4hc,Cosmin Contra
-_4za,Geijo
+_51o,Geijo
 31fv,Álvaro Vázquez
 tiy,Marc Torrejón
-_75h,Pulido
+_7jf,Pulido
 13rg,Kike Sola
 62x,Alberto Lopo
 _25e,Rivera
@@ -222,7 +222,7 @@ _25e,Rivera
 _3hx,Jofre
 7kt,Angelos Basinas
 y04,Juan Mata
-_7gc,Beto
+_7xt,Beto
 l73,Diego Capel
 ldd,Mario
 3d4,Arjen Robben
@@ -236,7 +236,7 @@ llx,Joan Verdú
 ovd,Carlos Diogo
 rfu,Ángel Lafita
 7ez,Christian Wilhelmsson
-_6sk,Arzo
+_72v,Arzo
 _2cy,Mario Cotelo
 cbx,Álex Geijo
 66r,Simão
@@ -246,13 +246,13 @@ ns9,Marco Ruben
 5yk,César Cruchaga
 bx8,Raúl Albiol
 awk,Pepe
-_7gf,Marquitos
+_7xw,Marquitos
 bxh,Jaime Gavilán
 jlv,Javier Arizmendi
 _25d,Etxeberria
 31le,Miguel Ángel Sainz-Maza
-_7l9,Sergio Órteman
-_673,Richi
+_81u,Sergio Órteman
+_6bn,Richi
 4ab,Gabriel Heinze
 rgw,Miguel Flaño
 5yz,Patxi Puñal
@@ -263,12 +263,12 @@ xyh,Joseba Garmendia
 5so,Borja Fernández
 grh,Filipe Luís
 _4el,Martín Astudillo
-_75g,Renato
+_7je,Renato
 s1v,Juande Prados
 c70,Andoni Iraola
 _11k,Juanma
 490,Mathieu Berson
-_6sf,Juan Rodríguez
+_72q,Juan Rodríguez
 ne9,Oscar Trejo
 _4l7,Ersen Martin
 19fe,Ignacio Camacho

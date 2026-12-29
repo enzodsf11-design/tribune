@@ -12,7 +12,7 @@ ts1,Marek Hamsik
 27l,Stephan Lichtsteiner
 4hl,Andrea Pirlo
 db5,Simone Pepe
-_8cn,A. Del Piero
+_91v,A. Del Piero
 t2a,Arturo Vidal
 yi4,Claudio Marchisio
 14d4,Sebastian Giovinco
@@ -35,14 +35,14 @@ cx4,Giandomenico Mesto
 5h9,Paolo Sammarco
 mmc,Cyril Théréau
 srz,Perparim Hetemaj
-_7hc,Francesco Marianini
+_7ys,Francesco Marianini
 wq9,Takayuki Morimoto
 lmi,Massimo Paci
-_935,A. Pinardi
+_9y5,A. Pinardi
 f72,Dusan Basta
 4gx,Giovanni Pasquale
 4nj,Antonio Di Natale
-_936,G. Torje
+_9y6,G. Torje
 h4q,Diego Milito
 2n8,Dejan Stanković
 4pd,Fabrizio Miccoli
@@ -62,7 +62,7 @@ gbj,Christian Maggio
 1ltr,Juraj Kucka
 4yk,Guillermo Giacomazzi
 4os,David Di Michele
-_7or,Carlos Grossmüller
+_889,Carlos Grossmüller
 xqi,Mauricio Isla
 1gpe,Alberto Paloschi
 z5r,Jonathan Biabiany
@@ -76,7 +76,7 @@ gxu,Marco Rigoni
 f07,Giampaolo Pazzini
 18a5,Luigi Giorgi
 gqo,Daniele Portanova
-_8r9,G. Ramírez
+_9j2,G. Ramírez
 20xt,Stephan El Shaarawy
 gwh,Valon Behrami
 nlk,Juan Manuel Vargas
@@ -85,7 +85,7 @@ gu6,Houssine Kharja
 xrk,Kévin Constant
 gxi,Davide Moscardelli
 don,Djamel Mesbah
-_8r7,G. Giacomazzi
+_9j0,G. Giacomazzi
 nek,Daniele Capelli
 1tnp,Eran Zahavi
 17w9,Francesco Della Rocca
@@ -93,7 +93,7 @@ nek,Daniele Capelli
 4jb,Adrian Mutu
 56l,Giuseppe Colucci
 14td,Hernanes
-_937,D. Cissé
+_9y7,D. Cissé
 sul,Daniel Osvaldo
 4ht,Marco Borriello
 h55,Roberto Vitiello
@@ -115,9 +115,9 @@ ej0,Milos Krasic
 1wff,Mattia Destro
 4r1,Gaetano Dagostino
 h6k,Emanuele Calaiò
-_8bp,G. Mascara
+_90x,G. Mascara
 ygz,Bojan Krkic
-_6tn,Fábio Simplício
+_73x,Fábio Simplício
 y2q,Miralem Pjanić
 ytg,Medhi Benatia
 4l8,Damiano Ferronetti
@@ -128,8 +128,8 @@ gsc,Giulio Migliaccio
 4kl,Nicola Legrottaglie
 trs,Ciro Capuano
 4nl,Francesco Lodi
-_5gf,Jeda
-_938,P. Ledesma
+_5i5,Jeda
+_9y8,P. Ledesma
 h4r,Antonio Nocerino
 byv,Robinho
 ctz,Ignazio Abate
@@ -140,7 +140,7 @@ e4d,Maicon
 4jm,Sergio Almirón
 4ly,Matuzalém
 2nha,Gastón Ramírez
-_8c1,M. Di Vaio
+_919,M. Di Vaio
 rjr,Robert Acquafresca
 gxv,Marco Rossi
 1v2m,Alexander Merkel
@@ -152,12 +152,12 @@ h1c,Gennaro Delvecchio
 1kxm,Pablo Armero
 57i,Maurizio Domizzi
 h2r,Jaime Valdés
-_5g2,Massimo Oddo
+_5hs,Massimo Oddo
 d22,Kevin-Prince Boateng
 48z,Mario Yepes
 4m8x,Pablo González
 m8r,Alessandro Gazzi
-_939,P. Gonzalez
+_9y9,P. Gonzalez
 uun,Leonardo Bonucci
 4hg,Cristian Brocchi
 kew,Mauro Zárate
@@ -239,8 +239,8 @@ mu2,Graziano Pellè
 hfm,Daniele Galloppa
 y7b,Andrea Ranocchia
 rkl,Francesco Pisano
-_93a,C. Obodo
-_8rh,A. Mutu
+_9ya,C. Obodo
+_9ja,A. Mutu
 1boa,Guido Marilungo
 4jl,Thomas Manfredini
 gsj,Federico Peluso
@@ -253,7 +253,7 @@ gsj,Federico Peluso
 1ae8,Luca Rossettini
 qeb,Cristiano Del Grosso
 17va,Nicolò Cherubin
-_8re,Luca Ceccarelli
+_9j7,Luca Ceccarelli
 1d0r,Kwadwo Asamoah
 gv9,Andrea Cossu
 mjh,Andreas Granqvist
@@ -297,7 +297,7 @@ n4a,Daniele Dessena
 1n9b,Miguel Britos
 6bz,Gianluca Grava
 nel,Marco Motta
-_93b,F. Gago
+_9yb,F. Gago
 pfq,Angelo
 4j2,Massimo Donati
 rgf,Daniel Pudil
@@ -331,13 +331,13 @@ ntu,Cristian Llama
 4fv,Emiliano Moretti
 yle,Andrea Poli
 1548,Marquinho
-_8qn,José Ángel
+_9ig,José Ángel
 1yro,Frederik Sørensen
 1tmy,Archimede Morleo
 4t6,Amauri
 y9w,Ștefan Radu
 1vhj,Marcelo Larrondo
-_93c,A. Rossi
+_9yc,A. Rossi
 1mxv,Carlos Carmona
 fht,Gelson Fernandes
 1sqb,Felipe Seymour
@@ -345,8 +345,8 @@ fht,Gelson Fernandes
 1bdl,Vincenzo Rennella
 pbk,Danilo
 u5u,Fredy Guarín
-_93d,G. Tallo
-_93e,G. Rodríguez
+_9yd,G. Tallo
+_9ye,G. Rodríguez
 3p5,Steve von Bergen
 29a,György Garics
 10bx,Nenad Tomovic
@@ -354,12 +354,12 @@ _93e,G. Rodríguez
 1tix,Lorenzo Ariaudo
 jly,Fernando Marqués
 ezy,Michele Canini
-_8rl,Fernando Uribe
+_9je,Fernando Uribe
 rml,Rinaldo Cruzado
 1xtl,Santiago García
 df8,Mathieu Flamini
 4hp,Filippo Inzaghi
-_8r1,C. Seedorf
+_9iu,C. Seedorf
 ri5,Kamil Vacek
 
 20110909,167,171,1,12,,0,1;1,21,,2,1;0,29,,3,4;0,33,,4,5

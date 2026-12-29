@@ -92,7 +92,7 @@ uml,Reuben Reid
 sup,Paul Anderson
 3v8,Marc Richards
 172a,David Buchanan
-180t,John Joseph Otoole
+180t,John Joe Otoole
 4czp,JJ Hooper
 742,Matthew Taylor
 w7l,Alex Revell
@@ -102,7 +102,7 @@ w7l,Alex Revell
 2l4p,Lee Brown
 58d9,Hiram Boateng
 2qwy,Billy Clifford
-_a16,L. Young
+_avj,L. Young
 9o8a,Maxime Biamou
 1ygv,Roarie Deacon
 52ef,Elliot Bradbrook
@@ -162,7 +162,7 @@ mpb,Jason Kennedy
 128m,Mike Jones
 1bxf,Reggie Lambe
 6ece,Louie Theophanous
-_a17,S. Merson
+_avk,S. Merson
 5guf,Bobby-Joe Taylor
 5ox5,Callum Camps
 2vvd,Matthew Wright

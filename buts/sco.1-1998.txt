@@ -73,7 +73,7 @@ baf,Kieran McAnespie
 _1kr,Thomas Flögel
 mnq,Edinho
 32p,James Grady
-32r,Phil Odonnell
+32r,Philip Odonnell
 _14t,Ian Durrant
 90p,Gary Holt
 _30n,Joe Miller
@@ -98,7 +98,7 @@ aa7,Derek Lilley
 7f4,Steven Thompson
 _30i,Shaun McSkimming
 _42u,Jamie Buchan
-8vc,John Thomas Oneil
+8vc,John Oneil
 2og,Alan Stubbs
 d2i,Gaby Amato
 _42v,Steven Tweed

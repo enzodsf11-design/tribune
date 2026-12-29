@@ -3,13 +3,13 @@
 a,Miroslav Klose
 _43n,Nebojša Krupniković
 j6,Ivan Klasnic
-_6zd,Sibusiso Zuma
+_5pd,Sibusiso Zuma
 _47c,Frank Baumann
 7k,Emile Mpenza
 _2yv,Sergej Barbarez
 ny,Björn Schlicke
 _3bq,Diego Klimowicz
-_574,Ebi Smolarek
+_599,Ebi Smolarek
 w5,Jan Koller
 _47r,Kevin Hofland
 qh,Marcelinho Paraíba
@@ -28,7 +28,7 @@ _2jf,Bernd Schneider
 l9,Jacek Krzynowek
 10z,Kevin Kuranyi
 1r,Michael Ballack
-_6ze,Ali Karimi
+_78m,Ali Karimi
 1q,Marko Babic
 13o,Mike Hanke
 3ch,Kasper Bögelund
@@ -36,7 +36,7 @@ _6ze,Ali Karimi
 _355,Arie van Lent
 38g,Rafael van der Vaart
 17f,Uwe Möhrle
-_6p9,Hervé Nzelo-Lembi
+_6zo,Hervé Nzelo-Lembi
 pnh,Boubacar Sanogo
 1u,Thomas Brdaric
 4tb,Marek Mintál
@@ -58,7 +58,7 @@ _1uz,Pablo Thiam
 3o,Tomas Rosicky
 17,Markus Kurth
 29,Oliver Neuville
-_6zf,Zé António
+_7dn,Zé António
 _4ke,Roberto Pinto
 _2ls,Raphaël Wicky
 o1,Petr Ruman
@@ -71,7 +71,7 @@ eo,Torsten Frings
 _hi,Lars Ricken
 je,Arne Friedrich
 f7r,Marko Pantelic
-_6p7,Gilberto
+_6zn,Gilberto
 2ab,Martín Demichelis
 3no,Daniel Van Buyten
 1d8,Du-ri Cha
@@ -94,20 +94,20 @@ md,Benjamin Auer
 4t9,Stefan Kießling
 z0,Lincoln
 20v,Piotr Trochowski
-_6pe,Mohamed Zidan
+_6zt,Mohamed Zidan
 3f,Christoph Metzelder
 uf,Peer Kluge
 24v,Alexander Madlung
 5z,Roque Santa Cruz
-_55d,Lúcio
-_6pf,Isaac Boakye
+_57l,Lúcio
+_6zu,Isaac Boakye
 9c,Pál Dárdai
 j8,Tim Borowski
 1ky,Nelson Valdez
 51e,Michael Delura
 o,Jeff Strasser
 54l,Tranquillo Barnetta
-_5t9,Márcio Borges
+_5wi,Márcio Borges
 1by,Heiko Westermann
 a63,Ricardo Sousa
 17h,Alexander Meier
@@ -140,8 +140,8 @@ za,Florian Kringe
 k8,Francisco Copado
 e7x,Denis Epstein
 f30,Eugen Polanski
-_6cj,Naldo
-_6zg,Roland Benschneider
+_6gr,Naldo
+_7do,Roland Benschneider
 g9,Stefan Blank
 pi,Lars Müller
 2mf,Ivan Saenko
@@ -159,14 +159,14 @@ l7,Marek Nikl
 ga,Marcelo Bordon
 _sr,Dick van Burik
 46,Silvio Meißner
-_5am,Fatmir Vata
+_5cr,Fatmir Vata
 2de,Imre Szabics
 4g,Markus Weissenberger
 df,Jochen Seitz
 cts,Marcell Jansen
 2q0,Václav Svěrkoš
 1e,Christian Springer
-_51x,David Kobylík
+_549,David Kobylík
 czi,Mustafa Kucukovic
 16k,Wesley Sonck
 _1u4,Stefan Schnoor
@@ -184,7 +184,7 @@ cs5,Daniel Halfar
 2q3,Róbert Vittek
 523,Markus Brzenska
 of8,Fabian Schönheim
-_61e,Ahmed Madouni
+_664,Ahmed Madouni
 11u,Dariusz Zuraw
 kw,Zlatan Bajramovic
 76,Gerald Asamoah
@@ -192,15 +192,15 @@ kw,Zlatan Bajramovic
 bjy,Bo Svensson
 1q1,Christian Lell
 n5,Christoph Preuß
-_6pg,Juan Menseguez
-_5ta,Rüdiger Kauf
+_6zv,Juan Menseguez
+_5wj,Rüdiger Kauf
 120,Guy Demel
 3ls,Nigel de Jong
 _bp,Christian Wörns
 k2,Thomas Christiansen
 2m,Boris Zivkovic
 d4x,Marvin Matip
-_6ph,Radomir Đalović
+_6zw,Radomir Đalović
 _4pb,Dédé
 g16,Adam Bodzek
 _4ra,Milan Fukal
@@ -210,13 +210,13 @@ n7z,Christopher Lamprecht
 _4k3,Ailton
 2z,Conor Casey
 5x,Willy Sagnol
-_5of,Marcelo Pletsch
+_5rs,Marcelo Pletsch
 zh,Clemens Fritz
 mc,Peter Van Houdt
 _32p,Steve Marlet
 ec,Aílton
-_56u,Daniel Jensen
-_5oe,Hans Sarpei
+_512,Daniel Jensen
+_5rr,Hans Sarpei
 280,Naohiro Takahara
 8,Marian Hristov
 mv,Hanno Balitsch
@@ -226,7 +226,7 @@ z2,Miroslav Karhan
 _2e4,Carsten Ramelow
 d7y,Lukas Sinkiewicz
 2q2,Jan Polak
-_5ah,Marco Küntzel
+_5cm,Marco Küntzel
 1ds,Hamit Altıntop
 of5,Sebastian Reinert
 e48,Marcel Ziemer

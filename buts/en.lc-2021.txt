@@ -15,13 +15,13 @@ aezu,David Ajiboye
 1ygj,Marley Watkins
 5wna,Kieffer Moore
 49yg,Josh Murphy
-_avj,T. Davies
+_bpu,T. Davies
 djs6,Coby Rowe
 exiq,Paul Osew
-_avk,D. Awokoya-Mebude
+_bpv,D. Awokoya-Mebude
 4v4y,Jordan Turnbull
 2lnz,Josh Morris
-_avl,T. Golden
+_bpw,T. Golden
 aezw,Isaac Hutchinson
 bdjy,Jack Stretton
 sea,Colin Kazım-Richards
@@ -54,18 +54,18 @@ udo,Mario Vrancic
 5c6f,Ryan Hardie
 2ac4,Danny Mayor
 c4nt,Luke Jephcott
-_avm,D. Scarr
+_bpx,D. Scarr
 azro,Panutche Camara
 agv4,Josh Hawkes
 4ax5,Alex Pritchard
 36wc,Aiden Obrien
 2r38,Jamie Proctor
 63ds,Dion Charles
-_avn,T. Savin
+_bpy,T. Savin
 4rv8,Kieran Sadlier
 6kxp,Colby Bishop
 aacz,Alfie May
-_avo,C. Wright
+_bpz,C. Wright
 6a2y,Kyle Vassell
 ocg,Scott Sinclair
 43mg,Sean Maguire
@@ -97,7 +97,7 @@ rnz,Cameron Jerome
 yka,Henri Lansbury
 3d77,Ben Coker
 6qkq,Admiral Muskwe
-_avp,P. Kioso
+_bq0,P. Kioso
 6m54,Callum Connolly
 7jal,Shayne Lavery
 7kwa,Keshi Anderson
@@ -158,7 +158,7 @@ bik6,Louie Sibley
 g06m,Kyron Gordon
 1286,Billy Sharp
 tm7,Danny Williams
-_9r9,D. Williams
+_aln,D. Williams
 jodb,Rhys Shirley
 dks7,Adam Randell
 arej,Morgan Whittaker
@@ -166,7 +166,7 @@ arej,Morgan Whittaker
 be8v,Ethan Laird
 67na,Ashley Fletcher
 9uiv,Cucho Hernández
-_946,George Williams
+_9ym,George Williams
 bfz3,Ben Worman
 3qc3,Murray Wallace
 1hui,Matt Smith
@@ -176,12 +176,12 @@ bfz3,Ben Worman
 ben4,George Lloyd
 6w4r,Jake Beesley
 9a8d,Danny Cashman
-_avq,A. Newby
+_bq1,A. Newby
 ajfh,Anthony Hartigan
 e764,Jack Rudoni
 3mh0,Daniel Johnson
 2lo1,Anthony Dean Oconnor
-_avr,S. McLoughlin
+_bq2,S. McLoughlin
 5jr8,Ryan Ledson
 blm7,Sepp van den Berg
 bfry,Cameron Archer

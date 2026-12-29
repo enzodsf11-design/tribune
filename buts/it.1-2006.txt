@@ -1,24 +1,24 @@
 4l7,Daniele De Rossi
-_6kn,Mancini
+_6q3,Mancini
 5sw,Esteban Cambiasso
 2nz,Zlatan Ibrahimović
 4m4,Luca Toni
 4hp,Filippo Inzaghi
-_6ai,Ricardo Oliveira
+_6er,Ricardo Oliveira
 d8a,Stephen Makinwa
-_6tc,Riccardo Zampagna
+_73m,Riccardo Zampagna
 4h2,Nicola Ventola
 h4b,Sasa Bjelanovic
 ezx,Igor Budan
-_5fu,Roberto Stellone
-_5g0,Emiliano Bonazzoli
-_68a,Antonio Buscè
-_5fz,Luca Saudati
+_5hk,Roberto Stellone
+_5hq,Emiliano Bonazzoli
+_6cu,Antonio Buscè
+_5hp,Luca Saudati
 4ko,Sergio Pellissier
 h4d,Ezio Brevi
-_5gc,Andrea Zanchetta
+_5i2,Andrea Zanchetta
 iri,Giorgio Corona
-_6kj,Mark Bresciano
+_6pz,Mark Bresciano
 g4x,Giuseppe Biava
 _26c,Eugenio Corini
 fzq,Rolando Bianchi
@@ -51,17 +51,17 @@ uup,Giampietro Perrulli
 koi,Asamoah Gyan
 h1c,Gennaro Delvecchio
 _3ws,Sergio Volpi
-_5g2,Massimo Oddo
+_5hs,Massimo Oddo
 _329,Ibrahima Bakayoko
 g54,Michele Ferri
-_6tk,Tomas Danilevičius
+_73u,Tomas Danilevičius
 73xp,Gianmarco Tedesco
-_6tn,Fábio Simplício
+_73x,Fábio Simplício
 h1h,Giuseppe Mascara
 5hh,Andrea Barzagli
 _4br,Gionatha Spinesi
 nn2,Sergio Floccari
-_7h6,Nicolás Córdova
+_7ym,Nicolás Córdova
 4ky,Walter Samuel
 2n8,Dejan Stanković
 gqs,Simone Tiribocchi
@@ -80,7 +80,7 @@ g05,Simone Loria
 4jo,Martin Jørgensen
 4lu,Dario Dainelli
 n4a,Daniele Dessena
-_685,Daniele Franceschini
+_6cp,Daniele Franceschini
 d17,Paolo Castellini
 jja,Matteo Contini
 _26z,Leonardo Colucci
@@ -89,9 +89,9 @@ _26z,Leonardo Colucci
 h2z,Abdoulay Konko
 _3dh,Francesco Cozza
 d7t,Sulley Muntari
-_7h7,Davide Matteini
+_7yn,Davide Matteini
 4s3,Cristiano Doni
-_7h8,Claudio Rivalta
+_7yo,Claudio Rivalta
 rof,Fernando Tissone
 37a,Nicola Amoruso
 1tld,Alberto Filippini
@@ -111,18 +111,18 @@ h1y,Paolo Bianco
 4mh,Cristian Zaccardo
 g6f,Andrea Gasbarroni
 4ja,Alberto Gilardino
-_689,Matteo Ferrari
+_6ct,Matteo Ferrari
 fzu,Daniele Conti
 4n9,Vincenzo Grella
 nne,Zlatan Muslimovic
-_6tf,Ivan Franceschini
-_6kr,Paul Codrea
+_73p,Ivan Franceschini
+_6q7,Paul Codrea
 4or,Erjon Bogdani
 _xb,Domenico Morfeo
 w9,Javier Zanetti
-_75i,Mirko Cudini
+_7jg,Mirko Cudini
 91,Tomas Ujfalusi
-_7h9,Andrea Soncin
+_7yp,Andrea Soncin
 9oz,Goran Pandev
 4hg,Cristian Brocchi
 gsc,Giulio Migliaccio
@@ -146,47 +146,47 @@ _wd,Fabio Galante
 8hzr,Alessandro Capone
 4ht,Marco Borriello
 _4qo,Lorenzo Stovini
-_7ha,Marco Pecorari
+_7yq,Marco Pecorari
 4yu,Cristian Ledesma
 g6u,Massimo Mutarelli
-_7hb,Davide Bombardini
-_5kg,Adriano
+_7yr,Davide Bombardini
+_5m5,Adriano
 er7,Arturo Di Napoli
 4jp,Giampiero Pinzi
 rk7,Andrea Cocco
-_5kj,Lorenzo D'Anna
+_5m8,Lorenzo D'Anna
 dae,Raffaele De Martino
-_6td,Luca Vigiani
+_73n,Luca Vigiani
 5h9,Paolo Sammarco
-_5kf,Federico Cossato
-_7hc,Francesco Marianini
+_5m4,Federico Cossato
+_7ys,Francesco Marianini
 trs,Ciro Capuano
 rnx,Daniele Paponi
 czg,Alessandro Potenza
 4ie,Fabio Liverani
 h1p,Guglielmo Stendardo
 58p,Angelo Palombo
-_7hd,Gabriele Cioffi
+_7yt,Gabriele Cioffi
 gyc,Cristian Molinaro
 vvj,Michele Paolucci
 _26t,Stefano Fiore
 m99,Andrea Raggi
 4hl,Andrea Pirlo
 4j2,Massimo Donati
-_6ti,Luca Ariatti
+_73s,Luca Ariatti
 4qy,Franco Semioli
 4pe,Andrea Caracciolo
-_6ta,Alessandro Parisi
+_73k,Alessandro Parisi
 eqo,Giuseppe Rossi
 gqo,Daniele Portanova
-_68m,Chris Obodo
+_6d6,Chris Obodo
 i0h,Barreto
 hvf,Elvis Abbruscato
 4z4,Mirko Vucinić
 wq9,Takayuki Morimoto
-_7he,Maicon
+_7yu,Maicon
 4hh,Gennaro Gattuso
-_75q,Reginaldo
+_7jo,Reginaldo
 gbj,Christian Maggio
 d0f,Daniele Corvia
 cfp,Nicola Pozzi
@@ -210,7 +210,7 @@ d0k,Alessandro Gamberini
 trx,Marino Defendi
 _3nt,Ferdinand Coly
 4ng,Francesco Pratali
-_5km,Rahman Rezaei
+_5mb,Rahman Rezaei
 1194,Edinson Cavani
 4jg,Valerio Bertotto
 4ii,Christian Manfredini
@@ -230,7 +230,7 @@ ezv,Gianpaolo Bellini
 pmq,Luca Cigarini
 gsp,Salvatore Masiello
 647,Luigi Di Biagio
-_75r,Luis Jiménez
+_7jp,Luis Jiménez
 d3j,Marco Cassetti
 lib,Dario Knezevic
 vvi,Stefano Guberti
@@ -238,13 +238,13 @@ vvi,Stefano Guberti
 _25g,Fernando Couto
 i11,Reginaldo
 4h0,Álvaro Recoba
-_684,César
+_6co,César
 h1e,Michele Fini
 qdu,Viktor Budyanskiy
-_7hf,Paolo Zanetti
+_7yv,Paolo Zanetti
 4h1,Christian Vieri
 57f,Moris Carrozzieri
-_7hg,Davide Marchini
+_7yw,Davide Marchini
 d2y,Radoslaw Matusiak
 elc,Yoann Gourcuff
 7rb,Alessandro Costacurta

@@ -95,7 +95,7 @@ ajr,Jefferson Louis
 2l1z,Marvin Sordell
 2ljq,George Moncur
 1fp0,Josh McQuoid
-_9sc,J. Smith
+_amq,J. Smith
 w5c,Matt Harrold
 j4t,Simon Walton
 8qbq,Chris Lait
@@ -211,7 +211,7 @@ un1,Kyel Reid
 2bgg,James Hanson
 4qva,Lee Evans
 1fnc,Gary Liddle
-_905,A. McMahon
+_9v8,A. McMahon
 408c,Devante Cole
 5tvh,Callum Elder
 4qyh,Marcus Maddison
@@ -236,7 +236,7 @@ bxp,Jamie Cureton
 118g,Jabo Ibehre
 xf2,Danny Grainger
 62qe,Patrick Brough
-16qd,Jean Yves Mvoto
+16qd,Jean Yves Mvoto Owono
 534l,Jack King
 5gux,Hakeeb Adelakun
 ykc,Abu Ogogo
@@ -248,7 +248,7 @@ ykc,Abu Ogogo
 6smd,Juan Gotta
 6u9m,Ayo Obileye
 1756,Ashley Chambers
-_9sd,J. Read
+_amr,J. Read
 52ht,Jerome Sinclair
 12qh,Christian Benteke
 3rlt,Brad Smith
@@ -271,7 +271,7 @@ pyf,Kevin Mirallas
 3d1y,Jamie Paterson
 2y85,Jason Davidson
 26bg,Matej Vydra
-_9l4,J. Cooper
+_afi,J. Cooper
 1ewo,Hal Robson-Kanu
 3s6d,Lucas Piazón
 3puz,Nahki Wells
@@ -325,7 +325,7 @@ uhu,Reza Ghoochannejhad
 p61,Micah Richards
 2qr7,Carles Gil
 1c2u,Ryan Cresswell
-180t,John Joseph Otoole
+180t,John Joe Otoole
 umx,Nicky Maynard
 3o4i,Ben Reeves
 58hu,Jake Gray
@@ -406,7 +406,7 @@ sk2,Toumani Diagouraga
 mpm,Yohan Cabaye
 1bxl,Odion Ighalo
 1y9f,Joshua King
-1bin,Eunan Charles Okane
+1bin,Eunan Okane
 si3,Marc Pugh
 xdu,Stephen Quinn
 12bb,Rickie Lambert

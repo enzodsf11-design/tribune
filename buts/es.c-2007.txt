@@ -1,13 +1,13 @@
 2us,Frédéric Kanouté
-_7ge,Llera
-_5lp,Cámara
+_7xv,Llera
+_5ne,Cámara
 rfw,Fernando Llorente
 5vl,Asier del Horno
 2h3,Thierry Henry
 2g8,Eidur Gudjohnsen
 ygz,Bojan Krkic
 4yc,Javier Chevantón
-_7la,Pablo Vidal
+_81v,Pablo Vidal
 sza,Guillermo Franco
 2gh,Robert Pirès
 18oi,Sergio Suárez
@@ -15,40 +15,40 @@ sza,Guillermo Franco
 y9o,Bruno Soriano
 3f5,Riga Mustapha
 13o0,Natalio
-_6f4,Fernando Baiano
+_6ko,Fernando Baiano
 hvx,Diego Camacho
-_7gf,Marquitos
+_7xw,Marquitos
 176h,Víctor Ormazabal
 5xn,Walter Pandiani
 rgw,Miguel Flaño
-_7lb,Juan Cobo
+_81w,Juan Cobo
 l6u,Mariano Pavone
-_751,Kepa
+_7iz,Kepa
 2mo,Diego Forlán
 bxg,Mista
 _111,Luque
-_7l3,Sergio González
-_6c1,Coro
-_5lg,Borja
+_81o,Sergio González
+_6g9,Coro
+_5n5,Borja
 ri0,Javier Balboa
 1don,Sergio Francisco
 f81,Nikola Zigic
 3d4,Arjen Robben
-_6ah,Guti
+_6eq,Guti
 _3hj,Ezquerro
-_6ve,Perona
-_5ll,Arnau
-_663,Aranda
-_65z,Muñoz
+_75k,Perona
+_5na,Arnau
+_6an,Aranda
+_6aj,Muñoz
 mh0,Aritz Aduriz
 eq2,Luís Fabiano
 yyq,Federico Fazio
-_7lc,José Jaime
+_81x,José Jaime
 1caz,Gregory
 1kis,Migue
 bxl,Xisco Muñoz
 gs6,Mark González
-_5b8,Edu
+_5dd,Edu
 5wv,Joaquín
 eqo,Giuseppe Rossi
 66e,Luis García
@@ -59,28 +59,28 @@ xyz,Ikechukwu Uche
 1dor,Nacho Garrido
 bxh,Jaime Gavilán
 k3z,Juan Arango
-_5by,Güiza
+_5e3,Güiza
 13rg,Kike Sola
 18i3,Iván Bolado
-_6zm,Sergio Sánchez
+_7dt,Sergio Sánchez
 4au,Bartholomew Ogbeche
-_673,Richi
+_6bn,Richi
 ref,Fabián Estoyanoff
 17du,Iñigo Vélez
 1by8,Antoñito
 b73,Carlos Martins
 arr,Igor
 h4q,Diego Milito
-_6ai,Ricardo Oliveira
+_6er,Ricardo Oliveira
 642,Sergio García
-_75h,Pulido
+_7jf,Pulido
 31fv,Álvaro Vázquez
 639,Jonathan Soriano
 15ut,Markel Susaeta
 l73,Diego Capel
 4hc,Cosmin Contra
-_5iu,Casquero
-_7l4,Pablo Hernández
+_5kk,Casquero
+_81p,Pablo Hernández
 rqb,Ezequiel Garay
 16dz,Martín Cáceres
 ne9,Oscar Trejo
@@ -93,14 +93,14 @@ c70,Andoni Iraola
 kdb,Sergio Agüero
 _4f0,Llorente
 emd,Mémé Tchité
-_6v9,Oriol
+_75f,Oriol
 kcl,Óscar Serrano
 rem,David Silva
-_574,Ebi Smolarek
+_599,Ebi Smolarek
 _3hv,Miguel
-_7ld,Cléber Santana
+_81y,Cléber Santana
 y04,Juan Mata
-_75c,Valera
+_7ja,Valera
 y01,Esteban Granero
 rfg,Fernando Amorebieta
 31u,Aldo Duscher

@@ -6,7 +6,7 @@ _47e,Richard Rufus
 _2ox,Mark Pembridge
 2x8,Matthew Etherington
 _ib,Les Ferdinand
-_5c9,Tomasz Radzinski
+_514,Tomasz Radzinski
 34u,Michael Ricketts
 33j,Louis Saha
 _1dl,Sylvain Legwinski
@@ -64,7 +64,7 @@ _192,Jason McAteer
 2m8,Teddy Sheringham
 2i3,Darren Moore
 _465,Claus Jensen
-_5se,Jonathan Fortune
+_5vn,Jonathan Fortune
 2gy,Kolo Touré
 pj,Dietmar Hamann
 12t,Michael Owen
@@ -87,7 +87,7 @@ _47k,Marians Pahars
 _3zo,Ricardo Gardner
 _2ch,Iván Campo
 2fa,Emile Heskey
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 2g8,Eidur Gudjohnsen
 343,Barry Hayles
 2t2,Sean Gregan
@@ -120,14 +120,14 @@ _3rw,Gareth Farrelly
 2gf,Patrick Vieira
 36p,Jody Craddock
 2ux,Egil Østenstad
-_62q,Facundo Sava
+_67e,Facundo Sava
 2y6,Martin Taylor
 2rf,Andy Griffin
 2f2,Freddie Ljungberg
 2kk,Wayne Rooney
 2s0,Salif Diao
 2eg,James Beattie
-_62r,Jihai Sun
+_67f,Jihai Sun
 2fp,Graeme Le Saux
 2e2,Olof Mellberg
 2mo,Diego Forlán
@@ -154,7 +154,7 @@ _1k,Per Frandsen
 2fl,Celestine Babayaro
 2rg,Aaron Hughes
 31n,Henrik Pedersen
-_5s6,Olivier Bernard
+_5vf,Olivier Bernard
 2r7,Alen Bokšić
 _u1,Dennis Bergkamp
 2gh,Robert Pirès
@@ -184,7 +184,7 @@ _19n,Marc-Vivien Foé
 _461,Chris Marsden
 _34x,Jovan Kirovski
 36w,Gavin McCann
-_62s,Michael Proctor
+_67g,Michael Proctor
 2l71,Danny Mills
 _l0,Robbie Fowler
 2k8,Jason Wilcox
@@ -200,7 +200,7 @@ _3ru,Nikolaos Dabizas
 _1dw,Emmanuel Petit
 _n7,Steve Watson
 2j8,Eirik Bakke
-_62t,Niclas Jensen
+_67h,Niclas Jensen
 2k3,Noel Whelan
 2o5,Jermaine Jenas
 _1ok,Brian McBride
@@ -215,7 +215,7 @@ _4od,Jóhannes Guðjónsson
 2jf,Gareth Barry
 2ob,Shaun Wright-Phillips
 _2p7,Kenny Cunningham
-_62u,Delroy Facey
+_67i,Delroy Facey
 2tk,Phil Gilchrist
 36m,Stephen Wright
 33i,Jon Harley
@@ -226,7 +226,7 @@ _36e,Andy Johnson
 324,Bruno Ngotty
 2el,Jonatan Johansson
 2em,Kieron Dyer
-_597,Chris Riggott
+_5bc,Chris Riggott
 _4m8,Malcolm Christie
 2t5,Stephen Clemence
 2lc,Ledley King

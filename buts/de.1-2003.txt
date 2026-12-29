@@ -7,7 +7,7 @@ _3cr,Flávio Conceição
 _3dq,Amoroso
 _4k7,Robson Ponte
 1a6,Sascha Riether
-_55d,Lúcio
+_57l,Lúcio
 18f,Juan
 29,Oliver Neuville
 179,Jiri Stajner
@@ -25,13 +25,13 @@ fr,Markus Schroth
 2de,Imre Szabics
 3o,Tomas Rosicky
 w5,Jan Koller
-_619,Joris Van Hout
+_65z,Joris Van Hout
 t7,Marius Ebbers
 a,Miroslav Klose
 7,Dimitrios Grammozis
 18q,Rade Prica
 6s4i,Max Martin
-_55g,Soumaila Coulibaly
+_57o,Soumaila Coulibaly
 kw,Zlatan Bajramovic
 280,Naohiro Takahara
 _43n,Nebojša Krupniković
@@ -43,7 +43,7 @@ ss,Nico Frommer
 _2jf,Bernd Schneider
 40x,Geri Cipi
 9d,Sebastian Deisler
-_65i,Francis Kioyo
+_6a2,Francis Kioyo
 g1of,Franca
 f3,Daniel Bierofka
 13m,Cacau
@@ -68,9 +68,9 @@ zg,Marco Vorbeck
 gs,Krisztián Lisztes
 _32s,Valérien Ismaël
 _1og,Fredi Bobic
-_6f3,Kléber
+_6kn,Kléber
 u3,Julian de Guzmán
-_6f4,Fernando Baiano
+_6ko,Fernando Baiano
 1xu,Bastian Schweinsteiger
 32y,Roy Makaay
 1e,Christian Springer
@@ -89,9 +89,9 @@ tv,Andriy Voronin
 _4ow,Levan Tskitishvili
 _2e7,Andreas Neuendorf
 f6,Markus Beierle
-_5og,Bernardo Romeo
+_5rt,Bernardo Romeo
 _3v2,Bastian Reinhardt
-_617,Momo Diabang
+_65x,Momo Diabang
 j6,Ivan Klasnic
 ew,Paul Stalteri
 13s,Fernando Meira
@@ -103,7 +103,7 @@ ny,Björn Schlicke
 8r,Niko Kovač
 _34z,Giuseppe Reina
 76,Gerald Asamoah
-_5oc,Diego Placente
+_5rp,Diego Placente
 1t,Dimitar Berbatov
 u0,Albert Streit
 z2,Miroslav Karhan
@@ -118,12 +118,12 @@ h1,Christian Tiffert
 12y,Benjamin Lauth
 _4j5,Lucien Mettomo
 1f,Christian Timm
-_6f5,Mehmet Dragusha
+_6kp,Mehmet Dragusha
 g7,Ioannis Amanatidis
-_61c,Aníbal Matellán
+_662,Aníbal Matellán
 _1lz,Edi Glieder
 4g,Markus Weissenberger
-_61f,Luizão
+_665,Luizão
 _26y,Sunday Oliseh
 a8,Tomasz Hajto
 _38e,Niels Oude Kamphuis
@@ -135,7 +135,7 @@ p8,Daniel Stendel
 24v,Alexander Madlung
 xb,Marko Topic
 12d,Maik Franz
-_5ha,Raymond Kalla
+_5j0,Raymond Kalla
 _g0,Miroslav Stević
 8b,Fabian Ernst
 5f,Antonio Di Salvo
@@ -154,7 +154,7 @@ n5,Christoph Preuß
 z0,Lincoln
 gb,Bradley Carnell
 kq,Christian Rahn
-_5oi,Denis Lapaczinski
+_5rv,Denis Lapaczinski
 _1ea,Tomasz Wałdoch
 _4kf,Leandro
 _46g,Alexander Schur
@@ -165,29 +165,29 @@ v2,Ivo Ulich
 f0,Mladen Krstajic
 7s0,Jörg Nowotny
 if,Marcel Maltritz
-_6f6,Rodrigo Costa
+_6kq,Rodrigo Costa
 bpt,Lukas Podolski
-_5at,Igor Demo
+_5cy,Igor Demo
 _46h,Slađan Ašanin
 _ns,Stefan Beinlich
 2ab,Martín Demichelis
 20v,Piotr Trochowski
 _407,Ebbe Sand
 e,Vratislav Lokvenc
-_5we,Clint Mathis
+_5zb,Clint Mathis
 24m,Jaime
 _3p7,Ingo Hertzsch
-_5tj,Søren Colding
-_62t,Niclas Jensen
+_5ws,Søren Colding
+_67h,Niclas Jensen
 eo,Torsten Frings
 6e,Magnus Arvidsson
 _2y4,Gernot Plassnegger
-_5n7,Stanko Svitlica
+_5qm,Stanko Svitlica
 _470,Nico Van Kerckhoven
 51e,Michael Delura
 _cw,Michael Hartmann
 9j,Konstantinos Konstantinidis
-_6f7,Martin Meichelbeck
+_6kr,Martin Meichelbeck
 _1uv,Dariusz Wosz
 3jr,Ellery Cairo
 185,Bruno Berner
@@ -212,27 +212,27 @@ za,Florian Kringe
 5s,Samuel Kuffour
 1ce,Andreas Görlitz
 va,Matthias Lehmann
-_6f8,Thomas Kläsener
-_6f9,Pablo Quatrocchi
+_6ks,Thomas Kläsener
+_6kt,Pablo Quatrocchi
 17f,Uwe Möhrle
 ga,Marcelo Bordon
 _4ra,Milan Fukal
-_6fa,Fabian Lamotte
+_6ku,Fabian Lamotte
 _4ke,Roberto Pinto
 gk,Heiko Gerber
 1pn,Philipp Lahm
 11u,Dariusz Zuraw
 1a3,Dennis Kruppke
-_5tr,Sven Vermant
-_5o6,Timo Wenzel
+_5qb,Sven Vermant
+_5rj,Timo Wenzel
 _bp,Christian Wörns
 86,Hans Jörg Butt
-_5oe,Hans Sarpei
+_5rr,Hans Sarpei
 jj,Nenad Bjelica
-_6fb,Fernando
+_6kv,Fernando
 lh,David Jarolím
 _2wn,Artur Wichniarek
-_61e,Ahmed Madouni
+_664,Ahmed Madouni
 1bo,David Odonkor
 _359,Viktor Skrypnyk
 1dr,Halil Altıntop
@@ -240,7 +240,7 @@ _2dj,Jörg Böhme
 zh,Clemens Fritz
 m7,Markus Hausweiler
 uz,Torsten Reuter
-_6fc,Jurica Puljiz
+_6kw,Jurica Puljiz
 j0,Andrew Sinkala
 5u,Bixente Lizarazu
 _2zp,Torben Hoffmann

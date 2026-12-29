@@ -4,7 +4,7 @@ ifw,Pierre-Emmanuel Bourdeau
 44j,Patrick Müller
 _3v,Sonny Anderson
 44t,Sidney Govou
-_50t,Cyril Rool
+_536,Cyril Rool
 ilu,Rafik Saïfi
 _50,Antoine Sibierski
 _3fd,Slađan Đukić
@@ -14,18 +14,18 @@ _2v1,Jean-Noël Cabezas
 _4sn,Stéphane Crucet
 2s7y,Miguel Mussard
 48f,Stéphane Pédron
-_5hp,Jean-Luc Gautier
-_5hq,Christophe Meslin
+_5jf,Jean-Luc Gautier
+_5jg,Christophe Meslin
 dgh,Julien Sablé
 _3yb,Loïc Chaveriat
-_5hr,Stéphane Moreau
+_5jh,Stéphane Moreau
 xwf,Freddy Bourgeois
 _1d2,Georges Moureaux
-_5hs,Hassen Bencherif
+_5ji,Hassen Bencherif
 gc5,Marc-Éric Gueï
-_5ht,Gwendal Ollivier
-_5hu,Willy Renou
-_5hv,Johan Lion
+_5jj,Gwendal Ollivier
+_5jk,Willy Renou
+_5jl,Johan Lion
 _2e,Mickaël Madar
 49b,Viorel Moldovan
 _3of,Eric Carrière
@@ -34,17 +34,17 @@ vk0n,Mario Silva
 _2kv,Nicolas Savinaud
 4dt,Olivier Monterrubio
 _4dm,Olivier Quint
-_5hw,Réginald Becque
+_5jm,Réginald Becque
 l6e,Pius Sielenu Ndiefi
-_5hx,Laurent Guitaud
+_5jn,Laurent Guitaud
 38uk,David François
 l0p3,Sébastien Blanc
-_5hy,Guy G'Badié
-_5hz,Johann Therry
-_5i0,David Giguel
+_5jo,Guy G'Badié
+_5jp,Johann Therry
+_5jq,David Giguel
 _1t,Gérald Baticle
 _4ee,Sébastien Demouchy
-_5i1,Gabriel Radojicic
+_5jr,Gabriel Radojicic
 664,Javier Delgado
 38sg,Jean-Pascal Yao
 _2l7,Régis Castant
@@ -53,33 +53,33 @@ _36,Florian Maurice
 _4ih,Djamel Belmadi
 3z7l,Anthony Guilleux
 39wm,William Loko
-_5i2,Laurent Cousin
+_5js,Laurent Cousin
 _3od,Prince Daye
 46t,Yann Lachuer
 dga,Frédéric Mendy
-_5i3,Samir Dahchour
-_5i4,Christophe Garos
-_5i5,Frédéric Giraud
+_5jt,Samir Dahchour
+_5ju,Christophe Garos
+_5jv,Frédéric Giraud
 _1z,Teddy Bertin
 _43f,Danijel Ljuboja
 _2l5,Frédéric Fouret
-_5i6,Emmanuel Vigouroux
-_5i7,Ludovic Vairelles
-_5i8,Pierre Olivier Schneeberger
-_5i9,Brahim Sabir
-_5ia,Brahim Segtem
-_5ib,Christophe Chabot
+_5jw,Emmanuel Vigouroux
+_5jx,Ludovic Vairelles
+_5jy,Pierre Olivier Schneeberger
+_5jz,Brahim Sabir
+_5k0,Brahim Segtem
+_5k1,Christophe Chabot
 lvd,Jean-François Rivière
 _2tz,Émerick Darbelet
 _48,Patrice Loko
 _3gh,Karim Fellahi
-_50r,Khalilou Fadiga
+_534,Khalilou Fadiga
 312,Marama Vahirua
-_5ic,Schuman Bah
+_5k2,Schuman Bah
 _1c1,Pierre Laurent
 4kj,Lilian Nalis
 _1cq,Pierre-Yves André
-_5id,David Faderne
+_5k3,David Faderne
 30s,Péguy Luyindula
 27yf,Lucas
 uvc,Jean-Paul Abalo
@@ -87,28 +87,28 @@ uvc,Jean-Paul Abalo
 lur,Laurent Dufresne
 376m,Benjamin Fabra
 _3yp,Mohamed Zouaoui
-_5ie,Philippe Roques
-_5if,Yoann Guillouche
+_5k4,Philippe Roques
+_5k5,Yoann Guillouche
 ihz,Stéphane Samson
-_5ig,Grégory Huberdeau
+_5k6,Grégory Huberdeau
 mlq,Mohamed Haddadou
 alj,Eric Sabin
-_5ih,Jérôme Mazerm
-_5ii,David Mionnet
-_5ij,Nordine Chamlal
+_5k7,Jérôme Mazerm
+_5k8,David Mionnet
+_5k9,Nordine Chamlal
 dfz,Mickaël Dodji Dogbé
 4ts,Jacques-Désiré Périatambée
-_5ik,Assan Hammouti
+_5ka,Assan Hammouti
 mle,Samuel Boutal
 _4ik,Farid Ghazi
-_511,Jacques Remy
+_53d,Jacques Remy
 ige,David Ducourtioux
-_5il,Laurent Debrosse
+_5kb,Laurent Debrosse
 _2jy,Stéphane Guivarc'h
-_5im,Bertrand Lamoureux
+_5kc,Bertrand Lamoureux
 _1ce,Christophe Delmotte
-_5in,Sébastien Ducourneau
-_5io,Hassan Ahamada
+_5kd,Sébastien Ducourneau
+_5ke,Hassan Ahamada
 496,Stéphane Ziani
 _1df,Laurent David
 4th,Nicolas Goussé
@@ -117,7 +117,7 @@ _43e,Néstor Fabbri
 _3gp,Nicolas Laspalles
 4c5,Pascal Johansen
 _1cv,Pascal Camadini
-_5ip,José Luis Chilavert
+_5kf,José Luis Chilavert
 
 20010119,8,20,0,3,,0;1,5,,1;0,32,,0
 20010120,0,19,1,16,,2;0,23,,3;0,41,,4;1,67,c,5;0,70,,4

@@ -6,7 +6,7 @@ _4tj,Hassan El-Fakiri
 431,Sébastien Squillaci
 _2vk,Shabani Nonda
 _4io,Marcelo Gallardo
-_6ae,Laurent Lanteri
+_6en,Laurent Lanteri
 9cb,Grégory Proment
 30d,Pierre-Alain Frau
 4py,Mamadou Niang

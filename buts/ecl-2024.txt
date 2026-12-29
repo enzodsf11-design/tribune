@@ -848,7 +848,7 @@ dfy4,Franck Surdez
 cf43,Albian Hajdari
 issz,Alberto Costa
 8fty,Jonas Auer
-_bda,A. Neophytou
+_c7l,A. Neophytou
 aoo1,Miguel Crespo
 g4ui,Mads Enggård
 dc1o,Kai Meriluoto
@@ -885,7 +885,7 @@ cpxm,Azzedine Ounahi
 mbpc,James Wilson
 5bws,Victor Mudrac
 ehgv,Patric Åslund
-_bdb,R. Brobbel
+_c7m,R. Brobbel
 jckb,Edmilson
 7zmp,Sean Graham
 dud4,Ifet Djakovac

@@ -1,7 +1,7 @@
 u7k,Radamel Falcao
 yhb,Johan Cavalli
 1apo,Valère Germain
-_9ao,Kévin Afougou
+_a52,Kévin Afougou
 747j,Jessy Benet
 3riv,Jonathan Clauss
 9k9,Luigi Glombard
@@ -45,10 +45,10 @@ ut0,Antony Robic
 3nx2,Jérémie Bela
 4wmc,David Djigla
 4ibf,Mariusz Stepinski
-_a18,Aboubacar Cissé
-_a19,Antoine Letapissier
+_avl,Aboubacar Cissé
+_avm,Antoine Letapissier
 7bm4,Claude Koutob
-_a1a,Mohamed Diakhaté
+_avn,Mohamed Diakhaté
 23xz,Marc Paris
 aba8,El Hassane Mbarki
 20a6,Gaëtan Charbonnier
@@ -78,7 +78,7 @@ q6f,Benjamin Nivet
 8sek,Lilian Laplace-Palette
 2ril,Oumare Tounkara
 7g7f,Clément Depres
-_a1b,Xan Ugartemendia
+_avo,Xan Ugartemendia
 3x50,Wesley Saïd
 9pzu,Adama Diakhaby
 84ei,Joris Gnagnon
@@ -87,14 +87,14 @@ vu5,Habib Habibou
 1mon,Ronny Rodelin
 zd4,Ivan Santini
 23vx,Romain Hamouma
-_7r6,Yéro Dia
+_8al,Yéro Dia
 3j4z,Jordan Veretout
 1vhz,Alexander Søderlund
 8zj1,Hamidou Keyta
-_9so,Florian Jégu
+_an2,Florian Jégu
 1c3z,Abdoulaye Bamba
 2j3y,Dickson Nwakaeme
-_a1c,Julien Leghait
+_avp,Julien Leghait
 d0oe,Abdoul Sakirou Bila
 glg2,Muharrem Aktas
 2dlv,Grégory Gendrey
@@ -109,15 +109,15 @@ glg2,Muharrem Aktas
 4fnk,Jimmy Cabot
 7m7d,Jordan
 4d53,Cafú
-_a1d,Stanislas Oliveira
-_a1e,Mehdy Guezoui
+_avq,Stanislas Oliveira
+_avr,Mehdy Guezoui
 68cy,Karim Achahbar
 igs,Vincent Gragnic
 29bs,Romain Grange
 493e,Adrian Dabasse
 18x1,Andé Dona Ndoh
-_a1f,Sébastien Bouscarrat
-_a1g,Grégory Covin
+_avs,Sébastien Bouscarrat
+_avt,Grégory Covin
 el0,Hatem Ben Arfa
 2pn2,Mohamed Yattara
 4xct,Birama Touré
@@ -133,11 +133,11 @@ ely,Thomas Mangani
 zx4,Kamil Glik
 2do1,Romain Padovani
 87mc,Oumar Camara
-_a1h,Kleyveens Hérelle
+_avu,Kleyveens Hérelle
 68uv,Dylan Louiserre
 6875,Alexandre Mendy
 l2h,Mathieu Bodmer
-_a1i,Sackre Gbohou
+_avv,Sackre Gbohou
 2doo,Benjamin Jeannot
 52yt,Famara Diédhiou
 ajgj,Karim Tlili
@@ -158,7 +158,7 @@ wm3,Nabil Dirar
 7cp8,Nicolas Pépé
 16r5,Younousse Sankharé
 8l0l,Adam Ounas
-61my,Cheikh Tidiane Ndoye
+61my,Cheikh Ndoye
 6r52,Karl Toko Ekambi
 1hks,Mateo Pavlovic
 7c1z,Safwan Mbaé

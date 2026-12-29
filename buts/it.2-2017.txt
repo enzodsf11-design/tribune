@@ -1,7 +1,7 @@
 h6k,Emanuele Calaiò
 32a0,Aleksandar Trajkovski
 1645,Ilija Nestorovski
-_a7d,Coronado
+_b1p,Coronado
 4a3p,Giancarlo Malcore
 63lo,Mattia Finotto
 2n3u,Ivan Varone
@@ -12,12 +12,12 @@ _a7d,Coronado
 2sl1,Andrea Schenetti
 1nbz,Simone Pasa
 78l9,Christian Kouamé
-_a01,N. Siega
+_aue,N. Siega
 3rwi,Lorenzo Rosseti
-_9zy,D. Buzzegoli
+_aub,D. Buzzegoli
 37dh,Antonio Caracciolo
 1u1v,Matteo Ardemagni
-_a7e,S. Molina
+_b1q,S. Molina
 1tsd,Luigi Castaldo
 5g8j,Idrissa Camará
 2k3t,Federico Dionisi
@@ -27,23 +27,23 @@ _a7e,S. Molina
 m9d,Michele Troiano
 8gvm,Santiago Colombatto
 2sld,Stefano Pettinari
-_a7f,M. Proietti
+_b1r,M. Proietti
 22nq,Alessandro Crescenzi
 2loa,Ahmad Benali
 2t5x,Gastón Brugman
 3fq0,Leonardo Mancuso
-_a7g,A. Gerbo
+_b1s,A. Gerbo
 3i5d,Riccardo Improta
 73p9,Andrés Tello
 22ny,Cristian Galano
 1av0,Denis Tonucci
-_a7h,S. D'Elia
+_b1t,S. D'Elia
 1tel,Francesco Caputo
-_a00,A. Donnarumma
+_aud,A. Donnarumma
 z9x,Nenê
-_a0h,S. Rizzato
+_auu,S. Rizzato
 55i7,Leonardo Morosini
-_a0x,B. Mokulu Tembe
+_ava,B. Mokulu Tembe
 6hvw,Gaetano Castrovilli
 vvk,Simone Pesce
 2slq,Jerry Mbakogu
@@ -56,7 +56,7 @@ z0t,Samuel Di Carmine
 x8q,Nicola Belmonte
 4a9g,Giovanni Terrani
 guy,Fabio Mazzeo
-_a7i,F. Deli
+_b1u,F. Deli
 uqc,Antonino Barillà
 3jq3,Jacopo Dezi
 1wg9,Luca Tremolada
@@ -64,13 +64,13 @@ uqc,Antonino Barillà
 49re,Mattia Sprocati
 2van,Diego Albadoro
 63mu,Filippo Tiscione
-_a7j,A. Bernardini
+_b1v,A. Bernardini
 1pum,Luigi Vitale
 7maf,Ferdinando Del Sole
 3hxz,Mirko Gori
 d0p,Claudio Terzi
-_8xr,Juande
-_a7k,G. De Luca
+_9sx,Juande
+_b1w,G. De Luca
 1scu,Luca Nizzetto
 1boa,Guido Marilungo
 1bor,Pablo Granoche
@@ -84,7 +84,7 @@ _a7k,G. De Luca
 qxp,Simone Bentivoglio
 25ao,Gianmarco Zigoni
 5zwv,Stefano Moreo
-_9zz,I. Lores
+_auc,I. Lores
 78jq,Alessio da Cruz
 3iak,Marco Moscati
 3iyp,Federico Angiulli
@@ -94,10 +94,10 @@ trx,Marino Defendi
 4aar,Michele Cavion
 3i6u,Alberto Almici
 4a0k,Marco Firenze
-_a7l,Paulinho
+_b1x,Paulinho
 3rtj,Alexis Ferrante
 1wfk,Federico Furlan
-_9zu,A. Salvi
+_au7,A. Salvi
 gt0,Daniele Cacia
 789q,Lamin Jallow
 63mk,Giovanni Sbrissa
@@ -106,7 +106,7 @@ hys,Manuel Pasqual
 276m,Fabio Concas
 6rps,Christian Capone
 4nc8,Francesco Zampano
-_a7m,A. Zito
+_b1y,A. Zito
 6727,Joseph Minala
 gv7,Mattia Cassani
 d19,Antonio Floro Flores
@@ -118,11 +118,11 @@ d19,Antonio Floro Flores
 54di,Francesco Di Mariano
 355w,Ronaldo
 1bo7,Mirko Eramo
-_a7n,D. Luppi
+_b1z,D. Luppi
 1tej,Adriano Montalto
 yfo,Daniele Gasparetto
 3o2f,Leo Stulac
-_a03,A. D'Angelo
+_aug,A. D'Angelo
 lme,Alessandro Lucarelli
 1tqw,Matteo Scozzarella
 46pz,Michele Castagnetti
@@ -132,7 +132,7 @@ lme,Alessandro Lucarelli
 3jz0,Cosimo Chiricò
 49ht,Roberto Floriano
 1yeh,Giacomo Beretta
-_a0j,D. Diaw
+_auw,D. Diaw
 cg9,Franco Brienza
 1bnu,Emanuele Terranova
 5v1y,Andrea Settembrini
@@ -145,13 +145,13 @@ m9l,Raffaele Schiavi
 3hxs,Dimitri Bisoli
 1en7,Karamoko Cissé
 2ola,Simone Iocolano
-_a7o,Asencio
+_b20,Asencio
 1487,Riccardo Maniero
 550n,Petar Golubovic
 64w4,Alfredo Bifulco
 5f1b,Ivaylo Chochev
 orv,Manuel Scavone
-_a05,W. López
+_aui,W. López
 433e,Marko Pajac
 7m00,Pepín Machín
 a4bl,Mamadou Coulibaly
@@ -163,20 +163,20 @@ a4bl,Mamadou Coulibaly
 1tem,Francesco Di Tacchio
 6gfp,Nicola Dalmonte
 66nu,Davide Mordini
-_a7p,D. Bergamelli
-_a0f,C. Mammarella
+_b21,D. Bergamelli
+_aus,C. Mammarella
 48l1,Emanuele Rovini
 wo9,Giuseppe Vives
 49oh,Umberto Germano
 50ae,Francesco Fedato
 62es,Lorenzo Dickmann
 1tgu,Gianluca Sansone
-_a0e,A. Paolucci
+_aur,A. Paolucci
 2x1h,Andrea Schiavone
 2jxk,Elio Calderini
 3hty,Davide Marsura
 3ik4,Marco Pinato
-_a7q,A. Piccolo
+_b22,A. Piccolo
 1rrs,Mirko Carretta
 17qi,Andrea Signorini
 3k55,Alessandro Favalli
@@ -193,7 +193,7 @@ _a7q,A. Piccolo
 1o5u,Elia Legati
 1ijl,Filippo Falco
 1c46,Luca Castiglia
-_a7r,F. Berra
+_b23,F. Berra
 4lm3,Claudio Morra
 2x1q,Armando Vajushi
 9m3e,Moutir Chajia
@@ -201,25 +201,25 @@ _a7r,F. Berra
 umi,Danilo Soddimo
 tyg,Davide Brivio
 2w5j,Andrea La Mantia
-_a7s,A. Vacca
+_b24,A. Vacca
 7lry,M'Bala Nzola
 1wp6,Riccardo Brosco
 66zr,Gianluca Carpani
 x8t,Tommaso Bianchi
 7agn,Andrea Favilli
 68xs,Luca Clemenza
-_4za,Geijo
+_51o,Geijo
 2zdt,Claiton
 uup,Giampietro Perrulli
 2dif,Andrea Arrighini
 3e9r,Lorenzo Lollo
 28tm,Michele Pellizzer
 304q,Lucas Chiaretti
-_a7t,M. Basha
+_b25,M. Basha
 4age,Roberto Insigne
-_a7u,A. Masi
+_b26,A. Masi
 8j26,Giuseppe Mastinu
-_a7v,F. De Col
+_b27,F. De Col
 16dl,Massimo Volta
 876z,Francesco Forte
 74b7,Matteo Pessina
@@ -236,11 +236,11 @@ _a7v,F. De Col
 55ce,Jacopo Manconi
 5wpu,Carlos Embalo
 2odr,Karim Laribi
-_a7w,C. D'Urso
+_b28,C. D'Urso
 3g46,Emanuele Padella
-_a7x,L. Gatto
+_b29,L. Gatto
 3c7u,Luca Strizzolo
-_a7y,F. Moretti
+_b2a,F. Moretti
 49g9,Marco Modolo
 89de,Alberto Dossena
 2dbl,Damiano Zanon
@@ -252,7 +252,7 @@ bwc,Alex
 6y5y,Vasile Mogoș
 3jve,Antonio Di Gaudio
 45oq,Yves Baraye
-_a0v,D. Konate
+_av8,D. Konate
 m8x,Andrea Coda
 7a6e,Alessandro Rossi
 3iay,Franco Signorelli
@@ -268,25 +268,25 @@ gyl,Agostino Garofalo
 4ja,Alberto Gilardino
 yv5,Tomasz Kupisz
 48kw,Nicolò Fazzi
-_a0g,M. Koné
+_aut,M. Koné
 2zhn,Raffaele Pucino
-_a0p,M. Ricci
+_av2,M. Ricci
 3lhu,Luca Verna
 1ce4,Michele Camporese
 5y14,Martin Valjent
 1a2b,Simone Iacoponi
-_a7z,I. Lanni
+_b2b,I. Lanni
 hfq,Gianni Munari
 2dzd,Frédéric Veseli
 4hzk,Ettore Gliozzi
 54e9,Gabriele Moncini
 2ts4,Najib Ammari
 1m4f,Marco Calderoni
-_9zv,M. Arini
+_au8,M. Arini
 2dl9,Francesco Bardi
 3jvg,Lorenzo Pasciuti
 10nt,Mato Jajalo
-_a80,F. Corapi
+_b2c,F. Corapi
 48uc,Marco Frediani
 3i8m,Alessio Vita
 65yn,Luca Valzania
@@ -301,23 +301,23 @@ qeb,Cristiano Del Grosso
 4ags,Mattia Aramu
 73rj,Giuseppe Loiacono
 2o9t,Luca Marrone
-_a0b,L. Perez
+_auo,L. Perez
 49j1,Davide Cinaglia
 8fv0,Sofian Kiyine
 3fd7,Ernesto Torregrossa
 37di,Marco Crimi
 4xli,Haitam Aleesami
-_a0w,A. Esposito
+_av9,A. Esposito
 6dni,Marco Carraro
-_a0a,L. Del Prete
-_a81,J. Ferretti
+_aun,L. Del Prete
+_b2d,J. Ferretti
 3hqg,Gaetano Monachello
 86dz,Alessandro Polidori
 671l,Simone Palombi
 1tix,Lorenzo Ariaudo
 3i8g,Emanuele Suagher
-_a82,C. Kouan
-_a83,S. Ganz
+_b2e,C. Kouan
+_b2f,S. Ganz
 5o3m,Luca Vido
 1bnb,Antonio Mazzotta
 2d4y,Luca Mora
@@ -336,7 +336,7 @@ rkv,Fabio Ceravolo
 4h0y,George Pușcaș
 37p6,Raphael Martinho
 m9j,Raffaele Palladino
-_a84,L. Kozák
+_b2g,L. Kozák
 3n2w,Giovanni Di Lorenzo
 5o2t,Ivan De Santis
 2e1z,Mathieu Duhamel
@@ -355,7 +355,7 @@ h30,Domenico Maietta
 6pb3,Bryan Cabezas
 trz,Nicolas Frey
 4svg,Tiago Casasola
-_75q,Reginaldo
+_7jo,Reginaldo
 2qlz,Fabrizio Paghera
 ts0,Juanito Gómez
 5pex,Cristian Bunino
@@ -363,28 +363,28 @@ hwd,Alessandro Diamanti
 3vz6,Jure Balkovec
 5ywz,Sebastiano Luperto
 17qt,Raffaele Bianco
-_a85,B. Addae
+_b2h,B. Addae
 664j,Luca Fiordilino
 26zk,Daniele Sciaudone
 1uf3,Luca Siligardi
-_a0o,A. Tuia
+_av1,A. Tuia
 5c6k,Gabriele Rolando
 5h4h,Samuel Gustafson
-_a86,S. Gozzi
+_b2i,S. Gozzi
 7aoj,Eros De Santis
 3ph2,Naser Aliji
 rq6,Slobodan Rajković
 lmn,Marco Zambelli
 5fvl,Alessandro Piu
-_a87,A. Mengoni
+_b2j,A. Mengoni
 1lc0,Giuseppe Statella
 3rxw,Nicola Falasco
 d1i,Alessandro Rosina
 6rq3,Gianluca Scamacca
 wei,Luca Ceccarelli
 ezy,Michele Canini
-_a0l,M. Gatto
-_5lp,Cámara
+_auy,M. Gatto
+_5ne,Cámara
 4e7y,Norbert Gyömbér
 17v9,Federico Casarini
 17oq,Matteo Bruscagin
@@ -393,20 +393,20 @@ _5lp,Cámara
 1cdy,Francesco Ardizzone
 4a47,Alberto De Francesco
 9sy6,Samuele Mulattieri
-_a88,S. Suciu
+_b2k,S. Suciu
 55gt,Michele Somma
 5mmb,Moses Odjer
 6605,Emanuele Ndoj
 1wcz,Mauro Vigorito
 7xku,Tomi Petrovic
-_a89,T. Awua
+_b2l,T. Awua
 50qx,Federico Andrada
 8ixx,Giovanni Pinto
 5hlh,Roman Macek
 5qxf,Moustapha Seck
 yci,Federico Piovaccari
 3fdq,Amato Ciciretti
-_a8a,M. Rubin
+_b2m,M. Rubin
 
 20170825,182,190,0,40,p,0
 20170826,198,192,0,10,,1;0,52,,2,3

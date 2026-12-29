@@ -19,7 +19,7 @@ _80,Patrick Bühlmann
 fl0,Victor Diogo
 _40s,Jairo
 _4g2,Charles Amoah
-_4z0,Alex Tachie-Mensah
+_51e,Alex Tachie-Mensah
 _2lt,Sébastien Zambaz
 28k,Julio Hernán Rossi
 289,Benjamin Huggel
@@ -36,7 +36,7 @@ _4g3,Ricardo Cabanas
 ta,Hakan Yakin
 _1do,Franck Renou
 27f,Reto Zanni
-_4z1,Josemar Gil
+_51f,Josemar Gil
 _40j,Marco Tschopp
 3pu,Paulo Diogo
 _ob,Edwin Vurens
@@ -60,15 +60,15 @@ _2pq,Mikhail Kavelashvili
 _4g9,Gian
 _66,Frédéric Chassot
 7ri,Stéphane Sarni
-_4z2,Samuel Ojong
+_51g,Samuel Ojong
 66tk,Levan Khomeriki
-_4z3,Luis Calapes
+_51h,Luis Calapes
 3se,Patrick De Napoli
 8vsf,Manuel Calvo
 _4gp,Arjan Peço
-_4z4,Roman Friedli
+_51i,Roman Friedli
 4k1,Feliciano Magro
-_4z5,Zenun Selimi
+_51j,Zenun Selimi
 im,Martin Petrov
 _1c2,Wilson Oruma
 _8t,Adam Ndlovu
@@ -78,12 +78,12 @@ fdk,Régis Rothenbühler
 6lx,Ermin Siljak
 8vu,Manuel Bühler
 287,Thimothée Atouba
-_4z6,Javi Delgado
+_51k,Javi Delgado
 _ei,Stéphane Chapuisat
 _2lf,Andres Gerber
 30c,Henri Camara
 46j,Stéphane Grichting
-_4z7,Stefan Blunschi
+_51l,Stefan Blunschi
 _4gj,Nenad Savić
 3ta,Sergio Bastida
 dum,Marc Fiechter
@@ -91,7 +91,7 @@ dum,Marc Fiechter
 3t2,André Muff
 _3mb,Carlos Varela
 _2vs,Sascha Müller
-_4z8,Roland Schwegler
+_51m,Roland Schwegler
 _40q,Jean-Philippe Karlen
 _40b,George Koumantarakis
 48d,Papa Bouba Diop
@@ -99,7 +99,7 @@ _4gx,Fabrice Bridy
 _2vw,Giorgio Contini
 3px,Massimo Lombardo
 _4g5,Mickaël Hoy
-_4z9,Steeve Devolz
+_51n,Steeve Devolz
 _6r,Christophe Ohrel
 dcn,Didi
 _4gz,Eric Baubonne
@@ -119,13 +119,13 @@ _4gn,Remo Meyer
 _6o,Marcel Heldmann
 3sf,David Degen
 28d,Ivan Ergic
-_4za,Geijo
+_51o,Geijo
 fs6,Vagner Gomes
 fkt,Yane Bugnard
 _5w,Giuseppe Manfreda
 _13e,Kubilay Türkyilmaz
 _40r,Yacouba Bamba
-_4zb,Hashimu Garba
+_51p,Hashimu Garba
 15e,Gabriel Urdaneta
 9b0,Kanga Akalé
 _78,Gábor Gerstenmájer
@@ -133,21 +133,21 @@ _78,Gábor Gerstenmájer
 3rd,Armand Deumi
 b8xp,Aleksandr Maslov
 fhm,Reto Burri
-_4zc,Patrik Ramsauer
+_51q,Patrik Ramsauer
 2czm,Julien Poueys
 3pc,Mobulu Mfuti
 _4ip,Serhiy Skachenko
-_4zd,Fernando Clemente
-_4ze,Melchior Arnold
+_51r,Fernando Clemente
+_51s,Melchior Arnold
 fil,Nicola Colacino
-_4zf,Jefferson
+_51t,Jefferson
 _8e,Agent Sawu
-_4zg,Rico Fuchs
+_51u,Rico Fuchs
 27s,Aleksandar Mitreski
 3qo,Joël Descloux
 3qt,Gürkan Sermeter
-_4zh,Pascal Oppliger
-_4zi,Remo Buess
+_51v,Pascal Oppliger
+_51w,Remo Buess
 _2lk,Samuel Drakopoulos
 r,Murat Yakin
 py6,Anthony Sirufo
@@ -155,36 +155,36 @@ py6,Anthony Sirufo
 _1cz,Cyrille Pouget
 3qw,Martin Fryand
 3qj,Alain Rochat
-_4zj,Richard Núñez
-_4zk,Tariq Chihab
+_51x,Richard Núñez
+_51y,Tariq Chihab
 _1bb,Sven Christ
 4p7,Fabio Grosso
 304,Mauro Lustrinelli
-_4zl,David Hellebuyck
-_4zm,Mate Baturina
+_51z,David Hellebuyck
+_520,Mate Baturina
 _3o2,Yoann Lachor
 3qs,Artur Petrosyan
 _4h1,João Cavalo
-_4zn,Loïc Favre
+_521,Loïc Favre
 _3mt,Robert Huber
 3sl,Diango Malacarne
 pma,Damian Seweryn
 _72,Charles Wittl
 27k,Pascal Castillo
 3tj,Daniel Gygax
-_4zo,Felix Mordeku
+_522,Felix Mordeku
 fl1,Silvio Enrique
 13n,Ludovic Magnin
 4ibv,Christian Andreoli
 7ew5,Stefan Wolf
 2d3,Alain Masudi
-_4zp,Patrick Baumann
+_523,Patrick Baumann
 3th,Daniel Tarone
-_4zq,Furo Yenemi
+_524,Furo Yenemi
 _2k3,Didier Thimothée
-_4zr,Sylvain Moukwelle
+_525,Sylvain Moukwelle
 185,Bruno Berner
-_4zs,Malick Diop
+_526,Malick Diop
 43in,Giuseppe Gambino
 _4gc,Fabinho
 fb7,Philip Obhafuoso
@@ -194,7 +194,7 @@ _4gy,David Vernaz
 f8h,Simone Ciullo
 3sb,Dariusz Skrzypczak
 c75,Manuel Schenker
-_4zt,Carim Adippe
+_527,Carim Adippe
 
 20000715,338,355,0,11,,0;1,56,,1;0,61,,0;0,66,,0;0,76,,0
 20000715,340,960,1,26,,2;0,52,,3;0,81,,4

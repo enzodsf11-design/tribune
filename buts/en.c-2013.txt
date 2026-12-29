@@ -191,7 +191,7 @@ z6z,Leigh Griffiths
 g6s,Lee Miller
 52w9,David Symington
 4sii,Mark Beck
-180t,John Joseph Otoole
+180t,John Joe Otoole
 3ta2,Oliver Norburn
 1fb9,Robbie Willmott
 uml,Reuben Reid
@@ -274,7 +274,7 @@ c6v,Santi Cazorla
 12cd,Andreas Weimann
 mhu,Tony McMahon
 11el,Jim O'Brien
-16qd,Jean Yves Mvoto
+16qd,Jean Yves Mvoto Owono
 edw,Álvaro Negredo
 lws,Edin Džeko
 1cdc,Scott Dann

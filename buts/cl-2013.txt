@@ -392,7 +392,7 @@ sb4,Pontus Wernbloom
 udx,Gareth Bale
 16dz,Martín Cáceres
 28ts,Konstantinos Manolas
-_95q,J. Holebas
+_a06,J. Holebas
 1pn,Philipp Lahm
 kdj,Daniel Braaten
 cbd,Rúrik Gíslason
@@ -421,7 +421,7 @@ wq4,Jonny Evans
 q0a,Nani
 2mm,Ryan Giggs
 4cwk,Chancel Mbemba
-1v2q,Fabrice Nsakala
+1v2q,Mayele Fabrice Nsakala
 1lmj,Nemanja Matic
 179e,Enzo Pérez
 2dxs,Massimo Bruno

@@ -11,10 +11,10 @@ cfmg,David Tkac
 7mep,Patrick Kpozo
 d3hl,Lukas Cerv
 7v37,Daniel Tetour
-_b2z,Mohamed Doumbia
+_bxa,Mohamed Doumbia
 50ag,Marek Havlík
 e4e2,Seung-bin Kim
-_ap1,Jakub Hora
+_bjd,Jakub Hora
 c9jk,Matej Valenta
 5oij,Ondrej Mihalik
 8hqj,Vasil Kusej
@@ -25,7 +25,7 @@ c9jk,Matej Valenta
 7d3a,Ondrej Zmrzly
 fi6v,Papalelé
 21x6,Jan Navratil
-_apr,Ladislav Krejčí
+_bk3,Ladislav Krejčí
 223z,Lukas Hejda
 6ad2,Ondrej Sasinka
 6vtm,Matej Chalus
@@ -49,13 +49,13 @@ ah7s,Daniel Horak
 khrg,Vojtech Hora
 7d3b,Jakub Kucera
 1dcj,Vaclav Pilar
-_afy,Abdulla Yusuf
+_baa,Abdulla Yusuf
 6vu3,Ondrej Lingr
 c9yw,Jakub Cernin
 c2ft,Pavel Bucha
 4992,Tomas Chory
 fint,Matej Sin
-_a53,Ibrahim Traoré
+_azg,Ibrahim Traoré
 afks,Matyas Kozak
 dz4m,Martin Vitík
 ab8o,Martin Minchev
@@ -64,7 +64,7 @@ ab8o,Martin Minchev
 8p5s,David Buchta
 bnar,Abdullahi Tanko
 79ml,Christian Frydek
-_aab,Jakub Janetzký
+_b4n,Jakub Janetzký
 cv2v,Florent Poulolo
 h11b,Nemanja Krsmanovic
 k917,Stepan Chaloupek
@@ -95,7 +95,7 @@ atih,Dominik Plestil
 75bq,Jakub Pokorny
 1r48,Jan Kovarik
 9sjh,Ewerton
-_b30,Wale Musa Alli
+_bxb,Wale Musa Alli
 fkqi,Matej Jurasek
 5bmr,Vaclav Jurecka
 at19,Conrad Wallem
@@ -115,7 +115,7 @@ coo3,Jan Knapik
 6tg3,Filip Havelka
 gp9o,Ivan Varfolomeev
 498r,Daniel Holzer
-_8it,Dominik Simerský
+_9ar,Dominik Simerský
 79mt,Filip Kubala
 fm93,Tomas Rigo
 6dow,Filip Zorvan
@@ -147,7 +147,7 @@ fnlb,Stepan Harazim
 1r4j,Antonin Fantis
 34il,Lukas Bartosak
 kre,Marek Matejovsky
-_b33,Neđeljko Kovinić
+_bxe,Neđeljko Kovinić
 f9g8,Solomon John
 lk6y,Lucky Ezeh
 7fmg,Jakub Pesek
@@ -179,7 +179,7 @@ ctj8,Marios Pourzitidis
 6acu,Daniel Köstl
 1rai,Martin Dolezal
 76c3,Tomas Ladra
-_av4,Filip Žák
+_bpf,Filip Žák
 2s1j,Jan Boril
 4ysq,Denis Ventura
 afhg,Nicolas Penner
@@ -242,7 +242,7 @@ cugh,Nemanja Micevic
 cfne,Sebastian Bohac
 7uym,Marcel Cermak
 2khi,Michal Frydrych
-_a5b,Oscar Dorley
+_azn,Oscar Dorley
 bnv9,David Zima
 e1ms,Patrik Vydra
 31qj,Jaroslav Zelený

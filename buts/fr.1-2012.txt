@@ -40,7 +40,7 @@ idt,Yoan Gouffran
 65f,Salomon Kalou
 1o22,Marvin Martin
 3j8h,Jean-Christophe Bahebeck
-1v2q,Fabrice Nsakala
+1v2q,Mayele Fabrice Nsakala
 h9w,Bafétimbi Gomis
 1jxb,Clément Grenier
 9da,Michel Bastos
@@ -71,7 +71,7 @@ ern,Jonathan Pitroipa
 q0m,François Marque
 tlk,Mevlüt Erdinç
 9bx,Sylvain Marchal
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 zht,Moussa Sissoko
 q6f,Benjamin Nivet
 vm7,Marcos
@@ -191,14 +191,14 @@ yx2,Youssef Adnane
 13kl,Simon Zenke
 1koi,Anthony Lippini
 1pv1,Frédéric Sammaritano
-17tn,Cheikh Sidy Bouya Mbengue
+17tn,Cheikh Mbengue
 2n55,Djakaridja Koné
 2dv7,Cédric Cambon
 ve8,Fabrice Abriel
 fqy,Jussiê
 9k2,Grégory Bourillon
 9ng,Yann Jouffre
-16qh,Granddi Ngoyi
+16qh,Granddi Ngoyi Majundu
 qih,André Luiz
 20a6,Gaëtan Charbonnier
 182e,Anthony Mounier
@@ -258,7 +258,7 @@ ely,Thomas Mangani
 1nho,Lucas Moura
 1u93,Gueïda Fofana
 58z,Henri Bedimo
-188u,Paul Aloo Efoulou
+188u,Paul Claudel Aloo Efoulou
 yv4,Grzegorz Krychowiak
 rl0,Dennis Oliech
 z58,Gregory van der Wiel

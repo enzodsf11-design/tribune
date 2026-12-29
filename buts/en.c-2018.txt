@@ -13,7 +13,7 @@
 a7gt,Steven Alzate
 7kwa,Keshi Anderson
 4jwq,Connor Jennings
-_af7,O. Banks
+_b9j,O. Banks
 7f5p,Kabongo Tshimanga
 21ac,Joe Oastler
 34ln,Reece Fleet
@@ -54,7 +54,7 @@ umx,Nicky Maynard
 qht,Carl Dickinson
 dnh1,Matt Warburton
 7b68,Nyal Bell
-_af8,A. Thomas
+_b9k,A. Thomas
 7csr,Frank Mulhern
 772t,Harry Anderson
 496c,Harry Toffolo
@@ -78,7 +78,7 @@ atm3,Jon Mellish
 790z,Laurence Maguire
 alyy,Joe Rowley
 1zeb,Moses Emmanuel
-_af9,S. Deering
+_b9l,S. Deering
 1j02,Dean Winnard
 5mqj,Bradley Bauress
 6v8o,Jason Gilchrist
@@ -141,7 +141,7 @@ d9j7,Gerard Garner
 63ur,Paul Lewis
 sjl,Luke Summerfield
 28l5,Stuart Beavon
-1izf,Josh Okeefe
+1izf,Joshua Adam Okeefe
 2qxw,Adam Blakeman
 6qh9,Herbie Kane
 3w30,Courtney Meppen-Walter
@@ -199,7 +199,7 @@ wfe,Carl Magnay
 2009,Luke Marcus Oneill
 7zl6,Elliott List
 2mop,Josh Rees
-8k7x,Tyrone Oneill
+8k7x,Tyrone Daniel Oneill
 cy3d,Niko Muir
 4vmq,Greg Docherty
 8a1j,Josh Emmanuel

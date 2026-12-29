@@ -75,7 +75,7 @@ _2s8,Alun Armstrong
 83q,Matt Jansen
 2m8,Teddy Sheringham
 2fm,Marcel Desailly
-_599,Matty Jones
+_5be,Matty Jones
 2i8,Paul Ince
 2zd,Jonathan Greening
 anf,Rod Wallace
@@ -100,7 +100,7 @@ _1vg,Don Hutchison
 _3zp,Shaun Bartlett
 8d,Thomas Gravesen
 _n7,Steve Watson
-_5c9,Tomasz Radzinski
+_514,Tomasz Radzinski
 2eg,James Beattie
 2yd,Dean Richards
 _ib,Les Ferdinand
@@ -163,7 +163,7 @@ _mz,Graham Stuart
 2y7,Henning Berg
 2mc,Roy Keane
 _2j5,Joe-Max Moore
-_5s6,Olivier Bernard
+_5vf,Olivier Bernard
 _14a,Serhiy Rebrov
 2ge,Ashley Cole
 2fp,Graeme Le Saux
@@ -228,7 +228,7 @@ pj,Dietmar Hamann
 2w0,Gareth Southgate
 2xl,Steve Lomas
 2qf,Nicky Butt
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 35w,Chris Powell
 4,Youri Djorkaeff
 _3ea,Niclas Alexandersson

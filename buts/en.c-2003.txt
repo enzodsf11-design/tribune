@@ -17,7 +17,7 @@ a83,Tommy Miller
 745,Paul Dickov
 2hm,Nicolas Anelka
 _2sy,Marcus Bent
-_6lt,Ian Richardson
+_6r5,Ian Richardson
 _22b,Boudewijn Zenden
 atx,Marlon King
 2xi,Sébastien Schemmel
@@ -35,7 +35,7 @@ ana,Gavin Mahon
 2fv,Frank Lampard
 auc,Hayden Mullins
 6zf,David Connolly
-_6lu,Wayne Quinn
+_6r6,Wayne Quinn
 agx,John Eustace
 auf,Adam Nowland
 au2,Jorge Leitão
@@ -43,7 +43,7 @@ agj,Kevin Braniff
 agk,Tim Cahill
 2ch8,Simon Haworth
 31q,Kevin Nolan
-_6lv,Jay Smith
+_6r7,Jay Smith
 1fzw,Scott Kerr
 _19a,Lee Mills
 asx,Ian Cox
@@ -67,7 +67,7 @@ y6b,Grant McCann
 33j,Louis Saha
 _42y,Mark Viduka
 2h3,Thierry Henry
-_59d,Edu Gaspar
+_5bi,Edu Gaspar
 2gh,Robert Pirès
 2gy,Kolo Touré
 2fa,Emile Heskey
@@ -78,7 +78,7 @@ qe7,Iain Hume
 asy,Richard Cresswell
 _40b,George Koumantarakis
 3ny,Kenny Miller
-_6lw,Paul Hurst
+_6r8,Paul Hurst
 axg,Richard Walker
 _4mt,Joe Keith
 ucd,Paul Mullin
@@ -89,7 +89,7 @@ ucd,Paul Mullin
 _50,Antoine Sibierski
 _ib,Les Ferdinand
 35c,Jon Macken
-_6lx,Mark Quayle
+_6r9,Mark Quayle
 _u1,Dennis Bergkamp
 2te,Joseph-Désiré Job
 2f2,Freddie Ljungberg
@@ -100,9 +100,9 @@ ca7,Darius Henderson
 7q5,Dele Adebola
 9kh,Tommy Smith
 _2nt,Martijn Reuser
-_50i,Bruno Cheyrou
+_52w,Bruno Cheyrou
 5y00,Micky Mellon
-_6hd,Matthew Taylor
+_6mv,Matthew Taylor
 5h08,Andy Parton
 at7,Dickson Etuhu
 zek,Andy Robinson
@@ -135,7 +135,7 @@ ahe,Paul Ifill
 _l0,Robbie Fowler
 36h,Kevin Kyle
 2tf,Danny Dichio
-_6ly,Ryan Taylor
+_6ra,Ryan Taylor
 5yd,José Antonio Reyes
 12t,Michael Owen
 ag0,Paul Peschisolido

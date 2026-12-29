@@ -16,7 +16,7 @@ q47,Kevin Lejeune
 be2i,Willy Semedo
 c1yx,Ayoub Ouhafsa
 a1au,Steeve Beusnard
-_ahb,Scot Kyei
+_bbn,Scot Kyei
 a851,Bryan Lasme
 7kqk,Oussama Abdeldjelil
 ern,Jonathan Pitroipa
@@ -71,7 +71,7 @@ aiep,Ibrahima Niane
 544m,Quentin Cornette
 8h6r,Wilfried Kanga
 524p,Alexis Blin
-_ahc,Ibrahim Sissoko
+_bbo,Ibrahim Sissoko
 lpo,Max Gradel
 2q56,Yaya Sanogo
 8m4j,Victor Osimhen

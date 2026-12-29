@@ -73,7 +73,7 @@ ear5,Rodrigo Gomes
 24rv,Rafael Martins
 entp,Lucas Soares
 6bvj,Saviour Godwin
-_b3b,T. Kunimoto
+_bxm,T. Kunimoto
 bsir,João Carlos
 hi2s,Tiago Santos
 7f77,James Léa Siliki
@@ -243,7 +243,7 @@ cqdx,Yuki Soma
 ac0x,Issah Abass
 9i2y,Alisson Safira
 hxbk,Nuno Lima
-_b3c,S. Juste
+_bxn,S. Juste
 edi8,Youssef Chermiti
 84mp,Matheus Reis
 4w9d,Wendell

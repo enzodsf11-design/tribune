@@ -175,7 +175,7 @@ lv3,Christophe Jallet
 4wp8,Moussa Dembélé
 1br8,Rafael
 3o9e,Prince Gouano
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 1br7,Fábio
 66e9,Ludovic Blas
 6cpy,Fodé Ballo-Touré
@@ -206,7 +206,7 @@ zx4,Kamil Glik
 437m,Baptiste Reynet
 4dk,Étienne Didot
 2g6i,Cristian López
-61my,Cheikh Tidiane Ndoye
+61my,Cheikh Ndoye
 l2h,Mathieu Bodmer
 74ep,Juan Otero
 1o22,Marvin Martin

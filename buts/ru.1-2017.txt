@@ -70,7 +70,7 @@ jyv,Pavel Alikin
 3k9p,Leandro Paredes
 c3k,Artem Rebrov
 190p,Jonathas
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 1i35,Georgiy Shchennikov
 3bxb,Varazdat Haroyan
 mjh,Andreas Granqvist

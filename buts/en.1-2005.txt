@@ -60,7 +60,7 @@ _1vx,Duncan Ferguson
 h3p,Charles Nzogbia
 2zd,Jonathan Greening
 6zf,David Connolly
-_5vz,Jimmy Bullard
+_5yx,Jimmy Bullard
 7q3,Marlon Harewood
 62a,Yossi Benayoun
 2kl,James Milner
@@ -94,7 +94,7 @@ a83,Tommy Miller
 8rk,Lee McCulloch
 ewe,Radhi Jaïdi
 2g8,Eidur Gudjohnsen
-32z,Gary Paul Oneil
+32z,Gary Oneil
 dsy,Stephen Elliott
 eqo,Giuseppe Rossi
 2o5,Jermaine Jenas
@@ -115,7 +115,7 @@ _4bn,Hidetoshi Nakata
 2j0,Shola Ameobi
 ek6,Liam Lawrence
 4gm,Emre Belözoğlu
-_597,Chris Riggott
+_5bc,Chris Riggott
 34o,Simon Davies
 7f9,Zurab Khizanishvili
 _22b,Boudewijn Zenden
@@ -124,7 +124,7 @@ _22b,Boudewijn Zenden
 6bq,Cristiano Ronaldo
 ak3,Dean Whitehead
 b7y,Zvonimir Vukic
-_6hd,Matthew Taylor
+_6mv,Matthew Taylor
 ekb,Pascal Chimbonda
 352,Liam Ridgewell
 2og,Alan Stubbs
@@ -207,16 +207,16 @@ ue,Emanuel Pogatetz
 2h1,David Bentley
 2ya,Lucas Neill
 5ot,Albert Riera
-_50r,Khalilou Fadiga
+_534,Khalilou Fadiga
 9jp,Azar Karadas
 6ur,Emmanuel Adebayor
-_736,Andreas Johansson
+_6ir,Andreas Johansson
 axk,Dean Ashton
 2jk,Paul Konchesky
 2qw,Jerome Thomas
 2iv,Luke Young
-_5c9,Tomasz Radzinski
-_5ir,Fábio Rochemback
+_514,Tomasz Radzinski
+_5kh,Fábio Rochemback
 34v,Stewart Downing
 2oe,Sami Hyypiä
 2xr,Richard Dunne

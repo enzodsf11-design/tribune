@@ -7,7 +7,7 @@ ytw,Ghislain Gimbert
 yf1,Julien François
 29bg,Johan Martial
 4lj8,Pierrick Capelle
-3diz,Quentin Ngakoutou
+3diz,Quentin Ngakoutou Yapende
 2pef,Seydou Koné
 ut0,Antony Robic
 2q17,Yann Boé-Kane
@@ -16,11 +16,11 @@ ut0,Antony Robic
 3nx2,Jérémie Bela
 4dv,Frédéric Piquionne
 4se8,Sunday Mba
-_6ev,Julien Viale
+_6kf,Julien Viale
 735p,Mouaad Madri
 10rp,Rincón
 hgm,Yohann Eudeline
-_9lu,Rémy Bonne
+_ag8,Rémy Bonne
 18eq,Grégory Thil
 62xw,Souleymane Sawadogo
 688d,Mamadou Diallo
@@ -30,7 +30,7 @@ ih6,Jean-Michel Lesage
 544i,Laurent Abergel
 2zgv,Nicolas Pallois
 3njl,Jean-Daniel Akpa Akpro
-_9lv,Yannis Mbombo
+_ag9,Yannis Mbombo
 1o1u,Ryad Boudebouz
 4w9e,Jordan Nkololo
 luw,Julien Féret

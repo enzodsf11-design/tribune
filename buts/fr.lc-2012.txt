@@ -6,16 +6,16 @@
 47f,Alaeddine Yahia
 q72,Laurent Agouazi
 2azg,Livio Nabab
-_6on,Richard Socrier
+_6z5,Richard Socrier
 3j4z,Jordan Veretout
 2zh2,Férébory Doré
-_98v,Thibault
+_a3a,Thibault
 yk3,Nacer Barazite
 147k,Georges Mandjeck
 3j8x,Soualiho Meïté
 q3f,Jonathan Lacourt
-_98w,Yahia Chrif
-_98x,Pinau
+_a3b,Yahia Chrif
+_a3c,Pinau
 4lj8,Pierrick Capelle
 1thq,Ladislas Douniama
 2px9,Marcel Essombé
@@ -38,7 +38,7 @@ eix,David Suarez
 4n2y,Raphaël Romey
 jdn,Claudiu Keșerü
 nz1,Charles Diers
-_96q,Ibrahima Touré
+_a16,Ibrahima Touré
 g3h,Jakob Poulsen
 2tyy,Mustafa Durak
 12hc,Djamel Bakar
@@ -61,7 +61,7 @@ y9t,Cédric Mongongu
 2q14,Cédric Bakambu
 xtx,Yannick Djaló
 l2j,Nicolas Fauvergue
-16qh,Granddi Ngoyi
+16qh,Granddi Ngoyi Majundu
 2pn2,Mohamed Yattara
 1svp,Timothée Kolodziejczak
 1kms,David Ospina

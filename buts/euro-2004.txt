@@ -40,7 +40,7 @@ blw,Mattias Jonson
 3zl,Hélder Postiga
 6bq,Cristiano Ronaldo
 avy,João Paulo
-_5e4,Traianos Dellas
+_5fu,Traianos Dellas
 
 20040615,2827,2842,0,30,,0;1,81,,1
 20040615,2847,2879,1,45,,2;0,73,,3;0,85,,4

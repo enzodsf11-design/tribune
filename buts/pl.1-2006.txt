@@ -1,169 +1,169 @@
 n0d,Piotr Rocki
-_7be,Krzysztof Sokalski
+_7t8,Krzysztof Sokalski
 bht,Bartosz Iwan
 mxt,Piotr Giza
-_6yu,Elton
-_7bf,Hugo
-_6yl,Roger
-_7bg,Cléber
+_7d5,Elton
+_7t9,Hugo
+_7cx,Roger
+_7ta,Cléber
 pl3,Ensar Arifovic
 pm5,Rafal Niznik
 mxy,Grzegorz Kmiecik
-_7bh,Adrian Świątek
-_6y5,Grzegorz Bonin
+_7tb,Adrian Świątek
+_7ci,Grzegorz Bonin
 sc7,Marcin Robak
 oxl,Pawel Golanski
-_7bi,Cezary Czpak
+_7tc,Cezary Czpak
 bqx,Tomasz Jarzebowski
 mxs,Grzegorz Fonfara
 d2y,Radoslaw Matusiak
 g2m,Pawel Sobczak
-_6og,Žarko Belada
+_6yy,Žarko Belada
 d2r,Marcin Wasilewski
 _1e6,Piotr Reiss
 _2wu,Marcin Zając
-_6yo,Marcin Chmiest
+_7cz,Marcin Chmiest
 mrp,Piotr Celeban
-_6yv,Anderson
-_6oh,Andradina
+_7d6,Anderson
+_6yz,Andradina
 avh,Edson Canhão
-_7bj,Szymon Kaźmierowski
-_507,Tomasz Moskała
-_7bk,Andrzej Tychowski
-_7bl,Saša Bogunović
+_7td,Szymon Kaźmierowski
+_52l,Tomasz Moskała
+_7te,Andrzej Tychowski
+_7tf,Saša Bogunović
 n01,Lukasz Madej
 l0j,Miroslav Radovic
 r4h,Tomasz Wrobel
-_6yq,Łukasz Garguła
+_7d1,Łukasz Garguła
 3vi,Michal Chalbinski
-_6ye,Dariusz Pawlusiński
+_7cq,Dariusz Pawlusiński
 jun,Lukasz Piszczek
-_50g,Wojciech Łobodziński
+_52u,Wojciech Łobodziński
 ixr,Arkadiusz Aleksander
 _2wh,Tomasz Moskal
 n11,Krzysztof Kotorowski
 oxm,Marcin Kaczmarek
 ean,Bartosz Bosacki
-_76o,Branko Radovanović
+_7kk,Branko Radovanović
 6bw,Marek Penksa
-_6gs,Dawid Kucharski
+_6ma,Dawid Kucharski
 _1eq,Arkadiusz Bąk
 a8,Tomasz Hajto
-_520,Tomáš Došek
-_5pl,Tomáš Michálek
-_7bm,Danilo
-_6yf,Mariusz Ujek
+_50i,Tomáš Došek
+_5sy,Tomáš Michálek
+_7tg,Danilo
+_7cr,Mariusz Ujek
 _4ib,Jacek Popek
 bid,Pawel Strak
 _1kl,Andrzej Kubica
-_6ga,Piotr Brożek
+_6lt,Piotr Brożek
 tpz,Manuel Arboleda
-_6nr,Piotr Bania
+_6y9,Piotr Bania
 bqu,Dickson Choto
 _2xh,Piotr Włodarczyk
-_5n6,Artur Prokop
+_5ql,Artur Prokop
 rhe,Olgierd Moskalewicz
-_7bn,Robert Kolendowicz
+_7th,Robert Kolendowicz
 pmm,Boguslaw Wyparlo
 n0q,Mariusz Zganiacz
-_7bo,Leandro
-_6g3,Zbigniew Zakrzewski
+_7ti,Leandro
+_6lm,Zbigniew Zakrzewski
 _414,Arkadiusz Głowacki
 ot7,Bartlomiej Grzelak
 mrs,Maciej Iwanski
 plv,Dariusz Klus
 _2x5,Mariusz Muszalik
-_5nk,Jacek Kowalczyk
-_60v,Adrian Sikora
-_612,Dariusz Pietrasiak
+_5qz,Jacek Kowalczyk
+_65l,Adrian Sikora
+_65s,Dariusz Pietrasiak
 kyk,Maciej Kowalczyk
 _3kx,Jacek Wiśniewski
-_7bp,Vidas Alunderis
-_506,Błażej Radler
-_7bq,Marcin Truszkowski
-_6yh,Dawid Janczyk
+_7tj,Vidas Alunderis
+_52k,Błażej Radler
+_7tk,Marcin Truszkowski
+_7ct,Dawid Janczyk
 bqz,Tomasz Kielbowicz
 iwm,Dariusz Dudka
-_5nh,Mauro Cantoro
+_5qw,Mauro Cantoro
 t9c,Kamil Grosicki
-_7br,Adam Gmitrzuk
+_7tl,Adam Gmitrzuk
 d2t,Vahan Gevorgyan
 ms9,Grzegorz Nicinski
 ovq,Janusz Dziedzic
-_6ny,Petr Pokorný
-_5ne,Veselin Đoković
-_7bs,Piotr Bagnicki
-_7bt,Paweł Szwajdych
-_7bu,Dariusz Stachowiak
+_6yg,Petr Pokorný
+_5qt,Veselin Đoković
+_7tm,Piotr Bagnicki
+_7tn,Paweł Szwajdych
+_7to,Dariusz Stachowiak
 pg4,Piotr Klepczarek
 ms6,Lukasz Mierzejewski
 ms2,Pawel Magdon
 n1a,Pawel Sasin
-_6gw,Błażej Telichowski
+_6me,Błażej Telichowski
 _4i5,Michał Goliński
 _3k7,Andriy Hryshchenko
-_7bv,Henry Quinteros
+_7tp,Henry Quinteros
 bi5,Pawel Brozek
 iwk,Marcin Burkhardt
 _3ll,Radosław Sobolewski
 n0r,Jakub Blaszczykowski
 _2g6,Paweł Kryszałowicz
-_503,Marcin Bojarski
+_52h,Marcin Bojarski
 oxa,Grzegorz Pilch
 xku,Stefano Napoleoni
 mxe,Artur Andruszczak
 n0j,Sebastian Szalachowski
 r1v,Bartlomiej Konieczny
-_7bw,Junior
+_7r5,Junior
 pm4,Arkadiusz Mysona
 n0p,Jan Wos
 iyg,Marcin Radzewicz
 mrq,Julcimar
 mya,Krzysztof Przytula
 ix5,Michal Stasiak
-_6o6,Veljko Nikitović
-_7bx,Piotr Bronowicki
-_7by,Grzegorz Szymanek
-_7bz,Vlade Lazarevski
+_6yo,Veljko Nikitović
+_7tq,Piotr Bronowicki
+_7tr,Grzegorz Szymanek
+_7ts,Vlade Lazarevski
 p5r,Jakub Wilk
 _4ic,Piotr Piechniak
 4tf,Batata
-_6y3,Rafał Andraszak
-_7c0,Aleksandar Bajevski
+_7cg,Rafał Andraszak
+_7tt,Aleksandar Bajevski
 p5e,Tomasz Luczywek
-_7c1,Przemysław Kulig
+_7tu,Przemysław Kulig
 kyu,Jaroslaw Lato
 mzr,Adrian Budka
 d30,Slawomir Peszko
 _1i7,Maciej Stolarczyk
-_7c2,Rafał Boguski
+_7tv,Rafał Boguski
 1059,Carlo Costly
-_6yp,Przemysław Pitry
+_7d0,Przemysław Pitry
 oty,Jean Paulista
 tjf,Patryk Malecki
 ox6,Bartosz Lawa
-_7c3,Miroslav Opsenica
+_7tw,Miroslav Opsenica
 rzr,Dawid Nowak
 iyo,Jakub Rzezniczak
 mrz,Michal Labedzki
 iwx,Tomasz Lisowski
-_7c4,Mate Lačić
+_7tx,Mate Lačić
 n02,Marcin Malinowski
 n15,Damian Nawrocik
 br7,Aleksandar Vukovic
-_6nq,Paweł Nowak
+_6y8,Paweł Nowak
 s4e,Piotr Kuklis
 myn,Stanislaw Wrobel
 g10,Marcin Smolinski
-_7c5,Marius Kižys
-_60d,Grzegorz Bartczak
-_6yd,Jakub Grzegorzewski
-_5n4,Krzysztof Gajtkowski
+_7ty,Marius Kižys
+_653,Grzegorz Bartczak
+_7cp,Jakub Grzegorzewski
+_5qj,Krzysztof Gajtkowski
 wbo,Adam Marciniak
 g13,Maciej Korzym
-_60y,Igor Kozioł
+_65o,Igor Kozioł
 _14q,Jacek Dembiński
-_7c6,Hristu Chiacu
+_7tz,Hristu Chiacu
 ph0,Michal Trzeciakiewicz
 _4hu,Ferdinand Chifon
 n03,Lukasz Maslowski
@@ -172,43 +172,43 @@ njo,Tomasz Laskowski
 j2d,Rui Miguel
 ovp,Adam Czerkas
 zlk,Filip Ivanovski
-_7c7,Dawid Jarka
-_6yk,Tomasz Zahorski
+_7u0,Dawid Jarka
+_7cw,Tomasz Zahorski
 wgh,Dariusz Jarecki
 1195,Takesure Chinyama
 pl6,Jaroslaw Bialek
-_7c8,Marcin Pietroń
+_7u1,Marcin Pietroń
 ox3,Lukasz Kowalski
 myr,Krzysztof Sobieraj
 n1g,Marcin Wachowicz
 ox9,Rafal Murawski
-_7c9,Daniel Rygel
+_7u2,Daniel Rygel
 p52,Grzegorz Jakosz
 _4hi,Ireneusz Kowalski
-_6o5,Karol Gregorek
-_7ca,Thiago
-_6gq,Paweł Głowacki
+_6yn,Karol Gregorek
+_7u3,Thiago
+_6m8,Paweł Głowacki
 r27,Slawomir Szeliga
 cpo,Joseph Dayo Oshadogan
 zrx,Dimitrije Injac
 jl,Tomasz Klos
 _41s,Dariusz Dudek
-_7cb,Toni Golem
+_7u4,Toni Golem
 _4ia,Mateusz Bartczak
 _1fk,Dariusz Jackiewicz
-_7cc,Tiago Martins
-_5nl,Dawid Banaczek
+_7u5,Tiago Martins
+_5r0,Dawid Banaczek
 s50,Bartlomiej Socha
 iyb,Marcin Nowacki
 _y,Piotr Świerczewski
 pd4,Jakub Biskup
-_51n,Lumír Sedláček
+_53z,Lumír Sedláček
 ho5,Tomasz Mazurkiewicz
 16m,Bartosz Karwan
-_60t,Hermes
-_7cd,Robert Gubiec
+_65j,Hermes
+_7u6,Robert Gubiec
 tlw,Piotr Stawarczyk
-_7ce,Kamil Stachyra
+_7u7,Kamil Stachyra
 
 20060728,968,1256,1,7,,0;0,12,,1;0,55,,2
 20060729,354,1416,1,10,,3;0,44,,4;0,47,,5;0,74,,6

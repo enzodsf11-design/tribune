@@ -10,8 +10,8 @@ bx1,Renato
 _3c0,Ronaldo
 5w8,Joseba Etxeberria
 _2oz,Savo Milošević
-_6s5,José Antonio
-_5b5,Álvaro
+_72h,José Antonio
+_5da,Álvaro
 65k,Sávio
 437,Ludovic Giuly
 3a9,Samuel Etoo
@@ -26,11 +26,11 @@ c70,Andoni Iraola
 mgr,Igor Angulo
 ns9,Marco Ruben
 _2ce,Dani
-_5b8,Edu
+_5dd,Edu
 5z1,John Aloisi
 66e,Luis García
 k3z,Juan Arango
-_6s6,Nano Rivas
+_72i,Nano Rivas
 619,David Aganzo
 6lq,Vladimir Manchev
 hyv,Nacho
@@ -56,18 +56,18 @@ hf7,Julio Pineda
 60j,Juanito
 62n,Mario Regueiro
 4ij,Bernardo Corradi
-_6s7,Vicente
+_6tc,Vicente
 5uk,Francisco Rufete
 5e1,Hugo Ibarra
 _25e,Rivera
-_5j0,Miguel Ángel
+_5kq,Miguel Ángel
 _3dq,Amoroso
 hf5,Ochoa
 5vb,Xavi
 2ul,Salva Ballesta
 5w7,Santiago Ezquerro
 5o5,Raúl
-_6ai,Ricardo Oliveira
+_6er,Ricardo Oliveira
 1gd7,Victor
 azt,Rossato
 jpx,Sergio Ramos
@@ -86,8 +86,8 @@ _2cy,Mario Cotelo
 5vj,Aitor Ocio
 61t,Carlos Aranda
 5yz,Patxi Puñal
-_66d,Valdo
-_6s8,Buades
+_6ax,Valdo
+_72j,Buades
 2rvo,David López
 5rk,Valeriy Karpin
 hf0,Jaime Molina
@@ -112,14 +112,14 @@ cxtm,Antonio López
 ffi,Gonzalo Rodríguez
 1eer,Míchel Herrero
 hvm,Jesule
-_5az,Morán
+_5d4,Morán
 62l,Javi Guerrero
 2nq,Luís Figo
 4tyu,José Mari
-_5iy,Gallardo
+_5ko,Gallardo
 css,Richard Morales
-_6s9,Puerta
-_5g6,Aldo Osorio
+_72k,Puerta
+_5hw,Aldo Osorio
 _112,Antonio
 _232,Francisco
 2ef,Zinédine Zidane
@@ -130,7 +130,7 @@ bxl,Xisco Muñoz
 5rj,Igor Gabilondo
 hq1,Gabi
 5vz,Carlos Gurpegui
-_5gl,Nano
+_5ib,Nano
 28o,Rafa Márquez
 _2ca,Gică Craioveanu
 61v,Antonio Guayre
@@ -144,20 +144,20 @@ jjb,Momo
 65c,Gabriel Milito
 5v4,Andrés Iniesta
 hev,Luis Tevenet
-_6sa,Moreno
+_72l,Moreno
 5vl,Asier del Horno
 gs6,Mark González
 jlv,Javier Arizmendi
 5sb,Lionel Scaloni
 3of,Mauricio Pochettino
-_6sb,Guillermo Pereyra
+_72m,Guillermo Pereyra
 616,Óscar González
-_6sc,Gaspar
-_6sd,Culebras
+_72n,Gaspar
+_72o,Culebras
 cb3,Dani Alves
-_67a,Javi Navarro
+_6bu,Javi Navarro
 2y8k,Juanfri
-_669,Mariano Pernía
+_6at,Mariano Pernía
 c9p,Jesús Perera
 _3hx,Jofre
 5wv,Joaquín
@@ -165,20 +165,20 @@ _3hx,Jofre
 5sk,Pablo Amo
 htq,Riki
 1j2b,Marcelo Romero
-_6se,Labaka
+_72p,Labaka
 _4ew,Edwin Congo
 5t3,Santiago Solari
 634,Frédson
 l67,Yoshito Okubo
 mf4,César Navas
 5zl,Jorge Larena
-_6af,Maximiliano Rodríguez
+_6eo,Maximiliano Rodríguez
 5tq,Edú
 5vx,Carlos Merino
 hze,Alberto Rivera
 _4qk,Gustavo Reggi
 61s,Marcos Senna
-_65r,Pablo García
+_6ab,Pablo García
 _4fd,Tiko
 2y94,Miguel Ángel Guerrero
 5xc,Alejandro Campano
@@ -187,7 +187,7 @@ _4qm,Marcos Assunção
 _1z9,Jorge Andrade
 5sd,Juan Carlos Valerón
 65n,Yordi
-_6sf,Juan Rodríguez
+_72q,Juan Rodríguez
 1by8,Antoñito
 5sr,Míchel Salgado
 _3hv,Miguel
@@ -198,20 +198,20 @@ _4fh,Rivas
 hsm,Daniel Komé
 49a,Ariza Makukula
 65d,Delio Toledo
-_5h0,Soldevilla
+_5iq,Soldevilla
 k3y,Tuni
 5sq,Iván Helguera
-_6sg,Anderson
+_72r,Anderson
 1ler,William Arboleda
 645,Juan Pablo Sorín
 5zy,Fernando Sanz
-_5lh,Pavón
+_5n6,Pavón
 606,Duda
-_6f4,Fernando Baiano
+_6ko,Fernando Baiano
 _1yy,Roberto Carlos
 5u0,Jesuli
-_6sh,Navarro
-_5j6,Javi Venta
+_72s,Navarro
+_5kw,Javi Venta
 5i5,Luciano Figueroa
 k6h,Alberto Zapater
 5rg,José Javier Barkero
@@ -219,24 +219,24 @@ _3vr,Patricio Graff
 _4az,Lacruz
 hu2,Ángel Vivar Dorado
 _10o,Amavisca
-_5og,Bernardo Romeo
+_5rt,Bernardo Romeo
 5ru,Gari Uranga
-_5it,Capi
-_6si,Luis Prieto
+_5kj,Capi
+_72t,Luis Prieto
 bx8,Raúl Albiol
 cfu,Anderson Silva
 4qu,Fabricio Coloccini
 rfw,Fernando Llorente
-_5bk,Pablo Sanz
+_5dp,Pablo Sanz
 rg4,Francisco Tarantino
-_6sj,Arizmendi
+_72u,Arizmendi
 65t,David Generelo
 5uf,David Albelda
 4te,Marco Caneira
-_6c7,Adriano
+_6gf,Adriano
 c5y,Dani Jarque
 hfe,Toché
-_6sk,Arzo
+_72v,Arzo
 bxj,Jordi López
 639,Jonathan Soriano
 65v,Leonardo Ponzio
@@ -245,25 +245,25 @@ cb8,Jesús Navas
 rf8,Víctor Casadesús
 4fq,Mark Iuliano
 5o9,Juanma Ortiz
-_5br,Colsa
+_5dw,Colsa
 llv,Lionel Messi
 c6v,Santi Cazorla
-_5ix,Campano
+_5kn,Campano
 63b,Maxi Rodríguez
 5vo,Mari Lacruz
 4gp,Javier Farinós
 5tv,Peter Luccin
 _4ex,Capdevila
-_6c1,Coro
+_6g9,Coro
 sxp,Imanol Agirretxe
 _235,David García
 _2by,Velamazán
 qo4,Xisco
 cfw,Ayoze Díaz
-_677,Miguel Pérez
+_6br,Miguel Pérez
 o5w,Varela
-_65y,Cubillo
-_4zj,Richard Núñez
+_6ai,Cubillo
+_51x,Richard Núñez
 61q,Josico
 13mw,Juanpa
 

@@ -11,7 +11,7 @@ lyg,Boris Pandza
 kod,Julien Gorius
 emg,Milos Maric
 wy7,Brecht Capon
-_7bd,Ebrahima Ibou
+_7t7,Ebrahima Ibou
 3c3,Jelle Van Damme
 to1,Wouter Corstjens
 rmt,Víctor Vázquez
@@ -105,7 +105,7 @@ qzz,Elimane Coulibaly
 vqg,Koen Persoons
 qux,Ibrahima Gueyé
 1tup,Maël Lepicier
-_846,Felipe
+_8tk,Felipe
 yfk,Dieumerci Mbokani
 xzw,Vusumuzi Nyoni
 2f6m,Renato Neto
@@ -124,7 +124,7 @@ a97,Koen Daerden
 zpq,Boubacar Dialiba
 exv,Xavier Chen
 fpm,Kenny Van Hoevelen
-_847,Gohi Bi Cyriac
+_8tl,Gohi Bi Cyriac
 14ii,Kristof Van Hout
 2jm4,Pablo Chavarría
 xr2,Péter Czvitkovics
@@ -159,18 +159,18 @@ rt9,Nebojsa Pavlovic
 a9g,Peter Delorge
 v6n,Yannick Rymenants
 eu6,Alessandro Iandoli
-_8xq,Flávio
+_9sw,Flávio
 2nli,Lens Annab
-_8xr,Juande
-_707,Dieter Dekelver
+_9sx,Juande
+_7ed,Dieter Dekelver
 79e,Ólafur Ingi Skúlason
 101n,Frédéric Frans
-_6x0,Geir Fevang
+_775,Geir Fevang
 a25,Frederik Boi
 7wk,Bernt Evens
 h9l,Fabien Camus
 wy8,Gertjan De Mets
-_7wr,Cris Makiese
+_8ic,Cris Makiese
 wjx,Yoni Buyens
 1g74,Ignacio González
 3u9c,Michy Batshuayi
@@ -210,7 +210,7 @@ e7m,Anthony Portier
 17ud,Jérémy Taravel
 56uu,Boubacar Barry
 a2h,Wim De Decker
-_8xs,Patou Kabangu
+_9sy,Patou Kabangu
 1bbs,Brian Hämäläinen
 3w9r,Jason Adesanya
 x6s,Djiby Fall

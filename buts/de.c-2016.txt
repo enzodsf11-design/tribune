@@ -49,7 +49,7 @@ ol4,Christopher Nöthe
 16es,Patrick Ziegler
 4mz5,Marvin Ajani
 1biv,Zoltán Stieber
-_9zp,A. Ring
+_au2,A. Ring
 5v2n,Hilal El-Helwe
 xta,Toni Lindenhahn
 39zf,Martin Röser
@@ -61,7 +61,7 @@ exm,Dennis Aogo
 3d1,Klaas-Jan Huntelaar
 2jct,Alessandro Schöpf
 8qw,Mario Ketterer
-_9zq,S. Geng
+_au3,S. Geng
 13lp,Georg Margreitter
 d80,Enis Alushi
 k6z,Mike Wunderlich

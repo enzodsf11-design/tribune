@@ -301,7 +301,7 @@ tn2,Ryan Donk
 4v7t,Joaquín Correa
 z7r,Mubarak Wakaso
 1kxi,Adrián Ramos
-_9sa,Litri
+_amo,Litri
 4y2o,Thomas Partey
 445l,Unai López
 22po,Simone Zaza
@@ -338,7 +338,7 @@ yx4,Jean-Sylvain Babin
 1bk5,Emmanuel Rivière
 20cf,Matthieu Saunier
 z0n,Adrián López
-_8qn,José Ángel
+_9ig,José Ángel
 6v4f,Toni Lato
 179e,Enzo Pérez
 yin,Aythami Artiles

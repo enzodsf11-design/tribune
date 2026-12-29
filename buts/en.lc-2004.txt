@@ -1,5 +1,5 @@
 ack,Grant Holt
-_6rm,Paul Tait
+_71y,Paul Tait
 2i8,Paul Ince
 sfv,Leon Clarke
 3ny,Kenny Miller
@@ -8,9 +8,9 @@ pie,Guy Butters
 cfm,Lee Thorpe
 axg,Richard Walker
 woi,Hector Sam
-_6rn,Michael Keane
+_71z,Michael Keane
 _2sr,Darren Ferguson
-_6ro,Ryan France
+_720,Ryan France
 a83,Tommy Miller
 abs,Ian Westlake
 2qi,Danny Pugh
@@ -22,21 +22,21 @@ ali,Martin Rowlands
 alb,Kevin Gallen
 33i,Jon Harley
 afx,Chris Morgan
-_6rp,Neil Cutler
+_721,Neil Cutler
 ag8,Michael Tonge
 afq,Jack Lester
 9tt,Sean Hessey
 36h,Kevin Kyle
 2o6,Steven Caldwell
-_6rq,Andy Ferrell
+_722,Andy Ferrell
 7q3,Marlon Harewood
 ad0,Dean Smith
 _373,Leo Fortune-West
 1fws,John Doolan
-_6rr,Michael McIndoe
+_723,Michael McIndoe
 ae8,Izale McLeod
 axr,Allan Smart
-_6rs,Malvin Kamara
+_724,Malvin Kamara
 2it,Calvin Zola
 sl6,Luke Rodgers
 _192,Jason McAteer
@@ -52,9 +52,9 @@ alj,Eric Sabin
 1fxm,Scott McGleish
 aut,Mamady Sidibé
 _45b,Mark Allott
-_62s,Michael Proctor
+_67g,Michael Proctor
 _45w,Richie Barker
-_6h5,Craig Fagan
+_6mn,Craig Fagan
 _n5,Gavin Johnson
 w73,Martin Devaney
 sy5,Lee Johnson
@@ -66,19 +66,19 @@ _24n,Iñigo Idiakez
 12d1,Simon Yeo
 110w,Jamie McCombe
 9sz,Robert Earnshaw
-_6rt,Simon Brown
+_725,Simon Brown
 64c,Chris Shuker
 w7c,Paul Reid
 _3t0,Lee Steele
 119t,Marcus Browning
 7vz,Warren Cummings
 113c,James Hayter
-_6ru,Matthew Hewlett
+_726,Matthew Hewlett
 sz2,Jon Parkin
 cbp,Adam Boyd
 1fnp,Antony Sweeney
 2kg,Dean Windass
-_6lt,Ian Richardson
+_6r5,Ian Richardson
 _nn,Robert Ullathorne
 2ib,Stephen Hughes
 _3yv,Patrick Suffo
@@ -88,17 +88,17 @@ _3yv,Patrick Suffo
 atx,Marlon King
 g6x,Lee Peacock
 2l5,Shaun Goater
-_5a8,Andy Hughes
-_6gz,Courtney Pitt
+_5cd,Andy Hughes
+_6mh,Courtney Pitt
 afl,Jason Jarrett
-_6rv,Kevin Nicholls
-_6rw,Lee Thompson
+_727,Kevin Nicholls
+_728,Lee Thompson
 pun,Enoch Showunmi
 2f5,Jesper Grønkjær
 2fd,Clinton Morrison
 2xh,Robbie Savage
-_6rx,Ki-hyeon Seol
-_67o,Eifion Williams
+_729,Ki-hyeon Seol
+_6c8,Eifion Williams
 amz,Dougie Freedman
 c9y,Tom Soares
 34u,Michael Ricketts
@@ -106,12 +106,12 @@ c9y,Tom Soares
 35c,Jon Macken
 m89,Willo Flood
 2ob,Shaun Wright-Phillips
-_5vy,Barry Conlon
+_5yw,Barry Conlon
 _50,Antoine Sibierski
-_6r3,Youssef Safri
+_71f,Youssef Safri
 _lx,Neil Cox
 5qi,Ívar Ingimarsson
-_6ry,Hameur Bouazza
+_72a,Hameur Bouazza
 38t,Bobby Zamora
 u49,Kelvin Wilson
 _14a,Serhiy Rebrov
@@ -124,12 +124,12 @@ a7s,Chris Brown
 dsy,Stephen Elliott
 ax9,Stephen Foster
 2xc,Geoff Horsfield
-_6rz,Ben May
+_72b,Ben May
 _2dp,Júlio César
 31n,Henrik Pedersen
 _28m,Peter Thorne
 efn,Lee Bullock
-_6s0,Byron Anthony
+_72c,Byron Anthony
 uwt,Craig Morgan
 ah3,Andy Gray
 _4rh,Chris Llewellyn
@@ -143,11 +143,11 @@ an9,Simon Lynch
 2sj,Kevin McLeod
 2o4,Nolberto Solano
 3db,Brett Emerton
-_6s1,Garreth O'Connor
+_72d,Garreth O'Connor
 1135,Karl Broadhurst
 _4wu,Morten Pedersen
 83p,Paul Gallagher
-_6s2,John Spicer
+_72e,John Spicer
 7qh,Michael Doyle
 ajg,Chris Sedgwick
 2us,Frédéric Kanouté
@@ -161,7 +161,7 @@ _1vx,Duncan Ferguson
 2ez,Kevin Phillips
 2x1,David Prutton
 5r0,Neil McCann
-_5c9,Tomasz Radzinski
+_514,Tomasz Radzinski
 2r5,Steed Malbranque
 _1ok,Brian McBride
 a8g,Lee Beevers
@@ -171,7 +171,7 @@ _n3,Nathan Blake
 rnz,Cameron Jerome
 t0f,Brian Stock
 7pe,Graham Branch
-_6s3,Mo Camara
+_72f,Mo Camara
 _4ea,Jean-Louis Valois
 2hr,Eyal Berkovic
 67u,Brian Deane
@@ -187,12 +187,12 @@ af9,Michael Brown
 _ib,Les Ferdinand
 2z8,Hermann Hreidarsson
 419,Sándor Torghelle
-_56l,Mateja Kežman
+_50y,Mateja Kežman
 _3ri,Lee Carsley
 _2sy,Marcus Bent
 3do,Robin van Persie
 _l0,Robbie Fowler
-_6s4,Danny Karbassiyoon
+_72g,Danny Karbassiyoon
 2zb,Szilárd Németh
 lb2,James Morrison
 mhs,Danny Graham
@@ -225,7 +225,7 @@ _4m9,Heiðar Helguson
 2mm,Ryan Giggs
 2hg,John Arne Riise
 310,Didier Drogba
-_66l,Núñez
+_6b5,Núñez
 
 20040823,2063,121,0,4,,0;0,26,,1;1,42,,2;1,53,,3;1,60,,4;1,78,,5
 20040824,81,2054,0,11,,6;1,25,,7;1,30,,8

@@ -2,7 +2,7 @@
 2x7,Craig Hignett
 7mf,Glen Little
 7pi,Ian Thomas-Moore
-_5vu,Lee Boylan
+_5ys,Lee Boylan
 atj,John Hills
 _mz,Graham Stuart
 _2p0,Jason Euell
@@ -32,7 +32,7 @@ _u1,Dennis Bergkamp
 aus,Paul Shaw
 _4mv,Richard Sadlier
 110w,Jamie McCombe
-_5hf,David McDougald
+_5j5,David McDougald
 176i,Sixto Peralta
 _197,Jim Magilton
 _28o,Marcus Stewart
@@ -51,7 +51,7 @@ _16z,David Eyres
 2zo,Joe Cole
 _18r,Wayne Allison
 sg6,Jason Price
-_5vv,Barrington Belgrave
+_5yt,Barrington Belgrave
 _mo,Sean Flynn
 _37u,Tom Bennett
 3srs,Brett Angell
@@ -67,11 +67,11 @@ _2p7,Kenny Cunningham
 axp,Ben Rix
 ach,Matt Hamshaw
 ax9,Stephen Foster
-_5vw,Alan Neilson
-_5vx,Neil Wainwright
-_5vy,Barry Conlon
+_5yu,Alan Neilson
+_5yv,Neil Wainwright
+_5yw,Barry Conlon
 _3sn,David Farrell
-_5vz,Jimmy Bullard
+_5yx,Jimmy Bullard
 2uw,Corrado Grabbi
 39v,David Dunn
 5p,Nils-Eric Johansson
@@ -83,7 +83,7 @@ at5,Bruce Dyer
 2ld,Gustavo Poyet
 _ib,Les Ferdinand
 _2ow,Guðni Bergsson
-_5hj,Karim Fradin
+_5j9,Karim Fradin
 31n,Henrik Pedersen
 34u,Michael Ricketts
 cgo,Jon Daly
@@ -95,9 +95,9 @@ _jr,Andy Clarke
 au2,Jorge Leitão
 2g7,Jimmy Floyd Hasselbaink
 2us,Frédéric Kanouté
-_5w0,David McGhee
+_5yy,David McGhee
 _1vx,Duncan Ferguson
-_5w1,Scott Canham
+_5yz,Scott Canham
 2oc,Kevin Campbell
 9sh,Andy Campbell
 2hy,Andy Cole
@@ -105,7 +105,7 @@ _iu,Peter Ndlovu
 asy,Richard Cresswell
 23be,Alex Lawless
 4rpp,Geoff Thomas
-_5w2,Paul Warne
+_5z0,Paul Warne
 axk,Dean Ashton
 axu,David Vaughan
 2r5,Steed Malbranque
@@ -118,13 +118,13 @@ _3ep,Andy O'Brien
 2rg,Aaron Hughes
 _ir,Paul Rideout
 2tp,Jason Koumas
-_5w3,Russell Milton
+_5z1,Russell Milton
 aji,Julian Alsop
 _17v,Alan Moore
 2j1,Darren Anderton
 _2rl,Steffen Iversen
 2x8,Matthew Etherington
-_5sk,Anthony Barness
+_5vt,Anthony Barness
 _3rr,Scott Jones
 2fs,John Terry
 2gk,Sylvain Wiltord
@@ -139,8 +139,8 @@ aje,Darren Byfield
 2o4,Nolberto Solano
 _dn,Christian Ziege
 2m8,Teddy Sheringham
-_5c9,Tomasz Radzinski
-_59d,Edu Gaspar
+_514,Tomasz Radzinski
+_5bi,Edu Gaspar
 2k4,Laurent Robert
 2zb,Szilárd Németh
 2i8,Paul Ince

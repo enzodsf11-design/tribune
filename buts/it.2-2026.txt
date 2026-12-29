@@ -24,7 +24,7 @@ da06,Francesco Ruocco
 hf1q,Rareș Ilie
 f3ff,Alessio Castellini
 mn1b,Pietro Pinelli
-_btm,M. Cisse
+_cra,M. Cisse
 9sy6,Samuele Mulattieri
 pt4z,Andréa Le Borgne
 bhxf,Andrea Silipo
@@ -56,7 +56,7 @@ d7bz,Michele Besaggio
 7agn,Andrea Favilli
 jaxi,Brando Moruzzi
 f3qg,Antonio Fiori
-_btn,Xavello Druiventak
+_crb,Xavello Druiventak
 5bw7,Andrea Tiritiello
 65qf,Luca Vignali
 1cen,Pietro Iemmello
@@ -72,7 +72,7 @@ ahsb,Filippo Ranocchia
 8sv3,Camillo Tavernelli
 63lf,Tommaso Augello
 bg51,Edoardo Saporiti
-_bto,Matteo Egan
+_crc,Matteo Egan
 ez02,Vanja Vlahović
 bjuh,Stefano Cella
 h9t4,Fahem Benaïssa
@@ -124,7 +124,7 @@ bcv1,Christian Kouan
 b8ng,Nicolas Galazzi
 l73v,Matteo Cocchi
 is8g,Simone Pafundi
-_btp,Okoro Obinna
+_crd,Okoro Obinna
 3i7y,Salvatore Molina
 e95t,Daniel Tonoli
 b6bj,Walid Cheddira
@@ -136,7 +136,7 @@ a7rk,Christian Pastina
 k2sj,Dominic Vavassori
 ag9d,Patrick Enrici
 bjk9,Tommaso Milanese
-_bqd,Antonio Prisco
+_co7,Antonio Prisco
 dyr5,Daniel Mosquera
 ehx7,Dailon Livramento
 ddtg,Gerard Yepes
@@ -149,7 +149,7 @@ ejn9,Alessandro Arena
 hgfh,Lorenzo Ignacchiti
 5zwv,Stefano Moreo
 cput,Simone Zanon
-_btq,T. Lauritsen
+_cre,T. Lauritsen
 3rwr,Mattia Bani
 8ueh,Tommaso Cassandro
 6o85,Alessandro Gabrielloni
@@ -193,7 +193,7 @@ e8ar,Andrea Oliveri
 c5fz,Giovanni Corradini
 l0ns,Sergiu Perciun
 hl70,Tommaso Del Lungo
-_btr,Giacomo Marconi
+_crf,Giacomo Marconi
 8r1h,Nicolò Buso
 k21t,Jacopo Seghetti
 eyn6,Bryant Nieling
@@ -208,7 +208,7 @@ bwbt,Patryk Peda
 8xaa,Abdou Harroui
 l98g,Luka Topalović
 8ano,Emiliano Pattarello
-_bts,Lorenzo Mezzotero
+_crg,Lorenzo Mezzotero
 jy6o,Matteo Spinaccè
 gtdr,Mehdi Dorval
 7l91,Kevin Varas
@@ -281,7 +281,7 @@ f421,Davide Veroli
 6nju,Giangiacomo Magnani
 7feq,Marco Olivieri
 6p05,Luca Ravanelli
-_btt,Stefan Amarandei
+_crh,Stefan Amarandei
 a13u,Luca Belardinelli
 mo8f,Lapo Deli
 k1ue,Mattia Sala
@@ -294,7 +294,7 @@ ataq,Pier Luigi Simonetti
 426l,Jonathan Silva
 784q,Matteo Gilli
 h3np,Ruggero Frosinini
-_btu,Xavello Djave Lyam Druiventak
+_cri,Xavello Djave Lyam Druiventak
 6dnx,Riccardo Marchizza
 
 20260821,211,570,1,17,,0,1;0,39,,2,3;1,51,,4,5;0,80,,6,7;0,89,,8,9
