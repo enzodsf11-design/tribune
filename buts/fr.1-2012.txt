@@ -40,7 +40,7 @@ idt,Yoan Gouffran
 65f,Salomon Kalou
 1o22,Marvin Martin
 3j8h,Jean-Christophe Bahebeck
-1v2q,
+1v2q,Mayele Fabrice Nsakala
 h9w,Bafétimbi Gomis
 1jxb,Clément Grenier
 9da,Michel Bastos
@@ -71,7 +71,7 @@ ern,Jonathan Pitroipa
 q0m,François Marque
 tlk,Mevlüt Erdinç
 9bx,Sylvain Marchal
-1aql,
+1aql,Yann Mvila
 zht,Moussa Sissoko
 q6f,Benjamin Nivet
 vm7,Marcos
@@ -191,14 +191,14 @@ yx2,Youssef Adnane
 13kl,Simon Zenke
 1koi,Anthony Lippini
 1pv1,Frédéric Sammaritano
-17tn,
+17tn,Cheikh Mbengue
 2n55,Djakaridja Koné
 2dv7,Cédric Cambon
 ve8,Fabrice Abriel
 fqy,Jussiê
 9k2,Grégory Bourillon
 9ng,Yann Jouffre
-16qh,
+16qh,Granddi Ngoyi
 qih,André Luiz
 20a6,Gaëtan Charbonnier
 182e,Anthony Mounier
@@ -258,7 +258,7 @@ ely,Thomas Mangani
 1nho,Lucas Moura
 1u93,Gueïda Fofana
 58z,Henri Bedimo
-188u,
+188u,Paul Aloo Efoulou
 yv4,Grzegorz Krychowiak
 rl0,Dennis Oliech
 z58,Gregory van der Wiel
@@ -287,7 +287,7 @@ bwc,Alex
 4ue,Yoann Poulard
 9c0,Franck Béria
 40xz,Yassine Benzia
-1aqp,
+1aqp,Nicolas N'Koulou
 pt3,Ahmed Kantari
 3pn,Hilton
 4eoe,Florent Zitte
@@ -308,7 +308,7 @@ s06,Julien Quercia
 13kj,Rémi Gomis
 1842,Féthi Harek
 4l2,Jonathan Zebina
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 xj6,Clément Chantôme
 2f7,David Beckham
 188v,Kévin Anin

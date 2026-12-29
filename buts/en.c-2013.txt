@@ -133,7 +133,7 @@ z6z,Leigh Griffiths
 2p4g,Luke Garrard
 g6s,Lee Miller
 4sii,Mark Beck
-180t,
+180t,John Joe Otoole
 3ta2,Oliver Norburn
 1fb9,Robbie Willmott
 uml,Reuben Reid
@@ -204,7 +204,7 @@ edw,Álvaro Negredo
 lws,Edin Džeko
 1cdc,Scott Dann
 usk,Rudy Gestede
-vtm,
+vtm,David Ngog
 j0b,Chris Eagles
 3fk9,Tom Barkhuizen
 tzu,Jermaine Beckford
@@ -294,7 +294,7 @@ yka,Henri Lansbury
 od7,Adam Johnson
 1fnm,Matty Robson
 154m,David Amoo
-2sd,
+2sd,Sean Ohanlon
 3mgy,El-Hadji Ba
 udu,Jozy Altidore
 11ca,Gavin Tomlin

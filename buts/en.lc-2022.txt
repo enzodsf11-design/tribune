@@ -1,4 +1,4 @@
-312d,
+312d,Liam Christian James Oneil
 cwxc,Jack Lankester
 9okj,Brandon Thomas-Asante
 876h,Luke Bolton
@@ -35,7 +35,7 @@ k7b,Danny Collins
 aphw,Dion Pereira
 c6bj,Chanka Zimba
 bq3i,Sam Bowen
-_bsx,James Waite
+_bsu,James Waite
 7fcz,Danel Sinani
 8dfs,Jacob Lungi Sørensen
 6qhm,Jonathan Leko
@@ -44,7 +44,7 @@ edql,Saxon Earley
 _aj3,K. Smith
 hgcj,Kelvin Ehibhatiomhan
 i48h,Mamadi Camará
-_bsy,Danny Rose
+_bsv,Danny Rose
 ehqg,Jayden Sweeney
 4obk,Mikael Mandron
 bhzp,Scott Robertson
@@ -55,7 +55,7 @@ hxzr,Charley Kendall
 6yxs,Anthony Scully
 1xt8,Luke Waterfall
 90p6,Ben Morris
-_bsz,Kieran Green
+_bsw,Kieran Green
 fxvh,Andy Smith
 asn7,Anthony Driscoll-Glennon
 bemn,Stephen Wearne
@@ -84,7 +84,7 @@ fynm,Charlie Caton
 6dlv,James Ball
 aczb,Devante Rodney
 uhg,Joe Jacobson
-be8u,
+be8u,Dmani Mellor
 82mv,Tjay De Barr
 9mgr,Louis Appéré
 9p24,Sam Nombe
@@ -133,7 +133,7 @@ m8x8,Tommy McDermott
 ej3j,Ricky-Jade Jones
 bvne,Joel Randall
 k8tj,Joe Taylor
-_bt0,G. Overton
+_bsx,G. Overton
 6qfb,Karlan Grant
 3xfn,Callum Robinson
 63ds,Dion Charles
@@ -189,7 +189,7 @@ ij1s,Dom Ballard
 577r,Alex Iwobi
 950u,Tom Lowery
 9shv,Will Evans
-_bt1,C. Zimba
+_bsy,C. Zimba
 2m07,Aaron Wildig
 9c88,Ashley Nadesan
 e25v,James Balagizi
@@ -204,7 +204,7 @@ jfrq,Elliott Nevitt
 2bw5,Chris Wood
 21xe,Kieran Trippier
 gf8t,Dylan Kadji
-_bt2,K. Wilson
+_bsz,K. Wilson
 d34l,Ali Al-Hamadi
 bdkt,Anis Mehmeti
 8f2e,Kane Wilson
@@ -235,8 +235,8 @@ a1ax,Vitinho
 5zmq,Matty Virtue
 fpe4,Sean Roughan
 aspb,Ben House
-7svs,
-9mgs,
+7svs,Padhraic John Oconnor
+9mgs,Warren O'Hora
 3zqd,Luke Norris
 2mo6,Chuks Aneke
 cksy,Jesurun Rak-Sakyi

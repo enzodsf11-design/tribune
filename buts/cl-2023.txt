@@ -104,7 +104,7 @@ blnr,Dominik Yankov
 4qeo,Yannick Gomis
 6xh9,Leo Bengtsson
 7cjf,Caju
-_bxx,Sidi Bane
+_bxu,Sidi Bane
 fg9u,Andrey Kudravets
 crtz,Jaden Montnor
 4ibf,Mariusz Stepinski
@@ -328,7 +328,7 @@ d0c7,Arbnor Muja
 1wue,Yaroslav Rakitskyi
 97xq,Yegor Nazaryna
 aho7,Kyogo Furuhashi
-8pre,
+8pre,Matt O'Riley
 32ys,Matías Vecino
 48kz,Alessio Romagnoli
 1eda,Pedro

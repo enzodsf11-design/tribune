@@ -79,7 +79,7 @@ l0s3,Edvin Austbø
 ftbh,Sondre Langås
 c76b,Brynjar Ingi Bjarnason
 cepa,Frederik Elkær
-_c4f,Mikkel Rakneberg
+_c49,Mikkel Rakneberg
 eaya,Kristian Strømland Lien
 3y50,Eirik Ulland Andersen
 3xno,Herman Stengel
@@ -142,14 +142,14 @@ bf8l,David Edvardsson
 j63o,Henrik Skogvold
 9m7s,Michael Lansing
 gxr9,Henrik Heggheim
-_bq7,Vá
+_bq4,Vá
 84wk,Snorre Strand Nilsen
 lnj9,Bork Bang-Kittilsen
-_bbe,Alioune Ndour
+_bbb,Alioune Ndour
 jgdn,Magnus Rugland Ree
 8gcj,Sheriff Sinyan
 asbe,Bilal Njie
-8jzx,
+8jzx,Nick D'Agostino
 e60j,Jeppe Kjær
 b1am,Frederik Carstensen
 2yqn,Jakob Haugaard

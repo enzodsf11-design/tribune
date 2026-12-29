@@ -231,7 +231,7 @@ u5d,Émerson Conceição
 dyl,Julien Faubert
 42k4,Florian Raspentino
 302,Eduardo
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 5v6,Thiago Motta
 20a6,Gaëtan Charbonnier
 27wr,Tongo Doumbia
@@ -251,7 +251,7 @@ ige,David Ducourtioux
 2q5p,Alexi Peuget
 uvi,Alaixys Romao
 3nxm,Raphaël Guerreiro
-3dj1,
+3dj1,M'Baye Niang
 359x,Majeed Waris
 db0,Ilan
 qn5,Ismaël Bangoura
@@ -283,13 +283,13 @@ mpm,Yohan Cabaye
 t9c,Kamil Grosicki
 3azb,Wesley Lautoa
 rl0,Dennis Oliech
-1aqp,
+1aqp,Nicolas N'Koulou
 495,Jérémy Toulalan
 1842,Féthi Harek
 27a0,Sébastien Corchia
 q6u,Florian Marange
 36xn,Paul-Georges Ntep
-17tn,
+17tn,Cheikh Mbengue
 2d45,Lucas Orbán
 igu,Guillaume Hoarau
 18b0,Lamine Koné

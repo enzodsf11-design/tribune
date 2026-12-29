@@ -59,7 +59,7 @@ _8l2,Ivan Stevanović
 zuw,Charlie Davies
 xwm,Issiar Dia
 qih,André Luiz
-188u,
+188u,Paul Aloo Efoulou
 cm9,Mickaël Chrétien Basser
 bj8,Brandão
 _8l3,H. Ben Arfa
@@ -85,7 +85,7 @@ xx4,Rudy Mater
 395,Anthony Le Tallec
 _7mr,Damián Macaluso
 2q3,Róbert Vittek
-17tn,
+17tn,Cheikh Mbengue
 kdj,Daniel Braaten
 fqy,Jussiê
 xds,Benoît Trémoulinas
@@ -114,7 +114,7 @@ hgo,Cédric Hengbart
 _8l7,A. Coulibaly
 qmo,Daniel Niculae
 k90,Lucho González
-3dj1,
+3dj1,M'Baye Niang
 _8l8,L. Gonzalez
 _45z,Édouard Cissé
 9nb,Souleymane Diawara
@@ -301,7 +301,7 @@ _8ma,E. Andrade
 q6b,Blaise Matuidi
 _8mb,G. N'Daw
 l72,Stéphane Mbia
-1aqp,
+1aqp,Nicolas N'Koulou
 _8mc,Olubayo Adefemi
 _74u,Filip Šebo
 _8md,S. Diarra

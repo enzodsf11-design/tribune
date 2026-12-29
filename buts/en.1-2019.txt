@@ -147,7 +147,7 @@ wye,Toby Alderweireld
 7bi5,Hamza Choudhury
 169p,Nicolás Otamendi
 4lzi,Calum Chambers
-4tob,
+4tob,N'Golo Kanté
 3lr1,Leander Dendoncker
 7b2u,Diogo Jota
 4dhj,Adama Traoré
@@ -184,7 +184,7 @@ adr7,Matty Longstaff
 q0h,Theo Walcott
 4gft,Dele Alli
 xl6,Adam Lallana
-4k7x,
+4k7x,Jack William Oconnell
 7gzz,Mason Holgate
 2qxx,Robbie Brady
 15di,İlkay Gündoğan

@@ -13,17 +13,17 @@ dyvr,Magnus Knudsen
 afuy,Solomon Owusu
 gvfk,David Datro Fofana
 5u1a,Tobias Lauritsen
-_bbe,Alioune Ndour
+_bbb,Alioune Ndour
 5p1g,Lasse Nilsen
 8a99,Sigurd Haugen
 _ant,Torbjørn Kallevåg
-_bpz,Jacob Eng
+_bpw,Jacob Eng
 54g6,Ivan Näsberg
 3uxp,Pål Alexander Kirkevold
 4j3h,Aleksander Melgalvis
 3nkt,Felix Schröter
 e8qx,Ole Sæter
-_b3g,Amidou Diop
+_b3e,Amidou Diop
 e66t,Daniel Karlsbakk
 55i0,Samúel Fridjónsson
 32f1,Søren Reese
@@ -65,11 +65,11 @@ c62i,Igoh Ogbu
 4h68,Amor Layouni
 asbe,Bilal Njie
 _and,Mats Haakenstad
-_bq0,Nenass
+_bpx,Nenass
 45ou,Dario Canadjija
-_bq1,Amadou Diallo
-_bba,Lars Markmanrud
-_b3h,Quint Jansen
+_bpy,Amadou Diallo
+_bb7,Lars Markmanrud
+_b3f,Quint Jansen
 7cpk,Magnus Grødem
 4s4y,Kevin Kabran
 6pc3,Niklas Sandberg
@@ -90,7 +90,7 @@ cg1d,Osame Sahraoui
 apm7,Ola Brynhildsen
 4xkt,Andreas Hopmark
 ez7k,Filip Jørgensen
-_bhu,Keanin Ayer Boya
+_bhr,Keanin Ayer Boya
 7end,Carlo Holse
 h0wo,Abel Stensrud
 cvj0,August Mikkelsen
@@ -113,7 +113,7 @@ wel,Lars Christopher Vilsvik
 f7et,Ernest Boahene
 6m09,Nikolas Walstad
 516f,Martin Samuelsen
-_bq2,Youssef Chaib
+_bpz,Youssef Chaib
 _6hi,Vebjørn Hagen
 cge1,Bryan Fiabema
 _9a0,Kristoffer Barmen
@@ -151,7 +151,7 @@ arry,Odin Bjørtuft
 csdr,Kobe Hernández-Foster
 9yd8,Brynjólfur Willumsson
 1ye6,Liridon Kalludra
-_bq3,Fredrik Flo
+_bq0,Fredrik Flo
 ed27,Dennis Gjengaar
 gqty,Lasse Nordås
 anh9,Nino Zugelj
@@ -216,18 +216,18 @@ hfbv,Sory Diarra
 6mqu,Frederik Børsting
 8nhm,Japhet Sery Larsen
 cl3q,Aune Heggebø
-_bq4,Fede Bikoro
+_bq1,Fede Bikoro
 81nv,Kristoffer Tønnessen
 58fz,Curtis Edwards
 bmvx,Kasper Høgh
 5lfj,Kasper Pedersen
 j4b1,Niklas Jensen Wassberg
-8jzx,
+8jzx,Nick D'Agostino
 8ruf,Shayne Pattynama
 99v8,Harald Tangen
 b9nn,Yaw Paintsil
 ik9u,Danilo Al-Saed
-_bq5,David Fällman
+_bq2,David Fällman
 axra,Sivert Mannsverk
 ql1,Birkir Bjarnason
 4usi,Bjørn Inge Utvik
@@ -258,11 +258,11 @@ kl6j,Jones El-Abdellaoui
 vs3,Steffen Hagen
 js9y,Faniel Tewelde
 h93c,Eskil Edh
-_bq6,Kaloyan Kostadinov
+_bq3,Kaloyan Kostadinov
 7ilm,Ole Erik Midtskogen
 isyj,Bjørn Martin Kristensen
 b556,Markus Karlsbakk
-_bht,Franklin Nyenetue
+_bhq,Franklin Nyenetue
 
 20220618,1431,1099,0,13,,0;0,18,,1;0,38,,2;0,45,,2;1,45+3,,3;0,90+2,,1
 20220618,3523,352,1,53,,4;1,72,,4

@@ -22,7 +22,7 @@ mbw,B. Fuller
 2w93,Elliott Frear
 10yt,Andy Williams
 ad3,Nathan Tyson
-36wc,
+36wc,Aiden Obrien
 28t1,Steve Morison
 4gto,Lee Gregory
 18cm,Shaun Williams
@@ -110,13 +110,13 @@ qi2,Louis Dodds
 2olx,James Mulley
 a62e,Ryan Blake
 1fyo,Garry Thompson
-62bf,
+62bf,Luke O'Nien
 43us,Sido Jombati
 4zvy,Max Kretzschmar
 3zym,Aaron Amadi-Holloway
 uhg,Joe Jacobson
 125v,Ryan Taylor
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 1zfh,Kenny Davis
 3vaq,Chez Isaac
 1fzu,Lenell John-Lewis
@@ -145,7 +145,7 @@ tdo,Dan Jones
 7u4i,Rai Simons
 2nbz,Sam Morsy
 3ege,Ollie Banks
-1gpz,
+1gpz,Jay O'Shea
 1bll,Luke Ashworth
 3lwk,G. Daniels
 48w4,Ryan Astles
@@ -231,7 +231,7 @@ bxp,Jamie Cureton
 118g,Jabo Ibehre
 xf2,Danny Grainger
 62qe,Patrick Brough
-16qd,
+16qd,Jean Yves Mvoto Owono
 534l,Jack King
 5gux,Hakeeb Adelakun
 2tu5,L. Williams
@@ -320,7 +320,7 @@ uhu,Reza Ghoochannejhad
 p61,Micah Richards
 2qr7,Carles Gil
 1c2u,Ryan Cresswell
-180t,
+180t,John Joe Otoole
 umx,Nicky Maynard
 3o4i,Ben Reeves
 58hu,Jake Gray
@@ -400,7 +400,7 @@ sk2,Toumani Diagouraga
 mpm,Yohan Cabaye
 1bxl,Odion Ighalo
 1y9f,Joshua King
-1bin,
+1bin,Eunan Charles Okane
 si3,Marc Pugh
 xdu,Stephen Quinn
 12bb,Rickie Lambert

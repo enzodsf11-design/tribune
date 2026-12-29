@@ -176,7 +176,7 @@ _2qj,Kit Symons
 _l8,Robbie Fowler
 34u,Michael Ricketts
 2pd,Juninho Paulista
-324,
+324,Bruno Ngotty
 34z,Jlloyd Samuel
 _23a,Boudewijn Zenden
 _5d6,Edu Gaspar

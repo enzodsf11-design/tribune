@@ -121,7 +121,7 @@ af9n,Tibo Persyn
 3xao,Nikola Storm
 36hk,Lasse Vigen
 40jl,Sandy Walsh
-3cr4,
+3cr4,Kristof Dhaene
 cp3k,Abdelkahar Kadri
 et69,Daichi Hayashi
 36h9,Casper Nielsen
@@ -195,7 +195,7 @@ amiw,Taichi Hara
 3fr0,Ibrahima Cissé
 8rpd,Teddy Teuma
 ff4w,Thibo Somers
-7f76,
+7f76,Maxime Darpino
 6a9r,Stefan Knezevic
 67dy,Samuel Bastien
 8yyh,Jesper Daland
@@ -268,7 +268,7 @@ abyw,Kévin Denkey
 8k5z,Mathieu Cafaro
 3lzr,Renaud Emond
 dow9,Tajon Buchanan
-9v8b,
+9v8b,Robbie Dhaese
 3lh2,Andrew Hjulsager
 1v2c,Toni Leistner
 8211,Vakoun Bayo

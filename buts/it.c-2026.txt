@@ -6,7 +6,7 @@ bjk9,Tommaso Milanese
 c5fz,Giovanni Corradini
 n7hw,Vinicius
 k2py,Matteo Maggio
-_cr8,Antonio Prisco
+_cqx,Antonio Prisco
 5gr9,Francesco Salvemini
 k0u2,Raffaele Romano
 32by,Stefano Scognamillo
@@ -33,12 +33,12 @@ edml,Omari Forson
 9xrl,Oumar Solet
 f5r3,Giuseppe Ambrosino
 kx75,Antonio Imputato
-_cr9,A. Adams
+_cqy,A. Adams
 8j4e,Giuseppe Caso
 9ffu,John Yeboah
 eki2,Niklas Pyyhtiä
 is8g,Simone Pafundi
-24kg,
+24kg,Marco D'Alessandro
 1cen,Pietro Iemmello
 hhp9,Kenny Mixtur
 eoxx,Simone Tronchin
@@ -46,17 +46,17 @@ d6i6,Francesco Di Ruocco
 f3gv,Davide Bragantini
 pb19,Ismael Cajazzo
 bhxf,Andrea Silipo
-iy5d,
+iy5d,Simone Duffizi
 hjio,Alessandro Marcandalli
-_cra,M. Mitaj
+_cqz,M. Mitaj
 dr0h,Tommaso Baldanzi
 fmal,Brooke Norton-Cuffy
 agf7,Lorenzo Colombo
 assf,Morten Frendrup
-_crb,E. Havel
-_cgo,S. Wiafe
+_cr0,E. Havel
+_cgd,S. Wiafe
 dk0y,Bernat Guiu
-_ceh,A. Franzoni
+_ce6,A. Franzoni
 biqt,Mattia Compagnon
 g1ge,Amin Sarr
 7o2s,Domagoj Bradarić
@@ -112,7 +112,7 @@ fcdy,David Puczka
 7knq,Benjamin Pavard
 1707,Henrikh Mkhitaryan
 lj8z,Fellipe Jack
-_crc,David Stuckler
+_cr1,David Stuckler
 9lf1,Douglas Luiz
 4n3t,Jérémie Boga
 eq2d,Juan Cabal

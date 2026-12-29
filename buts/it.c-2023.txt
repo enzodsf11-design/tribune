@@ -58,7 +58,7 @@ avku,Simon Sohm
 173i,Cristian Ansaldi
 6fw4,Pontus Almqvist
 jv8o,Patrick Dorgu
-1715,
+1715,Danilo D'Ambrosio
 7fxx,Dany Mota
 8oh5,Filippo Nardi
 jo0,Antonio Candreva
@@ -125,7 +125,7 @@ darh,Kaio Jorge
 7fev,Luca Pellegrini
 a06q,Adrián Bernabé
 bh65,Valentin Mihăilă
-7lry,
+7lry,M'Bala Nzola
 8a6v,Riccardo Sottil
 eegb,Enzo Barrenechea
 4ep9,Luca Garritano

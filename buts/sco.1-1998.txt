@@ -73,7 +73,7 @@ _45a,Scott McCulloch
 _1lm,Thomas Flögel
 mnq,Edinho
 32p,James Grady
-32r,
+32r,Phil Odonnell
 _15f,Ian Durrant
 90p,Gary Holt
 _321,Joe Miller
@@ -98,7 +98,7 @@ aa7,Derek Lilley
 7f4,Steven Thompson
 _31w,Shaun McSkimming
 _45d,Jamie Buchan
-8vc,
+8vc,John Thomas Oneil
 2og,Alan Stubbs
 d2i,Gaby Amato
 _45e,Steven Tweed

@@ -1,12 +1,12 @@
 c02q,Adriá
-_bu3,Albert Coll
-_bu4,Genís
-_bu5,Alejandro García
+_bu0,Albert Coll
+_bu1,Genís
+_bu2,Alejandro García
 klat,Totti
 n0is,Cristian Albalat
-_bu6,Aaron Lara
+_bu3,Aaron Lara
 n0iu,José Clemente
-_bu7,Enrique Tobajas
+_bu4,Enrique Tobajas
 k0g7,Óscar Gutiérrez
 n0ae,Daniel Incera Escudero
 hxtk,Nico
@@ -14,14 +14,14 @@ _7f5,Sergio Rodríguez
 j3re,Jesús Sánchez
 h7w2,Mohammed Moghli
 1jtd,Jesús Rubio
-_bu8,Alejandro Manford
-_bu9,Rico
+_bu5,Alejandro Manford
+_bu6,Rico
 n0ls,Isma
 n0lr,Pablo Nogueiras
 bayl,Sergio
-_bua,Barrientos
-_bub,Sergio Juárez
-_buc,Alfredo Ramos
+_bu7,Barrientos
+_bu8,Sergio Juárez
+_bu9,Alfredo Ramos
 ayb3,Dani Gallardo
 j2fy,Ignacio Tellechea
 m56h,Álvaro Santiago
@@ -46,11 +46,11 @@ c6wz,Pablo Martínez
 i3q5,Marc Pubill
 4tfg,Aimar Moratalla
 6dj3,Leandro Martínez
-_bud,Asier Goti
+_bua,Asier Goti
 8eee,Pepe Carmona
 i39r,Álex Lorenzo
 6oi8,Kuki Zalazar
-_bue,Juanma Acevedo
+_bub,Juanma Acevedo
 f77k,Iñigo Gomeza
 5b5h,Jurgi Oteo
 fo7q,Alberto Bernardo
@@ -63,7 +63,7 @@ bnu2,Óscar Gil
 crqb,David Rodríguez
 5fwk,Ian González
 cvlw,Ricardo Schutte
-_buf,Titi Fernández
+_buc,Titi Fernández
 ezql,Clau Mendes
 ay9o,Andrei Lupu
 4tmt,Robert Simón
@@ -123,7 +123,7 @@ cu5z,Fer Pina
 c456,José Manuel Raigal
 61xt,Jorge García
 1js0,José Romera
-_bug,E. Nwenyi
+_bud,E. Nwenyi
 5xwf,Manu Rodríguez
 avmc,Antonio Moyano
 66ec,Adrián Dalmau
@@ -161,7 +161,7 @@ c567,Cristian Gutiérrez
 9ypw,Jesús Carrillo
 7m5w,Adrián Mancebo
 4nzt,Rubén Mesa
-_buh,David González
+_bue,David González
 amiw,Taichi Hara
 19db,Salva Sevilla
 bgbv,Pejiño
@@ -172,7 +172,7 @@ mvdz,Alassan Manjam
 3km0,Pol Roigé
 b8w6,Fran Callejón
 az4k,Fran García
-_bui,Nacho Abeledo
+_buf,Nacho Abeledo
 61l6,Borja París
 86p7,Calleja
 fmn7,Chiqui
@@ -244,13 +244,13 @@ b8h1,Patrick Soko
 8eyz,Uzo Adighibe
 l8s4,Óscar Sánchez
 _2d6,Arpón
-_buj,Chacón
+_bug,Chacón
 ay9c,Erik Ruiz
 dk87,Álvaro Ramón
 c7ml,Berto Rosas
 5ciq,Diego Suárez
-_buk,Jona Aso
-_bul,Dani Sandoval
+_buh,Jona Aso
+_bui,Dani Sandoval
 4u2h,Pere Milla
 4co3,Pedro Bigas
 75vy,Lucas Boyé
@@ -273,7 +273,7 @@ c851,Nico Melamed
 bxtt,Roger Brugué
 dogr,Álex Cantero
 d3ib,Iván Gil
-_btl,C. Albanis
+_bti,C. Albanis
 cku5,Uroš Milovanović
 4lhg,Aitor García
 ld8g,Libasse Guèye
@@ -306,7 +306,7 @@ dlsy,Amelivia
 9ljj,Oier Luengo
 c7bz,Koba Koindredi
 fj1j,Pol Domingo
-1nzd,
+1nzd,Alfred John Momar Ndiaye
 3czs,Unai Bustinza
 7wee,Pablo Fernández
 7i7p,Aitor Córdoba

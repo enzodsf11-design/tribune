@@ -53,7 +53,7 @@ _42o,Ebbe Sand
 1c,Matthias Scherz
 bpt,Lukas Podolski
 _4ne,Ervin Skela
-2np,
+2np,Andres Nicolas Dalessandro
 _1vx,Pablo Thiam
 3o,Tomas Rosicky
 17,Markus Kurth

@@ -92,7 +92,7 @@ iz1,Wes Hoolahan
 _my,Steve Jones
 aau,Lewis Price
 _3tm,Carl Cort
-2x6,
+2x6,James Oconnor
 128d,Peter Winn
 _83t,Matt Taylor
 sng,Barry Corr
@@ -145,8 +145,8 @@ _5dz,Lewis Hogg
 23bl,Mark Preece
 1wz7,Michael Rankine
 axf,Anthony Tonkin
-180t,
-gvj,
+180t,John Joe Otoole
+gvj,Papa Waigo Ndiaye
 xl6,Adam Lallana
 pih,Dean Hammond
 1224,Ryan Gilligan
@@ -193,7 +193,7 @@ s8w,Graham Dorrans
 2bw5,Chris Wood
 v0v,David Cotterill
 17vs,Andy King
-p64,
+p64,Djombo Dany Gael Nguessan
 9b3,Benjani
 _81k,David Bell
 d22,Kevin-Prince Boateng
@@ -213,7 +213,7 @@ cx6,Niko Kranjcar
 2zn,Jermain Defoe
 2fc,Robbie Keane
 5vd,Geovanni
-h3p,
+h3p,Charles Nzogbia
 yz9,James McCarthy
 ocg,Scott Sinclair
 rbp,Lewis Grabban
@@ -312,7 +312,7 @@ ksi,Robert Koren
 b87,Quincy Owusu-Abeyie
 7el,Aruna Dindane
 ifo,Nadir Belhadj
-te2,
+te2,Jamie Darryl Ohara
 36a,Kevin Davies
 _6u4,Johannes Ertl
 _73h,James Collins

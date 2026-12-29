@@ -18,9 +18,9 @@
 8awv,Myles Kenlock
 ggl,Aiden McGeady
 1vmy,Olly Lee
-7nz1,
+7nz1,Thomas James Oconnor
 5ebb,Joe Pigott
-2009,
+2009,Luke Oneill
 2rek,Tom Anderson
 9rjm,Danny Amos
 5dxj,Kieron Morris
@@ -71,7 +71,7 @@ fjnf,Will Grocott
 222o,Jack Payne
 9c88,Ashley Nadesan
 57ci,Ryan Colclough
-_b8m,A. Butler
+_b8j,A. Butler
 5nuv,Reece Grego-Cox
 azro,Panutche Camara
 28rg,Panutche Camará
@@ -103,7 +103,7 @@ cy2d,Christie Pattison
 6w4r,Jake Beesley
 6dlv,James Ball
 23j5,Daniel Wright
-_b8n,L. Vaughan
+_b8k,L. Vaughan
 7y1v,Kyran Wiltshire
 1bjq,Ched Evans
 7jjx,Ashley Hunter
@@ -193,7 +193,7 @@ dkix,George Nurse
 uml,Reuben Reid
 11sa,Tom Pope
 5bqw,Rhys Browne
-_b8o,D. Amoo
+_b8l,D. Amoo
 4rbc,Nathan Thomas
 2vpu,Hallam Hope
 aef8,Owen Dale
@@ -203,7 +203,7 @@ fjbl,Saidou Khan
 fyyv,Ross Marshall
 wg0,George Elokobi
 2jgn,Will Keane
-7ygu,
+7ygu,Callum Luke Ohare
 6v88,Amadou Bakayoko
 6kye,Frankie Kent
 baj2,Serhat Taşdemir
@@ -365,7 +365,7 @@ agq,Tony Craig
 75vy,Lucas Boyé
 3ejk,Jordan Obita
 7a6l,Josh Pask
-60t2,
+60t2,Eoghan Oconnell
 adr7,Matty Longstaff
 754p,Joelinton
 adra,Tom Allan

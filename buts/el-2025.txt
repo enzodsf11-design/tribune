@@ -25,8 +25,8 @@ ib8u,Monsef Bakrar
 a78t,Benjamin Nygren
 vxk,Marko Arnautovic
 g1rv,Franklin Tebo Uchenna
-_cgv,P. Stanic
-_cgw,E. Bile
+_cgk,P. Stanic
+_cgl,E. Bile
 e7wg,Lasse Berg Johnsen
 fomz,Taha Ali
 a45c,Oliver Christensen
@@ -117,7 +117,7 @@ frkg,Natan
 7hy8,Son
 f318,Milan Smit
 bccn,Dean James
-_cgx,S. Abu Farhi
+_cgm,S. Abu Farhi
 7v4h,Ben Lederman
 e9bv,Mateo Lisica
 4v6j,Josip Misic
@@ -172,7 +172,7 @@ qid1,Edmund Baidoo
 9ign,Bence Ötvös
 5lek,Kristoffer Zachariassen
 g1v0,Cadu
-_cgy,Dele
+_cgn,Dele
 8rzh,Yorbe Vertessen
 edu2,Sota Kitano
 1moj,Oscar Lewicki
@@ -230,7 +230,7 @@ le51,Alex Tóth
 k3io,Mikel Gogorza
 an80,Reo Hatate
 aa3k,Félix Correia
-lryn,
+lryn,Ngal'ayel Mukau
 jd9u,Ethan Mbappé
 5ckd,Youri Tielemans
 4cqd,Gregory Wüthrich
@@ -280,7 +280,7 @@ amep,Víctor Gómez
 623o,Maximilian Mittelstädt
 d7ko,Tiago Tomás
 jpiq,Roy Revivo
-_cgz,I. Ben Hamo
+_cgo,I. Ben Hamo
 9lvm,Josha Vagnoman
 4u49,Philipp Lienhart
 7cmv,Niklas Beste
@@ -296,7 +296,7 @@ bc1v,Niko Galesic
 a7gb,Bojan Miovski
 b50z,Danilo
 7bf5,Ibrahim Cissé
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 coap,Jayden Oosterwolde
 cgk1,Archie Brown
 8c0k,Levent Mercan
@@ -314,7 +314,7 @@ la2c,Mihai Toma
 1pcj,Valentin Crețu
 6qjd,Florin Tănase
 72sg,Alessandro Vogliacco
-_ch0,D. Almeida
+_cgp,D. Almeida
 5f1b,Ivaylo Chochev
 n2eu,Anestis Mythou
 g3eg,Tom Louchet
@@ -345,7 +345,7 @@ e9zn,Denzel De Roeve
 b8ry,Júnior Brumado
 f5hv,Han-beom Lee
 pq93,Rémi Himbert
-_ch1,A. Hamdani
+_cgq,A. Hamdani
 nrb2,Alejandro Gomes Rodríguez
 i5ri,Karim Konaté
 mbwl,Moussa Yeo

@@ -80,7 +80,7 @@ e50,Zoltán Gera
 1awg,Marin Anicic
 41kb,Patrick Twumasi
 3q4d,Bahrudin Atajic
-koe,
+koe,Momar Ndiaye
 1zoo,Reynaldo
 uye,Dejan Kelhar
 4d42,Ricardo Alves

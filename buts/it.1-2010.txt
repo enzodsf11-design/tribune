@@ -6,7 +6,7 @@ mk9,Thiago Silva
 4hp,Filippo Inzaghi
 1194,Edinson Cavani
 gvb,Andrea Dossena
-4r1,
+4r1,Gaetano Dagostino
 4ja,Alberto Gilardino
 4lm,Antonio Cassano
 vvi,Stefano Guberti
@@ -25,7 +25,7 @@ _8qz,E. Alvarez
 3lt,Wesley Sneijder
 d19,Antonio Floro Flores
 v75,Alexis Sánchez
-3a9,
+3a9,Samuel Etoo
 fzu,Daniele Conti
 4l7,Daniele De Rossi
 4li,Francesco Totti

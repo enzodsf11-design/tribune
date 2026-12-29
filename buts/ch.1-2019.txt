@@ -8,7 +8,7 @@ _ay3,C. Zock
 14jw,Christian Schneuwly
 3m5i,Marvin Schulz
 p4u,Raphaël Nuzzolo
-_b3t,P. Di Nardo
+_b3r,P. Di Nardo
 1ehu,Dejan Sorgic
 3bbf,Simone Rapp
 2dzx,Matteo Tosetti
@@ -18,12 +18,12 @@ ru8,Miralem Sulejmani
 6ym4,Timothé Cognat
 556,Mijat Maric
 1uys,Marco Aratore
-_b3u,F. Rodriguez
+_b3s,F. Rodriguez
 _8c5,Francisco Rodríguez
 390q,Bálint Vécsei
 1uqc,Mattia Bottani
 585s,Cedric Itten
-_b3v,V. Ruiz
+_b3t,V. Ruiz
 752h,Kemal Ademi
 5ei8,Kevin Bua
 1eys,Ermir Lenjani
@@ -32,7 +32,7 @@ d2rv,Itaitinga
 38hf,Antonio Marchesano
 2se4,Pajtim Kasami
 44n1,Anto Grgic
-_b3w,M. Castroman
+_b3u,M. Castroman
 3me5,Silvan Widmer
 14kz,Fabian Frei
 7fnu,Noah Okafor
@@ -52,7 +52,7 @@ _ayh,V. Tasar
 3es4,Marcis Oss
 35gg,Thibault Corbaz
 8boe,Assan Ceesay
-_b3x,M. Mahi
+_b3v,M. Mahi
 3ke8,Gaëtan Karlen
 3j1i,André Neitzke
 2s2c,Nikki Havenaar
@@ -97,7 +97,7 @@ _a27,P. Modou
 andl,Edon Zhegrova
 jmp,Zdravko Kuzmanovic
 76u9,Ermedin Demirovic
-_b3y,B. Babic
+_b3w,B. Babic
 1m3b,Seydou Doumbia
 47ek,Saleh Chihadeh
 _agm,M. Facchinetti
@@ -117,7 +117,7 @@ ajln,Kenan Fatkic
 avl4,Felix Mambimbi
 44nh,Marvin Spielmann
 2ngf,Dennis Iapichino
-_b3z,U. Vasic
+_b3x,U. Vasic
 6edz,Eray Cömert
 31q8,Emil Bergström
 vsn,Moreno Costanzo
@@ -127,19 +127,19 @@ vsn,Moreno Costanzo
 6w6n,Grejohn Kyei
 3xfx,Miguel Castroman
 874e,Cédric Zesiger
-_b40,F. Sorensen
+_b3y,F. Sorensen
 5vsy,Quentin Maceiras
 6bgu,Nathan
 586e,Raoul Petretta
 1b2l,Koro Koné
 67sg,Kevin Rüegg
-_b41,Yannis Letard
+_b3z,Yannis Letard
 6co4,Souleyman Doumbia
 7keg,Omar Alderete
 4nys,Jung-bin Park
 3xfz,Boris Céspedes
-_b42,J. Ruiz
-_b43,Lucas
+_b40,J. Ruiz
+_b41,Lucas
 5omw,Mirlind Kryeziu
 7byq,Idriz Voca
 1ce1,Ryder Matos

@@ -36,7 +36,7 @@ e74f,Vladislav Morozov
 5v6h,Jake Grech
 94n0,Franko Kovacevic
 cidv,Andrej Ilic
-7tsi,
+7tsi,Daire Oconchubhair
 6uk3,Jesús Pozo
 fm4l,Jost Pisek
 3enb,Pat Hoban
@@ -380,7 +380,7 @@ zkq,Adam Le Fondre
 b37k,Yusuf Sarı
 400n,Sime Grzan
 43of,Yusuf Erdoğan
-3dj1,
+3dj1,M'Baye Niang
 8tx4,Meriton Korenica
 8vmr,Mohammed Abu Fani
 9t86,Owusu Kwabena
@@ -651,7 +651,7 @@ bhjr,Duk
 8f2a,Angel Gomes
 51n9,Jaromir Zmrhal
 1lrs,Michal Duris
-7lry,
+7lry,M'Bala Nzola
 7duk,David Sualehe
 5tcr,Ahmet Muhamedbegovic
 448h,M. Nukic

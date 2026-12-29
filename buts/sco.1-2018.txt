@@ -74,7 +74,7 @@ vqk,Peter Hartley
 7dvw,Glenn Middleton
 2azc,Declan Gallagher
 t2m,David Gray
-3zs1,
+3zs1,Stephen O'Donnell
 7f6,Chris Burke
 635g,Florian Kamberi
 rez,Liam Craig
@@ -212,7 +212,7 @@ wtv,Lewis Stevenson
 2p0y,Richard Tait
 yxk,Youssouf Mulumbu
 5j87,Ethan Robson
-3py0,
+3py0,John Anthony James Osullivan
 5h8q,Conor Shaughnessy
 8d1o,Callum Hendry
 

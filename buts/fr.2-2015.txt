@@ -111,7 +111,7 @@ q64,Idriss Ech-Chergui
 4j20,Souleymane Cissé
 _abp,J. Iglesias
 5sty,Alexis Busin
-t7g,
+t7g,Deme Ndiaye
 2vlx,Julian Jeanvier
 _91l,H. Alla
 tmb,Guillaume Loriot
@@ -143,7 +143,7 @@ _abt,S. Sambia
 8dw9,Brahim Konaté
 3qes,Kenny Lala
 3vsp,Andrey Panyukov
-3diz,
+3diz,Quentin Ngakoutou
 2e1j,Matthieu Sans
 3x50,Wesley Saïd
 23th,Vincent Di Bartoloméo

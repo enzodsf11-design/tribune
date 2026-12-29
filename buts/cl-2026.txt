@@ -1,4 +1,4 @@
-_cws,A. Ueda
+_cwh,A. Ueda
 jd9u,Ethan Mbappé
 253m,Marc Bartra
 7o59,Pablo Fornals
@@ -18,7 +18,7 @@ fn4m,Georges Mikautadze
 5sr1,Serhou Guirassy
 au5x,Fábio Silva
 8yyo,Erling Haaland
-_cur,E. Fernandez
+_cug,E. Fernandez
 ceaf,Rayan Aït-Nouri
 450c,John McGinn
 8kgw,Pau Torres
@@ -30,7 +30,7 @@ gnga,Nicolas Jackson
 fdht,Nicolò Tresoldi
 6brj,Răzvan Marin
 66ee,Ousmane Dembélé
-_cuh,F. Torres
+_cu6,F. Torres
 fz00,Maghnes Akliouche
 f5yo,Suleiman Camara
 5sst,Tigran Barseghyan
@@ -118,7 +118,7 @@ ffry,Aleksey Batrakov
 7nl8,Rafael Leão
 6adl,Dani Olmo
 dna7,Fermín López
-_cwt,A. Gordon
+_cwi,A. Gordon
 bd9q,Kaheem Parris
 altv,Ivan Lepinjica
 39ru,Joy-Lance Mickels
@@ -133,7 +133,7 @@ ega8,Herman Haugen
 7fce,Japhet Tanganga
 8g9j,Boubacar Kamara
 2tu2,Ross Barkley
-_cwu,I. Mbaye
+_cwj,I. Mbaye
 73ym,Tammy Abraham
 ljwv,Alysson
 jloi,Désiré Doué
@@ -162,15 +162,15 @@ cw47,Luciano Valente
 jo9j,Anis Hadj Moussa
 qg5o,Gaoussou Diarra
 8n2n,Robert Sánchez
-_cw5,Tasos Douvikas
+_cvu,Tasos Douvikas
 jkfz,Fredrik Sjøvold
 cge0,Sondre Auklend
 8aoy,Lovro Majer
-_cwh,Stavros Pilios
+_cw6,Stavros Pilios
 b1jc,Pedrinho
 fxr7,Vinícius Tobias
 n7pa,Alisson
-_cwv,R. Araujo
+_cwk,R. Araujo
 78uu,Konstantinos Tsimikas
 f6i1,Bradley Barcola
 jrry,Lewis Koumas
@@ -206,7 +206,7 @@ pge0,Ryan McAidoo
 arry,Odin Bjørtuft
 61ex,Mario Hermoso
 f1iz,Daniele Ghilardi
-_cww,N. Molina
+_cwl,N. Molina
 hff5,Niccolò Pisilli
 b42x,Jamie Leweling
 7z8r,Guus Til
@@ -217,9 +217,9 @@ c2zp,Oğuz Aydın
 69wr,Lukas Provod
 lc5h,Pavel Kacor
 l4ok,Emmanuel Ayaosi
-_cwx,A. McCarthy
+_cwm,A. McCarthy
 7qzr,Tymoteusz Puchacz
-_cvr,J. Veerman
+_cvg,J. Veerman
 8i98,Yunus Akgün
 pdl3,Soriba Diaoune
 dzar,Hákon Arnar Haraldsson
@@ -228,7 +228,7 @@ dzar,Hákon Arnar Haraldsson
 blup,Barış Alper Yılmaz
 gxr9,Henrik Heggheim
 cba7,Kristoffer Askildsen
-_cu3,B. Silva
+_cts,B. Silva
 kh88,Tidiam Gomis
 6y7q,Christoph Baumgartner
 1707,Henrikh Mkhitaryan
@@ -247,7 +247,7 @@ ds7k,Samuel Adeniran
 l13g,Joaquin Seys
 juqt,Shea Lacey
 jdal,Senny Mayulu
-_cwy,David Boly
+_cwn,David Boly
 9h1e,Yann Bisseck
 acyc,Djed Spence
 jy71,Pio Esposito
@@ -258,7 +258,7 @@ liee,Moses Usor
 3zst,Sascha Horvath
 f7t1,Álex Valle
 3g6i,Marc Oliver Kempf
-_cwz,L. Milla
+_cwo,L. Milla
 l738,Mattia Liberali
 pyny,Matteo Papaccioli
 83rv,Aitor Ruibal
@@ -267,7 +267,7 @@ d97s,Castello Lukeba
 70ib,Ridle Baku
 j6iq,Antonio Nusa
 57is,Jan Bednarek
-_cx0,S. Gimenez
+_cwp,S. Gimenez
 94n2,Jakub Kiwior
 7txu,In-beom Hwang
 kiug,Kodai Sano
@@ -328,7 +328,7 @@ v8yy,Mubarak Suleiman
 6tfh,Lucas Torreira
 ade4,Lazaros Rota
 ldzj,Givairo Read
-_cpx,Jerayno Schaken
+_cpm,Jerayno Schaken
 7lpi,Florian Sotoca
 bqv0,Franjo Ivanović
 l50z,Andrija Bulatovic

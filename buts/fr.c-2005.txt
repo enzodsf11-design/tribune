@@ -51,7 +51,7 @@ _6w1,Azzedine Ourahou
 ihq,Jérémy Perbet
 yhb,Johan Cavalli
 5dm,Cédric Fauré
-2580,
+2580,Khalid Rkiki
 _7h6,Jerome Solentini
 _7h7,Arnaud Savin
 hgs,Benoît Lesoimier
@@ -66,7 +66,7 @@ _76i,Momar N'Diaye
 9cb,Grégory Proment
 9c1,Stéphane Borbiconi
 9a6,Babacar Guèye
-188u,
+188u,Paul Aloo Efoulou
 h9n,Erwan Quintin
 _4h9,Jerome Lempereur
 _4v7,Mickaël Isabey
@@ -102,7 +102,7 @@ _7hd,Damien Mametz
 _7he,Delphine Cabioch
 _7hf,Christophe Meirsman
 9by,Samuel Allegro
-9nn,
+9nn,Guirane Ndaw
 _2m2,Philippe Delaye
 _7hg,Ali Sami Yachir
 bjf,Jérôme Lafourcade

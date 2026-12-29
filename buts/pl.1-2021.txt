@@ -4,13 +4,13 @@ cae9,Ernest Terpilowski
 cijx,Ernest Muci
 8qm9,Maik Nawrocki
 4qbo,Lukasz Zwolinski
-_bdh,J. Ceesay
+_bde,J. Ceesay
 3s4n,Jesús Imaz
 30fw,Fedor Černych
 42x9,Bartosz Spiaczka
 9l6v,Przemyslaw Banaszak
 10zs,Marcos Álvarez
-_bip,F. Balaj
+_bim,F. Balaj
 5nx2,Jan Grzesik
 8q46,Szymon Czyz
 2coe,Robert Pich
@@ -24,7 +24,7 @@ ad1h,Erik Expósito
 63t3,Patryk Sokolowski
 5jov,Martin Konczkowski
 9pno,Wiktor Dlugosz
-_biq,A. Guedes
+_bin,A. Guedes
 2i7d,Michal Kucharczyk
 5j2q,Luís Mata
 bvos,Kacper Kozlowski
@@ -34,7 +34,7 @@ bvos,Kacper Kozlowski
 2901,Michal Skvarka
 azae,Mateusz Mlynski
 91e6,Patryk Szysz
-_bir,E. Daniel
+_bio,E. Daniel
 333b,Mateusz Mak
 2qsh,Sasa Zivec
 49s5,Filip Starzynski
@@ -53,13 +53,13 @@ cur9,Arkadiusz Pyrka
 cf3s,Konrad Gruszkowski
 2vrv,Piotr Wlazlo
 135r,Maciej Sadlok
-_bis,D. Hugi
+_bip,D. Hugi
 5odk,Mateusz Radecki
 5ffu,Karol Angielski
 48rz,Filipe Nascimento
 3hmr,Rafa Lopes
-_bit,Dominik Sokół
-_biu,M. Kozak
+_biq,Dominik Sokół
+_bir,M. Kozak
 60rv,Taras Romanczuk
 3vay,Martin Pospisil
 6ft5,Rafal Makowski
@@ -95,7 +95,7 @@ iyo,Jakub Rzezniczak
 7oqg,Anton Kryvotsiuk
 1tiu,Piotr Tomasik
 _4dv,Toril
-_biv,K. Vida
+_bis,K. Vida
 76pq,Damian Warchol
 8cmt,Kristian Vallo
 bvoo,Radoslaw Cielemecki
@@ -122,7 +122,7 @@ twa,Tomas Pekhart
 38ea,Nika Kvekveskiri
 49s3,Damian Kadzior
 5h2h,Fabian Piasecki
-_b48,W. Golla
+_b46,W. Golla
 86o3,Mateusz Kuzimski
 2pss,Israel Puerto
 3moi,Luka Zahovic
@@ -133,7 +133,7 @@ cstr,Kacper Smolinski
 46p8,Luís Machado
 88o2,Kamil Pestka
 h5so,Karol Knap
-_biw,Patryk Czarnowski
+_bit,Patryk Czarnowski
 80wi,Mateusz Praszelik
 3ggy,Wojciech Golla
 5eww,Patryk Kun
@@ -150,16 +150,16 @@ cns2,Víctor García
 5ux9,Maciej Orlowski
 _awa,D. Gaska
 bw7z,Marcel Wedrychowski
-_bix,A. Serrano
+_biu,A. Serrano
 3br6,Piotr Parzyszek
 5odi,Leândro
 47j7,Damian Jakubik
 7t3u,Adriel Ba Loua
 48o4,Pedro Rebocho
-_biy,B. Kukulowicz
+_biv,B. Kukulowicz
 6y15,Tomas Zajic
 94ir,Mateusz Bartolewski
-_biz,I. Soler
+_biw,I. Soler
 442f,Rafal Kurzawa
 _awl,M. Kolar
 89gu,Damian Michalski
@@ -179,11 +179,11 @@ _a0t,F. Paixao
 1k5g,Josué
 61xe,Jean Carlos Silva
 3ajq,Rafał Janicki
-_bj0,Kacper Śpiewak
+_bix,Kacper Śpiewak
 22aq,Cornel Râpă
 555h,Michal Siplak
 bbq6,Michael Ameyaw
-_bj1,A. Toril
+_biy,A. Toril
 4vjr,Maurides
 5a1x,Dani Ramírez
 bpt,Lukas Podolski
@@ -194,12 +194,12 @@ aa3g,Tiago Matos
 3wkp,Milan Rundic
 bruo,Kryspin Szczesniak
 51zq,Pawel Stolarski
-_b4j,E. Exposito
+_b4h,E. Exposito
 bclo,Michal Rakoczy
 ey8i,Jakub Myszor
 aa4b,Leonardo Rocha
 3mcv,Bojan Nastic
-_bj2,T. Zajic
+_biz,T. Zajic
 411h,Marcin Flis
 5agf,Dusan Lagator
 4qi1,Radoslaw Murawski
@@ -228,8 +228,8 @@ a74q,Bartosz Bida
 1cgg,Adam Hlousek
 1ln4,Roman Gergel
 88wn,Adrian Lyszczarz
-_bj3,M. Zeman
-_bdd,M. Zylla
+_bj0,M. Zeman
+_bda,M. Zylla
 1gd9,Marco Terrazzino
 1qgd,Janusz Gol
 9p64,Sergiy Krykun
@@ -250,7 +250,7 @@ _ao0,D. Kort
 wts,Tomasz Midzierski
 2tv2,Mattias Johansson
 3aai,Bartosz Kopacz
-_b47,C. Silva
+_b45,C. Silva
 55ro,Alan Czerwinski
 7zko,Kamil Kruk
 _af8,J. Zubrowski
@@ -261,13 +261,13 @@ ajwf,Karol Podlinski
 8c40,Adrian Gryszkiewicz
 8lvj,Konrad Matuszewski
 88wl,Szymon Lewkot
-_bj4,V. Garcia
+_bj1,V. Garcia
 8731,Bartosz Slisz
 5j3k,Yuri Ribeiro
 5h5r,Mateusz Cholewiak
 8al3,Przemysław Wiśniewski
 6c7o,Aschraf El Mahdioui
-_bcw,S. Savic
+_bct,S. Savic
 60ag,Zoran Arsenic
 ey64,Mariusz Fornalczyk
 _afb,Jakub Żubrowski
@@ -276,11 +276,11 @@ _afb,Jakub Żubrowski
 3j4n,Pawel Wszolek
 9m73,Wiktor Biedrzycki
 65p3,Przemyslaw Mystkowski
-_b45,B. Bida
+_b43,B. Bida
 8k50,Vahan Bichakhchyan
 ezoa,Jakub Kaluzinski
 3rrf,Michal Nalepa
-_bj5,Filip Balaj
+_bj2,Filip Balaj
 2tbt,Adrian Lis
 msi,Lukasz Tralka
 _a0y,R. Pich
@@ -306,7 +306,7 @@ g3k0,Milosz Matysik
 3atk,Mateusz Matras
 4xms,Luis Fernández
 1r97,Tomas Poznar
-_bj6,M. Johansson
+_bj3,M. Johansson
 bvow,Ariel Mosor
 1ooo,Tom Hateley
 6q9c,Rivaldinho
@@ -321,7 +321,7 @@ ltp,Dani Pacheco
 4frc,Mickey van der Hart
 omxh,Patryk Paryzek
 2aki,Stefan Savic
-_bap,Dor Hugi
+_bam,Dor Hugi
 89ji,Andrzej Trubeha
 82hy,Marc Gual
 bwae,Tomasz Pienko
@@ -335,7 +335,7 @@ _aww,J. Gol
 85o5,Igor Sapala
 48ty,Elvis Manu
 8aks,Dariusz Pawlowski
-_bj7,A. Dombrovskiy
+_bj4,A. Dombrovskiy
 44pn,Jakub Holubek
 it42,Bassekou Diabaté
 7dr3,Dominik Steczyk
@@ -349,9 +349,9 @@ it42,Bassekou Diabaté
 1d78,Martin Dolezal
 3w4s,Tomas Huk
 57eq,Higinio Marín
-_bj8,A. Dziedzic
+_bj5,A. Dziedzic
 7owm,Dennis Jastrzembski
-_bj9,E. Manu
+_bj6,E. Manu
 1g7b,Daniel Lukasik
 3vr2,Tomasz Kedziora
 hpyj,Dariusz Stalmach

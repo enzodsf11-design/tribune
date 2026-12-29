@@ -7,7 +7,7 @@ tv,Andriy Voronin
 zdu,Christian Noboa
 ylz,Dame N'Doye
 1idw,Maicón
-3a9,
+3a9,Samuel Etoo
 1h8u,Lacina Traoré
 14pt,Willian
 bmo,Roman Pavlyuchenko
@@ -99,7 +99,7 @@ r0c,Balázs Dzsudzsák
 txu,Pavel Mamaev
 zms,Zoran Tosic
 32t,Dmitriy Sychev
-1aql,
+1aql,Yann Mvila
 jb3,Petr Nemov
 34lb,Arsen Khubulov
 j80,Aleksey Kozlov

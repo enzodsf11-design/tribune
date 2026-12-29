@@ -13,7 +13,7 @@
 a7gt,Steven Alzate
 7kwa,Keshi Anderson
 4jwq,Connor Jennings
-_b2y,O. Banks
+_b2w,O. Banks
 7f5p,Kabongo Tshimanga
 21ac,J. Oastler
 34ln,R. Fleet
@@ -29,7 +29,7 @@ _b2y,O. Banks
 jkm,Michael Kightly
 sny,Simon Cox
 who,John White
-1gpz,
+1gpz,Jay O'Shea
 2vpy,Callum McFadzean
 2ac4,Danny Mayor
 1foa,Byron Moore
@@ -54,7 +54,7 @@ umx,Nicky Maynard
 qht,Carl Dickinson
 dnh1,Matthew Warburton
 7b68,Nyal Bell
-_b2z,A. Thomas
+_b2x,A. Thomas
 7csr,Euan Mulhern
 772t,Harry Anderson
 496c,Harry Toffolo
@@ -64,7 +64,7 @@ _b2z,A. Thomas
 8k4s,Hakeem Odoffin
 3mw1,Bruno Andrade
 5lyi,Joseph Dodoo
-3py0,
+3py0,John Anthony James Osullivan
 2qm2,Mark Cullen
 6vtd,Jordan Thompson
 8s4c,Harry Pritchard
@@ -78,7 +78,7 @@ atm3,Jonathan Mellish
 790z,Laurence Maguire
 alyy,Joe Rowley
 1zeb,Moses Ademola
-_b30,S. Deering
+_b2y,S. Deering
 1j02,Dean Winnard
 5mqj,Bradley Bauress
 6v8o,Jason Gilchrist
@@ -140,7 +140,7 @@ d9j7,Gerard Garner
 63ur,Paul Lewis
 sjl,Luke Summerfield
 28l5,Stuart Beavon
-1izf,
+1izf,Joshua Adam Okeefe
 2qxw,A. Blakeman
 6qh9,Herbie Kane
 3w30,Courtney Meppen-Walter
@@ -151,7 +151,7 @@ sjl,Luke Summerfield
 76xz,Rob Hunt
 31ul,Dan Gardner
 94ll,Callum Lang
-czo,
+czo,Christopher James Ogrady
 11ud,Luke Howell
 94nz,R. Booty
 28mn,Lyle Taylor
@@ -195,10 +195,10 @@ wfe,Carl Magnay
 3egu,Max Ehmer
 218l,Mark Byrne
 2w9s,Tom Eaves
-2009,
+2009,Luke Oneill
 7zl6,Elliott List
 2mop,Josh Rees
-8k7x,
+8k7x,Tyrone Oneill
 cy3d,N. Muir
 6otu,Fejiri Okenabirhie
 4vmq,Greg Docherty
@@ -248,7 +248,7 @@ jg1,Peter Clarke
 8w4s,George Miller
 2lo9,David Ball
 1azw,Paul Caddis
-2lo1,
+2lo1,Anthony Dean Oconnor
 208u,F. Franks
 1fb9,Robbie Willmott
 11ry,Mark Carrington
@@ -385,7 +385,7 @@ r2z,Steven Fletcher
 20bc,Alexandre Lacazette
 3x3x,Anthony Martial
 cfjv,Luca Connell
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 5eat,Niclas Eliasson
 52yt,Famara Diédhiou
 34ff,Danilo
@@ -457,7 +457,7 @@ zfl,Luke Daniels
 3xfc,Luke Shaw
 10uw,Alex Pearce
 18cm,Shaun Williams
-36wc,
+36wc,Aiden Obrien
 4hfg,Solly March
 2rwk,Gerard Deulofeu
 rem,David Silva

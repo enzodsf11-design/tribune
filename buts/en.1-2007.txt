@@ -1,7 +1,7 @@
 2pb,Martin Laursen
 2jf,Gareth Barry
 2ed,Steven Gerrard
-h3p,
+h3p,Charles Nzogbia
 4gy,Obafemi Martins
 2hm,Nicolas Anelka
 _2v3,Matt Oakley
@@ -29,7 +29,7 @@ es,Claudio Pizarro
 34l,Anthony Gardner
 2og,Alan Stubbs
 j0c,Paul McShane
-c4c,
+c4c,Garry Lawrence John Oconnor
 2xd,Stern John
 _4pe,Heiðar Helguson
 45f,Aleksey Smertin
@@ -248,7 +248,7 @@ m8a,Nedum Onuoha
 2hk,Jonathan Woodgate
 atx,Marlon King
 kew,Mauro Zárate
-te2,
+te2,Jamie Darryl Ohara
 kng,Bacary Sagna
 2ml,Wes Brown
 34z,Jlloyd Samuel

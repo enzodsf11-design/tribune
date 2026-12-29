@@ -45,7 +45,7 @@ _9q7,J. Fontaine
 7jh6,Redouane Kerrouche
 _ayk,F. Lapis
 a0pq,Antoine Leautey
-c6t3,
+c6t3,Amadou Ndiaye
 7zl5,Florian Ayé
 3niz,Jérôme Phojo
 _ayl,V. Jacob
@@ -73,7 +73,7 @@ qn8,Jérémy Choplin
 3nwx,Thomas Delaine
 3nj0,Jessy Pi
 747j,Jessy Benet
-3l80,
+3l80,Youssouf M'Changama
 3vy8,Wesley Jobello
 8bid,Yoane Wissa
 21ts,Hervé Bazile
@@ -127,7 +127,7 @@ _abz,D. Camara
 3nwa,Bryan Pelé
 2ym3,Mathias Autret
 23ti,Quentin Bernard
-2q54,
+2q54,Ferris Ngoma
 _ayr,N. Taravel
 2cns,Joffrey Cuffaut
 42k4,Florian Raspentino
@@ -183,7 +183,7 @@ _9do,A. Diallo
 4kdi,Éric Vandenabeele
 5i86,Modou Diagne
 5bee,Christopher Martins
-cnym,
+cnym,Salem M'Bakata
 a6tu,Matteo Tramoni
 c7ce,Julien Ponceau
 9hh4,Houboulang Mendes
@@ -273,12 +273,12 @@ onk,Guillaume Gillet
 _abx,M. N'Dao
 62gw,Ernest Seka
 7kjf,Vágner Dias
-5n5q,
+5n5q,Serge Nguessan
 _az7,K. Cabral
 _az8,J. Jighauri
 2s7g,Cristian Battocchio
 8wvk,Hicham Benkaid
-7f76,
+7f76,Maxime Darpino
 5w5q,Saturnin Allagbé
 20c0,Pape Paye
 d8mb,Caleb Zady Sery

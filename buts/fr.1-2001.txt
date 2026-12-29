@@ -63,7 +63,7 @@ _1d8,Christophe Delmotte
 _2r0,Oliver Bierhoff
 _547,Cyril Chapuis
 _5s6,David Bouard
-l6e,
+l6e,Pius Ndiefi
 _1dk,Pierre-Yves André
 _54e,Khalilou Fadiga
 _4ll,Pierre Deblock
@@ -141,7 +141,7 @@ _5se,Abdoulaye Cissé
 _2xc,Fabio Celestini
 _5sf,Antony Gauvin
 44d,Jean-Marc Chanelet
-4cx,
+4cx,Sylvain Ndiaye
 _4hh,Víctor Bonilla
 4au,Bartholomew Ogbeche
 4ay,Nicolas Penneteau
@@ -190,7 +190,7 @@ _3g3,Stefano Torrisi
 _3hj,Laurent Batlles
 9cb,Grégory Proment
 _45u,Christophe Bastien
-2s6n,
+2s6n,Nicolas Esceth Nzi
 9ck,Mehdi Méniri
 _4m0,Fabien Boudaréne
 4eh,Guillaume Moullec

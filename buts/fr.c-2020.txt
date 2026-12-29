@@ -1,8 +1,8 @@
 1goy,Neymar
-_bf4,Loïc Rivière
-_bf5,Dailane Ali Nokowa
-_bf6,Rodja Aninie
-_bf7,Soeris Maabo
+_bf1,Loïc Rivière
+_bf2,Dailane Ali Nokowa
+_bf3,Rodja Aninie
+_bf4,Soeris Maabo
 1m36,François Bellugou
 384g,Florian Martin
 9vfc,Kévin Cabral
@@ -15,11 +15,11 @@ _bf7,Soeris Maabo
 bk2o,Jessy Deminguet
 f3bw,Nicholas Gioacchini
 6875,Alexandre Mendy
-3l80,
+3l80,Youssouf M'Changama
 1lkn,Abdelhamid El Kaoutari
 cr3l,Ouparine Djoco
 5udg,Jordan Tell
-_bf8,Stéphane Abaul
+_bf5,Stéphane Abaul
 3lii,Memphis Depay
 3qyr,Islam Slimani
 515p,Maxwel Cornet
@@ -64,18 +64,18 @@ _a71,Mathieu Géran
 cna8,Edwin Quarshie
 1qmc,Daniel Gbaguidi
 h8zy,Bissourou Touré
-_bf9,Judes Varsovie
+_bf6,Judes Varsovie
 9iii,Okenna Onwuzurumba
 c1ok,Erwann Madihi
 925z,Dame Gueye
 6r3a,Lucas Franco
 ijtw,Oussama El Bakkal
 hsr6,Antoine Blayo
-_bfa,Pierrick Jonville
-l4q,
-_bfb,Moustapha Ouabi
-_bfc,Wagane Diouf
-_bfd,Vincent Lopez
+_bf7,Pierrick Jonville
+l4q,Samir Bertin Davesnes
+_bf8,Moustapha Ouabi
+_bf9,Wagane Diouf
+_bfa,Vincent Lopez
 f3f2,Sambou Soumano
 h8s8,David Vernet
 hc5v,Joris Cottin
@@ -83,29 +83,29 @@ hc5v,Joris Cottin
 gw7d,Junior Burban
 2q5p,Alexi Peuget
 hsys,Jocelyn Gay
-_bfe,Anthony Milliot
-_bff,David Steppé
+_bfb,Anthony Milliot
+_bfc,David Steppé
 1pr8,Thomas Fontaine
-_bfg,Eduardo Rodrigo
-_bfh,Christian Carpentier
+_bfd,Eduardo Rodrigo
+_bfe,Christian Carpentier
 3nxb,Gaëtan Fallempin
 68cf,Ismaïl Haddou
 4d0j,Jordan Cuvier
 idox,Louis Beddouri
-_b39,Benoît Bisson
-_bfi,Jesus Mafouta
-_bfj,Maxime Ongmakon
+_b37,Benoît Bisson
+_bff,Jesus Mafouta
+_bfg,Maxime Ongmakon
 2pqx,Abdoulaye Diallo
-_bfk,Anthony Rance
+_bfh,Anthony Rance
 h5h5,Loïc Socka Bongué
-_bfl,Mathéo Eppert
-_bfm,Raphaël Pioton
+_bfi,Mathéo Eppert
+_bfj,Raphaël Pioton
 23tz,Ludovic Gasparotto
 7kqk,Oussama Abdeldjelil
 cpt3,Herman Moussaki
-_bfn,Mickael Derambure
+_bfk,Mickael Derambure
 4iak,Said Id Azza
-_bfo,Pape Ba
+_bfl,Pape Ba
 2kjm,Ludovic Pancrate
 gzd4,Damien Durand
 hbgv,Pierre Grellier
@@ -115,9 +115,9 @@ hbgv,Pierre Grellier
 c22u,Théo Bloudeau
 c1yj,Wail Bouhoutt
 i256,Mathias Blanchard
-_bfp,Arnaud Billeaux
-_bfq,Florian Monnier
-_bfr,Yannis Matingou Mpandou
+_bfm,Arnaud Billeaux
+_bfn,Florian Monnier
+_bfo,Yannis Matingou Mpandou
 b7dz,Sambou Sissoko
 5y3h,Mayron de Almeida
 frng,Johanne Akassou
@@ -130,13 +130,13 @@ drde,Balthazar Pierret
 5bit,Jonathan Bijimine
 i8t0,Amine Sbaï
 2e1z,Mathieu Duhamel
-_bfs,Anthony Guilbert
+_bfp,Anthony Guilbert
 1f3b,Farah Gomis
-_bft,Cheikhtidiane Samb
+_bfq,Cheikhtidiane Samb
 6uqh,Bilel Agueni
 hb8y,Bertrand Fourrier
 8hb3,César Neto
-_bfu,Aboubakar Koné
+_bfr,Aboubakar Koné
 7nk3,Maxime Penneteau
 7eyr,Arnold Abelinti
 8tyw,Junior Senneville
@@ -155,7 +155,7 @@ c1zr,Diego Michel
 2j9o,Jordan Ferri
 3vya,Gaëtan Laborde
 ij9d,Brandon Bokangu
-_bfv,Nathan Rio
+_bfs,Nathan Rio
 hh4v,Lenny Joseph
 hcas,Armel Liongo
 gqky,Alexandre Fillon
@@ -168,7 +168,7 @@ dtcw,Malick Lopy
 17u3,David Pollet
 _9z8,Nordine Benaries
 gp5i,Alexis Poissonneau
-_bfw,Jérémy Posteraro
+_bft,Jérémy Posteraro
 442b,Arkadiusz Milik
 a1wv,Yohan Baï
 1ra1,Kevin Volland
@@ -179,15 +179,15 @@ a1wv,Yohan Baï
 avj2,Samuel Kasongo
 4ryj,Florent Mollet
 _aq9,Q. Martin
-_bfx,Arthur Bozon
-_bfy,G. Liongo Aduma
+_bfu,Arthur Bozon
+_bfv,G. Liongo Aduma
 9izv,Lucas Paquetá
 2wn5,Thiago Mendes
 _9pd,J. Roye
 27h2,Jimmy Roye
-_bfz,Toufik Ouadoudi
+_bfw,Toufik Ouadoudi
 2q44,Téji Savanier
-_bg0,Mathieu Guillaud
+_bfx,Mathieu Guillaud
 et0v,Anthony Rouault
 35ba,Wissam Ben Yedder
 1tp8,Julian Draxler

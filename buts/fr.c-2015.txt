@@ -9,7 +9,7 @@ bj8,Brandão
 8tyt,Malik Tchokounté
 h9l,Fabien Camus
 185c,Ismaël Traoré
-61my,
+61my,Cheikh Tidiane Ndoye
 nz1,Charles Diers
 _adc,Steve Grand
 277v,Wilfried Louisy-Daniel
@@ -17,7 +17,7 @@ _adc,Steve Grand
 2m84,Nicolas de Préville
 18br,Vincent Richetin
 _add,Jérémy Drouglazet
-4yiq,
+4yiq,Mamadou Ndoye
 1fj5,Charles Boateng
 fp7,Gariga Abou Maïga
 4n5k,Adel Benchenane
@@ -84,7 +84,7 @@ el9,Jimmy Briand
 45n6,Diego Rolán
 1mxu,Mustapha Yatabaré
 13rq,Julien Toudic
-aba8,
+aba8,El Hassane Mbarki
 6875,Alexandre Mendy
 4n3t,Jérémie Boga
 1t1p,Benjamin André

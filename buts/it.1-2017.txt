@@ -63,7 +63,7 @@ pwj,Lorenzo De Silvestri
 1sea,Mirco Antenucci
 srz,Perparim Hetemaj
 488k,Federico Bernardeschi
-1715,
+1715,Danilo D'Ambrosio
 1bex,Senad Lulic
 f06,Riccardo Montolivo
 2pji,Hakan Çalhanoğlu
@@ -93,7 +93,7 @@ s2b,Nikola Kalinić
 2pjq,Allan
 1kxu,Duván Zapata
 2w2r,Daniele Baselli
-3dj1,
+3dj1,M'Baye Niang
 upj,Ivan Strinic
 4736,Bastos
 7syt,Pietro Pellegri
@@ -140,7 +140,7 @@ k9j,Maxi López
 7syv,Moise Kean
 gs4,Alessio Cerci
 3cuh,Marcelo Brozović
-24kg,
+24kg,Marco D'Alessandro
 1cen,Pietro Iemmello
 1gpe,Alberto Paloschi
 4645,Simy
@@ -206,7 +206,7 @@ gsj,Federico Peluso
 ytg,Medhi Benatia
 2sm2,Gianluca Lapadula
 1h4w,Kevin Strootman
-1aqp,
+1aqp,Nicolas N'Koulou
 2194,Vincent Laurini
 65et,Adam Masina
 t6y,Felipe Caicedo

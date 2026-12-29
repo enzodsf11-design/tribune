@@ -41,7 +41,7 @@ aztu,Jack MacKenzie
 3z0e,Joe Newell
 c5ll,Josh Doig
 2kna,Paul McGinn
-3zs1,
+3zs1,Stephen O'Donnell
 2ufw,Tony Watt
 2aac,Steven Lawless
 7rr6,Greg Taylor
@@ -75,7 +75,7 @@ u6t,Borna Barisic
 5ju3,Carl Starfelt
 475u,Albian Ajeti
 5xu7,Kaiyne Woolery
-2okm,
+2okm,Michael Francis Ohalloran
 5zmp,Ryan Kent
 78mz,Connor Ronan
 2dzc,Stevie May
@@ -170,7 +170,7 @@ dlpm,Jay Henderson
 1awd,Alan Power
 4l07,Jordan Roberts
 an80,Reo Hatate
-8pre,
+8pre,Matt O'Riley
 5jra,Demetri Mitchell
 7bxb,Jack Fitzwater
 6y48,Joel Nouble
@@ -190,7 +190,7 @@ admf,Toby Sibbick
 bdmn,Kayne Ramsay
 7b21,Jake Doyle-Hayes
 8umy,Vicente Besuijen
-51xg,
+51xg,Mark O'Hara
 4d8d,Melker Hallberg
 bx1i,Nathaniel Atkinson
 68dt,Jamie McCart

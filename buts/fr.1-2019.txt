@@ -50,7 +50,7 @@ begd,Ignatius Ganago
 5sr1,Serhou Guirassy
 1ow5,Julien Faussurier
 524t,Denis Bouanga
-3dj1,
+3dj1,M'Baye Niang
 6d7y,Hamari Traoré
 7kon,Romain Del Castillo
 dq5o,Eduardo Camavinga
@@ -113,7 +113,7 @@ l2h,Mathieu Bodmer
 4ryj,Florent Mollet
 67g3,Aaron Leya Iseka
 3x50,Wesley Saïd
-1aql,
+1aql,Yann Mvila
 1apo,Valère Germain
 1h4w,Kevin Strootman
 68fi,Maxime Lopez
@@ -235,7 +235,7 @@ akx6,Jack Lahne
 5nt8,Vukasin Jovanovic
 5owx,Youssef Aït Bennasser
 2s7g,Cristian Battocchio
-2q54,
+2q54,Ferris Ngoma
 a6tv,Wesley Fofana
 5tgf,Mihailo Ristic
 4fiy,Kenny Tete
@@ -263,7 +263,7 @@ c0k1,Hicham Boudaoui
 8up4,Ibrahima Diallo
 9xpx,Bafodé Diakité
 8uf3,Quentin Boisgard
-entq,
+entq,Hianga'a Mbock
 1u1d,John Boye
 6cpy,Fodé Ballo-Touré
 4c2u,Flavien Tait

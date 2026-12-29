@@ -77,7 +77,7 @@ r5z,Marco Reus
 1825,Patrick Herrmann
 7p1s,T. Paetow
 8bp5,Philipp Sander
-_bla,J. Gieseler
+_bl7,J. Gieseler
 4v8e,Fabian Reese
 rxr,Fin Bartels
 2p42,Kerem Demirbay
@@ -212,7 +212,7 @@ b8jh,Luca Netz
 7evy,Rubén Vargas
 2o2t,Sebastian Kerk
 ceag,Maximilian Beier
-_bi1,S. Ernst
+_bhy,S. Ernst
 72sv,Hendrik Weydandt
 2aqb,Leart Paçarada
 5ubv,Daniel-Kofi Kyereh

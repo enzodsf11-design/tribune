@@ -11,7 +11,7 @@ c3sh,Kristian Thorstvedt
 5570,Viljar Vevatne
 97rz,Jørgen Strand Larsen
 _a08,Christian Gauseth
-_b3g,Amidou Diop
+_b3e,Amidou Diop
 5ebg,Robert Taylor
 5nhi,Martin Ellingsen
 4k2q,Leke James
@@ -29,7 +29,7 @@ a7ev,Bruno Leite
 2rpw,Torgeir Børven
 _99f,Simen Wangberg
 4k2e,Franck Boli
-_b3h,Quint Jansen
+_b3f,Quint Jansen
 _anp,Michael Karlsen
 x8l,Mike Jensen
 4brd,Ulrik Saltnes
@@ -146,11 +146,11 @@ ars1,Filip Møller Delaveris
 74yg,Vegard Erlien
 d46s,Prosper Mendy
 5tor,Vebjørn Hoff
-_b3i,Mustapha Fofana
+_b3g,Mustapha Fofana
 516f,Martin Samuelsen
 _anf,Torgil Gjertsen
 5jgq,Sondre Solholm
-_b3j,Johnny Furdal
+_b3h,Johnny Furdal
 39nl,Fredrik Brustad
 5p1g,Lasse Nilsen
 4y4f,Anders Jenssen
@@ -161,8 +161,8 @@ _b3j,Johnny Furdal
 7bzl,Jostein Gundersen
 x14,Taijo Teniste
 sgk,Kyle Lafferty
-_b3k,Daniel Kvande
-_b3l,Jørgen Øveraas
+_b3i,Daniel Kvande
+_b3j,Jørgen Øveraas
 1kw7,Juha Pirinen
 _aw1,Aleksander Foosnæs
 27ul,Rolf Daniel Vikstøl
@@ -187,7 +187,7 @@ aio8,Tchamba
 3xno,Herman Stengel
 4oe1,Fredrik Oldrup Jensen
 _aw3,Adrià Mateo
-_b3m,Øyvind Alseth
+_b3k,Øyvind Alseth
 e2p5,Victor Boniface
 _99k,Fredrik Haugen
 9x9y,Markus Kaasa

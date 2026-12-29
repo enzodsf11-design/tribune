@@ -3,7 +3,7 @@
 5v4,Andrés Iniesta
 437,Ludovic Giuly
 5uy,Carles Puyol
-3a9,
+3a9,Samuel Etoo
 2lp,Ronaldinho
 bu6,Rodrigo Taddei
 4li,Francesco Totti
@@ -66,7 +66,7 @@ _6w6,Vladimir Ivić
 3tj,Daniel Gygax
 4cw,Jean Makoun
 2md,Paul Scholes
-2qc,
+2qc,John Francis Oshea
 2qk,Kieran Richardson
 _7bt,Lisandro López
 k90,Lucho González

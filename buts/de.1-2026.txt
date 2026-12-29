@@ -14,7 +14,7 @@ kh88,Tidiam Gomis
 j6iq,Antonio Nusa
 a0oa,Rocco Reitz
 7dq5,Christopher Nkunku
-_cwi,E. Latte Lath
+_cw7,E. Latte Lath
 7s2p,Josip Juranovic
 eu8g,Younes Ebnoutalib
 fyqh,Elias Baum
@@ -28,7 +28,7 @@ p1ej,Said El Mala
 bjv8,Thijs Dallinga
 76kf,Linton Maina
 8lwn,Lukas Petkov
-_cwj,F. Onyeka
+_cw8,F. Onyeka
 iknn,Cole Campbell
 kw8e,David Mokwa
 56sm,Patrik Schick
@@ -52,7 +52,7 @@ e1dy,Bilal El Khannouss
 jt1x,Finn Jeltsch
 2hko,Marius Bülter
 e8w4,Equi Fernández
-_cwk,M. Gutierrez
+_cw9,M. Gutierrez
 a6cw,Facundo Medina
 djx9,Jarell Quansah
 eaur,Hugo Bolin
@@ -95,9 +95,9 @@ h3rv,Tom Rothe
 hlgd,Derry Scherhant
 hgx2,Jordy Makengo
 hi2x,Can Uzun
-_cwl,J. Maluze
+_cwa,J. Maluze
 1lqy,Mario Götze
-_cvj,O. Ruoppi
+_cv8,O. Ruoppi
 btyx,Adam Hlozek
 c3lt,Edmond Tapsoba
 hsb2,Hennes Behrens
@@ -136,21 +136,21 @@ jsnf,Max Moerstedt
 ez8b,Jonah Sticker
 cezb,Daniel Svensson
 8bja,Nico Schlotterbeck
-_cvr,J. Veerman
+_cvg,J. Veerman
 airo,Ludovit Reis
 hlra,Oskar Wojcik
 jb8b,Neil El Aynaoui
 4cbj,Benjamin Henrichs
 b54w,Livan Burcu
 3er4,Robert Andrich
-_cg5,A. Garcia
+_cfu,A. Garcia
 4zd2,Nadiem Amiri
 8h6k,Moussa Diaby
-_cvf,A. Moreira
+_cv4,A. Moreira
 9q7i,Benedict Hollerbach
 79ad,Sebastiaan Bornauw
 b8jm,Fisnik Asllani
-_cwm,T. Moffi
+_cwb,T. Moffi
 6eej,Miro Muheim
 etv8,Nathaniel Brown
 6hyr,Jeff Chabot
@@ -188,7 +188,7 @@ e4ub,Carney Chukwuemeka
 79te,Deniz Undav
 aksp,Karl Hein
 fymw,Arijon Ibrahimovic
-_cwn,Yannick Engelhardt
+_cwc,Yannick Engelhardt
 ojjc,Cyriaque Irié
 f9do,Warmed Omari
 bjsq,Terem Moffi
@@ -214,7 +214,7 @@ kesa,Afonso Moreira
 53dm,Michel Aebischer
 3d4u,Marco Friedl
 crzt,Justin Njinmah
-_cwo,Paul Erevbenagie
+_cwd,Paul Erevbenagie
 o176,Juma Bah
 76nd,Kevin Diks
 bkie,Luca Jaquez
@@ -238,12 +238,12 @@ cidv,Andrej Ilic
 k78h,Jahmai Simpson-Pusey
 91nn,Nikola Katic
 9vfz,Moussa Sylla
-_cwp,Soufiane El-Faouzi
+_cwe,Soufiane El-Faouzi
 8r9a,Joey Veerman
-_cwq,Jeremiaha Maluze
+_cwf,Jeremiaha Maluze
 2084,Lukas Kübler
 8umx,Wouter Burger
-_cwr,Malik Pimpong
+_cwg,Malik Pimpong
 cp37,Sebastian Sebulonsen
 44y1,Tim Kleindienst
 krz4,Mertcan Ayhan

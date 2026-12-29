@@ -201,7 +201,7 @@ frki,João Gomes
 akej,Daniel Muñoz
 847q,Richarlison
 5zmn,Harry Wilson
-8pre,
+8pre,Matt O'Riley
 1l9y,Pablo Sarabia
 6s14,Martin Ødegaard
 dw5f,Enzo Fernández
@@ -302,7 +302,7 @@ f07e,Brajan Gruda
 js0h,Lewis Miley
 k2wa,Tyrique George
 8f2f,Ryan Sessegnon
-f914,
+f914,Jake O'Brien
 8odm,Vitaliy Mykolenko
 e9f2,Jaden Philogene
 7bxa,Axel Tuanzebe
@@ -314,7 +314,7 @@ eavr,Yasin Ayari
 b00t,Jesper Lindstrøm
 ikee,Lucas Bergvall
 a15u,Jens Cajuste
-8lns,
+8lns,Dara O'Shea
 gcsn,Abdukodir Khusanov
 7dft,Nathan Broadhead
 351p,Conor Townsend
@@ -327,7 +327,7 @@ asvh,Tino Livramento
 9wcp,Caleb Okoli
 ceej,Chris Richards
 fy6t,Adam Wharton
-fxmd,
+fxmd,Nico O'Reilly
 516b,Andrew Robertson
 21xe,Kieran Trippier
 4dal,Oleksandr Zinchenko

@@ -2,7 +2,7 @@
 _9xj,F. Martin
 _aq0,S. Daham
 3ou1,Mickaël Alphonse
-3l80,
+3l80,Youssouf M'Changama
 7tj1,Fousseni Diabaté
 2q0u,Medhy Guezoui
 17uj,Anthony Weber
@@ -113,7 +113,7 @@ _agx,D. Lamkel Ze
 3nka,Julien Lopez
 3qhs,Rémy Dugimont
 937s,Mathias Pereira Lage
-c6t3,
+c6t3,Amadou Ndiaye
 _ac0,J. Nirlo
 _aqd,S. Chéré
 1gmj,Moussa Maazou
@@ -274,7 +274,7 @@ _ah2,J. Lopy
 3vy8,Wesley Jobello
 _aqm,S. Zukić
 b978,Goduine Koyalipou
-4dk3,
+4dk3,Mayoro Ndoye
 b7dz,Sambou Sissoko
 3cqv,Grégoire Puel
 9mmf,Thibault Campanini
@@ -291,7 +291,7 @@ _aqp,S. Mbingui
 _aqq,A. Bakayoko
 ihf,Joris Marveaux
 _aqr,G. Mutombo Kupa
-7f76,
+7f76,Maxime Darpino
 189s,Antoine Devaux
 _aqs,B. Konaté
 1iyh,Dusan Cvetinovic
@@ -299,7 +299,7 @@ _abx,M. N'Dao
 _920,J. Louis
 4a3c,Yunis Abdelhamid
 _aqt,Y. N'Diaye
-2q54,
+2q54,Ferris Ngoma
 67bv,Yohan Demoncy
 1f8n,Sloan Privat
 ml9,Arnaud Balijon
@@ -348,7 +348,7 @@ _aqx,S. Karamoko
 7dvk,Rayan Raveloson
 4n24,Rodéric Filippi
 61m4,Rémy Descamps
-5n5q,
+5n5q,Serge Nguessan
 1nok,Julien Cétout
 7ydo,Lenny Vallier
 4d1w,Amos Youga

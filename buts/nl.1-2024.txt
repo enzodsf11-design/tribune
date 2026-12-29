@@ -235,7 +235,7 @@ epz1,Zidane Iqbal
 c7ca,Logan Delaurier-Chaubet
 irlp,Adrian Blake
 6t21,Patrick Joosten
-cran,
+cran,Shiloh 't Zand
 ldzj,Givairo Read
 8tcn,Justin Hoogma
 aghg,Jan Zamburek
@@ -266,7 +266,7 @@ l30d,Mats Rots
 9wp9,Fabian de Keijzer
 9lix,Jannes Wieckhoff
 4cwt,Ryan Thomas
-_c6m,S. Jago
+_c6g,S. Jago
 o8j7,Eser Gürbüz
 6lh5,Darijo Grujcic
 1rl6,Bryan Linssen

@@ -44,7 +44,7 @@ r71,Matheus
 218r,Igor Chaykovskyi
 vnx,Danilo
 13j4,Danilo
-svq,
+svq,Darren Odea
 7k6,Maksim Shatskikh
 1u0r,Dominic Adiyiah
 y22,Oleksiy Godin

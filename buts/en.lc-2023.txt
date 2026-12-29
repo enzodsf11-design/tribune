@@ -54,7 +54,7 @@ ej3j,Ricky-Jade Jones
 6qgt,Rushian Hepburn-Murphy
 ehll,Frazer Blake-Tracy
 fpe4,Sean Roughan
-7svs,
+7svs,Padhraic John Oconnor
 7o7j,Lasse Sørensen
 fkz5,Cian Hayes
 ex7p,Armando Quitirna
@@ -74,7 +74,7 @@ ij1c,Kamari Doyle
 7dfz,Ben Woodburn
 5idj,Duane Holmes
 fba3,Michael Mellon
-33dh,
+33dh,Yann Songoo
 ben7,Joshua Kayode
 bka6,Ben Waine
 9ok8,Brandon Hanlan
@@ -206,7 +206,7 @@ arzi,Callum Wright
 902q,Jean-Philippe Mateta
 aadb,Eberechi Eze
 3dj6,Jeffrey Schlupp
-36wc,
+36wc,Aiden Obrien
 d0rm,Josh Coley
 cx9e,Tyler Smith
 5aw8,Will Boyle
@@ -224,7 +224,7 @@ asvn,Noni Madueke
 dw5f,Enzo Fernández
 breh,Zeki Amdouni
 6aip,Josh Brownhill
-_bzk,N.
+_bzf,N.
 3t9p,Joe Ironside
 1fyb,Tommy Rowe
 crq9,Beto
@@ -255,7 +255,7 @@ dum8,Will Swan
 74ye,Sander Berge
 aj34,Anass Zaroury
 6aap,Jacob Bruun Larsen
-8lns,
+8lns,Dara O'Shea
 fxoq,Wilson Odobert
 attv,James Garner
 aeru,Amadou Onana

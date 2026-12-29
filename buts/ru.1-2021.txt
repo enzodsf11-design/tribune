@@ -181,7 +181,7 @@ b1rm,Aleksandr Dolgov
 19zh,Maciej Rybus
 bexq,Ilya Berkovskiy
 6d4z,Ivan Miladinovic
-561r,
+561r,Clinton N'Jie
 84kt,Kirill Zaika
 86mh,Nail Umyarov
 42dv,Khoren Bayramyan

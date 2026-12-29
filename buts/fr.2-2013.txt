@@ -30,9 +30,9 @@ _9xe,D. Ljuboja
 _8zv,P. Bouby
 36xn,Paul-Georges Ntep
 1eng,Christian Bekamenga
-4tob,
+4tob,N'Golo Kanté
 _906,D. Sakho
-61my,
+61my,Cheikh Tidiane Ndoye
 2mr1,Andy Delort
 4a3c,Yunis Abdelhamid
 _900,J. Hénin
@@ -132,7 +132,7 @@ q47,Kevin Lejeune
 kx8,Benjamin Psaume
 17u0,Quentin Othon
 3fw7,Thibault Moulin
-4w9e,
+4w9e,Michael Jordan Nkololo
 _9xj,F. Martin
 1ape,Kévin Diaz
 193u,Alexandre Cuvillier
@@ -255,7 +255,7 @@ _9xy,F. Marty
 3dj0,Lenny Nangis
 _9q7,J. Fontaine
 2pnc,Loïs Diony
-t7g,
+t7g,Deme Ndiaye
 _9xz,Mohamed El Gabbas
 2q3a,Adrien Coulomb
 5sty,Alexis Busin

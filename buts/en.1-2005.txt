@@ -57,7 +57,7 @@ _1wv,Duncan Ferguson
 6lr,Yakubu Aiyegbeni
 2v5,Massimo Maccarone
 5yd,José Antonio Reyes
-h3p,
+h3p,Charles Nzogbia
 2zd,Jonathan Greening
 6zf,David Connolly
 _60q,Jimmy Bullard
@@ -94,7 +94,7 @@ a83,Tommy Miller
 8rk,Lee McCulloch
 ewe,Radhi Jaïdi
 2g8,Eidur Gudjohnsen
-32z,
+32z,Gary Oneil
 dsy,Stephen Elliott
 eqo,Giuseppe Rossi
 2o5,Jermaine Jenas
@@ -148,7 +148,7 @@ lb2,James Morrison
 4fy,Edgar Davids
 2iu,Joseph Yobo
 _1eg,Sylvain Legwinski
-2qc,
+2qc,John Francis Oshea
 7ok,James McFadden
 5qz,Mikel Arteta
 4pn,Abdoulaye Faye
@@ -177,7 +177,7 @@ _4pe,Heiðar Helguson
 _ud,Dennis Bergkamp
 31e,Jamie Clapham
 _426,Shaun Bartlett
-324,
+324,Bruno Ngotty
 33j,Louis Saha
 agk,Tim Cahill
 3np,Teemu Tainio
@@ -248,7 +248,7 @@ _2q6,Jason Euell
 72r,Shaun Newton
 5r1,Chris Sutton
 l87,Gary Cahill
-2np,
+2np,Andres Nicolas Dalessandro
 5nr,Justin Hoyte
 2o7,Michael Chopra
 _11i,Luque

@@ -57,7 +57,7 @@ a8es,Warleson
 4elq,Marco Ilaimaharitra
 cu13,Tsuyoshi Watanabe
 wz3,Sven Kums
-dwse,
+dwse,Moussa Ndiaye
 7c6t,Anders Dreyer
 9a3a,Andreas Skov Olsen
 5t6i,Philip Zinckernagel
@@ -252,7 +252,7 @@ cn1l,Kelvin Yeboah
 b6r2,Joselpho Barnes
 7kzd,Ryoya Ogawa
 c841,Haruya Fujii
-89ry,
+89ry,Aiden O'Neill
 1xw7,Laurent Depoitre
 84kg,Noah Fadiga
 88ig,Jules Van Cleemput

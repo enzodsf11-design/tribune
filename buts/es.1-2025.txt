@@ -179,7 +179,7 @@ ah0y,Jesús Areso
 hpio,Arnau Martínez
 d9h5,Manu Sánchez
 apur,Chidera Ejuke
-_cej,Pacha
+_ce8,Pacha
 bbdq,Andrei Rațiu
 5ju3,Carl Starfelt
 1jlb,Iago Aspas
@@ -221,7 +221,7 @@ dfrd,Álvaro Núñez
 bp0v,Sergio Carreira
 b9wi,Kervin Arriaga
 j4zo,Miguel Román
-_bth,Dela
+_bte,Dela
 derg,Jon Ander Olasagasti
 3s89,Aymeric Laporte
 4qru,José Gayà
@@ -283,7 +283,7 @@ hw3k,Unai Gómez
 be18,Marc Aguado
 ih3x,Alan Matturro
 mtdm,Adam Boayar
-_cek,A. Sanchez
+_ce9,A. Sanchez
 gsh0,Ramón Terrats
 6edz,Eray Cömert
 b5vs,José Copete
@@ -320,7 +320,7 @@ d7sn,Matteo Ruggeri
 64z4,Eric Bailly
 c6v,Santi Cazorla
 3wzc,João Cancelo
-_cel,Yusi
+_cea,Yusi
 5lrz,Álvaro Fidalgo
 8urc,Aurélien Tchouaméni
 5djx,José María Giménez
@@ -364,9 +364,9 @@ f7td,Ilias Akhomach
 7s4x,Pedro Díaz
 8j83,Gonzalo Villar
 63gu,Aarón Escandell
-_cem,I. Luque
+_ceb,I. Luque
 j2aj,Obed Vargas
-_cen,M. Cubo
+_cec,M. Cubo
 6ado,Oriol Rey
 ffjz,Andrés Castrín
 2e1g,Allan Nyom
@@ -377,7 +377,7 @@ ne9,Oscar Trejo
 amfd,Víctor Chust
 2z73,Daniel Carvajal
 th4r,Thiago Pitarch
-_ceo,Izeta
+_ced,Izeta
 19yh,Dani Parejo
 
 20250815,129,145,0,29,,0;0,36,,1,2

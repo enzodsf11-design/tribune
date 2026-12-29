@@ -85,7 +85,7 @@ pu1,Gervinho
 q6b,Blaise Matuidi
 2qxo,Luis Alberto
 5hhi,Nicolò Barella
-1aqp,
+1aqp,Nicolas N'Koulou
 1cr6,Roberto Soriano
 3hxy,Grégoire Defrel
 1wlp,Riccardo Saponara
@@ -105,7 +105,7 @@ cfs,Édgar Barreto
 4gmf,Dawid Kownacki
 2nha,Gastón Ramírez
 2k1s,Emre Can
-55dg,
+55dg,Cristian Dellorco
 20xt,Stephan El Shaarawy
 49qo,Bryan Cristante
 1bnh,Nicola Rigoni
@@ -129,7 +129,7 @@ t6y,Felipe Caicedo
 2sl4,Simone Verdi
 6lvb,Rolando Mandragora
 4dgl,Milan Škriniar
-1715,
+1715,Danilo D'Ambrosio
 4ezm,Paulo Dybala
 1t2w,Davide Santon
 zm4,Aleksandar Kolarov
@@ -244,7 +244,7 @@ yle,Andrea Poli
 2pq8,Faouzi Ghoulam
 3o93,Nicola Murru
 1721,Marco Sau
-24kg,
+24kg,Marco D'Alessandro
 afhc,Musa Barrow
 3yny,Alfred Duncan
 pyf,Kevin Mirallas

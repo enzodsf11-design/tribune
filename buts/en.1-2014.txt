@@ -67,7 +67,7 @@ ffr,Pablo Zabaleta
 15sq,Ramires
 pyf,Kevin Mirallas
 1lmj,Nemanja Matic
-3a9,
+3a9,Samuel Etoo
 af7,Leighton Baines
 npv,John Obi Mikel
 1bvl,Mame Diouf
@@ -196,7 +196,7 @@ ui4,Victor Anichebe
 38t,Bobby Zamora
 4lzi,Calum Chambers
 yk8,Kieran Gibbs
-h3p,
+h3p,Charles Nzogbia
 5qx,Gaël Clichy
 2ml,Wes Brown
 1no1,Will Buckley

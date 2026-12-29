@@ -1,4 +1,4 @@
-24kg,
+24kg,Marco D'Alessandro
 dybc,Gabriele Alesi
 7u2l,Giuseppe Cuomo
 48kv,Filippo Costa
@@ -23,13 +23,13 @@ d6i6,Francesco Di Ruocco
 4hzk,Ettore Gliozzi
 hf1q,Rareș Ilie
 f3ff,Alessio Castellini
-_cuv,Pietro Pinelli
-_cuw,M. Cisse
+_cuk,Pietro Pinelli
+_cul,M. Cisse
 9sy6,Samuele Mulattieri
-_cux,A. Le Borgne
+_cum,A. Le Borgne
 bhxf,Andrea Silipo
 bu9h,Mohammed Amine Chakir
-iy5d,
+iy5d,Simone Duffizi
 8d0l,Samuele Damiani
 8gvi,Pietro Fusi
 8pay,Dennis Johnsen
@@ -56,7 +56,7 @@ d7bz,Michele Besaggio
 7agn,Andrea Favilli
 jaxi,Brando Moruzzi
 f3qg,Antonio Fiori
-_cuy,Xavello Druiventak
+_cun,Xavello Druiventak
 5bw7,Andrea Tiritiello
 65qf,Luca Vignali
 1cen,Pietro Iemmello
@@ -66,13 +66,13 @@ a6tu,Matteo Tramoni
 fip0,Kevin Leone
 kxy7,Omar Correia
 9vl6,Silvio Merkaj
-_cuz,Aljoša Vasić
+_cuo,Aljoša Vasić
 3w94,Hernani
 ahsb,Filippo Ranocchia
 8sv3,Camillo Tavernelli
 63lf,Tommaso Augello
 bg51,Edoardo Saporiti
-_cv0,Matteo Egan
+_cup,Matteo Egan
 ez02,Vanja Vlahović
 bjuh,Stefano Cella
 h9t4,Fahem Benaïssa
@@ -94,7 +94,7 @@ jh7k,Tommaso Berti
 9uxj,Marco Pompetti
 86le,Lorenzo Carissoni
 5jpn,Jari Vandeputte
-fjlm,
+fjlm,Luca Dandrea
 55vl,Arturo Calabresi
 7m9r,Filippo Pittarello
 judq,Francesco Coppola
@@ -108,14 +108,14 @@ ji2u,Giacomo Corona
 2vd8,Lorenzo Insigne
 6647,Antonio Palumbo
 1wg2,Simone Romagnoli
-_cv1,Andrea Franzoni
+_cuq,Andrea Franzoni
 7k5c,Luigi Cuppone
-_cv2,Andrea Primasso
+_cur,Andrea Primasso
 e5em,Mattia Tirelli
 5i28,Luca Parodi
 bg3n,Edoardo Pierozzi
 erpe,Davide Lamesta
-_cv3,Andrea Le Borgne
+_cus,Andrea Le Borgne
 8v51,David Okereke
 3l7y,Mattia Maita
 bcv1,Christian Kouan
@@ -125,11 +125,11 @@ bcv1,Christian Kouan
 b8ng,Nicolas Galazzi
 l73v,Matteo Cocchi
 is8g,Simone Pafundi
-_cv4,Okoro Obinna
+_cut,Okoro Obinna
 3i7y,Salvatore Molina
 e95t,Daniel Tonoli
 b6bj,Walid Cheddira
-_cv5,Jean-Pierre Mboyo
+_cuu,Jean-Pierre Mboyo
 8j4f,Fabio Maistro
 5u1a,Tobias Lauritsen
 f6fu,Tjas Begic
@@ -137,7 +137,7 @@ a7rk,Christian Pastina
 k2sj,Dominic Vavassori
 ag9d,Patrick Enrici
 bjk9,Tommaso Milanese
-_cr8,Antonio Prisco
+_cqx,Antonio Prisco
 dyr5,Daniel Mosquera
 ehx7,Dailon Livramento
 ddtg,Gerard Yepes
@@ -150,7 +150,7 @@ ejn9,Alessandro Arena
 hgfh,Lorenzo Ignacchiti
 5zwv,Stefano Moreo
 cput,Simone Zanon
-_cv6,T. Lauritsen
+_cuv,T. Lauritsen
 3rwr,Mattia Bani
 8ueh,Tommaso Cassandro
 6o85,Alessandro Gabrielloni
@@ -186,7 +186,7 @@ hi7w,Giulio Pellizzari
 a8hg,Emanuele Zuelli
 cy8f,Gabriele Artistico
 f64p,Guglielmo Mignani
-h4gf,
+h4gf,Ndri Koffi
 tsf,Federico Di Francesco
 4y3u,Gennaro Acampora
 e5tr,Federico Gattoni
@@ -194,7 +194,7 @@ e8ar,Andrea Oliveri
 c5fz,Giovanni Corradini
 l0ns,Sergiu Perciun
 hl70,Tommaso Del Lungo
-_cv7,Giacomo Marconi
+_cuw,Giacomo Marconi
 8r1h,Nicolò Buso
 k21t,Jacopo Seghetti
 eyn6,Bryant Nieling
@@ -209,7 +209,7 @@ bwbt,Patryk Peda
 8xaa,Abdou Harroui
 l98g,Luka Topalović
 8ano,Emiliano Pattarello
-_cv8,Lorenzo Mezzotero
+_cux,Lorenzo Mezzotero
 jy6o,Matteo Spinaccè
 gtdr,Mehdi Dorval
 7l91,Kevin Varas
@@ -255,7 +255,7 @@ ah5d,Martin Frese
 4aa9,Caleb Ekuban
 8gyv,Claudio Gomes
 iuws,Marco Dalla Vecchia
-_cv9,Alessandro Debenedetti
+_cuy,Alessandro Debenedetti
 ig2n,Matteo Baldi
 agl0,Matthias Braunöder
 8hcr,Kevin Piscopo
@@ -278,11 +278,11 @@ bvsx,Christian Pierobon
 hhgr,Luigi Caccavo
 fz62,Jacopo Martini
 i8xl,Tobias Slotsager
-_cva,Davide Veroli
+_cuz,Davide Veroli
 6nju,Giangiacomo Magnani
 7feq,Marco Olivieri
 6p05,Luca Ravanelli
-_cvb,Stefan Amarandei
+_cv0,Stefan Amarandei
 a13u,Luca Belardinelli
 mo8f,Lapo Deli
 k1ue,Mattia Sala
@@ -295,7 +295,7 @@ ataq,Pier Luigi Simonetti
 426l,Jonathan Silva
 784q,Matteo Gilli
 h3np,Ruggero Frosinini
-_cvc,Xavello Djave Lyam Druiventak
+_cv1,Xavello Djave Lyam Druiventak
 6dnx,Riccardo Marchizza
 
 20260821,211,570,1,17,,0,1;0,39,,2,3;1,51,,4,5;0,80,,6,7;0,89,,8,9

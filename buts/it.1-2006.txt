@@ -106,7 +106,7 @@ _7dv,Marc Pfertzel
 4mu,Julio Cruz
 46m,Philippe Mexès
 h1y,Paolo Bianco
-5h7,
+5h7,Andrea Dagostino
 4p3,Christian Obodo
 4mh,Cristian Zaccardo
 _70y,Andrea Gasbarroni
@@ -252,7 +252,7 @@ elc,Yoann Gourcuff
 58q,Cristian Zenoni
 f03,Michele Marcolini
 m95,Davide Moro
-gqd,
+gqd,Roberto Daversa
 ks8,Tomas Sivok
 _7rk,Mauro Minelli
 56q,Stefano Morrone

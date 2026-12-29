@@ -140,7 +140,7 @@ _54g,Cyril Rool
 _6vu,Vincent Hognon
 h9w,Bafétimbi Gomis
 l72,Stéphane Mbia
-9nn,
+9nn,Guirane Ndaw
 3dg,Patrick Paauwe
 2px,Sylvain Armand
 4tx,Daniel Cousin
@@ -234,7 +234,7 @@ ige,David Ducourtioux
 pyf,Kevin Mirallas
 el0,Hatem Ben Arfa
 _6ld,Ziad Jaziri
-547,
+547,Modeste Mbami
 438,Jérôme Rothen
 45t,Sylvain Monsoreau
 _340,Olivier Echouafni

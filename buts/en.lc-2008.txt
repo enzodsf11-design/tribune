@@ -77,7 +77,7 @@ _6yx,Luke Rodgers
 xdu,Stephen Quinn
 2qn,Danny Webber
 62e,Mehdi Nafti
-c4c,
+c4c,Garry Lawrence John Oconnor
 rnz,Cameron Jerome
 b87,Quincy Owusu-Abeyie
 pb2,Adebayo Akinfenwa
@@ -85,7 +85,7 @@ pb2,Adebayo Akinfenwa
 sgw,Chris McCann
 mdq,Ross McCormack
 2wi,Peter Whittingham
-2sd,
+2sd,Sean Ohanlon
 1cdc,Scott Dann
 2kl,James Milner
 12t,Michael Owen
@@ -113,7 +113,7 @@ _899,Pintado
 u3m,Jordi Gómez
 907,Damien Francis
 _6mz,Gregg Blundell
-180t,
+180t,John Joe Otoole
 30c,Henri Camara
 tgi,Amr Zaki
 yv5,Tomasz Kupisz
@@ -176,7 +176,7 @@ stv,Lee Cattermole
 472,Olivier Kapo
 2a1,Paul Scharner
 bmo,Roman Pavlyuchenko
-te2,
+te2,Jamie Darryl Ohara
 2fv,Frank Lampard
 47p,Florent Malouda
 65f,Salomon Kalou
@@ -200,7 +200,7 @@ a7r,Darren Bent
 7pg,Michael Dawson
 _7cf,Michael Duff
 agp,Kris Commons
-2qc,
+2qc,John Francis Oshea
 sqc,Giles Barnes
 2oy,Robbie Blake
 2zn,Jermain Defoe

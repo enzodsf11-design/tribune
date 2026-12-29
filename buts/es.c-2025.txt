@@ -1,22 +1,22 @@
 f5yo,Suleiman Camara
-_ci3,M. Sergio
+_chs,M. Sergio
 i6pu,Yeray Cabanzón
 9w73,Juan Carlos Arana
-_cfb,D. Fuentes
+_cf0,D. Fuentes
 jy20,Izan Yurrieta
 9gib,Marc Manchón
-_ci4,Imanol Barce
+_cht,Imanol Barce
 r8rd,Valentín Pezzolesi
 ayb1,Manu Fuster
-_ci5,Frodo
-_ci6,S. Brunet
+_chu,Frodo
+_chv,S. Brunet
 dpmd,Peque Fernández
 3t87,Adnan Januzaj
 d0e2,Akor Adams
 gfhz,Kike Salas
 gflv,Manu Bueno
 6a7l,Josip Brekalo
-_ci7,J. Ramos
+_chw,J. Ramos
 ludl,Omar Ouhdadi
 97mm,Luka Ilic
 f7d0,Álex Forés
@@ -37,42 +37,42 @@ at72,Sergio Montero
 dn1k,Dani Vidal
 c9vy,Pol Prats
 ereh,Pitu
-_ci8,M. Moreno
+_chx,M. Moreno
 em0c,Nahuel Arroyo
 cz8n,Daniel Paraschiv
-_ci9,T. Ribeiro
-_cez,Pibe
-_cia,J. Madrono
+_chy,T. Ribeiro
+_ceo,Pibe
+_chz,J. Madrono
 73sa,Jordi Mboula
 c5h1,Diego Collado
 48sf,Jefté Betancor
 57eq,Higinio Marín
 5mfx,Antonio Puertas
-_cey,S. Arribas
+_cen,S. Arribas
 7mib,Liberto Beltrán
 h2vw,Samuel Ntamack
 13pu,Mikel Rico
 o3e0,Ángel Pérez
 1g4e,Óscar Sielva
-_cib,F. Sabina
-_cic,D. Fernandez
+_ci0,F. Sabina
+_ci1,D. Fernandez
 48g8,Maikel Mesa
 jv5y,Noel López
 erfv,Juanjo Sánchez
 77tn,Nacho Gil
-_cid,Chatún
-_cie,I. Martinez
+_ci2,Chatún
+_ci3,I. Martinez
 5ebs,Iñigo Córdoba
 odka,Álex Lizancos
-_cf3,F. Garcia
+_ces,F. Garcia
 19rv,Cristhian Stuani
 24nt,Portu
-_cif,J. Socias
-_cig,B. Horrach
+_ci4,J. Socias
+_ci5,B. Horrach
 5nzo,Viktor Tsygankov
 djil,Vladyslav Vanat
 4em2,Thomas Lemar
-_cih,P. Garcia
+_ci6,P. Garcia
 kbox,Mario Martín
 2psh,Juanmi
 m52l,Coba da Costa
@@ -100,40 +100,40 @@ fje1,Luka Gagnidze
 gfzx,Diego Hormigo
 66fe,Iván Agudo
 9bn2,Álex Sola
-_cii,J. Bonilla
+_ci7,J. Bonilla
 4wih,Jony
 7wfv,Juancho Victoria
 nsc4,Boston Billups
 o2rr,Hamza Bellari
-_cij,M. Bustillo
-_cik,M. Martos
+_ci8,M. Bustillo
+_ci9,M. Martos
 4tyv,Adri Paz
-_cil,J. Labrada
-_cim,Migui
+_cia,J. Labrada
+_cib,Migui
 j4zf,Alex Comparada
 k8uf,Marko Perovic
-_cf9,Thalys
+_cey,Thalys
 66gu,Adrián Embarba
 c851,Nico Melamed
-_cin,X. Gomez
+_cic,X. Gomez
 f6oj,Juan Sebastián
 gixk,Andrés Rodríguez
 d3lq,Álex Blesa
-_cio,E. Lucas
+_cid,E. Lucas
 dn9p,Raúl García-Alejo
 dh1p,Jonathan Dubasin
-_cg2,A. Coundoul
-_cev,G. Petit
-_cip,A. Alvarez
+_cfr,A. Coundoul
+_cek,G. Petit
+_cie,A. Alvarez
 2re8,David Cubillas
 c1cg,Chechu Martínez
-_ciq,A. Novials
-_cir,Paki
-_cis,A. Roncal
+_cif,A. Novials
+_cig,Paki
+_cih,A. Roncal
 f8l5,Samed Bazdar
 483q,Kenan Kodro
 ad4l,Martín Aguirregabiria
-_cit,X. Goni
+_cii,X. Goni
 kucx,Tani Oluwaseyi
 5ak8,Ayoze Pérez
 8i1q,Manor Solomon
@@ -142,27 +142,27 @@ fn4m,Georges Mikautadze
 85o6,Santi Comesaña
 sjcq,Hugo López
 66ks,Ernesto Gómez
-_ciu,J. Lorente
-_civ,I. Perera
+_cij,J. Lorente
+_cik,I. Perera
 fdqg,Álex Altube
-_cfu,A. Garcia
-_ciw,M. Rivas
-_cix,A. Aunon
+_cfj,A. Garcia
+_cil,M. Rivas
+_cim,A. Aunon
 _8tn,R. Martinez
-_ciy,Dieguito
-_ciz,J. Lopez
+_cin,Dieguito
+_cio,J. Lopez
 f8wy,Javi Martón
 782y,Toni Villa
 9ky4,Peru Nolaskoain
 hf09,Víctor Martínez
 fe1f,Pepe Blanco
-_cj0,I. Ochoa
-_cj1,S. Lallana
+_cip,I. Ochoa
+_ciq,S. Lallana
 676c,Jon Bautista
 3sx8,Abdón Prats
 ffl2,Pablo Torre
-_cj2,Zakaria
-_cj3,A. Marquez
+_cir,Zakaria
+_cis,A. Marquez
 8txl,Álex Millán
 3h1k,Gonzalo Melero
 ab1v,Miguel de la Fuente
@@ -173,28 +173,28 @@ f8d3,Iker Benito
 zt9,Ante Budimir
 jwly,Roberto Arroyo
 6edr,Kike Barja
-_cj4,R. Ortiz
+_cit,R. Ortiz
 bawm,Manu Vallejo
 b7bz,Samuel Obeng
-_cfm,M. Sanchez
+_cfb,M. Sanchez
 b69d,Carlos Redru
 mt3f,Kevin Sánchez
 6yd7,Carlos Calderón
 6iqe,Ricardo Vaz
-_cj5,A. Serrano
+_ciu,A. Serrano
 q9sy,Adnane Ghailan
-_cj6,R. Caballero
-_cj7,Lois
-_cj8,A. Oliveira
-_b83,Miguelón
-_cj9,L. Opara
-_cja,J. Alonso
+_civ,R. Caballero
+_ciw,Lois
+_cix,A. Oliveira
+_b80,Miguelón
+_ciy,L. Opara
+_ciz,J. Alonso
 mtdm,Adam Boayar
 aqwa,Adrià Pedrosa
 brmr,Martim Neto
 klqp,Rodrigo Mendoza
 5y59,Josan
-_cjb,F. Redondo Solari
+_cj0,F. Redondo Solari
 dcp8,Fran Pérez
 au6i,Sergio Camello
 5rb2,Gerard Gumbau
@@ -211,97 +211,97 @@ qd8a,Borja Vázquez
 5h53,Unai Elgezabal
 dk85,Iker Losada
 5eyt,José Luis Morales
-_cjc,J. Solsona
+_cj1,J. Solsona
 msh6,Carlos Espí
-_c84,Gonzalo Miranda
-_cjd,Ayo
-_cje,A. Bensaad
+_c7v,Gonzalo Miranda
+_cj2,Ayo
+_cj3,A. Bensaad
 cns2,Víctor García
 4tmk,Mariano Díaz
 k9r4,Carlos Ballestero
 bl2w,Carlos Vicente
 fe1e,Abde Rebbach
-_cjf,D. Morcillo
-_cjg,L. Pinillos Wilson
+_cj4,D. Morcillo
+_cj5,L. Pinillos Wilson
 6hb7,Toni Martínez
-_cjh,J. Duran
+_cj6,J. Duran
 74ep,Juan Otero
-_cji,G. Castell
-_cjj,A. Bejarano
+_cj7,G. Castell
+_cj8,A. Bejarano
 fv1b,Juan Serrano
 677c,Martín Merquelanz
 dla5,Aitor Uzkudun
-_bzq,Álex Petxa
+_bzl,Álex Petxa
 ls59,Efe Akman
 8k59,Manu Nieto
 mtiz,Álex Calvo
-_cjk,H. Iriarte
+_cj9,H. Iriarte
 eu42,Josep Cerdà
 31fv,Álvaro Vázquez
 dera,Julen Lobete
 ad19,Josué Dorrio
 dd44,Carlos Dotor
 f8wf,Asier Teijeira
-_cjl,R. Tato
+_cja,R. Tato
 ns5l,Aarón Ochoa
 1fre,Vitolo
 20hc,Kike García
-_cjm,A. One
+_cjb,A. One
 hmij,Omar El Hilali
 9w6p,Rodrigo Riquelme
 k0lw,Ángel Ortiz
 a06p,Sergi Altimira
 3lex,Chimy Ávila
 klkv,Pablo García
-_cjn,Manolillo
-_cjo,S. Leon
+_cjc,Manolillo
+_cjd,S. Leon
 5a1f,Diego Llorente
 fj1k,Abde Ezzalzouli
-_cjp,O. Marcos
+_cje,O. Marcos
 7b7a,Franco Cervi
 fc6k,Damián Rodríguez
 idzx,Dani Barcia
 d319,Luismi Cruz
-_cjq,A. Castillo Marcilla
-_cjr,A. Berzosa
+_cjf,A. Castillo Marcilla
+_cjg,A. Berzosa
 53ch,Cristian Herrera
 b4yr,Zakaria Eddahchouri
 5t4d,Stoichkov
 f4uy,Javi Llabrés
 59m8,Takuma Asano
-_cjs,H. Matos
+_cjh,H. Matos
 8kpf,Fabrizio Danese
 45qr,Moustapha
 crt8,Alejandro Cañizo
 8dwn,Javier Ablanque
 2z3n,Francisco Portillo
-_cjt,G. Tapiador
+_cji,G. Tapiador
 f8cu,Kevin Soeiro
-_cju,V. Charlez
+_cjj,V. Charlez
 41qw,Sheraldo Becker
-_cjv,M. Prat
-_cjw,J. Reques
+_cjk,M. Prat
+_cjl,J. Reques
 3rdl,Moi Gómez
 k1mn,Víctor Muñoz
-_cjx,J. Perez
-_cjy,M. Jimenez
-_cjz,A. Calado
+_cjm,J. Perez
+_cjn,M. Jimenez
+_cjo,A. Calado
 8b53,César Montes
 c0n5,Álex Sancris
 3zp0,Alex Schalk
 13sz,Pedro León
-_ck0,A. Benito
+_cjp,A. Benito
 bvq6,David Vicente
-_c6o,Y. Diarra
-_ck1,I. Alvarez
-_ck2,A. Yuste
+_c6h,Y. Diarra
+_cjq,I. Alvarez
+_cjr,A. Yuste
 ck1q,Aitor Aranzabe
 idwa,Yáser Asprilla
 7amw,Abel Ruiz
 derb,Jon Magunazelaia
 84um,José Corpas
 9kj8,Pablo Vázquez
-_cf2,M. Rodriguez
+_cer,M. Rodriguez
 b8h1,Patrick Soko
 9ho5,Iddrisu Baba
 bi7u,Nacho Quintana
@@ -310,11 +310,11 @@ mr6p,Jastin Garcia
 qent,Paco Cortés
 h2vp,Théo Le Normand
 68kf,Quique Fornos
-_cf8,L. Ribeiro
+_cex,L. Ribeiro
 jv5t,Adrián Niño
 mtei,Ali Houary
 1g4g,Edu Sousa
-_ck3,T. Perez
+_cjs,T. Perez
 k3qb,Héctor Fort
 be18,Marc Aguado
 b978,Goduine Koyalipou
@@ -323,13 +323,13 @@ bxtt,Roger Brugué
 jg9z,Nelson Deossa
 cwl5,Antony
 5z9k,Armando Corbalán
-_ck4,F. Cano
+_cjt,F. Cano
 80or,Junior Firpo
 k1ml,Marvel
 61wq,José Carlos Lazo
 _5mw,Capi
 fc83,Naim García
-_ck5,A. Campos
+_cju,A. Campos
 5hiz,Mario González
 hxfy,Alan Cantero
 5as2,Rubén Alcaraz
@@ -341,7 +341,7 @@ c7c8,Lucien Agoumé
 4gie,Giovanni Zarfino
 k5ny,Pau Ferrer
 e7ru,Aritz Aldasoro
-_ck6,F. Santi
+_cjv,F. Santi
 22ho,Alfredo Ortuño
 dere,Ander Martín
 dgum,Lucas Beltrán
@@ -354,7 +354,7 @@ ielc,Runy
 b9je,Pathé Ciss
 5icm,Álvaro García
 9r7x,Jorge de Frutos
-_cft,N. Carillo
+_cfi,N. Carillo
 71gg,Pepelu
 47ys,Andreas Christensen
 6zsq,Frenkie de Jong
@@ -380,7 +380,7 @@ dkco,Rafa Tresaco
 agtm,Conor Gallagher
 8p6l,Giacomo Raspadori
 936y,Nahuel Molina
-_ck7,G. Bonet
+_cjw,G. Bonet
 9m5w,Javi Galán
 d3i6,Moha Keita
 9uiv,Cucho Hernández
@@ -414,7 +414,7 @@ igo2,Arda Güler
 8j8o,Ferran Torres
 dna7,Fermín López
 8tcv,Raphinha
-_ck8,Rubo
+_cjx,Rubo
 81na,André Almeida
 b46s,Largie Ramazani
 aakr,Ronald Araujo

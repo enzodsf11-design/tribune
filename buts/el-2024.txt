@@ -373,7 +373,7 @@ hvw1,Erick Marcus
 22mm,Óscar de Marcos
 ebkn,Nico Serrano
 hw3k,Unai Gómez
-dwse,
+dwse,Moussa Ndiaye
 7f7v,Dujon Sterling
 f5pm,Badredine Bouanani
 hedf,Alejandro Garnacho
@@ -429,7 +429,7 @@ fpxa,Seiya Maikuma
 5f1b,Ivaylo Chochev
 8r52,Idan Nachmias
 1pyz,Roberts Savalnieks
-_c53,S. Panič
+_c4x,S. Panič
 cjfj,Nemanja Stojic
 49sk,Abdülkerim Bardakcı
 djil,Vladyslav Vanat
@@ -459,7 +459,7 @@ mm7g,Zakaria Loukili
 g0rj,Valdemar Byskov
 fwxi,Pedro Bravo
 ecxz,Leandro Andrade
-_c54,N. Axundzadə
+_c4y,N. Axundzadə
 9auz,Adrian Șut
 c7m7,Joyskim Dawa
 cpgu,Adam Markhiev

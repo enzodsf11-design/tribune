@@ -10,19 +10,19 @@ bjf,Jérôme Lafourcade
 4955,Kévin Mayi
 mlc,Jérémy Blayac
 6k8x,Gabriel Marena
-27g1,
+27g1,Soki Nzinga
 61d6,Romain Pastorelli
 2obk,Antoine Philippon
 2e0t,Vincent Créhin
 157b,Adamo Coulibaly
-t7g,
+t7g,Deme Ndiaye
 _9z3,Romain Cabon
 18br,Vincent Richetin
-2vqv,
+2vqv,Steve Mbida
 2pu4,Adrien Regattin
 5xz8,Audrick Linord
 21v8,Martin Braithwaite
-4tob,
+4tob,N'Golo Kanté
 3qiw,Fayçal Fajr
 _9z4,Cyril Letellier
 3dj0,Lenny Nangis
@@ -50,7 +50,7 @@ _9z8,Nordine Benaries
 65f,Salomon Kalou
 1mon,Ronny Rodelin
 2q3r,Teddy Mezague
-3dj1,
+3dj1,M'Baye Niang
 19du,Claudio Beauvue
 1mxu,Mustapha Yatabaré
 _9z9,Lionel Gelly

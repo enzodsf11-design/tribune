@@ -134,7 +134,7 @@ _4ex,Fabio Macellari
 _1bw,Rachid Neqrouz
 _27w,Giovanni Tedesco
 5m3,Filippo Maniero
-2sj6,
+2sj6,Fabian Alberto Oneill Dominguez
 _u4,Abel Balbo
 4gr,Andrés Guglielminpietro
 4fu,Salvatore Fresi
@@ -142,7 +142,7 @@ h22,Gaetano De Rosa
 _4ey,Davide Olivares
 _4ez,Iván Kaviedes
 1yk,Dario Simic
-324,
+324,Bruno Ngotty
 _3zk,Diego De Ascentis
 h6p,Federico Giampaolo
 647,Luigi Di Biagio

@@ -103,7 +103,7 @@ ckc8,Dimitrios Pinakas
 4708,Alexandros Kartalis
 3izo,Fatjon Andoni
 9yfr,Zisis Chatzistravos
-1aql,
+1aql,Yann Mvila
 9glq,Maximiliano Lovera
 la5,Stefanos Siontis
 53d5,Amr Warda
@@ -133,7 +133,7 @@ bwn3,Konstantinos Kotsopoulos
 3wyi,Lefteris Choutesiotis
 3w1p,Steliano Filip
 qgb,Lazaros Christodoulopoulos
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 22pe,Savvas Tsabouris
 8fpx,Douglas Augusto
 3y7f,Thomás
@@ -251,7 +251,7 @@ bgih,Fabricio Brener
 1hoo,Theodoros Vasilakakis
 3mxj,Nikolaos Papadopoulos
 8zt8,Nazareno Solís
-_bag,Tasos Kritikos
+_bad,Tasos Kritikos
 17qk,Manuel Stiefler
 yzb,Alberto Bueno
 eo6f,Gerasimos Mitoglou

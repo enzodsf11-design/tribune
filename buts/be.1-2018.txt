@@ -80,7 +80,7 @@ ewg,Davy De fauw
 38y7,Erdin Demir
 5ud3,Arnaud Lusamba
 3rdc,Jovan Stojanovic
-3cr4,
+3cr4,Kristof Dhaene
 5ung,Aleksandar Bjelica
 51jf,Jordi Vanlerberghe
 wyi,Mehdi Carcela-González
@@ -246,7 +246,7 @@ arku,Yari Verschaeren
 aiey,Krépin Diatta
 309i,Ryota Morioka
 4gwu,Stef Peeters
-9v8b,
+9v8b,Robbie Dhaese
 40ue,Clinton Mata
 1m8f,Yannick Bolasie
 3g0w,Noë Dussenne

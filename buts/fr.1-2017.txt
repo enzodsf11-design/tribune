@@ -27,7 +27,7 @@ von,Mustapha Diallo
 5fv6,Adama Niane
 5udg,Jordan Tell
 5ov4,Firmin Mubele
-561r,
+561r,Clinton N'Jie
 1apo,Valère Germain
 3ynw,Florian Thauvin
 68fi,Maxime Lopez
@@ -191,7 +191,7 @@ qyo,Konstantinos Mitroglou
 7knp,Marcus Coco
 3vye,Abdoulaye Touré
 49z,Cédric Varrault
-2pxo,
+2pxo,Guy Ngosso
 u86,Khaled Adénon
 2ya9,Marçal
 9ny0,Tanguy Ndombélé

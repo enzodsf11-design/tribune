@@ -29,7 +29,7 @@ b5w9,Conor Noß
 jy17,Oscar Gloukh
 b4ls,Amar Dedić
 i4z2,Petar Ratkov
-_c5t,K. Yeo
+_c5n,K. Yeo
 mbwl,Moussa Yeo
 d2zp,Maurits Kjærgaard
 9x4g,Mads Bidstrup
@@ -72,7 +72,7 @@ b87y,Angelo Gattermayer
 jryv,Erik Kojzek
 5g7g,David Atanga
 b0vy,Michael Cheukoua
-_c5u,M. Lang
+_c5o,M. Lang
 42jc,Thomas Goiginger
 57oe,Simon Pirkl
 k1iw,Mahamadou Diarra
@@ -83,7 +83,7 @@ buy8,Tochi Chukwuani
 19kd,Stefan Hierländer
 ckjs,Atsushi Zaizen
 bp5e,Jacob Italiano
-_bio,Nicolas Binder
+_bil,Nicolas Binder
 4ssy,Christopher Cvetko
 cg0i,Philipp Wydra
 bhfw,Isak Jansson
@@ -96,7 +96,7 @@ jq3f,Matteo Pérez Vinlöf
 b88n,Paul Koller
 h7n0,Nikolaus Wurmbrand
 44xa,Mike-Steven Bähre
-_c5v,T. Cipot
+_c5p,T. Cipot
 2ztz,F. Stojkovic
 9xq9,Adil Taoui
 8n3k,Maximilian Entrup
@@ -127,7 +127,7 @@ h3mz,Ibrahim Mustapha
 8z1g,Lenny Pintor
 68lu,Lukas Fridrikas
 qid1,Edmund Baidoo
-_bib,Noah Bischof
+_bi8,Noah Bischof
 a2ey,Nik Prelec
 6le2,Tin Plavotic
 9ayf,Tobias Koch
@@ -162,10 +162,10 @@ bevj,Marlon Mustapha
 8rzh,Yorbe Vertessen
 2jct,Alessandro Schöpf
 631b,Florian Dietz
-_bb3,K. Gezos
+_bb0,K. Gezos
 19ke,Lukas Hinterseer
 997s,Jonas David
-_c5w,D. Salifou
+_c5q,D. Salifou
 eube,Zeteny Jano
 4q9c,László Kleinheisler
 7x64,Alem Pasic
@@ -179,7 +179,7 @@ awgt,Solomon Bonnah
 1u71,Martin Hinteregger
 ds7k,Samuel Adeniran
 6wcy,Johannes Naschberger
-_b5s,I. Ljubic
+_b5q,I. Ljubic
 z2r,Marco Perchtold
 c57m,Elias Havel
 rhv0,Modou Kéba Cissé
@@ -187,13 +187,13 @@ h20i,Elias Bakatukanda
 eueu,Furkan Demir
 6le8,Marko Raguz
 dhcd,Dijon Kameri
-_c5x,P. Wydra
+_c5r,P. Wydra
 8nkw,Andrés Andrade
 dz4f,Krystof Danek
-_c5y,S. Spari
+_c5s,S. Spari
 gv46,Leandro Morgalla
 8nxg,Aleksa Terzic
-_c5z,M. Jovicic
+_c5t,M. Jovicic
 lfto,Jed Drew
 cbey,Danilo Mitrovic
 7t5j,Oliver Wähling

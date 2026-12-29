@@ -5,7 +5,7 @@ bls8,Oisin McEntee
 8g0y,Lukas Fadinger
 30ga,Martin Boyle
 fe9a,Ibrahim Said
-_cmx,Josh Fowler
+_cmm,Josh Fowler
 58gw,Greg Kiltie
 fyzp,Cheick Diabaté
 fkuj,Joe Hugill
@@ -26,14 +26,14 @@ fvg4,Cláudio Braga
 9366,Josh McPake
 5404,Drey Wright
 cily,Owen Bevan
-_cmy,Camilo Durán
+_cmn,Camilo Durán
 pw8m,Colby Donovan
 kkse,Emmanuel Agyei
 f2y1,Zachary Sapsford
 atjs,Will Ferry
 eirp,Jesse Randall
 mbpc,James Wilson
-_cmz,Enes Alic
+_cmo,Enes Alic
 acj5,Ruari Paton
 4u6o,Lawrence Shankland
 edqj,Tawanda Maswanhise
@@ -50,7 +50,7 @@ dl09,Alex Lowry
 an7w,Dylan Levitt
 jr2e,Fraser Taylor
 c0le,Laurent Mendy
-_cn0,Adam Major
+_cmp,Adam Major
 e0tt,Ryan Naderi
 a89m,Nikolas Agrafiotis
 9f49,Liam Scales
@@ -62,7 +62,7 @@ m4x0,Sabah Kerjota
 a7gb,Bojan Miovski
 fgac,Mika Baur
 axal,George Stanger
-_cn1,Ben Krauhaus
+_cmq,Ben Krauhaus
 n9wp,Owen Eames
 fm3i,Gavin Molloy
 78mz,Connor Ronan
@@ -86,7 +86,7 @@ aspk,Tyreece John-Jules
 6g18,Kieran Tierney
 ixqs,Callum Osmand
 buy8,Tochi Chukwuani
-_cn2,Cathal McCarthy
+_cmr,Cathal McCarthy
 dkxg,Calvin Ramsay
 epz1,Zidane Iqbal
 dnfw,Nesta Guinness-Walker
@@ -106,7 +106,7 @@ cc56,Thibault Klidjé
 c82o,Dan Neil
 ixg0,Finley Barbrook
 71f1,Liam Henderson
-_cn3,Severin Sabri Guendouz
+_cms,Severin Sabri Guendouz
 32o0,Alex Oxlade-Chamberlain
 2lch,Callum McGregor
 dx4d,Pierre Landry Kabore

@@ -91,7 +91,7 @@ oio,Oleksandr Yakovenko
 to1,Wouter Corstjens
 _8zg,Júnior Negrão
 wz5,Thomas Matton
-t7l,
+t7l,Ernest Nfor
 _8ic,Moussa Traoré
 i37,Ondrej Mazuch
 7gh,Tim Smolders
@@ -145,7 +145,7 @@ xxq,Shlomi Arbeitman
 _77x,Orlando
 u28,Karim Belhocine
 1k4k,Andrea Mutombo
-3cr4,
+3cr4,Kristof Dhaene
 3a3v,Junior Kabananga
 wm3,Nabil Dirar
 2nli,Lens Annab
@@ -183,7 +183,7 @@ aqd,Tony Sergeant
 _8zo,José Espinal
 zpq,Boubacar Dialiba
 _4yt,Bart Goor
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 q48,Baptiste Martin
 9yk,Alessandro Cordaro
 ary,Dominic Foley

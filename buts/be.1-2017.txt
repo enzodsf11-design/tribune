@@ -138,7 +138,7 @@ s8a,Bennard Kumordzi
 andl,Edon Zhegrova
 12gh,Hamdi Harbaoui
 1dha,Alexandru Chipciu
-3cr4,
+3cr4,Kristof Dhaene
 wpl,Tom De Sutter
 40jl,Sandy Walsh
 4n38,Nicolas Verdier
@@ -228,7 +228,7 @@ ihq,Jérémy Perbet
 aibo,Emmanuel Banda
 9b9u,Benjamin Van Durmen
 29ag,Christophe Diandy
-184s,
+184s,Francis Nganga
 42k4,Florian Raspentino
 8zmr,Bob Straetman
 26uo,Luis Pedro Cavanda

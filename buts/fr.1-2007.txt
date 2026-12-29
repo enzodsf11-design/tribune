@@ -84,7 +84,7 @@ gpu,Peter Franquart
 4dk,Étienne Didot
 zht,Moussa Sissoko
 13y9,Juan Eluchans
-9nn,
+9nn,Guirane Ndaw
 9cb,Grégory Proment
 30s,Péguy Luyindula
 _6kj,Achille Emaná
@@ -152,7 +152,7 @@ _7zc,Cheikh Gueye
 13kj,Rémi Gomis
 lub,Jonathan Brison
 _2s,Lilian Laslandes
-vtm,
+vtm,David Ngog
 45z,Kamel Chafni
 q66,Nicolas Florentin
 9j3,Hassan Yebda

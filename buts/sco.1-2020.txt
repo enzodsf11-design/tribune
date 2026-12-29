@@ -44,7 +44,7 @@ a19i,Joe Aribo
 57zl,Aaron Tshibola
 5oxk,Mitch Pinnock
 1lrh,David Wotherspoon
-2okm,
+2okm,Michael Francis Ohalloran
 1byy,Peter Pawlett
 9fsj,Adrián Spörle
 3emy,Cammy Smith
@@ -90,7 +90,7 @@ aczd,Nicke Kabamba
 8hz8,Logan Chalmers
 5ebi,Dylan Connolly
 5404,Drey Wright
-51xg,
+51xg,Mark O'Hara
 4v4r,Bevis Mugabi
 2u0h,Liam Polworth
 8b23,Scott Tiffoney
@@ -146,7 +146,7 @@ b8f7,Tom Grivosti
 1nyr,Curtis Main
 7dvs,Connor McLennan
 6zzt,Jamie Robson
-3zs1,
+3zs1,Stephen O'Donnell
 8k2i,Kyle Magennis
 5qvr,Scott Tanser
 8k2k,Kyle McAllister

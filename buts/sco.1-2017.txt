@@ -21,13 +21,13 @@ wtn,Arnaud Djoum
 1gle,Graham Cummins
 9tl,Kris Boyd
 5cbs,Jordan Jones
-2okm,
+2okm,Michael Francis Ohalloran
 yz7,Brian Easton
 s8w,Graham Dorrans
 3ny,Kenny Miller
 3d3f,Ben Heneghan
 57zj,Craig Tanner
-2lo1,
+2lo1,Anthony Dean Oconnor
 414d,Ryan Christie
 3zxf,Miles Storey
 221a,Graeme Shinnie
@@ -103,7 +103,7 @@ cx6,Niko Kranjcar
 543d,Declan John
 4wp8,Moussa Dembélé
 2h7c,A-Jay Leitch-Smith
-svq,
+svq,Darren Odea
 3f41,Sofiane Moussa
 4lu7,Brandon Barker
 38od,Ross Callachan
@@ -132,7 +132,7 @@ vqk,Peter Hartley
 44fc,Ryan Nektarios Edwards
 9xu1,Harry Cochrane
 7f6,Chris Burke
-3zs1,
+3zs1,Stephen O'Donnell
 6g18,Kieran Tierney
 1w3q,Dedryck Boyata
 6qe1,Eboue Kouassi
@@ -148,7 +148,7 @@ neq,Kári Árnason
 2w93,Elliott Frear
 be8,Kirk Broadfoot
 5162,Darren Lyon
-51xg,
+51xg,Mark O'Hara
 1x8e,Jon Aurtenetxe
 3jkm,Stuart Findlay
 rsp,Mikael Lustig
@@ -187,7 +187,7 @@ a4h,Bruno Alves
 7rr6,Greg Taylor
 1gpt,Niall McGinn
 4hpr,Jason Cummings
-vtm,
+vtm,David Ngog
 635g,Florian Kamberi
 mc9,Liam Fontaine
 67n7,Sean Goss

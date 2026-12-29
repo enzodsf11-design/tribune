@@ -7,7 +7,7 @@
 75uy,Fabian Kunze
 o1j,Martin Harnik
 47vm,David Kinsombi
-_b5e,M. Heyer
+_b5c,M. Heyer
 6356,Robin Hack
 35gj,Michael Frey
 5l9q,Asger Sörensen
@@ -18,7 +18,7 @@ af0v,Nico Gonzalez
 1alm,Philipp Klement
 mc3,Gonzalo Castro
 169b,Tim Kister
-_b96,E. Peña
+_b93,E. Peña
 45by,Hamadi Al-Ghaddioui
 a4dv,Lilian Egloff
 2oj3,Marvin Ducksch
@@ -58,7 +58,7 @@ vzm,Robert Tesche
 1prv,Serdar Dursun
 624h,Seung-ho Paik
 oun,Marcel Heller
-_b97,E. Arslan
+_b94,E. Arslan
 d4uy,Silas
 4z9c,Atakan Karazor
 7x5r,Sasa Kalajdzic
@@ -118,7 +118,7 @@ rzw,Simon Terodde
 62qx,Mathias Honsak
 un9,Diego Contento
 665s,Tim Skarke
-_b98,E. Berko
+_b95,E. Berko
 52yh,John-Patrick Strauß
 91no,Tom Baumgart
 9lp8,Kevin Sessa
@@ -153,7 +153,7 @@ _b98,E. Berko
 2nxu,Robert Herrmann
 6t63,David Kopacz
 b42x,Jamie Leweling
-_b99,D. Baumann
+_b96,D. Baumann
 8bnv,Maximilian Bauer
 3j4v,Felix Lohkemper
 p8n,Patrick Herrmann
@@ -184,13 +184,13 @@ d068,Rodrigo Zalazar
 4z4g,Milos Pantovic
 w1x,Danny Blum
 ef0,Marc Schnatterer
-_b5b,R. Scheu
+_b59,R. Scheu
 2315,Victor Pálsson
 9lgy,Luc Ihorst
 9lvm,Josha Vagnoman
 2jus,Marcel Sobottka
 83r,Uwe Hünemeier
-_b9a,D. Wiebe
+_b97,D. Wiebe
 45lh,Pascal Köpke
 vbx,Enrico Valentini
 1w8e,Timo Beermann
@@ -203,7 +203,7 @@ _ar8,R. Munsy
 3b4s,Danilo Soares
 6d35,Patrick Sontheimer
 20jy,Denis Thomalla
-_b9b,M. Lotrič
+_b98,M. Lotrič
 2jww,Robert Leipertz
 z8e,Alexander Esswein
 6sa6,Yari Otto
@@ -232,7 +232,7 @@ dol,Daniel Gordon
 20ep,Ben Zolinski
 7cmv,Niklas Beste
 206o,Benedikt Saller
-_b9c,H. Hansen
+_b99,H. Hansen
 1v2c,Toni Leistner
 odr,Norman Theuerkauf
 rxr,Fin Bartels
@@ -296,7 +296,7 @@ ome,Felix Kroos
 39gx,Besar Halimi
 yi1,Christian Clemens
 76z3,Marco Komenda
-_b9d,M. Hasek
+_b9a,M. Hasek
 22bv,Mikkel Kirkeskov
 8dzn,Yassin Ben Balla
 3iqx,Dong-won Ji
@@ -307,7 +307,7 @@ _b9d,M. Hasek
 7rgo,David Otto
 a0rv,Armel Bella-Kotchap
 a0o2,Dennis Borkowski
-_b9e,T. Latteier
+_b9b,T. Latteier
 5okw,Oumar Diakhité
 _aa6,D. Wydra
 2q4p,Gaëtan Bussmann
@@ -319,10 +319,10 @@ _aa6,D. Wydra
 2cfw,Oliver Hüsing
 1x4n,Felix Klaus
 40p6,Leonardo Koutris
-_b9f,M. Gudra
-_b9g,M. Doumbouya
+_b9c,M. Gudra
+_b9d,M. Doumbouya
 438v,Mats Møller Dæhli
-_b9h,Douglas
+_b9e,Douglas
 6wui,Jan Elvedi
 13io,Philipp Klingmann
 113l,Christian Strohdiek
@@ -332,7 +332,7 @@ _b9h,Douglas
 16iy,Oliver Sorg
 20n8,Fabian Schnellhardt
 6npi,Timothy Tillman
-_b9i,E. Shuranov
+_b9f,E. Shuranov
 6coq,Luca Itter
 8p13,Tom Krauß
 g3z,Sören Gonther
@@ -341,7 +341,7 @@ g3z,Sören Gonther
 75cc,Sebastian Vasiliadis
 2ina,Marnon Busch
 7ms6,Suleiman Abdullahi
-_b57,K. Wolze
+_b55,K. Wolze
 4sic,Kai Pröger
 70q8,Stephan Ambrosius
 4elk,Niklas Hauptmann
@@ -358,8 +358,8 @@ b5zr,Linus Rosenlöcher
 13lp,Georg Margreitter
 70za,Janik Bachmann
 6s9r,Moritz-Broni Kwarteng
-_b9j,A. Jonjić
-_b9k,A. Nkaka
+_b9g,A. Jonjić
+_b9h,A. Nkaka
 _ar5,J. Schneider
 
 20200615,241,257,0,10,,0,1;0,62,,2,3;0,65,,4,5;0,87,,5,6

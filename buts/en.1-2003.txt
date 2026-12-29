@@ -57,7 +57,7 @@ _1dr,Sylvain Wiltord
 2kk,Wayne Rooney
 2lg,Steve Stone
 2gu,Sol Campbell
-2qc,
+2qc,John Francis Oshea
 _4ab,Ben Thatcher
 2j2,Juan Pablo Ángel
 2er,Muzzy Izzet
@@ -68,7 +68,7 @@ _4ab,Ben Thatcher
 2n2,Luís Boa Morte
 2gl,Laurén
 2f2,Freddie Ljungberg
-324,
+324,Bruno Ngotty
 2fv,Frank Lampard
 _1wv,Duncan Ferguson
 2ev,Mikael Forssell
@@ -135,7 +135,7 @@ _na,Graham Stuart
 2el,Jonatan Johansson
 344,Sean Davis
 3bo,Dejan Stefanovic
-32z,
+32z,Gary Oneil
 2ko,Hayden Foxe
 2zt,Glen Johnson
 741,Jordan Stewart

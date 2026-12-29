@@ -58,7 +58,7 @@ abf,Tom Van Imschoot
 nyu,Rachid Bourabia
 du2,Karim Saïdi
 1ec3,Gael Etock
-3cr4,
+3cr4,Kristof Dhaene
 a35,Mohamed Messoudi
 1cdt,Yohan Brouckaert
 wpr,Mustapha Alasan Jarju
@@ -112,7 +112,7 @@ ikx,Tom Høgli
 1ueh,Kanu
 h8i,Laurent Ciman
 13gw,Aleksandar Mitrović
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 eq7,Demy de Zeeuw
 hgj,Franck Berrier
 g38,Jesper Jørgensen
@@ -172,7 +172,7 @@ a3m,Kenny Thompson
 40v4,Ayanda Patosi
 2sef,Yaya Soumahoro
 2f6m,Renato Neto
-184s,
+184s,Francis Nganga
 2ntg,Zarko Tomasevic
 aej,Mustapha Oussalah
 16u0,Wilson Kamavuaka
@@ -188,7 +188,7 @@ uhu,Reza Ghoochannejhad
 j71,Ronnie Stam
 3lzr,Renaud Emond
 c84,Anthony Vanden Borre
-1v2q,
+1v2q,Mayele Fabrice Nsakala
 1lio,Joachim Van Damme
 eaa,Giuseppe Rossini
 bw1,Ahmed Samir Farag
@@ -209,7 +209,7 @@ a1r,Igor de Camargo
 1jzr,Ronald Vargas
 2g8,Eidur Gudjohnsen
 40ig,Robert Klaasen
-20re,
+20re,Mamoutou Ndiaye
 ut4,Joachim Mununga
 1omh,Xavier Luissint
 1x5r,Steven Joseph-Monrose

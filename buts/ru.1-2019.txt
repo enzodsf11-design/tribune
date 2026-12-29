@@ -192,7 +192,7 @@ z8k,Konstantin Rausch
 241q,Anton Kilin
 29ya,Aleksey Rybin
 19nw,Adessoye Oyewole
-561r,
+561r,Clinton N'Jie
 v8e,Roman Neustädter
 6czz,Ezequiel Ponce
 cyf,Manuel Fernandes

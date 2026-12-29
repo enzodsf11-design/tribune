@@ -52,7 +52,7 @@ eas,Landry Mulemo
 24v3,Júnior Dutra
 14p6,Nill De Pauw
 4cww,Bryan Verboom
-20re,
+20re,Mamoutou Ndiaye
 2y5k,Hans Vanaken
 hgj,Franck Berrier
 rt9,Nebojsa Pavlovic
@@ -63,7 +63,7 @@ nki,Benjamin Delacourt
 2e9v,Florent Hanin
 1b9v,Mijusko Bojovic
 vpq,David Destorme
-1v2q,
+1v2q,Mayele Fabrice Nsakala
 aej,Mustapha Oussalah
 5288,Brandon Mechele
 1ps9,Glynor Plet
@@ -142,7 +142,7 @@ rmt,Víctor Vázquez
 14kp,James Troisi
 3wqm,Jessy Gálvez López
 3dvt,Stephen Buyl
-3cr4,
+3cr4,Kristof Dhaene
 34j2,Andy Nájar
 74y4,Karim Hafez
 3f9g,Raphaël Lecomte
@@ -185,7 +185,7 @@ wpl,Tom De Sutter
 10zf,Rafinha
 40v4,Ayanda Patosi
 1qw8,Christian Kabasele
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 14qv,Robin Henkens
 ugj,Sacha Kljestan
 23vn,Nicolas Perez

@@ -52,7 +52,7 @@ w78,Antony Kay
 50jx,G. Dean
 2jwz,Frank Nouble
 lkx,Jay Emmanuel-Thomas
-1gpz,
+1gpz,Jay O'Shea
 1fzj,Kristian Dennis
 5csx,Tariqe Fosu
 1bjq,Ched Evans
@@ -92,7 +92,7 @@ uml,Reuben Reid
 sup,Paul Anderson
 3v8,Marc Richards
 172a,David Buchanan
-180t,
+180t,John Joe Otoole
 4czp,JJ Hooper
 742,Matthew Taylor
 w7l,Alex Revell
@@ -221,7 +221,7 @@ w5c,Matt Harrold
 4bj6,George Glendon
 7jjx,Ashley Hunter
 6lyc,Kyle Dempsey
-5ymu,
+5ymu,Amari'i Bell
 53s9,Rhys Healey
 6bur,Adam Priestley
 11kh,Adam Smith
@@ -246,7 +246,7 @@ ceo,Mark Roberts
 2987,C. Franklin
 5rd6,Jack Marriott
 1dvy,Johnny Mullins
-3zs1,
+3zs1,Stephen O'Donnell
 3l29,Cameron McGeehan
 90m,Ian Henderson
 2orl,Nathaniel Méndez-Laing
@@ -257,20 +257,20 @@ ceo,Mark Roberts
 ock,Paul Hayes
 7cf6,Scott Kashket
 3yi4,Anthony Stewart
-62bf,
+62bf,Luke O'Nien
 1foy,Gary Madine
 2rgv,Tom Thorpe
 1za5,Sammy Ameobi
 2qr3,Caolan Lavery
 3q3w,Josh Vela
-4k7x,
+4k7x,Jack William Oconnell
 81fb,Michael Cheek
 23j3,Jack Midson
 9os3,Harry Smith
 4gto,Lee Gregory
 1bxc,B. Webster
 1bvo,Shane Ferguson
-36wc,
+36wc,Aiden Obrien
 6jju,Fred Onyedinma
 7h3o,Leonardo Lopes
 44qm,Gwion Edwards
@@ -287,7 +287,7 @@ q2h,Ryan Taylor
 3ni0,Liam Hughes
 2n4s,Billy Kee
 2lo3,Matty Pearson
-3py0,
+3py0,John Anthony James Osullivan
 2bel,I. Howard
 a6o1,J. Guest
 3e62,Tyrone Barnett
@@ -410,7 +410,7 @@ an8,Grant Leadbitter
 edw,Álvaro Negredo
 2urf,Marten de Roon
 44ql,Ben Davies
-4mf3,
+4mf3,Georges Kevin Nkoudou
 1yv9,Heung-min Son
 zht,Moussa Sissoko
 3ei4,Stuart Dallas
@@ -514,7 +514,7 @@ yk8,Kieran Gibbs
 rio,Mesut Özil
 3rl6,Eric Dier
 21xe,Kieran Trippier
-4tob,
+4tob,N'Golo Kanté
 12qi,Eden Hazard
 1lmj,Nemanja Matic
 x6j,Nacho Monreal

@@ -158,7 +158,7 @@ kve5,Andrés Ferrari
 bqv0,Franjo Ivanović
 ekdp,Casper Terho
 7o9m,Tom Reyners
-c9rb,
+c9rb,Ar'jany Martha
 4c5o,Ryan Sanusi
 64po,Marco Weymans
 jx7a,Chukwubuikem Ikwuemesi
@@ -184,7 +184,7 @@ fkla,Stefan Mitrović
 8t0m,Ragnar Oratmangoen
 hw7n,Felipe Augusto
 qfww,Emmanuel Kakou
-89ry,
+89ry,Aiden O'Neill
 arp0,Olivier Dumont
 6zhg,Ahmed Touba
 2rzm,Joris Kayembe
@@ -236,7 +236,7 @@ af13,Anouar Ait El Hadj
 crzq,Ayouba Kosiah
 jp8l,Ibrahim Diakité
 26vm,Thorgan Hazard
-_c5d,S. Huerta Valera
+_c57,S. Huerta Valera
 9hao,Didier Lamkel Zé
 3ere,Brecht Dejaegere
 hggr,Isa Sakamoto
@@ -276,7 +276,7 @@ ak4a,Henok Teklab
 9pmp,Koen Kostons
 bnu2,Óscar Gil
 v8e,Roman Neustädter
-_c5e,Kiki
+_c58,Kiki
 arj3,Michel-Ange Balikwisha
 8w8r,Koki Machida
 e1e2,Bram Lagae
@@ -290,7 +290,7 @@ cpi4,Andreas Jungdal
 1nex,Rajiv van La Parra
 eur1,Ayumu Ohata
 fmfw,Lucas Hey
-dwse,
+dwse,Moussa Ndiaye
 9v8a,Jelle Bataille
 jqbt,Ali Maamar
 np1h,Nathan De Cat
@@ -298,7 +298,7 @@ j0qx,Kadan Young
 hktu,Check Keita
 bvrt,Apostolos Konstantopoulos
 7h3o,Leonardo Lopes
-_c5f,M. Soumah
+_c59,M. Soumah
 iiya,Alexandre Stanic
 8ne8,Stephen Welsh
 

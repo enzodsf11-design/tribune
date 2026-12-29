@@ -145,7 +145,7 @@ zfv,Grégory Tadé
 14d6,Said Husejinovic
 469,Basile de Carvalho
 3v9t,Chris Forrester
-3a9,
+3a9,Samuel Etoo
 iik,Moubarak Boussoufa
 1h8u,Lacina Traoré
 40cy,Igor Bubnjic
@@ -259,7 +259,7 @@ s2w,David Elm
 1e48,Sebastián Pinto
 ke8,Pablo Batalla
 m7b,Stanislav Sestak
-1nzd,
+1nzd,Alfred John Momar Ndiaye
 1y6n,Musa Çağıran
 52gn,Ozan Tufan
 130r,Adi Rocha

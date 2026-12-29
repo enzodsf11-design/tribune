@@ -22,13 +22,13 @@ jb62,Junior Olaitan
 a2mw,Christopher Operi
 g5th,Abbosbek Fayzullaev
 7od2,Eldor Shomurodov
-_crv,A. Skov Olsen
+_crk,A. Skov Olsen
 45mw,Dia Saba
 bmkl,Lumbardh Dellova
-_crw,G. Orban
+_crl,G. Orban
 5roz,Gökhan Gül
 6n6h,Samuel Ballet
-_crx,Alex Matos
+_crm,Alex Matos
 ctq7,Marius Mouandilmadji
 4h5c,Emre Kılınç
 cez8,Joe Mendes
@@ -36,7 +36,7 @@ fj1w,Sinclair Armstrong
 70mi,Efkan Bekiroğlu
 kxip,Janderson
 77be,Celil Yüksel
-_cry,F. Kaya
+_crn,F. Kaya
 74se,Roland Sallai
 8i98,Yunus Akgün
 5hqj,Vedat Muriqi
@@ -60,7 +60,7 @@ f05e,Uğur Kaan Yıldız
 7t6d,Adama Traoré
 vxb6,Ousmane Diabate
 huzn,Novatus Miroshi
-_crz,André Henrique
+_cro,André Henrique
 7bg5,Davinson Sánchez
 e724,Juan
 jnnk,Tanguy Zoukrou
@@ -78,12 +78,12 @@ c2zp,Oğuz Aydın
 4n4r,İrfan Can Kahveci
 l1ns,Arda Usluoğlu
 lrnn,Ahmed Abdullahi
-_cs0,Z. Jules
+_crp,Z. Jules
 6mgh,Zak Jules
 enp3,Emmanuel Agbadou
 7nui,Dušan Vlahović
 e44j,Mohamed Diomandé
-_cs1,A. Borza
+_crq,A. Borza
 mfy5,Ilhan Fakili
 h7mx,Ermin Mahmic
 7bm7,Cengiz Ünder
@@ -98,15 +98,15 @@ a8ru,Rıdvan Yılmaz
 9qqv,Orkun Kökçü
 72ud,Guram Giorbelidze
 5ujb,Paul Onuachu
-_cs2,A. Simsir
+_crr,A. Simsir
 mz69,Wagner Pina
-_cs3,M. Salah
+_crs,M. Salah
 jww2,Franculino
 7zl5,Florian Ayé
 7b4r,Güven Yalçın
 k912,Marcus Rafferty
-_cs4,M. Khalil
-_cs5,J. Ramirez
+_crt,M. Khalil
+_cru,J. Ramirez
 fiia,Andrei Borza
 a0w8,Youssoufa Moukoko
 9z9i,Halil Dervişoğlu
@@ -117,14 +117,14 @@ bdz8,Emirhan Topçu
 dp8u,Hyeon-gyu Oh
 iowg,Yakup Kırtay
 a4vd,Logi Tómasson
-_cs6,M. Diomande
+_crv,M. Diomande
 5iwp,Gökhan Sazdağı
-_cs7,Rajmund Tóth
+_crw,Rajmund Tóth
 5j33,Diogo Gonçalves
 dohp,Rhaldney
 7fo2,Alexis Antunes
 63t8,Paolo Fernandes
-_cs8,Bikoue
+_crx,Bikoue
 9nct,Gaius Makouta
 61ng,Ianis Hagi
 mipx,Iustin Doicaru
@@ -132,9 +132,9 @@ mipx,Iustin Doicaru
 49sk,Abdülkerim Bardakcı
 ffry,Aleksey Batrakov
 440l,Dimitrios Goutas
-_cs9,E. Mendes
+_cry,E. Mendes
 e23i,Emin Bayram
-_csa,E. Krasniqi
+_crz,E. Krasniqi
 5tum,Mbaye Diagne
 7dvk,Rayan Raveloson
 8d7v,Mustafa Eskihellaç
@@ -162,17 +162,17 @@ l4o1,Chibuike Nwaiwu
 b556,Markus Karlsbakk
 6x4p,İrfan Can Eğribayat
 1ms0,Mustafa Yumlu
-_csb,D. Saba
+_cs0,D. Saba
 1prv,Serdar Dursun
 91rv,Umut Güneş
 a8s2,Ali Yavuz Kol
 myym,Adem Arous
 d96h,Tanguy Coulibaly
-_cdw,J. Rak-Sakyi
+_cdl,J. Rak-Sakyi
 2p42,Kerem Demirbay
 9o9l,Rigoberto Rivas
 780e,Makana Baku
-_csc,F. Aye
+_cs1,F. Aye
 fx03,Enes Keskin
 ikch,Amar Gerxhaliu
 3ncv,Orhan Ovacıklı
@@ -186,8 +186,8 @@ b1af,Aral Şimşir
 7nl8,Rafael Leão
 9a8t,Tino Anjorin
 6v0t,Çağlar Söyüncü
-_csd,Ibrahim Diabate
-_cse,G. Kerk
+_cs2,Ibrahim Diabate
+_cs3,G. Kerk
 2aki,Stefan Savic
 cr3j,Mohamed Bayo
 pl4y,Saba Kharebashvili
@@ -196,7 +196,7 @@ b5v3,Ousseynou Ba
 9wjq,Elayis Tavsan
 mv88,Jaurès Assoumou
 d0a5,Ermal Krasniqi
-_csf,R. Lutin
+_cs4,R. Lutin
 7ane,Abdelhamid Sabiri
 _6y5,Pedro Mendes
 7njx,Alban Lafont
@@ -208,7 +208,7 @@ dwln,Wilfried Singo
 5w2f,Wilfred Ndidi
 68pi,Jean-Luc Dompé
 f03w,Enis Destan
-_csg,E. Poku
+_cs5,E. Poku
 c8tf,Hrvoje Smolcic
 ef4z,Bertuğ Yıldırım
 8lvo,Michal Karbownik
@@ -220,18 +220,18 @@ c4xr,Yusuf Barası
 ff4i,David Da Costa
 msfw,Deniz Gül
 ee7b,Dorgeles Nene
-_csh,Emir Bars
+_cs6,Emir Bars
 c91z,Fabio Miretti
 58zw,Salih Özcan
 kazk,Kassoum Ouattara
-_csi,Ali Habesoglu
+_cs7,Ali Habesoglu
 js24,Thiemoko Diarra
 3x3q,Fidan Aliti
 d7zy,Eren Elmalı
 txmb,Renato Nhaga
 5hj4,Marko Jevtovic
 dvu3,Malcom Bokele
-_csj,Tayyib Talha Sanuc
+_cs8,Tayyib Talha Sanuc
 aeoe,Sontje Hansen
 fclf,Iván Cédric
 8e4j,Melih İbrahimoğlu

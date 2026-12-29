@@ -175,7 +175,7 @@ a1cd,Marcos Antônio
 86q3,Mike Tresor
 2zk4,Bruma
 6xxi,Mauro Júnior
-1aql,
+1aql,Yann Mvila
 48gy,Rúben Semedo
 22hh,Youssef El Arabi
 7tbe,Danilo Arboleda
@@ -444,7 +444,7 @@ cfoj,Jamal Musiala
 7x8q,Joakim Mæhle
 1goy,Neymar
 9p4t,Junior Adamu
-4tob,
+4tob,N'Golo Kanté
 7nui,Dušan Vlahović
 34ff,Danilo
 chzp,Anthony Elanga

@@ -158,7 +158,7 @@ cwl5,Antony
 5jr2,Tosin Adarabioyo
 14pt,Willian
 4v4t,Harrison Reed
-c0mu,
+c0mu,Lewis O'Brien
 dku2,Jordan Zemura
 7lfe,Rodrigo Bentancur
 4czo,Jack Grealish
@@ -342,7 +342,7 @@ g05j,Kamaldeen Sulemana
 6v0t,Çağlar Söyüncü
 asvn,Noni Madueke
 3sxw,Nathan Aké
-4tob,
+4tob,N'Golo Kanté
 9xpv,Benoît Badiashile
 d05a,Toti
 2n4b,Tom Cairney

@@ -9,7 +9,7 @@ ah1,Simon Francis
 147r,Patrick van Aanholt
 34n8,Wilfried Zaha
 a8n2,Aaron Wan-Bissaka
-4tob,
+4tob,N'Golo Kanté
 14pt,Willian
 26pt,Jorginho
 1eda,Pedro
@@ -198,7 +198,7 @@ zht,Moussa Sissoko
 6rx9,Ben Chilwell
 36bd,Lewis Dunk
 1grq,Séamus Coleman
-_b1d,Ki Sung-Yeung
+_b1b,Ki Sung-Yeung
 7bxc,Grady Diangana
 2bw5,Chris Wood
 2qxx,Robbie Brady
@@ -286,7 +286,7 @@ elz,Samir Nasri
 7pv,Wes Morgan
 rfw,Fernando Llorente
 5c86,Harry Winks
-4mf3,
+4mf3,Georges Kevin Nkoudou
 34ff,Danilo
 2orl,Nathaniel Méndez-Laing
 2wbx,Kenneth Zohore

@@ -23,16 +23,16 @@ ez0g,Cheick Condé
 g0bi,Mohamed Amoura
 79gw,Ifeanyi Mathew
 hf1q,Rareș Ilie
-_bkh,K. Sene
+_bke,K. Sene
 8v11,Giotto Morandi
 91hb,Matteo Di Giusto
 f3zs,Finn van Breemen
 7tpw,Dan Ndoye
 5ofw,Jean-Kévin Augustin
 5ryu,Basil Stillhart
-_bke,Sergio López
+_bkb,Sergio López
 f63z,Lars Villiger
-_br6,M. Meyer
+_br3,M. Meyer
 h8vs,Elies Mahmoud
 d19o,Ardon Jashari
 4tnj,Jean-Pierre Nsame
@@ -41,7 +41,7 @@ dylc,Brian Beyer
 8g70,Filip Ugrinic
 2jvx,Loris Benito
 hnfl,Evans Maurin
-_by8,J. Kury
+_by5,J. Kury
 6pdf,Silvere Ganvoula
 6n6h,Samuel Ballet
 avkg,Alexandre Jankewitz
@@ -67,7 +67,7 @@ czw5,Nikolaj Möller
 bkih,Bradley Fink
 44nj,Aldin Turkes
 aqdy,Randy Schneider
-_bkd,Adrián Guerrero
+_bka,Adrián Guerrero
 9y66,Lindrit Kamberi
 devs,Kaly Sène
 chur,Andrin Hunziker
@@ -84,7 +84,7 @@ fe61,Kevin Carlos
 cavq,Aimen Mahious
 1mon,Ronny Rodelin
 6ym4,Timothé Cognat
-_by9,Mihael Klepač
+_by6,Mihael Klepač
 bt1q,Haithem Loucif
 8t12,Adrian Gantenbein
 _8yr,Stjepan Kukuruzović
@@ -96,7 +96,7 @@ g1fq,Sofyan Chader
 7c2b,Brighton Labeau
 avka,Ricardo Alves
 hko2,Florian Danho
-_brb,M. Qarri
+_br8,M. Qarri
 deeu,Adrian Leon Barisic
 h9oy,Renato Veiga
 jati,Gabriel Sigua
@@ -117,7 +117,7 @@ h6my,Yanis Cimignani
 9f07,Bendegúz Bolla
 asdb,Teddy Okou
 8oxs,Maurice Malone
-_bya,D. Jovanovic
+_by7,D. Jovanovic
 8lti,Liziero
 b133,Mauro Rodrigues
 avkl,Bledian Krasniqi
@@ -144,13 +144,13 @@ be2t,Armstrong Oko-Flex
 5hbl,Awer Mabil
 1edm,Pascal Schürpf
 3a4z,Dorian Babunski
-_byb,A. Mabil
+_by8,A. Mabil
 avjz,Lewin Blum
 53mq,Chris Kablan
-_byc,S. Kalu
+_by9,S. Kalu
 7fo2,Alexis Antunes
 9377,Samuel Kalu
-_byd,E. Mahmoud
+_bya,E. Mahmoud
 449y,Pius Dorn
 3xfz,Boris Céspedes
 cf43,Albian Hajdari
@@ -177,27 +177,27 @@ e0t6,Anton Kade
 67s0,Jérémy Guillemenot
 9v7f,Giovani Bamba
 esli,Francis Momoh
-_bye,F. De Carvalho
-_byf,F. Hoxha
+_byb,F. De Carvalho
+_byc,F. Hoxha
 2wfk,Denis Simani
 8r5i,Asumah Abubakar
 8d20,Kreshnik Hajrizi
 53do,Boris Babic
 3xg0,Olivier Custodio
 9w63,Théo Ndicka Matam
-_brc,F. Danho
+_br9,F. Danho
 dh1p,Jonathan Dubasin
 f0hr,Roméo Beney
 75ai,Jozo Stanic
 cc56,Thibault Klidjé
-_bcq,A. Abubakar
+_bcn,A. Abubakar
 bgbr,Mohamed Tijani
 7l26,Keigo Tsunemoto
 ifmc,Ayman El Wafi
 bgbc,Donat Rrudhani
 z62,Giovanni Kyeremateng
 avgr,Mischa Eberhard
-_byg,M. Abdallah
+_byd,M. Abdallah
 7bxr,Silvan Sidler
 43r2,Benjamin Kololli
 6bgx,Souleymane Diaby
@@ -209,14 +209,14 @@ ap6k,Adrian Durrer
 ili2,Noah Persson
 chvy,Loïc Lüthi
 eb0h,Leon Avdullahu
-_bkl,Trae Coyle
+_bki,Trae Coyle
 67so,Dario Ulrich
 f06m,Joel Mvuka
 3l4e,Adrian Grbic
-_byh,G. Lekaj
+_bye,G. Lekaj
 5udc,Morgan Poaty
 em9c,Marley Aké
-_byi,Kevin
+_byf,Kevin
 k88j,Jovan Milosevic
 c2hm,Boubacar Fofana
 i5rn,Juan Carlos Gauto

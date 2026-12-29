@@ -225,7 +225,7 @@ cba7,Kristoffer Askildsen
 5h3u,Aleksey Miranchuk
 1dzt,Leonardo Pavoletti
 7o88,Raoul Bellanova
-1715,
+1715,Danilo D'Ambrosio
 v75,Alexis Sánchez
 9uo7,Matteo Lovato
 76cz,Toma Bašić
@@ -249,7 +249,7 @@ bqtt,Fabiano Parisi
 8sha,Rodrigo Becão
 8ltj,Rogério
 48da,Mattia Caldara
-7lry,
+7lry,M'Bala Nzola
 3yny,Alfred Duncan
 55cr,Lorenzo Venuti
 17j4,Dries Mertens

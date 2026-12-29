@@ -108,7 +108,7 @@ rf5,Felipe Melo
 cb4,Júlio Baptista
 2h3,Thierry Henry
 xz2,Emilio Viqueira
-2np,
+2np,Andres Nicolas Dalessandro
 642,Sergio García
 qo4,Xisco
 jpx,Sergio Ramos
@@ -184,7 +184,7 @@ mia,Javier Camuñas
 lcz,Jesús Vázquez
 ffr,Pablo Zabaleta
 31u,Aldo Duscher
-3a9,
+3a9,Samuel Etoo
 2g8,Eidur Gudjohnsen
 4qu,Fabricio Coloccini
 59y,Henok Goitom

@@ -51,7 +51,7 @@ _6ea,Olivier Thomert
 43w,Brahim Hemdani
 49n,Noé Pamarot
 3of,Mauricio Pochettino
-49c,
+49c,Shiva Nzigou
 _34u,Daniel Moreira
 _36,Florian Maurice
 _3iw,Pauleta
@@ -197,7 +197,7 @@ _547,Cyril Chapuis
 _1cw,Wilson Oruma
 38r,Harlington Shereni
 46i,Jean-Alain Boumsong
-547,
+547,Modeste Mbami
 _2le,Tony Vairelles
 1sq6,Fernandão
 4bw,Václav Drobný

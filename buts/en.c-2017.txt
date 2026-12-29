@@ -155,7 +155,7 @@ _av5,T. Murphy
 9mb1,Nick Freeman
 14ra,Craig Mackail-Smith
 4gda,Marcus Carver
-1izf,
+1izf,Joshua Adam Okeefe
 408c,Devante Cole
 5hbn,Wes Burns
 7fks,Jack Sowerby
@@ -185,7 +185,7 @@ ceq,Richard Duffy
 bys0,Z. Mceachran
 9pe1,Tyler Denton
 8xgu,Jordan Green
-2009,
+2009,Luke Oneill
 xf2,Danny Grainger
 1g03,Magnus Okuonghae
 1816,Kieran Agard
@@ -295,7 +295,7 @@ usk,Rudy Gestede
 1czq,Étienne Capoue
 52vp,Brad Potts
 te3,Adam Hammill
-36wc,
+36wc,Aiden Obrien
 491y,Jed Wallace
 782u,Ben Thompson
 6jju,Fred Onyedinma
@@ -303,7 +303,7 @@ te3,Adam Hammill
 7a6r,Marcus Barnes
 67n8,Josh Harrop
 5y9t,Alan Browne
-62bf,
+62bf,Luke O'Nien
 _av8,M. Bean
 3tgb,Daryl Horgan
 2shh,Billy Bodin
@@ -434,7 +434,7 @@ rfw,Fernando Llorente
 ava,Ashley Young
 1hq9,Christian Eriksen
 2qxr,Álvaro Morata
-4tob,
+4tob,N'Golo Kanté
 3lh3,Pierre-Emile Højbjerg
 2f6k,Cédric Soares
 2m95,Paul Pogba

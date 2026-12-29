@@ -64,9 +64,9 @@ zmx,Dalibor Veselinović
 e7k,Aloys Nong
 eaa,Giuseppe Rossini
 c6u,César Arzo
-3cr4,
+3cr4,Kristof Dhaene
 1x3t,Marcão
-t7l,
+t7l,Ernest Nfor
 a35,Mohamed Messoudi
 48nw,Derick Ogbu
 ewg,Davy De fauw
@@ -113,7 +113,7 @@ xzw,Vusumuzi Nyoni
 1cf1,Evariste Ngolok
 oat,Rubin Okotie
 _4m9,Adnan Čustović
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 12qh,Christian Benteke
 14p6,Nill De Pauw
 40v4,Ayanda Patosi

@@ -15,7 +15,7 @@ hyv,Nacho
 k3z,Juan Arango
 c6v,Santi Cazorla
 _6kz,Fernando Baiano
-3a9,
+3a9,Samuel Etoo
 llv,Lionel Messi
 5ts,Gustavo López
 2g8,Eidur Gudjohnsen
@@ -233,7 +233,7 @@ _72g,Oriol
 61q,Josico
 z0n,Adrián López
 2gh,Robert Pirès
-2np,
+2np,Andres Nicolas Dalessandro
 119i,Bolaño
 _7qf,Murillo
 _7qg,Fabiano Eller

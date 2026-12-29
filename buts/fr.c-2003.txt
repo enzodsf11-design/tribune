@@ -63,8 +63,8 @@ _6s2,Daniel Manelli
 _6s3,Edward Dixon
 312,Marama Vahirua
 _6ks,Pascal Delhommeau
-49c,
-so4,
+49c,Shiva Nzigou
+so4,David Amadou Mbodji
 vkw,Kamel Ghilas
 310,Didier Drogba
 _6fy,Juan Pablo Sorín

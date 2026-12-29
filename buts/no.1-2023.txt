@@ -69,14 +69,14 @@ vw7,Ruben Yttergård Jenssen
 2lt5,Mushaga Bakenga
 5oi8,Jens Martin Gammelby
 bawd,Aleksander Damnjanovic Nilsson
-_bhu,Keanin Ayer Boya
+_bhr,Keanin Ayer Boya
 7yxk,David Brekalo
 7wst,Erlend Segberg
 e66u,Seedy Jatta
 7xfb,Filip Ottosson
 ik9u,Danilo Al-Saed
 6unh,Petter Strand
-_bht,Franklin Nyenetue
+_bhq,Franklin Nyenetue
 7ilm,Ole Erik Midtskogen
 6q67,Mikael Ingebrigtsen
 79iz,Sondre Bjørshol
@@ -99,11 +99,11 @@ jele,Håkon Røsten
 jji1,Magnus Holte
 9duk,Sander Kartum
 8ssd,Niklas Castro
-_bxv,Anders Kristiansen
+_bxs,Anders Kristiansen
 3xno,Herman Stengel
 3y50,Eirik Ulland Andersen
 7cpk,Magnus Grødem
-8jzx,
+8jzx,Nick D'Agostino
 jlyu,Henrik Meister
 6mqu,Frederik Børsting
 7ve2,Felix Horn Myhre
@@ -114,7 +114,7 @@ _a82,Steffen Skålevik
 98jl,Rasmus Wiedesheim-Paul
 7end,Carlo Holse
 ar25,Leo Cornic
-_bsv,Eneo Bitri
+_bss,Eneo Bitri
 7vd8,Christian Borchgrevink
 3v0n,Sivert Heltne Nilsen
 _99f,Simen Wangberg
@@ -138,7 +138,7 @@ asbc,Sakarias Opsahl
 8b6m,Oliver Kjaergaard
 99vd,Sander Christiansen
 1kkr,Jo Inge Berget
-_bq6,Kaloyan Kostadinov
+_bq3,Kaloyan Kostadinov
 2rpw,Torgeir Børven
 3i9m,Yann-Erik de Lanlay
 7ms7,Samuel Adegbenro
@@ -164,7 +164,7 @@ cge0,Sondre Auklend
 92c4,Niklas Vesterlund
 8eoj,Martin Ove Roseth
 1u23,Mathis Bolly
-_b3g,Amidou Diop
+_b3e,Amidou Diop
 ba55,Moses Ebiye
 96l8,Peter Therkildsen
 7enk,Julius Eskesen
@@ -225,8 +225,8 @@ ed26,Syver Aas
 9r4s,Emil Kornvig
 jd1b,Marius Broholm
 ar7e,Johannes Nuñez
-_bxw,Pape Gueye
-_bq7,Vá
+_bxt,Pape Gueye
+_bq4,Vá
 9yd8,Brynjólfur Willumsson
 bmke,Peter Christiansen
 lhdt,Sondre Ørjasæter

@@ -234,7 +234,7 @@ f72,Dusan Basta
 e4d,Maicon
 4js,David Pizarro
 gky,Mounir El Hamdaoui
-1715,
+1715,Danilo D'Ambrosio
 1i63,Zé Eduardo
 y9w,Ștefan Radu
 nlk,Juan Manuel Vargas
@@ -294,10 +294,10 @@ hwd,Alessandro Diamanti
 3iay,Franco Signorelli
 36jr,Mohamed Salah
 d8z,Alessandro Agostini
-3dj1,
+3dj1,M'Baye Niang
 4xw8,Diego Laxalt
 1wbi,Rubén Botta
-3a9,
+3a9,Samuel Etoo
 gsc,Giulio Migliaccio
 fvu,Urby Emanuelson
 f07,Giampaolo Pazzini
@@ -342,7 +342,7 @@ lgf,Daniele Padelli
 34bx,Afriyie Acquah
 3yny,Alfred Duncan
 1tam,Sinisa Andjelkovic
-24kg,
+24kg,Marco D'Alessandro
 10nt,Mato Jajalo
 3cuh,Marcelo Brozović
 nr2,Santiago Gentiletti

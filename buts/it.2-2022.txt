@@ -9,9 +9,9 @@ bh65,Valentin Mihăilă
 5nsk,Gastón Pereiro
 6syy,Marko Rog
 41qx,Matteo Luigi Brunori
-_b8g,S. Elia
+_b8d,S. Elia
 1run,Gaetano Masucci
-_b8d,A. De Vitis
+_b8a,A. De Vitis
 5mk9,Enrico Baldini
 3lgx,Simone Branca
 40ej,Hjörtur Hermannsson
@@ -41,7 +41,7 @@ _8qr,J. Ménez
 9bav,Michele Collocolo
 7agn,Andrea Favilli
 8878,Nicola Valente
-_bt6,R. Floriano
+_bt3,R. Floriano
 4l0e,Cedric Gondo
 8j4f,Fabio Maistro
 3i8m,Alessio Vita
@@ -93,7 +93,7 @@ bg3o,Niccolò Pierozzi
 3l7y,Mattia Maita
 3c7u,Luca Strizzolo
 4svg,Tiago Casasola
-3fou,
+3fou,Andrea Derrico
 6rpo,Mirko Antonucci
 8ga8,Massimo Bertagnoli
 b8ng,Nicolas Galazzi
@@ -129,7 +129,7 @@ a4bl,Mamadou Coulibaly
 agf0,Simone Panada
 5zwv,Stefano Moreo
 5lfk,Giacomo Ricci
-_bbx,G. Beretta
+_bbu,G. Beretta
 3rn0,Andrea Magrassi
 54e9,Gabriele Moncini
 63lo,Mattia Finotto
@@ -144,7 +144,7 @@ _bbx,G. Beretta
 55vl,Arturo Calabresi
 bunf,Alessio Buttaro
 55si,Riccardo Gagliolo
-_b2o,G. Gori
+_b2m,G. Gori
 4cmb,Gennaro Tutino
 d6c6,Drissa Camara
 7fo7,Christopher Lungoyi
@@ -169,7 +169,7 @@ z0t,Samuel Di Carmine
 48d8,Davide Agazzi
 3rxw,Nicola Falasco
 1spx,Diego Farias
-_bt7,C. Ciano
+_bt4,C. Ciano
 54hn,Pietro Ceccaroni
 48ue,Federico Ricci
 72uo,Fabio Gerli
@@ -194,7 +194,7 @@ a6tu,Matteo Tramoni
 48l3,Alberto Cerri
 4ugd,Lorenco Simic
 1h4w,Kevin Strootman
-_bt8,K. Butić
+_bt5,K. Butić
 55sz,Filippo De Col
 zjg,Federico Melchiorri
 7603,Marcos Curado
@@ -303,9 +303,9 @@ bjty,Sebastiano Esposito
 we6,Radja Nainggolan
 2zhn,Raffaele Pucino
 aget,Christian Dalle Mura
-_bhf,S. Santoro
+_bhc,S. Santoro
 6vqh,Edoardo Soleri
-_bbj,M. Gargiulo
+_bbg,M. Gargiulo
 a06q,Adrián Bernabé
 4nc8,Francesco Zampano
 6o85,Alessandro Gabrielloni
@@ -320,17 +320,17 @@ yle,Andrea Poli
 8q8x,Luca Zanimacchia
 fiq2,Luca Lipani
 9gqz,Michael Venturi
-73jz,
+73jz,Tommaso Dorazio
 3i7y,Salvatore Molina
 ack4,David Strelec
 exgm,Salim Diakité
 l70e,Moustapha Cissé
-_bt9,I. Delić
+_bt6,I. Delić
 _alr,N. Siega
 78nn,Francesco Gelli
-_bta,S. Giovane
+_bt7,S. Giovane
 a3fg,Luis Binks
-_btb,I. Fetfatzidis
+_bt8,I. Fetfatzidis
 907x,Tom van de Looi
 4a0x,Tommy Maistrello
 6a98,Dario Saric
@@ -364,12 +364,12 @@ c57b,Mikael Egill Ellertsson
 91k7,Adrian Rus
 7s2t,Marco Varnier
 91fs,Alessandro Cortinovis
-_bbh,S. Pettinari
+_bbe,S. Pettinari
 383i,Alessandro Salvi
 8ff8,Nermin Karić
 zx4,Kamil Glik
 y20,Domenico Criscito
-_btc,M. Huard
+_bt9,M. Huard
 1g6v,Andrey Galabinov
 2qlz,Fabrizio Paghera
 j71o,Alessandro Selvini

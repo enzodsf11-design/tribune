@@ -11,7 +11,7 @@ we6,Radja Nainggolan
 ctz,Ignazio Abate
 3lf3,Andrea Belotti
 gyc,Cristian Molinaro
-3dj1,
+3dj1,M'Baye Niang
 2w2r,Daniele Baselli
 pwj,Lorenzo De Silvestri
 29f5,Ciro Immobile
@@ -229,7 +229,7 @@ v5g,Borja Valero
 1spx,Diego Farias
 18h7,Marcello Gazzola
 yi4,Claudio Marchisio
-24kg,
+24kg,Marco D'Alessandro
 4ewi,Mario Pasalić
 kew,Mauro Zárate
 ffn,Matías Silvestre
@@ -246,7 +246,7 @@ ffn,Matías Silvestre
 65et,Adam Masina
 5h4,Daniele Gastaldello
 48v8,Federico Dimarco
-1715,
+1715,Danilo D'Ambrosio
 nyz,Jonathan de Guzmán
 nt1,Mariano Izco
 416l,Sebastián Cristóforo

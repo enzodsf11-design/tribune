@@ -62,7 +62,7 @@ _q,Christophe Cocard
 _2m0,Gheorghe Mihali
 _1dg,Laurent Casanova
 _2m9,Franck Jurietti
-324,
+324,Bruno Ngotty
 _2j,Paul Le Guen
 _1dr,Sylvain Wiltord
 _45,Jean-Michel Ferri

@@ -17,7 +17,7 @@ azro,Panutche Camara
 2qwy,Billy Clifford
 aacz,Alfie May
 52vn,Dominic Poleon
-9mgs,
+9mgs,Warren O'Hora
 5oa4,Rodney Kongolo
 4czf,Alexander Jones
 7g1p,Ben Whiteman
@@ -69,7 +69,7 @@ ahw,Paul Robinson
 3xf7,Jordan Graham
 13hc,Jens Hegeler
 1cby,Nathan Baker
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 1q2b,Korey Smith
 6aip,Josh Brownhill
 _aso,Freddie Hinds
@@ -228,7 +228,7 @@ _at2,A. Popa
 3lw1,Ahmed Musa
 1czq,Étienne Capoue
 4fqe,Will Hughes
-32z,
+32z,Gary Oneil
 3znu,Bobby De Cordova-Reid
 aagk,Lloyd Kelly
 5eat,Niclas Eliasson

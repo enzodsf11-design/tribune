@@ -30,7 +30,7 @@ eaya,Kristian Strømland Lien
 thqw,Charlie Rosenqvist
 c5d3,Achraf Dari
 2b18,Daniel Sundgren
-_clc,Sebastian Ohlsson
+_cl1,Sebastian Ohlsson
 k912,Marcus Rafferty
 4x8f,Bersant Celina
 c7j4,Mads Hansen
@@ -72,7 +72,7 @@ c7jq,David Kruse
 nih3,Philip Bonde
 4uh2,Oliver Berg
 ayy4,Anthony Olusanya
-_cld,Gideon Yaw
+_cl2,Gideon Yaw
 1mkd,Tobias Sana
 ar0g,Villiam Granath
 ep21,Silas Andersen
@@ -82,7 +82,7 @@ t8mb,Odera Samuel Adindu
 eqkm,Elliot Stroud
 fomz,Taha Ali
 ihnu,Samuel Salter
-_cle,Joackim Åberg
+_cl3,Joackim Åberg
 cdug,Oscar Pettersson
 7enr,Jeppe Okkels
 81nj,Joel Asoro

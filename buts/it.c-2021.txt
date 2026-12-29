@@ -4,7 +4,7 @@ xc6,Massimiliano Carlini
 1rrs,Mirko Carretta
 3bmk,Simone Corazza
 75z9,Francesco Orlando
-7dar,
+7dar,Santo Dangelo
 4og2,César Falletti
 7nui,Dušan Vlahović
 af0v,Nico Gonzalez
@@ -15,7 +15,7 @@ af0v,Nico Gonzalez
 2eni,Roberto Pereyra
 936y,Nahuel Molina
 5hc0,Samir Caetano
-73jz,
+73jz,Tommaso Dorazio
 2k3t,Federico Dionisi
 35dl,Francesco Lisi
 y20,Domenico Criscito

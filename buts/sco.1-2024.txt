@@ -1,7 +1,7 @@
 an80,Reo Hatate
 7rr6,Greg Taylor
 9f49,Liam Scales
-8pre,
+8pre,Matt O'Riley
 779o,Nicolas Kühn
 aho7,Kyogo Furuhashi
 8bij,Anthony Ralston
@@ -55,7 +55,7 @@ fqoo,Luca Stephenson
 i9ee,Jack Sanders
 2kna,Paul McGinn
 jtmh,Lennon Miller
-3zs1,
+3zs1,Stephen O'Donnell
 99n5,Yutaro Oda
 4u6o,Lawrence Shankland
 dbg5,Tom Sparrow
@@ -81,7 +81,7 @@ fnda,Mykola Kukharevych
 aztu,Jack MacKenzie
 1ygj,Marley Watkins
 4tsk,Danny Armstrong
-51xg,
+51xg,Mark O'Hara
 90o9,Jonah Ayunga
 7rl7,Akil Wright
 cbcr,Noah Chilvers
@@ -119,7 +119,7 @@ abbw,Ester Sokler
 1pzn,Graham Carey
 a2r4,Sam Dalby
 7dvw,Glenn Middleton
-9mgs,
+9mgs,Warren O'Hora
 cxy0,Lewis Miller
 47my,Dwight Gayle
 3ejk,Jordan Obita

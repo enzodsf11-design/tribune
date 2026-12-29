@@ -13,7 +13,7 @@ fsf,Corentin Jean
 _a3i,C. Zéoula
 645n,Baptiste Santamaria
 ih6,Jean-Michel Lesage
-61my,
+61my,Cheikh Tidiane Ndoye
 yx2,Youssef Adnane
 4xn1,Christian Kouakou
 277v,Wilfried Louisy-Daniel
@@ -50,7 +50,7 @@ _9xh,M. Sao
 4955,Kévin Mayi
 27im,Louis Poggi
 49d,Grégory Pujol
-3diz,
+3diz,Quentin Ngakoutou
 52yt,Famara Diédhiou
 2q44,Téji Savanier
 2dog,Florin Bérenguer
@@ -137,7 +137,7 @@ q5u,Alexandre Bonnet
 4mfa,Rémi Walter
 3nvz,Simon Falette
 2pnc,Loïs Diony
-4w9e,
+4w9e,Michael Jordan Nkololo
 3fw7,Thibault Moulin
 2prr,Kévin Malcuit
 4emr,Opa Nguette
@@ -150,7 +150,7 @@ y9x,Cédric Avinel
 5eyd,Arnold Garita
 185c,Ismaël Traoré
 1wu7,Grenddy Perozo
-3dj1,
+3dj1,M'Baye Niang
 3qhs,Rémy Dugimont
 5wgx,Karim Azamoum
 2cul,Pierre Gibaud
@@ -171,7 +171,7 @@ _9xv,M. Mimoun
 606q,Claude Gonçalves
 noq,Jonathan Martins Pereira
 42u,Gaël Givet
-3jl3,
+3jl3,Ali Mmadi
 2yfe,Zakaria Diallo
 2vy0,Billy Ketkeophomphone
 _9xf,I. Seck
@@ -253,7 +253,7 @@ _a45,Augusto
 eep,Joan Hartock
 4c2u,Flavien Tait
 _a46,S. Fortès
-2pxo,
+2pxo,Guy Ngosso
 5l8m,Isaac Mbenza
 _a47,H. Boumous
 3el0,Jonathan Nanizayamo

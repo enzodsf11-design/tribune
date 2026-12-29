@@ -14,7 +14,7 @@ r2z,Steven Fletcher
 2o4h,Jordan White
 46y4,Jack Baldwin
 8ne8,Stephen Welsh
-8pre,
+8pre,Matt O'Riley
 72hg,Jota
 7esg,David Turnbull
 3fdi,Kevin van Veen
@@ -93,7 +93,7 @@ j3cz,William Akio
 5yc6,Chris Cadden
 fnda,Mykola Kukharevych
 bx1i,Nathaniel Atkinson
-51xg,
+51xg,Mark O'Hara
 ywc,Ryan Flynn
 86ts,Bruce Anderson
 2k9i,Joe Shaughnessy

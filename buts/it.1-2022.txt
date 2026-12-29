@@ -34,7 +34,7 @@ pwj,Lorenzo De Silvestri
 6lvb,Rolando Mandragora
 8asi,Szymon Żurkowski
 49qo,Bryan Cristante
-7lry,
+7lry,M'Bala Nzola
 5ivr,Simone Bastoni
 yyw,Ángel Di María
 1pp4,Alex Sandro
@@ -195,7 +195,7 @@ ck5a,Carlos Augusto
 82iq,Mathías Olivera
 6y7u,Fabio Depaoli
 32ys,Matías Vecino
-fjlm,
+fjlm,Luca Dandrea
 34ff,Danilo
 44n2,Nicolas Haas
 9c5c,Joshua Zirkzee
@@ -296,7 +296,7 @@ bsgs,Nicola Zalewski
 7o9c,Cyril Ngonge
 5ht5,Daniele Verde
 1wfg,Giulio Donati
-1715,
+1715,Danilo D'Ambrosio
 996r,Ola Solbakken
 c7cb,Valentin Gendrey
 524p,Alexis Blin

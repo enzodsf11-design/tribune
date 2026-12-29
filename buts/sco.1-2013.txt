@@ -171,7 +171,7 @@ hg1,Scott Boyd
 47wl,Christie Elliott
 2ka,Ben Williams
 44j8,Alex Harris
-3zs1,
+3zs1,Stephen O'Donnell
 2sab,Dale Carrick
 3mud,Sam Nicholson
 2sad,Billy King
@@ -180,7 +180,7 @@ hg1,Scott Boyd
 t59,Adam Rooney
 9ul,Russell Anderson
 4jk5,Lee Ashcroft
-33dh,
+33dh,Yann Songoo
 44q6,Farid El Alagui
 48t9,Gary Fraser
 44jd,Sam Stanton
@@ -208,7 +208,7 @@ s8h,Steven Anderson
 2m94,Vitalijs Maksimenko
 1977,Shay Logan
 43it,Scott Brown
-2okm,
+2okm,Michael Francis Ohalloran
 4ip2,Ross Barbour
 2ljq,George Moncur
 20eg,Patrik Twardzik

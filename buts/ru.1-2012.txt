@@ -18,7 +18,7 @@ rx0,Anton Grigorjev
 bv9,Aleksandr Kerzhakov
 11gm,Roman Shirokov
 bl6,João Carlos
-3a9,
+3a9,Samuel Etoo
 me0,Christopher Samba
 1h8u,Lacina Traoré
 iik,Moubarak Boussoufa
@@ -258,7 +258,7 @@ wvy,Leandro
 2a9w,Dmitriy Polyanin
 178k,Luís Neto
 241b,Aslan Dudiev
-1aql,
+1aql,Yann Mvila
 2d4m,Jucilei
 2xuj,Sergey Bryzgalov
 1l14,Kanu

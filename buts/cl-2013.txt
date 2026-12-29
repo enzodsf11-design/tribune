@@ -239,7 +239,7 @@ qu8,Lasse Schöne
 6sm,Cesc Fàbregas
 v75,Alexis Sánchez
 15sq,Ramires
-3a9,
+3a9,Samuel Etoo
 10qn,Daniel Georgievski
 14pt,Willian
 2nz,Zlatan Ibrahimović
@@ -345,7 +345,7 @@ wq4,Jonny Evans
 q0a,Nani
 2mm,Ryan Giggs
 4cwk,Chancel Mbemba
-1v2q,
+1v2q,Mayele Fabrice Nsakala
 1lmj,Nemanja Matic
 179e,Enzo Pérez
 2dxs,Massimo Bruno

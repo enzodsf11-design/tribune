@@ -172,7 +172,7 @@ bpt,Lukas Podolski
 cge1,Bryan Fiabema
 7feb,Marek Mroz
 9h52,Erick Otieno
-_b47,C. Silva
+_b45,C. Silva
 9p64,Sergiy Krykun
 7jg4,Robert Dadok
 49jg,Märten Kuusk
@@ -200,7 +200,7 @@ d969,Filip Luberecki
 kiu7,Yosuke Furukawa
 1hn0,Krystian Getinger
 79mm,Patrik Hellebrand
-c1de,
+c1de,Louis D'Arrigo
 51zq,Pawel Stolarski
 58vs,Arkadiusz Najemski
 88y4,Mathieu Scalet
@@ -229,7 +229,7 @@ oi6n,Fabian Bzdyl
 5h5r,Mateusz Cholewiak
 3ajq,Rafał Janicki
 3vrj,Michal Szromnik
-_bqp,Y. Shikavka
+_bqm,Y. Shikavka
 ey64,Mariusz Fornalczyk
 ll8f,Wojciech Mońka
 3vqw,Sergi Samper

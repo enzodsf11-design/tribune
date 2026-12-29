@@ -80,7 +80,7 @@ mpc,Paulinho
 1h4v,Mauro Icardi
 1d0r,Kwadwo Asamoah
 7ov,Blerim Dzemaili
-1715,
+1715,Danilo D'Ambrosio
 d7t,Sulley Muntari
 mej,Ederson
 26uo,Luis Pedro Cavanda
@@ -112,7 +112,7 @@ pwj,Lorenzo De Silvestri
 rfw,Fernando Llorente
 1n9b,Miguel Britos
 bx8,Raúl Albiol
-3dj1,
+3dj1,M'Baye Niang
 gvo,Federico Balzaretti
 t9a,Matías Fernández
 ffi,Gonzalo Rodríguez

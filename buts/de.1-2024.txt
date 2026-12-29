@@ -224,7 +224,7 @@ gvdb,Lukas Ullrich
 ibqf,Farès Chaïbi
 8anb,Danilho Doekhi
 9qz3,András Schäfer
-_c7r,Jeong Wooyeong
+_c7i,Jeong Wooyeong
 3nxm,Raphaël Guerreiro
 7fcz,Danel Sinani
 2o2e,Matthias Ginter
@@ -232,7 +232,7 @@ jsnf,Max Moerstedt
 1rji,Stefan Bell
 2kr1,Michael Gregoritsch
 a0oa,Rocco Reitz
-_c7s,I. Sissoko
+_c7j,I. Sissoko
 at1z,Giovanni Reyna
 6y7q,Christoph Baumgartner
 4stb,Konrad Laimer

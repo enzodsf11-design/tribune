@@ -36,7 +36,7 @@ cgy,Milivoje Novakovic
 113,Steven Cherundolo
 nlt,Michael Bradley
 udu,Jozy Altidore
-3a9,
+3a9,Samuel Etoo
 cst,Pierre Webó
 qnx,Nicklas Bendtner
 3d5,Dennis Rommedahl

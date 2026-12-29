@@ -24,7 +24,7 @@ cx4c,Filip Bilbija
 b2wi,Laurin Curda
 9fsy,Maximilian Rohr
 hh3u,Felix Keidel
-_c5q,L. Ben Farhat
+_c5k,L. Ben Farhat
 2k9p,Marvin Wanitzek
 5t6n,Etienne Amenyido
 47v3,Joshua Mees
@@ -39,7 +39,7 @@ k16d,Reno Münz
 6ynn,Christoph Daferner
 9psc,Jakob Lemmer
 aij9,Mathias Olesen
-_ccy,C. Kammerknecht
+_cco,C. Kammerknecht
 jea6,Noel Aseko
 7b3l,Virgil Ghiță
 a4du,Mehmet Aydin
@@ -61,7 +61,7 @@ bd6i,Christian Conteh
 ewrg,Jean Hugonet
 fdll,Laurin Ulrich
 83gh,Martijn Kaars
-_c7s,I. Sissoko
+_c7j,I. Sissoko
 42tt,Gerrit Holtmann
 6bo4,Koji Miyoshi
 4xgn,Luca Schnellbacher
@@ -75,7 +75,7 @@ fzb5,Rafael Lubach
 69xo,Hasan Kuruçay
 566z,Finn Porath
 a851,Bryan Lasme
-_ccz,S. El-Faouzi
+_ccp,S. El-Faouzi
 kiu3,Hayate Matsuda
 nqdd,Ime Okon
 4mzq,Maurice Neubauer
@@ -89,7 +89,7 @@ e491,Roko Simic
 12de,Sebastian Jung
 4elk,Niklas Hauptmann
 7095,Christopher Lannert
-_bhz,L. Herrmann
+_bhw,L. Herrmann
 8puy,Konrad Faber
 m116,Jonas Therkelsen
 czon,Phil Harres
@@ -119,7 +119,7 @@ ex24,Noah Pesch
 531m,Marvin Mehlem
 dnfm,Lucas Copado
 dkry,Alexander Bernhardsson
-_cd0,A. Kapralik
+_ccq,A. Kapralik
 782a,Robin Heußer
 9aek,Matej Maglica
 4gmf,Dawid Kownacki
@@ -162,11 +162,11 @@ eieg,Danny Schmidt
 fgac,Mika Baur
 mor7,Kacper Koscierski
 6wui,Jan Elvedi
-_cd1,S. Risch
+_ccr,S. Risch
 cqu7,Marcel Beifus
 3ulv,Philipp Förster
-_cd2,J. Oehmichen
-_cd3,R. Pinto Pedrosa
+_ccs,J. Oehmichen
+_cct,R. Pinto Pedrosa
 jpnb,Vitalie Becker
 bbsz,Maximilian Großer
 9t6o,Mustapha Bundu
@@ -182,7 +182,7 @@ jxjr,Francis Onyeka
 6d2n,Steffen Tigges
 jt13,Mika Haas
 8xm1,Daniel Hanslik
-_cd4,E. Laghrissi
+_ccu,E. Laghrissi
 6cjg,Alexander Rossipal
 84iy,Lars Bünning
 4tn7,Carl Johansson
@@ -202,7 +202,7 @@ cita,Maximilian Breunig
 4cbw,Sven Köhler
 iyq2,Kjell Wätjen
 jw95,Sima Suso
-_cd5,O. Sillah
+_ccv,O. Sillah
 4jbr,Jannik Dehm
 melc,Artem Stepanov
 9nf1,Dominik Kother
@@ -225,14 +225,14 @@ gwd9,Zidan Sertdemir
 40a4,Sven Michel
 hpyj,Dariusz Stalmach
 7ecl,Luka Lochoshvili
-_c5k,A. Keller
-_cd6,N. Niehoff
+_c5e,A. Keller
+_byk,N. Niehoff
 f4rs,Marko Ivezic
 ja9g,Patrick Nkoa
 734b,Felix Götze
 ax8y,Tjark Scheller
 20eb,Steven Skrzybski
-_cd7,M. Muller
+_ccw,M. Muller
 3xt0,Paul Seguin
 7cx0,Stefano Russo
 5omx,Noah Loosli
@@ -244,7 +244,7 @@ eg05,Johan Gómez
 63bs,Paul Jaeckel
 oi0p,Piet Scobel
 aesz,Thomas Keller
-_cd8,J. Pauli
+_ccx,J. Pauli
 gv46,Leandro Morgalla
 kffz,Callum Marshall
 azc0,Lasse Rosenboom
@@ -257,7 +257,7 @@ k9yt,Elias Egouli
 35pb,Jeremy Dudziak
 hgti,Kofi Amoako
 lws,Edin Džeko
-_cd9,M. Wallentowitz
+_ccy,M. Wallentowitz
 h2d9,Mats Pannewig
 22bv,Mikkel Kirkeskov
 2b06,Jonas Meffert
@@ -267,7 +267,7 @@ no6a,Kennedy Okpala
 e9le,Satoshi Tanaka
 bbvv,Jonas Sterner
 c76b,Brynjar Ingi Bjarnason
-_cda,D. Arifi
+_ccz,D. Arifi
 8bjw,Sayfallah Ltaief
 9y56,Imad Rondic
 c7c9,Adil Aouchiche
@@ -290,7 +290,7 @@ h61o,Benjamin Boakye
 65lg,Dejan Ljubicic
 4lyw,Jordy de Wijs
 4g64,Amara Condé
-_byn,A. Opoku
+_byi,A. Opoku
 6a7l,Josip Brekalo
 7xeo,Jannis Heuer
 h7lh,Norman Bassette
@@ -313,20 +313,20 @@ cifr,Semir Telalovic
 75lv,Lubambo Musonda
 3zvx,Herbert Bockhorn
 5qyg,Marcus Mathisen
-dwse,
+dwse,Moussa Ndiaye
 efmg,Jovan Mijatović
 eiah,Fabio Di Michele Sanchez
 c72f,Umut Tohumcu
 84cj,Lino Tempelmann
 61v1,Timo Becker
-_cdb,I. Ugoh
+_cd0,I. Ugoh
 8umf,Immanuel Pherai
 em7m,Shin Yamada
 csk1,Florian Flick
 5gzi,Florian Kastenmeier
 jg81,Luca Raimund
 cqwb,Fabio Gruber
-_cdc,R. Adam
+_cd1,R. Adam
 8ekj,Simon Asta
 3g7o,Fabio Kaufmann
 13el,Stefan Kutschke
@@ -334,9 +334,9 @@ q0tn,Kennet Eichhorn
 c7e9,Tim Breithaupt
 evlg,Mattes Hansen
 6coq,Luca Itter
-_cdd,J. Fernandez
+_cd2,J. Fernandez
 4dfz,Matus Bero
-_cde,L. Parduzi
+_cd3,L. Parduzi
 
 20250801,219,229,0,16,,0,1;0,23,,2,3;1,89,,4,5
 20250802,239,237,0,5,,6,7;1,33,,8;0,45,,6;0,47,,6;0,56,,9,a

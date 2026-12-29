@@ -65,7 +65,7 @@ _5bt,Everaldo
 _6qn,Sven Arne Klein
 im,Martin Petrov
 z2,Miroslav Karhan
-2np,
+2np,Andres Nicolas Dalessandro
 _6qo,Mirko Hrgović
 _3do,Diego Klimowicz
 _42o,Ebbe Sand

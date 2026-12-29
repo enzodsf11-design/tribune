@@ -93,7 +93,7 @@ fyb,Jean-Philippe Caillet
 ul6,Bryan Ruiz
 yuh,Mbaye Leye
 a47,Stef Wils
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 1otg,Jaime Alfonso Ruiz
 vu5,Habib Habibou
 ihq,Jérémy Perbet
@@ -142,7 +142,7 @@ rt9,Nebojsa Pavlovic
 yti,Cédric Collet
 q52,Jimmy Mulisa
 of0,Cédric Bétrémieux
-t7l,
+t7l,Ernest Nfor
 a9p,Rachid Farssi
 9je,Mounir Diane
 mmc,Cyril Théréau

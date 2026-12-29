@@ -187,7 +187,7 @@ x8t,Tommaso Bianchi
 1896,Giuseppe Bellusci
 1sea,Mirco Antenucci
 9sw,Steven Whittaker
-32z,
+32z,Gary Oneil
 1sdi,Albert Adomah
 _9sh,D. Batth
 _a5d,J. Henry
@@ -226,7 +226,7 @@ tx4,Ishmael Miller
 _9yl,J. Williams
 1bxl,Odion Ighalo
 4gto,Lee Gregory
-36wc,
+36wc,Aiden Obrien
 neq,Kári Árnason
 ul6,Bryan Ruiz
 36hk,Lasse Vigen
@@ -410,7 +410,7 @@ be8,Kirk Broadfoot
 3t9v,Harry Maguire
 11vx,Gary Taylor-Fletcher
 12e3,Dale Stephens
-czo,
+czo,Christopher James Ogrady
 2lkc,Conor McAleny
 5c75,Lewis Cook
 125a,Chris Taylor

@@ -113,7 +113,7 @@ izi,Bostjan Cesar
 h61,Cristian Raimondi
 48dd,Alberto Grassi
 1koh,Aleksandar Pesic
-24kg,
+24kg,Marco D'Alessandro
 1mp9,Ricardo Álvarez
 pmq,Luca Cigarini
 56sm,Patrik Schick

@@ -59,7 +59,7 @@ ffye,Roberto Fernández
 1iaf,David Simão
 42qx,Marcelo
 bvp8,Madson
-_c6i,R. Ramos
+_c6c,R. Ramos
 l25r,Gustavo Sá
 brm6,Gonçalo Inácio
 cspr,Lucas Áfrico
@@ -138,7 +138,7 @@ hd2o,Ismaël Gharbi
 abmf,João Ferreira
 72ez,Gil Dias
 3yls,Ahmed Hassan
-_c6j,E. Tiknaz
+_c6d,E. Tiknaz
 73sa,Jordi Mboula
 fow0,Santi García
 7ygd,Guilherme Schettine
@@ -261,7 +261,7 @@ kamb,Iván Fresneda
 kwau,Ousmane Diomande
 9w5q,Issiar Dramé
 a92l,Diogo Travassos
-_c6k,M. Keliano
+_c6e,M. Keliano
 cb68,Chico Banza
 mno,João Moutinho
 625q,Gerson Rodrigues
@@ -299,7 +299,7 @@ h8vp,Simon Elisor
 bst1,Tomás Tavares
 opqp,Yassir Zabiri
 fmlw,Maga
-_c6l,T. Ribeiro
+_c6f,T. Ribeiro
 3qsm,Rony Lopes
 d6rq,Mirko Topić
 lkkx,Afonso Patrão
@@ -311,7 +311,7 @@ l259,Karem Zoabi
 bi7z,Cedric Teguia
 p9bf,Mohamed Bamba
 mq3g,Theofanis Bakoulas
-_c03,I. Mendes
+_bzx,I. Mendes
 asy1,Eduardo Quaresma
 3wik,Seba Pérez
 36i4,Abdoulay Diaby

@@ -127,7 +127,7 @@ zfm,Richard Taundry
 31ht,Vadaine Oliver
 3d1y,Jamie Paterson
 18cm,Shaun Williams
-1gpz,
+1gpz,Jay O'Shea
 a8q,Dean Bowditch
 5cun,Dave Theobald
 4gft,Dele Alli
@@ -157,17 +157,17 @@ bpj,Matt Derbyshire
 ywc,Ryan Flynn
 1lx7,Liam Cooper
 1bil,Adam McGurk
-2okm,
+2okm,Michael Francis Ohalloran
 3ogv,Matt Doherty
 11ca,Gavin Tomlin
-2lo1,
+2lo1,Anthony Dean Oconnor
 3fq2,Jeffrey Monakana
 28l5,Stuart Beavon
 mtx,Ben Pringle
 104m,Matt Green
 28nn,Louis Briscoe
 23rx,Matt Rhead
-1bin,
+1bin,Eunan Charles Okane
 4sii,Mark Beck
 qfm,Jon-Paul Pittman
 ywd,Craig Lindfield
@@ -185,7 +185,7 @@ ywd,Craig Lindfield
 2rz,Jon Otsemobor
 2i0f,Alex Smith
 c9l,Shaun Harrad
-1izf,
+1izf,Joshua Adam Okeefe
 2lkk,Zac Thompson
 11u8,Sean Clohessy
 2mb3,Sam Clucas
@@ -204,7 +204,7 @@ lmz,Richie Baker
 1m6a,Matthew Barnes-Homer
 2o7,Michael Chopra
 a7r,Darren Bent
-h3p,
+h3p,Charles Nzogbia
 12cd,Andreas Weimann
 1y6s,Joe Bennett
 3zae,Danny Rose
@@ -363,7 +363,7 @@ lws,Edin Džeko
 1ttu,Oscar
 5zr,Fernando Torres
 axt,Luke Varney
-3l80,
+3l80,Youssouf M'Changama
 l86,Lee Croft
 13p8,Joe Allen
 ino,Martin Skrtel
@@ -373,7 +373,7 @@ ino,Martin Skrtel
 tdl,Martin Olsson
 19qc,James Henry
 7p8,Rob Hulse
-p64,
+p64,Djombo Dany Gael Nguessan
 3ejk,Jordan Obita
 afk,Phil Jagielka
 pyf,Kevin Mirallas

@@ -240,7 +240,7 @@ em4,Rémy Riou
 18a0,Rémi Fournier
 2prg,Florian Pinteaux
 5o53,Baptiste Guillaume
-t7g,
+t7g,Deme Ndiaye
 _9q4,N. Saint-Ruf
 _91e,Z. Touré
 _9q5,P. Paye

@@ -46,7 +46,7 @@ _891,Gary Roberts
 29kr,Lee Novak
 2w72,Jack Hunt
 tsg,Doug Loft
-qpx,
+qpx,Roy Simon Odonovan
 cep,Andy Bishop
 11rn,Ryan Lowe
 t5n,Marvin Emnes
@@ -58,7 +58,7 @@ qe7,Iain Hume
 _93p,Matt Mills
 83p,Paul Gallagher
 3dj6,Jeffrey Schlupp
-p64,
+p64,Djombo Dany Gael Nguessan
 stx,Scott Donnelly
 sk4,Joel Grant
 117s,Kayode Odejayi
@@ -240,7 +240,7 @@ elz,Samir Nasri
 _953,A. Johnson
 1wg5,Luca Scapuzzi
 4xw,Dorus de Vries
-te2,
+te2,Jamie Darryl Ohara
 _8p7,S. Ward
 kdb,Sergio Agüero
 3ny,Kenny Miller

@@ -23,7 +23,7 @@ z8r,Derek Asamoah
 2872,Michael Smith
 3ebq,Max Power
 5d59,James Roberts
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 1fvo,Danny Rose
 359e,Shaun Pearson
 2ynv,Craig Clay
@@ -35,7 +35,7 @@ axi,Adam Yates
 2dje,Benik Afobe
 ykf,Mark Randall
 15p5,Carl Baker
-p64,
+p64,Djombo Dany Gael Nguessan
 rnk,Chris Birchall
 1225,Danny Green
 7f44,James Potton
@@ -119,7 +119,7 @@ jl3,Gary McSheffrey
 3z3z,S. Leather
 cwqr,Callum Hawkins
 1gq7,Eoin Doyle
-1gpz,
+1gpz,Jay O'Shea
 tdo,Dan Jones
 2mb3,Sam Clucas
 3egc,Tendayi Darikwa
@@ -258,7 +258,7 @@ an8,Grant Leadbitter
 5a33,Zach Clough
 36bd,Lewis Dunk
 4hfg,Solly March
-czo,
+czo,Christopher James Ogrady
 1fv2,Adam Chicksen
 125a,Chris Taylor
 b8u,Craig Conway
@@ -455,11 +455,11 @@ yk8,Kieran Gibbs
 nop,Ron Vlaar
 ocg,Scott Sinclair
 zxw,Andrej Kramaric
-2qc,
+2qc,John Francis Oshea
 zkv,Joe Garner
 ava,Ashley Young
 12uy,Fabian Delph
-h3p,
+h3p,Charles Nzogbia
 4czo,Jack Grealish
 x6j,Nacho Monreal
 32o0,Alex Oxlade-Chamberlain

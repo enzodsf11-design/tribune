@@ -1,4 +1,4 @@
-4mf3,
+4mf3,Georges Kevin Nkoudou
 2k91,Kenan Karaman
 cf9,Atiba Hutchinson
 9geq,Valentin Rosier
@@ -310,7 +310,7 @@ zk3,Domagoj Vida
 11se,Luiz Adriano
 4qqb,Buğra Çağıran
 89xq,Okechukwu Azubuike
-_b7k,E. Siopis
+_b7i,E. Siopis
 2x2w,Jonas Svensson
 92cn,Victor Nelsson
 h9w,Bafétimbi Gomis
@@ -358,7 +358,7 @@ bjsg,Samed Onur
 52u0,Ronaldo Mendes
 acqf,Berat Özdemir
 4a9j,Davide Biraschi
-_bly,Carlos Ponck
+_blv,Carlos Ponck
 ifs0,Philip Awuku
 iq12,Hayrullah Erkip
 199g,Ibrahim Öztürk

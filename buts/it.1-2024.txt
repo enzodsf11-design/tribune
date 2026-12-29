@@ -78,7 +78,7 @@ dkxw,Giovanni Fabbian
 9av4,Sam Beukema
 7800,Giuseppe Pezzella
 9b7l,Nikola Krstović
-_c7p,Kialonda Gaspar
+_c7g,Kialonda Gaspar
 1g4k,Milan Djuric
 6r11,Pedro Pereira
 bjzy,Daniel Maldini
@@ -305,7 +305,7 @@ agip,Randal Kolo Muani
 bf7t,Johan Vásquez
 515p,Maxwel Cornet
 9ak0,Alessio Zerbin
-_bm6,. Helgason
+_bm3,. Helgason
 5coy,Guillermo Maripán
 pwj,Lorenzo De Silvestri
 1muq,Christian Gytkjær
@@ -337,7 +337,7 @@ icwi,Mateo Pellegrino
 aeog,Anass Salah-Eddine
 48kz,Alessio Romagnoli
 4ged,Ruslan Malinovskyi
-1715,
+1715,Danilo D'Ambrosio
 99ei,Nicolò Fagioli
 b7sm,Anastasios Douvikas
 77ct,Mërgim Vojvoda
@@ -358,7 +358,7 @@ bb6a,Kike Pérez
 b8bu,Oier Zarraga
 eed3,Rui Modesto
 eys3,Thomas Kristensen
-_c7q,T. Douvikas
+_c7h,T. Douvikas
 k2sp,Ismaël Konaté
 55i6,Alex Meret
 ixlh,Kevin Zeroli

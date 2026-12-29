@@ -61,7 +61,7 @@ _9gg,C. Mackail-Smith
 31q,Kevin Nolan
 1bi8,Jack Collison
 umm,Liam Trotter
-p64,
+p64,Djombo Dany Gael Nguessan
 2ez,Kevin Phillips
 _9gh,A. Baptiste
 ypm,Keith Southern
@@ -87,7 +87,7 @@ c42,Dave Kitson
 ek6,Liam Lawrence
 1biw,James Tomkins
 742,Matthew Taylor
-qr4,
+qr4,Joey Obrien
 2gb,Carlton Cole
 dg8,Hérita Ilunga
 2x5,Scott Parker
@@ -132,7 +132,7 @@ z7j,Aaron McLean
 17vs,Andy King
 3dj6,Jeffrey Schlupp
 ocj,Dan Harding
-qpx,
+qpx,Roy Simon Odonovan
 _8o4,N. Kanu
 fze,Tal Ben Haim
 1sdi,Albert Adomah
@@ -389,7 +389,7 @@ _9io,A. Martin
 1r41,Tadanari Lee
 _9ip,R. Edwards
 v0v,David Cotterill
-32z,
+32z,Gary Oneil
 1nyr,Curtis Main
 lzf,Dexter Blackstock
 v71,Gonzalo Jara

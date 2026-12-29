@@ -112,7 +112,7 @@ s5w,Ola Toivonen
 2pnc,Loïs Diony
 52yt,Famara Diédhiou
 ely,Thomas Mangani
-61my,
+61my,Cheikh Tidiane Ndoye
 7cp8,Nicolas Pépé
 6r52,Karl Toko Ekambi
 yu2,Mario Balotelli
@@ -132,7 +132,7 @@ u7k,Radamel Falcao
 4mt1,Almamy Touré
 4em2,Thomas Lemar
 3yhs,Guido Carrillo
-7c1t,
+7c1t,Kévin N'Doram
 1za9,Yoann Andreu
 el9,Jimmy Briand
 1pvx,Jimmy Durmaz
@@ -150,7 +150,7 @@ d97,Marko Basa
 515p,Maxwel Cornet
 ve7,Mathieu Valbuena
 xdk,Paul Baysse
-561r,
+561r,Clinton N'Jie
 t9c,Kamil Grosicki
 4d0z,Adrien Hunou
 2vy0,Billy Ketkeophomphone
@@ -335,7 +335,7 @@ yhc,Gilles Cioni
 4n1v,Fouad Chafik
 yha,Yannick Cahuzac
 3ayj,Benjamin Corgnet
-17tn,
+17tn,Cheikh Mbengue
 9hqj,Martin Terrier
 4tpe,Gonçalo Guedes
 7h4r,Giovani Lo Celso

@@ -34,13 +34,13 @@ swh,Scott Golbourne
 63ds,Dion Charles
 3n0p,Cauley Woodrow
 84zj,Robbie Cundy
-_bgw,L. Hannant
+_bgt,L. Hannant
 29kr,Lee Novak
 ehub,Tyler French
 3fv1,Antoni Sarcevic
 8s4c,Harry Pritchard
-2lo1,
-60t2,
+2lo1,Anthony Dean Oconnor
+60t2,Eoghan Oconnell
 1g0j,Matt Done
 1ika,Freddie Sears
 9zne,Aaron Drinan
@@ -57,7 +57,7 @@ fwho,Ben Garrity
 42ev,Jevani Brown
 aain,Cohen Bramall
 515v,Lucas João
-_bgx,Felipe Araruna
+_bgu,Felipe Araruna
 1fb5,Michael Morrison
 6cu9,Macauley Bonne
 5t3g,Ben Purrington
@@ -92,8 +92,8 @@ baje,Billy Sass-Davies
 2zt,Glen Johnson
 8zqw,Osman Kakay
 2jwz,Frank Nouble
-_bgy,C. Grant
-_bgz,Zak Mills
+_bgv,C. Grant
+_bgw,Zak Mills
 7tev,Ryan Loft
 57ci,Ryan Colclough
 uhm,Theo Robinson
@@ -101,27 +101,27 @@ uhm,Theo Robinson
 7bcf,Tyler Walker
 9os3,Harry Smith
 dnh1,Matthew Warburton
-_bh0,R. Korboa
+_bgx,R. Korboa
 2lkl,Ryan Watson
 zkv,Joe Garner
 bd8w,Tom Pearce
 1bjq,Ched Evans
 5hbn,Wes Burns
 2lnz,Josh Morris
-_bh1,D. Andrew
+_bgy,D. Andrew
 2k11,Shane Duffy
 ajxj,Tristan Abrahams
 5opm,Ryan Haynes
 aizq,Dan Happe
 7du5,Danny Johnson
-_bh2,S. Ling
+_bgz,S. Ling
 4wjb,Conor Wilkinson
 au7,Jobi McAnuff
 26gi,Scott Malone
 jlj6,Josh Woods
 49yj,Jordan Tunnicliffe
 gwkf,Sam Ashford
-_b7h,Dannie Bulman
+_b7f,Dannie Bulman
 1hui,Matt Smith
 491y,Jed Wallace
 90m,Ian Henderson
@@ -153,13 +153,13 @@ hg6,Robert Snodgrass
 65uw,Connor Mahoney
 1bvo,Shane Ferguson
 aaxf,Finn Azaz
-_bh3,C. Clements
+_bh0,C. Clements
 2ljo,Rob Hall
 _a5m,J. Cooper
 5epl,Ken Sema
 dfl0,João Pedro
 9o8a,Maxime Biamou
-_bh4,B. Mason
+_bh1,B. Mason
 3xf7,Jordan Graham
 1yfv,Colin Daniel
 44fc,Ryan Nektarios Edwards
@@ -175,9 +175,9 @@ yka,Henri Lansbury
 3i6i,Adam Reach
 azro,Panutche Camara
 adr9,Kell Watts
-_bh5,D. Mayor
+_bh2,D. Mayor
 4zy5,Louis Dennis
-_bh6,J. Maguire-Drew
+_bh3,J. Maguire-Drew
 6yup,Tom James
 2m07,Aaron Wildig
 3kbz,Liam McAlinden

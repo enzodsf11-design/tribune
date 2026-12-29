@@ -25,7 +25,7 @@ _2v9,Émerick Darbelet
 dfw,Lilian Compan
 _1dp,Pascal Camadini
 _1b,Johan Micoud
-l6e,
+l6e,Pius Ndiefi
 _2va,Franck Granger
 _2vb,Francisc Dican
 _3x,Xavier Gravelaine
@@ -88,7 +88,7 @@ _2w6,Abder Ramdane
 _2w7,Jean-Marie Noubia
 _2w8,Ludovic Gros
 _2l4,Stéphane Guivarc'h
-324,
+324,Bruno Ngotty
 _23,Raí
 _2w9,Samuel Lobé
 _4u,Reynald Pedros

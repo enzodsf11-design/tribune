@@ -92,14 +92,14 @@ dxag,Nicolás Capaldo
 1ht9,Tobias Kainz
 7glz,Nemanja Belakovic
 _afv,D. Stec
-_bi6,M. Lema
+_bi3,M. Lema
 41v8,Bror Blume
 4ssy,Christopher Cvetko
 csnc,Eric Martel
 by3m,Noah Ohio
 br0r,Muharem Huskovic
 29x7,Stefan Nutz
-_bi7,Josef Ganda
+_bi4,Josef Ganda
 _a1z,C. Klem
 47u6,Jonathan Scherzer
 206v,Julian Wießmeier
@@ -111,7 +111,7 @@ a574,Leo Mikic
 5uda,Jérôme Onguéné
 arwi,Luka Sucic
 9a9v,Pape-Alioune Ndiaye
-_bi8,T. Schumacher
+_bi5,T. Schumacher
 8g1c,Thomas Sabitzer
 cn1u,Stefan Skrbo
 6vrb,Raffael Behounek
@@ -129,17 +129,17 @@ bdvy,Adis Jasic
 b4s6,Noel Niemann
 6lf4,Philipp Sturm
 1r1e,Georg Teigl
-_bi9,Patrick
+_bi6,Patrick
 1sip,Jan Zwischenbrugger
 6ljz,Johannes Tartarotti
 9fb0,Gloire Amanda
-_bia,L. Ivkic
+_bi7,L. Ivkic
 9ohm,Can Keleş
 19j5,Jörg Siebenhandl
-_bib,Noah Bischof
-_bic,N. Iyobosa Edokpolor
+_bi8,Noah Bischof
+_bi9,N. Iyobosa Edokpolor
 6ldl,Luca Meisl
-_bid,M. Lackner
+_bia,M. Lackner
 7l6u,Marco Hausjell
 16vq,T. Schick
 _aps,Felix Luckeneder
@@ -157,14 +157,14 @@ _ag2,C. Dieng
 8fs3,Aleksandar Jukic
 8fty,Jonas Auer
 8dyk,Dario Vizinger
-_bie,N. Stosic
+_bib,N. Stosic
 6wca,David Bumberger
 e49,Mario Sonnleitner
 56kr,Husein Balic
-_bif,Matthias Gragger
+_bic,Matthias Gragger
 qtn,Alexander Grünwald
 d30q,Rasmus Højlund
-_big,T. Prica
+_bid,T. Prica
 4lob,Branko Jovicic
 97ze,Jan Vodhanel
 _aay,P. Farkas
@@ -175,38 +175,38 @@ d2zp,Maurits Kjærgaard
 2mnn,Kevin Wimmer
 3c24,Darijo Pecirep
 6597,Florian Jaritz
-_bih,S. Surdanovic
+_bie,S. Surdanovic
 19kd,Stefan Hierländer
 6vq0,Kelvin Arase
 94gt,Ivan Saravanja
-_bii,Bernhard Zimmermann
+_bif,Bernhard Zimmermann
 7q6f,Ferdy Druijf
 c57q,Romeo Vucic
-_bij,L. Mikic
+_big,L. Mikic
 6vkr,Dejan Petrovic
 9aya,Martin Moormann
 bqv3,Yusuf Demir
 9xts,Mickaël Nanizayamo
-_b41,Yannis Letard
+_b3z,Yannis Letard
 _9or,Marcel Ziegl
-_bik,Stefano Surdanovic
+_bih,Stefano Surdanovic
 3axo,Fabio Varesi-Strauss
 6vkq,Sandi Ogrinec
-_b6a,K. Schulz
+_b68,K. Schulz
 5iv6,Bakary Nimaga
 46i3,Gianluca Gaudino
 19mk,Emanuel Schreiner
 _afq,C. Monschein
 cbeo,Dragoljub Savic
-_bil,N. Binder
-_b5q,L. Meisl
+_bii,N. Binder
+_b5o,L. Meisl
 bqv2,Jürgen Lemmerer
 7znx,Seth Paintsil
 b87y,Angelo Gattermayer
 655q,Julius Ertlthaler
-_bim,O. Aydin
+_bij,O. Aydin
 2apc,Okan Aydın
-_bin,M. Moreira
+_bik,M. Moreira
 1uaq,Petar Filipovic
 44kb,Kofi Schulz
 9gkj,Luan Leite
@@ -223,7 +223,7 @@ _afw,M. Novak
 7fmm,Vesel Demaku
 4ju5,Rene Renner
 8m6y,Sékou Koïta
-_bio,Nicolas Binder
+_bil,Nicolas Binder
 
 20210723,343,342,0,11,c,0;1,69,,1,2;1,76,,3,1;1,85,,1
 20210724,344,1443,1,40,,4,5;1,67,p,4

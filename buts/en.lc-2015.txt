@@ -6,7 +6,7 @@ ek6,Liam Lawrence
 1zm1,Danny Hylton
 312e,Kemar Roofe
 1dvy,Johnny Mullins
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 1qnm,Craig Noone
 2ufw,Tony Watt
 mpi,Johnnie Jackson
@@ -269,7 +269,7 @@ _ad6,B. Héry
 ca9,Matt Jarvis
 yfk,Dieumerci Mbokani
 sgk,Kyle Lafferty
-32z,
+32z,Gary Oneil
 dqk,Sébastien Pocognoli
 df8,Mathieu Flamini
 4lzi,Calum Chambers

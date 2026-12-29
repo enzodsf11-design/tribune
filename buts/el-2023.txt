@@ -13,7 +13,7 @@ ayy4,Anthony Olusanya
 8zj1,Hamidou Keyta
 iw96,David Ankeye
 el7o,C. Badolo
-_bxx,Sidi Bane
+_bxu,Sidi Bane
 aib8,Momo Yansane
 d9ux,Srdjan Hrstic
 13md,Mikkel Rygaard
@@ -300,7 +300,7 @@ ddoq,Ross McCausland
 76c2,Jan Kuchta
 4rgv,Marko Jankovic
 63zr,Bahlul Mustafazada
-_bzl,E. Cəfərquliyev
+_bzg,E. Cəfərquliyev
 2s1j,Jan Boril
 9hqj,Martin Terrier
 acpy,Josip Stanisic
@@ -321,7 +321,7 @@ fxlv,Noah Mbamba
 brm6,Gonçalo Inácio
 5eat,Niclas Eliasson
 je5e,Jorrel Hato
-c9rb,
+c9rb,Ar'jany Martha
 6v94,Gustaf Nilsson
 djx9,Jarell Quansah
 h3eq,Veljko Ilić

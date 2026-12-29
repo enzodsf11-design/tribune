@@ -32,11 +32,11 @@ bbf9,Juljan Shehu
 ey59,Bartlomiej Kludka
 befg,Pedro Henrique
 3s76,Rafal Wolski
-_bxy,H. Pedro
+_bxv,H. Pedro
 5jov,Martin Konczkowski
 ctrk,Piotr Samiec-Talar
 66ec,Adrián Dalmau
-_bxz,Kacper Michalski
+_bxw,Kacper Michalski
 5pdm,Tomasz Swedrowski
 9l6l,Daniel Szczepan
 ew3n,Wojciech Laski
@@ -87,13 +87,13 @@ eres,Koki Hinokio
 4jww,Christos Donis
 52a3,Mateusz Cichocki
 610e,Kamil Zapolnik
-_bcw,S. Savic
-_bql,Michał Feliks
+_bct,S. Savic
+_bqi,Michał Feliks
 94ir,Mateusz Bartolewski
 8odq,Sergiy Buletsa
-_by0,Adrián Kaprálik
+_bxx,Adrián Kaprálik
 bpt,Lukas Podolski
-_bqx,M. Milos
+_bqu,M. Milos
 9lq2,Giannis Papanikolaou
 j6te,Dawid Drachal
 7v4h,Ben Lederman
@@ -103,7 +103,7 @@ aa4b,Leonardo Rocha
 8izi,Patryk Janasik
 7owm,Dennis Jastrzembski
 euym,Patryk Szwedzik
-_b4j,E. Exposito
+_b4h,E. Exposito
 62nz,Engjell Hoti
 5nkz,Matías Nahuel
 9gkn,Alex Petkov
@@ -140,7 +140,7 @@ bbq6,Michael Ameyaw
 442f,Rafal Kurzawa
 z1t,Alexander Gorgon
 7umn,Danijel Loncar
-_br2,F. Castaneda
+_bqz,F. Castaneda
 2yr2,Fábio Nunes
 357c,Jakub Jugas
 81n6,Afonso Sousa
@@ -216,7 +216,7 @@ ltp,Dani Pacheco
 5hgm,Damian Rasak
 5q4l,Jacek Podgorski
 7zkn,Wojciech Hajda
-_by1,Bartłomiej Poczobut
+_bxy,Bartłomiej Poczobut
 7xx7,Dawid Blanik
 bw7t,Lukasz Bejger
 742n,Mariusz Malec
@@ -243,13 +243,13 @@ a1tg,Alvis Jaunzems
 f0qs,Antoni Klimek
 63sy,Lukasz Moneta
 69eq,Milosz Trojak
-_bqp,Y. Shikavka
+_bqm,Y. Shikavka
 cy3p,Lawrence Ennali
 48rz,Filipe Nascimento
 1md4,Artur Sobiech
 6x2m,Radovan Pankov
 4gmg,Milosz Kozak
-_br1,Juliusz Letniowski
+_bqy,Juliusz Letniowski
 _aog,Jakub Bartkowski
 8mxm,Dimitrios Stavropoulos
 6msg,Matthew Guillaumier
@@ -285,7 +285,7 @@ j4e8,Luka Vuskovic
 5ow9,Mikkel Maigaard
 2wbs,Riza Durmisi
 36u0,Soma Novothny
-_bsv,Eneo Bitri
+_bss,Eneo Bitri
 5h2h,Fabian Piasecki
 79yu,Tihomir Kostadinov
 9o4j,Szymon Szymanski
@@ -322,10 +322,10 @@ a2xz,Mateusz Zukowski
 7n37,Lukasz Wolsztynski
 3md9,Marko Poletanovic
 kkod,Bartlomiej Baranski
-_by2,F. Wilak
+_bxz,F. Wilak
 j1oj,Jakub Krzyzanowski
 p389,Aleksander Iwanczyk
-_by3,L. Gulen
+_by0,L. Gulen
 4mzs,Pirulo
 46p8,Luís Machado
 

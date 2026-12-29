@@ -168,9 +168,9 @@ qn8,Jérémy Choplin
 8hnn,Aly Ndom
 2yfe,Zakaria Diallo
 88yj,Fabien Centonze
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 9njl,Dylan Bronn
-3l80,
+3l80,Youssouf M'Changama
 2pic,Boris Mahon de Monaghan
 _ah6,J. Romain
 1lmk,Édouard Butin
@@ -203,7 +203,7 @@ _aha,I. Baldé
 _ahb,S. Sissoko
 5g6h,Aaron Appindangoyé
 3nl3,Romain Bayard
-c6t3,
+c6t3,Amadou Ndiaye
 20bn,Florian Makhedjouf
 _ahc,Pierrick Cros
 2pnh,Jonathan Gradit
@@ -261,7 +261,7 @@ _91l,H. Alla
 747l,Issam Chebake
 2pn2,Mohamed Yattara
 1l30,Zié Diabaté
-4w9e,
+4w9e,Michael Jordan Nkololo
 17t8,Kévin Dupuis
 ab9x,Mady Camara
 9g6u,Yannick Mamilonne

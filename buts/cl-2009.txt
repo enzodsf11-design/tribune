@@ -131,7 +131,7 @@ _81m,Denilson
 em8,Gerard Piqué
 nlk,Juan Manuel Vargas
 180r,Sebastian Rudy
-vtm,
+vtm,David Ngog
 adp,Ivica Dragutinovic
 _6ra,Fernando Menegazzo
 2mt,Rodrigo Tello
@@ -155,7 +155,7 @@ fqy,Jussiê
 9da,Michel Bastos
 18dn,Aly Cissokho
 4jo,Martin Jørgensen
-3a9,
+3a9,Samuel Etoo
 yu2,Mario Balotelli
 czl,Ciprian Marica
 tns,Christian Träsch

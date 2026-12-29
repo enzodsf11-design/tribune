@@ -114,7 +114,7 @@ cfj1,Conor Grant
 rbs,David McGoldrick
 ben7,Joshua Kayode
 94js,Jordan Shipley
-hjct,
+hjct,Tommi O'Reilly
 5jsc,Jordan Rossiter
 djfc,Alassana Jatta
 4s8p,Dan Crowley
@@ -126,7 +126,7 @@ ehqg,Jayden Sweeney
 8wug,Diallang Jaiyesimi
 94a8,Sean Clare
 8o0t,Brandon Cooper
-d3aa,
+d3aa,Ollie Oneill
 1fv3,James Clarke
 asn7,Anthony Driscoll-Glennon
 dkt0,Charlie Kelman
@@ -189,7 +189,7 @@ c69x,Jeremy Sarmiento
 e5xf,Julio Enciso
 4k8f,Adam Webster
 f2x6,Cameron Peupion
-k81p,
+k81p,Mark O'Mahony
 9okj,Brandon Thomas-Asante
 7mst,Daichi Kamada
 902q,Jean-Philippe Mateta
@@ -197,7 +197,7 @@ aadb,Eberechi Eze
 cj7l,Dwight McNeil
 exhp,Tim Iroegbunam
 dd5e,Iliman Ndiaye
-f914,
+f914,Jake O'Brien
 crq9,Beto
 8odm,Vitaliy Mykolenko
 2blu,Jordan Ayew
@@ -267,7 +267,7 @@ pl6z,Pedro Lima
 5ia9,Daniel Podence
 dt81,Keane Lewis-Potter
 a50a,Kevin Schade
-be8t,
+be8t,Dishon Bernard
 6yup,Tom James
 bzj3,Fábio Carvalho
 ble5,Mikkel Damsgaard

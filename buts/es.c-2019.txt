@@ -35,7 +35,7 @@ fk7i,Jorge Padilla
 77e0,Shaq Moore
 b8bf,Elliot Gómez
 cn2g,Ton Ripoll
-_b8p,Moha El Ouriachi
+_b8m,Moha El Ouriachi
 71yj,Diego Martínez
 2rxm,Canario
 1kxi,Adrián Ramos
@@ -80,7 +80,7 @@ ab6p,Dani Palomares
 az4k,Fran García
 5k0n,Stéphane Emaná
 fo6t,Pablo Quintanilla
-_b8q,Carlos Liaño
+_b8n,Carlos Liaño
 dtlw,Dalisson de Almeida
 doou,José Carlos
 2qn1,Ibai Gómez

@@ -522,7 +522,7 @@ a39i,Svetozar Markovic
 7enq,Jens Odgaard
 6t21,Patrick Joosten
 aj2o,Euclides Cabral
-_bq7,Vá
+_bq4,Vá
 7vy0,Jesper Karlsson
 9izv,Lucas Paquetá
 1189,Marcus Danielson
@@ -644,7 +644,7 @@ ltoz,Gift Orban
 breh,Zeki Amdouni
 el7o,C. Badolo
 k00r,Mouhamed Diop
-_bq8,R. Akanbi
+_bq5,R. Akanbi
 1eda,Pedro
 62xj,Mattia Zaccagni
 803h,Lucas Martínez Quarta

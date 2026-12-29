@@ -320,7 +320,7 @@ ej1,Vágner Love
 1qrp,Antonio Jakolis
 87dx,Daniel Benzar
 42hb,Aleksandar Cavric
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 1bt4,Pavel Nekhaychik
 3ypl,Chidi Osuchukwu
 3moi,Luka Zahovic
@@ -788,7 +788,7 @@ _aw7,I. Fetfatzidis
 8odm,Vitaliy Mykolenko
 7wf7,Mykola Shaparenko
 7m7d,Jordan
-3dj1,
+3dj1,M'Baye Niang
 y8f,Roman Eremenko
 tl0,Ivelin Popov
 34le,Jon Flanagan

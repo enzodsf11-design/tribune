@@ -135,7 +135,7 @@ muc,Riccardo Cazzola
 m8r,Alessandro Gazzi
 gs4,Alessio Cerci
 2o3z,Alen Stevanovic
-1715,
+1715,Danilo D'Ambrosio
 m9w,Tiberio Guarente
 g5p,Christian Terlizzi
 yi8,Matti Lund Nielsen
@@ -279,7 +279,7 @@ mbs,Riccardo Meggiorini
 3bu,Cristian Chivu
 i0h,Barreto
 w9,Javier Zanetti
-3dj1,
+3dj1,M'Baye Niang
 1c4r,Cristian Pasquato
 gsc,Giulio Migliaccio
 1k02,Mauro Goicoechea
@@ -288,7 +288,7 @@ rkl,Francesco Pisano
 yu2,Mario Balotelli
 djn,Nélson
 173y,Mauro Formica
-4r1,
+4r1,Gaetano Dagostino
 1tmy,Archimede Morleo
 1exy,Innocent Emeghara
 16ft,Matteo Rubin

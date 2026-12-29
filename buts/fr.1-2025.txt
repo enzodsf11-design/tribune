@@ -24,7 +24,7 @@ aa3k,Félix Correia
 dzar,Hákon Arnar Haraldsson
 ee7e,Kamory Doumbia
 6yxz,Mama Baldé
-lryn,
+lryn,Ngal'ayel Mukau
 br1a,Nathan Ngoy
 h0x9,Julien Le Cardinal
 3qes,Kenny Lala
@@ -150,7 +150,7 @@ edmn,Mohamed-Ali Cho
 7ylo,Francisco Sierralta
 gndq,Abdallah Sima
 e0bu,Igor Paixão
-8pre,
+8pre,Matt O'Riley
 8z1f,Amine Gouiri
 dpwt,Martín Satriano
 40ue,Clinton Mata
@@ -327,7 +327,7 @@ aez1,Nicolas Cozza
 do4r,Rafael Luís
 dv3h,Nathaniel Adjei
 dbxl,Andrew Omobamidele
-_cei,J. Pandore
+_ce7,J. Pandore
 b978,Goduine Koyalipou
 qlq3,Rudy Matondo
 lj2e,Mathys De Carvalho

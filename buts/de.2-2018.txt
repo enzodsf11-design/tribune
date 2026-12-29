@@ -5,7 +5,7 @@
 75vj,Maxim Leitsch
 1sxi,Rafael Czichos
 13io,Philipp Klingmann
-_b0x,D. Keita-Ruel
+_b0v,D. Keita-Ruel
 3akd,Tobias Mohr
 470o,Daniel Steininger
 5g7g,David Atanga
@@ -22,7 +22,7 @@ ef0,Marc Schnatterer
 1prv,Serdar Dursun
 wgo,Tobias Kempe
 uec,Christian Beck
-_b0y,N. Butzen
+_b0w,N. Butzen
 1jmm,Christopher Buchtmann
 y6j,Marvin Knoll
 2gwa,Lucas Röser
@@ -56,7 +56,7 @@ oun,Marcel Heller
 rzw,Simon Terodde
 4yoy,Jannes Horn
 1pqf,Clemens Fandrich
-_b0z,F. Kalig
+_b0x,F. Kalig
 13hk,Marcel Risse
 6tj0,David Raum
 4v7q,Lukas Boeder
@@ -73,7 +73,7 @@ w0z,Manuel Schmiedebach
 16tw,Lewis Holtby
 1kc5,Pierre-Michel Lasogga
 15ap,Pascal Testroet
-_b10,O. Osawe
+_b0y,O. Osawe
 1fj3,Charlison Benschop
 _9v6,D. Nazarov
 1nwe,P. Riese
@@ -93,7 +93,7 @@ _8kb,S. Freis
 5sr1,Serhou Guirassy
 2dj8,Waldemar Sobota
 58zw,Salih Özcan
-_b11,M. Franke
+_b0z,M. Franke
 2mrv,Philip Türpitz
 1tte,Alexander Mühling
 40ob,Aaron Seydel
@@ -109,7 +109,7 @@ _b11,M. Franke
 2aqb,Leart Paçarada
 2bhi,Sebastian Ernst
 6tjf,Yosuke Ideguchi
-_b12,B. Girth
+_b10,B. Girth
 3gdw,Julian Green
 7c64,Babacar Gueye
 3yxp,Jhon Córdoba
@@ -124,7 +124,7 @@ qew,Jan Hochscheidt
 _ajo,C. Rizzuto
 69hy,Hee-chan Hwang
 2s2g,Ryo Miyaichi
-_b13,E. Zehir
+_b11,E. Zehir
 2pfx,Sebastian Maier
 o36,Johannes van den Bergh
 35ge,Cédric Brunner
@@ -134,7 +134,7 @@ p66,Patrick Ebert
 8bmk,Maximilian Thalhammer
 3ahf,Sebastian Griesbeck
 f17,Tobias Müller
-_b14,M. Costly
+_b12,M. Costly
 3awu,Michel Niemeyer
 3akw,Tobias Schwede
 449z,Mohamed Dräger
@@ -155,7 +155,7 @@ cbd,Rúrik Gíslason
 8ed,Karim Guédé
 43lo,Stanislav Iljutcenko
 2hko,Marius Bülter
-_b15,C. Handke
+_b13,C. Handke
 75vp,Lukas Daschner
 2ina,Marnon Busch
 5nxy,Keanu Staude
@@ -163,11 +163,11 @@ _b15,C. Handke
 q0x,Stefano Celozzi
 ej5,Tim Hoogland
 3duv,Sebastian Stolze
-_b16,J. Gyau
+_b14,J. Gyau
 45e4,Ahmet Engin
 13el,Stefan Kutschke
 3m7,Aaron Hunt
-_b17,J. Wurtz
+_b15,J. Wurtz
 45by,Hamadi Al-Ghaddioui
 1mr3,Sören Bertram
 1x6i,Niklas Kreuzer
@@ -195,7 +195,7 @@ i6m,Marco Hartmann
 3ga8,Baris Atik
 1uh8,Rico Benatelli
 16y3,Nico Hammann
-_b18,B. Rother
+_b16,B. Rother
 5om0,Phil Neumann
 3rkt,Stefan Thesker
 2ypg,Boris Tashchy
@@ -215,7 +215,7 @@ _ar6,R. Magyar
 674u,Christopher Antwi-Adjei
 40o8,Maurice Multhaup
 4kxj,Sebastian Schonlau
-_b19,J. Düker
+_b17,J. Düker
 2k1i,Jannik Müller
 czj,Ken Reichel
 7wl5,Fatih Kaya
@@ -243,8 +243,8 @@ o1t,Bernd Nehrig
 2o2j,Fabian Menig
 2x2t,Havard Nielsen
 472e,Felix Platte
-_b1a,J. Dehm
-_b1b,O. Atilgan
+_b18,J. Dehm
+_b19,O. Atilgan
 209d,Jannis Nikolaou
 1bbs,Brian Hämäläinen
 16u7,Christoph Moritz
@@ -281,7 +281,7 @@ _9r2,E. Hajri
 12dl,Yannick Stark
 5gpi,Jamilu Collins
 3xt0,Paul Seguin
-_b1c,J. Löwe
+_b1a,J. Löwe
 3yc9,Haris Duljevic
 1ub9,Stefan Ortega
 169b,Tim Kister

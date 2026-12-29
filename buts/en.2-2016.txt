@@ -23,7 +23,7 @@ rbs,David McGoldrick
 1crj,Lucas Akins
 11bn,John Mousinho
 2tw,Lloyd Dyer
-czo,
+czo,Christopher James Ogrady
 2tpp,Thomas Lam
 4o9z,Ben Osborn
 7bd1,Oliver Burke
@@ -34,7 +34,7 @@ czo,
 53zc,Alex Gilbey
 38np,Yanic Wildschut
 73ym,Tammy Abraham
-32z,
+32z,Gary Oneil
 3znu,Bobby De Cordova-Reid
 2nt8,Danny Ward
 _aif,A. Forde
@@ -77,7 +77,7 @@ wk6,Sone Aluko
 s6p,Kevin McDonald
 3xfn,Callum Robinson
 tzu,Jermaine Beckford
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 _aii,S. Beavon
 1wnf,Jonathan Kodjia
 2lkw,Steven Caulker
@@ -241,7 +241,7 @@ _aiq,C. Washington
 3j4n,Pawel Wszolek
 348q,Tim Ream
 18mq,Christopher Schindler
-1bin,
+1bin,Eunan Charles Okane
 _air,G. Evans
 3nhp,Callum Harriott
 36bd,Lewis Dunk

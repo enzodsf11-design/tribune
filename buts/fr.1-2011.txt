@@ -26,9 +26,9 @@ l2i,Mathieu Debuchy
 189s,Antoine Devaux
 1f8t,Franck Tabanou
 men,Paulo Machado
-17tn,
+17tn,Cheikh Mbengue
 4do,Olivier Sorlin
-3jl3,
+3jl3,Ali Mmadi
 1arg,Eric Tié Bi
 jdl,Bruno Grougi
 hgs,Benoît Lesoimier
@@ -143,7 +143,7 @@ yho,Paulão
 18ak,Jean-Armel Kana-Biyik
 104v,Modibo Maïga
 _8ls,Y. Hadji
-1aql,
+1aql,Yann Mvila
 1a9h,Benjamin Moukandjo
 12fg,Jordan Lotiès
 2fqj,Rémy Cabella
@@ -157,7 +157,7 @@ q96,Siaka Tiéné
 9nb,Souleymane Diawara
 10v,Alou Diarra
 4cn,José Saez
-3dj1,
+3dj1,M'Baye Niang
 4ea,Cédric Barbosa
 20ai,Brice Dja Djedje
 4cb,Fabrice Ehret

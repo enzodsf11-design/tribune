@@ -10,7 +10,7 @@ covo,Yuki Ohashi
 iqfm,Oliver Arblaster
 g06r,Andre Brooks
 6x7t,Gustavo Hamer
-62bf,
+62bf,Luke O'Nien
 c69y,Dennis Cirkin
 bzxu,Jack Clarke
 h2fd,Jobe Bellingham
@@ -25,7 +25,7 @@ bjvl,Georginio Rutter
 8fhn,Brenden Aaronson
 7xgq,Joël Piroe
 8f7o,Emmanuel Latte Lath
-_bz1,L. Andersen
+_byw,L. Andersen
 ilir,Rayan Kolli
 9q68,Josh Maja
 9ydx,Torbjørn Heggem
@@ -52,7 +52,7 @@ fxoq,Wilson Odobert
 4lmy,Connor Roberts
 7e2m,Tahith Chong
 d19r,Alfie Doughty
-8lns,
+8lns,Dara O'Shea
 a1ax,Vitinho
 a0tj,Lyle Foster
 6ra3,Haji Wright
@@ -71,7 +71,7 @@ d08x,Makhtar Gueye
 8fhp,Josh Sargent
 hixk,Callum Doyle
 dljx,Borja Sainz
-7ygu,
+7ygu,Callum Luke Ohare
 5wna,Kieffer Moore
 8hou,Jimmy Dunne
 a016,Karamoko Dembélé
@@ -102,7 +102,7 @@ hw3a,Mateo Joseph
 8tb1,Joe Rankin-Costello
 83ep,Arnór Sigurdsson
 e21n,Christian Saydee
-_b6u,M. Clarke
+_b6s,M. Clarke
 aaxf,Finn Azaz
 h6du,Tommy Conway
 dy9s,Amankwah Forson
@@ -127,20 +127,20 @@ f0fp,Ollie Tanner
 enxu,Jaidon Anthony
 duyq,Aaron Ramsey
 8umn,Kenzo Goudmijn
-_c60,J. Yates
+_c5u,J. Yates
 ik7d,David Ozoh
 8i1q,Manor Solomon
 80or,Junior Firpo
 bl73,Zak Swanson
-_c61,A. Browne
+_c5v,A. Browne
 7nyw,Jayson Molumby
 dv0n,Josh Coburn
 57yr,Jake Cooper
 69xi,Casper De Norre
-_c62,J. McEachran
+_c5w,J. McEachran
 f0gp,Tyler Goodrham
 4bjm,Greg Leigh
-_c63,S. Sidibe
+_c5x,S. Sidibe
 2kqi,Daniel Bachmann
 d9jp,Sam McCallum
 7znm,Lewis Travis
@@ -184,15 +184,15 @@ bdjw,Jason Knight
 3puz,Nahki Wells
 cpvr,Rami Al Hajj
 e7s0,Darko Gyabi
-_c64,V. Moses
-_c65,M. Tijani
+_c5y,V. Moses
+_c5z,M. Tijani
 2rkp,Danny Batth
 74fp,Todd Cantwell
 z3o,Craig Forsyth
 6285,Corey Blackett-Taylor
 3xrc,Anwar El Ghazi
 idbr,Mohamed Belloumi
-_c66,O. Zambrano
+_c60,O. Zambrano
 531m,Marvin Mehlem
 6bgn,Chris Bedia
 9zcl,Jayden Bogle
@@ -214,11 +214,11 @@ a025,Ephron Mason-Clark
 3y2p,Jordan Clark
 8p13,Tom Krauß
 a2me,Jacob Brown
-_c67,K. Edwards
+_c61,K. Edwards
 begl,Cody Drameh
 900p,Josh Tymon
 echi,Tom Cannon
-k81p,
+k81p,Mark O'Mahony
 49yg,Josh Murphy
 4van,Sam Gallagher
 fj21,Andrew Moran
@@ -230,7 +230,7 @@ bgkt,Liam Kitching
 h1xl,Djeidi Gassama
 g14f,Shea Charles
 66gz,Marcus Harness
-_c68,K. Gordon
+_c62,K. Gordon
 bik6,Louie Sibley
 crlw,Peter Kioso
 cksy,Jesurun Rak-Sakyi
@@ -238,7 +238,7 @@ cksy,Jesurun Rak-Sakyi
 8ppc,Rhian Brewster
 89q0,George Edmundson
 f8sv,Kwadwo Baah
-_c69,M. Obafemi
+_c63,M. Obafemi
 5n50,Dominic Hyam
 dks7,Adam Randell
 dfe2,Rubin Colwill
@@ -255,7 +255,7 @@ cg0r,Ante Crnac
 1u4q,Enda Stevens
 i7rd,Mihailo Ivanovic
 ednn,Dane Scarlett
-_c6a,E. Moore
+_c64,E. Moore
 2qxx,Robbie Brady
 c82o,Dan Neil
 7ahu,Regan Poole
@@ -266,7 +266,7 @@ bemq,Sam Greenwood
 5idj,Duane Holmes
 ibya,Kellen Fisher
 2k11,Shane Duffy
-_c6b,X. Simons
+_c65,X. Simons
 exmk,Abu Kamara
 6uu4,Elijah Adebayo
 52hp,Connor Ogilvie
@@ -279,14 +279,14 @@ gyc0,Alfie Gilchrist
 b1so,Trai Hume
 f2r4,Femi Azeez
 jx9i,Freddie Issaka
-_c6c,A. Gray
+_c66,A. Gray
 9a8y,Bali Mumba
 9t6o,Mustapha Bundu
 byib,Neto Borges
 96ha,Anfernee Dijksteel
 5dkm,Seny Dieng
 bg0s,Harrison Burrows
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 2rmx,João Pedro
 gw8r,Bobby Thomas
 d9jr,Josh Eccles
@@ -316,19 +316,19 @@ bfo3,Haydon Roberts
 1568,Jay Rodríguez
 6dd5,Mikey Johnston
 fzw5,Charlie Hughes
-_c6d,L. Gibson
+_c67,L. Gibson
 h7lh,Norman Bassette
 fve9,Eric-Junior Bocat
-be8t,
+be8t,Dishon Bernard
 7gzz,Mason Holgate
 4zr8,Emiliano Marcondes
-_c6e,A. Connolly
+_c68,A. Connolly
 g0d7,Aidomo Emakhu
 441l,Andrew Hughes
 52u1,Sam Byram
 cgth,CJ Egan-Riley
 bpug,Anis Slimane
-_c6f,Z. Celar
+_c69,Z. Celar
 6qg2,Tom Davies
 67bt,Yakou Méïté
 iqg0,Mason Burstow
@@ -337,10 +337,10 @@ iqg0,Mason Burstow
 1zcl,Matt Ritchie
 461o,Joe Bryan
 3mtv,Callum Paterson
-_bky,S. McLoughlin
+_bkv,S. McLoughlin
 6dbw,Joe Rodon
 5n7l,Maximilian Wöber
-_c6g,T. Watson
+_c6a,T. Watson
 ahlb,Ao Tanaka
 c7c9,Adil Aouchiche
 3o58,Jay Fulton
@@ -391,7 +391,7 @@ i9ef,Junior Tchamadeu
 asvg,Joe Gelhardt
 kg6w,Jayden Meghoma
 h2fe,Calum Scanlon
-sh0m,
+sh0m,Raees Mekhi Elijah Bangura Williams
 f12i,Yousef Salech
 5h1z,Michal Helik
 68m1,Nicolas Schmid
@@ -472,10 +472,10 @@ cgtk,Samuel Iling-Junior
 exiv,Isaiah Jones
 7jei,Lincoln
 nlyb,Mamadou Doumbia
-_c6h,M. Alli
+_c6b,M. Alli
 g09d,Caleb Wiley
 3d1y,Jamie Paterson
-c0mu,
+c0mu,Lewis O'Brien
 h625,Stanley Mills
 dq0l,Will Fish
 86k9,Ilia Gruev

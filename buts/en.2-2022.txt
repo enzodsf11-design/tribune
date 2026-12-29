@@ -4,11 +4,11 @@ aeoh,Ian Maatsen
 6zpy,Ryan Hedges
 6m54,Callum Connolly
 2f7w,Romaine Sawyers
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 12cd,Andreas Weimann
 8yhv,Zak Vyner
 52gn,Ozan Tufan
-_brt,J. Seri
+_brq,J. Seri
 exiv,Isaiah Jones
 48jh,John Swift
 491y,Jed Wallace
@@ -79,7 +79,7 @@ e9f2,Jaden Philogene
 fc4m,Marcelino Núñez
 52vp,Brad Potts
 2qxx,Robbie Brady
-_bru,S. Dieng
+_brr,S. Dieng
 h6du,Tommy Conway
 1cs7,Josh Magennis
 p3i,Kyle McFadzean
@@ -92,7 +92,7 @@ ad6,Richard Wood
 bmkn,Ben Wiles
 5crb,Conor Washington
 5i4l,Dan Barlaser
-_brv,J. Lindsay
+_brs,J. Lindsay
 4van,Sam Gallagher
 1kqz,Oliver Norwood
 48i2,Chuba Akpom
@@ -119,7 +119,7 @@ astq,Tyrese Fornah
 47my,Dwight Gayle
 5be5,Duncan Watmore
 afk,Phil Jagielka
-are6,
+are6,Dmargio Camron Wright Phillips
 5js4,Kieran Dowell
 7dft,Nathan Broadhead
 3i6n,Charlie Wyke
@@ -135,12 +135,12 @@ c6on,Theo Corbeanu
 rnz,Cameron Jerome
 5tvh,Callum Elder
 7jez,Darnell Furlong
-8lns,
+8lns,Dara O'Shea
 6kem,Benjamin Tetteh
 1nmi,Matt Phillips
 bebr,Rob Atkinson
 1b2r,Kal Naismith
-5ymu,
+5ymu,Amari'i Bell
 6eb1,Oli McBurnie
 2lm4,John Egan
 1foy,Gary Madine
@@ -187,7 +187,7 @@ dviw,Thelo Aasgaard
 94ll,Callum Lang
 atd5,Oliver Cooper
 3cui,Maxime Colin
-_bl3,J. Graham
+_bl0,J. Graham
 77jj,Joe Lumley
 a0sv,Ben Wilmot
 5n50,Dominic Hyam
@@ -221,15 +221,15 @@ c82o,Dan Neil
 bewt,Luke Cundle
 8ues,Keinan Davis
 are9,Aji Alese
-62bf,
+62bf,Luke O'Nien
 fxsb,Jewison Bennette
 8tjl,Zian Flemming
 cgtm,Charlie Patiño
 7b3y,Alfie Jones
 yka,Henri Lansbury
 d2wp,Tyler Burey
-_brw,M. Romeo
-_b70,F. Dabo
+_brt,M. Romeo
+_b6y,F. Dabo
 2pf6,Lee Nicholls
 67bt,Yakou Méïté
 7e2m,Tahith Chong
@@ -243,7 +243,7 @@ dm88,Imrân Louza
 esbo,Ben Jackson
 36ee,Jeff Hendrick
 4lmy,Connor Roberts
-_brx,T. Fosu
+_bru,T. Fosu
 4k80,Dimitrios Pelkas
 8uze,Lewie Coyle
 an83,Ben Cabango
@@ -305,7 +305,7 @@ aain,Cohen Bramall
 65n3,Krystian Bielik
 at6q,Emmanuel Longelo
 d0jc,Hannibal
-7ygu,
+7ygu,Callum Luke Ohare
 3l5t,James Husband
 d19r,Alfie Doughty
 2vq0,Nick Powell
@@ -351,21 +351,21 @@ dout,Daryl Dike
 2rgo,Ben Gibson
 3n0p,Cauley Woodrow
 3ebq,Max Power
-_bry,C. Clark
+_brv,C. Clark
 asna,Dan Ballard
 351p,Conor Townsend
-_brz,B. Diarra
-_bs0,K. Kessler
+_brw,B. Diarra
+_brx,K. Kessler
 6vtd,Jordan Thompson
 te6,Lee Peltier
 46y9,Charlie Taylor
 aspx,John Buckley
 b1so,Trai Hume
 9b1r,Adam Idah
-_bs1,C. Humphreys
+_bry,C. Humphreys
 5y9t,Alan Browne
 ab4f,Allahyar Sayyadmanesh
-_bky,S. McLoughlin
+_bkv,S. McLoughlin
 1bid,Jonathan Hogg
 5559,Jamal Lowe
 9zcl,Jayden Bogle
@@ -404,7 +404,7 @@ hixk,Callum Doyle
 8zbl,Conor Coventry
 f2r4,Femi Azeez
 bdkt,Anis Mehmeti
-_bs2,A. Fletcher
+_brz,A. Fletcher
 c5ci,Lewis Fiorini
 fjyf,Joseph Hungbo
 fomj,Jaheim Headley
@@ -425,12 +425,12 @@ aeof,Ki-Jana Hoever
 a0tj,Lyle Foster
 17vs,Andy King
 e0y4,Abdoullah Ba
-_b6s,C. Nelson
+_b6q,C. Nelson
 3zng,Britt Assombalonga
 dc8c,Cesare Casadei
 begl,Cody Drameh
 e4w1,Edouard Michut
-_bs3,A. Traoré
+_bs0,A. Traoré
 dfe2,Rubin Colwill
 3xfq,Ben Pearson
 fj8x,Liam Gibbs
@@ -451,7 +451,7 @@ jr5j,Ismaël Koné
 asov,Morgan Rogers
 34j7,Ryan Leonard
 3d1y,Jamie Paterson
-_bs4,C. Hughes
+_bs1,C. Hughes
 14i7,Chris Basham
 1qw8,Christian Kabasele
 6c3y,Dimitrios Giannoulis

@@ -2,7 +2,7 @@
 6w3c,Denzel Dumfries
 vxk,Marko Arnautovic
 2o3v,Cristiano Biraghi
-7lry,
+7lry,M'Bala Nzola
 1874,Giacomo Bonaventura
 af0v,Nico Gonzalez
 6lvb,Rolando Mandragora
@@ -301,7 +301,7 @@ e5x8,Diego Coppola
 j2ya,Dean Huijsen
 8ii1,Alessandro Zanoli
 5b38,Shon Weissman
-3dj1,
+3dj1,M'Baye Niang
 16d6,Matteo Darmian
 5xvf,Angeliño
 6rpp,Alessandro Bastoni

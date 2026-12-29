@@ -19,7 +19,7 @@ eegb,Enzo Barrenechea
 dcyl,Georgiy Sudakov
 6ydz,Vangelis Pavlidis
 ecxz,Leandro Andrade
-_cgr,C. Duran
+_cgg,C. Duran
 4rgv,Marko Jankovic
 8odt,Oleksiy Kashchuk
 5ia5,Abdellah Zoubir
@@ -125,7 +125,7 @@ gnga,Nicolas Jackson
 a793,Josko Gvardiol
 7t1x,Jordan Teze
 aiey,Krépin Diatta
-fxmd,
+fxmd,Nico O'Reilly
 3rl6,Eric Dier
 6z43,Viktor Gyökeres
 9a8p,Bukayo Saka
@@ -172,7 +172,7 @@ f0xt,Rico Lewis
 56g9,Bernardo Silva
 fxrb,Savinho
 e65v,Willian Pacho
-_cg5,A. Garcia
+_cfu,A. Garcia
 jloi,Désiré Doué
 ag4t,Vitinha
 66ee,Ousmane Dembélé
@@ -287,7 +287,7 @@ d10u,Éderson
 fx5f,Santiago Hezze
 9t55,Gabriel Strefezza
 p9u2,Dastan Satpaev
-_cgs,O. Baybek
+_cgh,O. Baybek
 9btw,Giorgi Zaria
 102d,David Luiz
 c35n,Mohammed Salisu
@@ -302,7 +302,7 @@ dfl0,João Pedro
 gmgl,Pablo Barrios
 k96l,Anan Khalaili
 3dg4,Rob Schoofs
-8pre,
+8pre,Matt O'Riley
 400k,Mohamed Elyounoussi
 99gv,Marcos López
 85o6,Santi Comesaña
@@ -337,8 +337,8 @@ bk38,Costinha
 gpyg,Aleksandar Stanković
 f6na,Romeo Vermant
 5288,Brandon Mechele
-_cgt,A. Sadybekov
-_cgu,A. Mrynskiy
+_cgi,A. Sadybekov
+_cgj,A. Mrynskiy
 4x5w,Gerónimo Rulli
 8bid,Yoane Wissa
 bsgs,Nicola Zalewski

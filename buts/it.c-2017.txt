@@ -42,7 +42,7 @@ joc,Nicola Mancino
 2vvn,Alessandro Cesarini
 89dx,Marco Sfanò
 8e0p,Patrizio Cotani
-7lry,
+7lry,M'Bala Nzola
 4y9,Giuseppe Abruzzese
 2fof,Alessio Viola
 2cr7,Gustavo Ferretti
@@ -55,7 +55,7 @@ joc,Nicola Mancino
 7agn,Andrea Favilli
 rnx,Daniele Paponi
 4a1p,Gianmarco De Feo
-7aos,
+7aos,Christian Durso
 3371,Matteo Di Piazza
 4a0k,Marco Firenze
 48l1,Emanuele Rovini
@@ -167,7 +167,7 @@ n4a,Daniele Dessena
 1spx,Diego Farias
 2ert,Alessandro Bassoli
 4sqg,Pa Konate
-3dj1,
+3dj1,M'Baye Niang
 4ko,Sergio Pellissier
 6y7u,Fabio Depaoli
 65zo,Mohamed Fares

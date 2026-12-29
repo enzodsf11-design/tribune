@@ -1,8 +1,8 @@
 9zcj,Élie Youan
-_bkb,A. Besio
+_bk8,A. Besio
 77x5,Víctor Ruiz
-_bco,Brahima Ouattara
-_bkc,A. Zohouri
+_bcl,Brahima Ouattara
+_bk9,A. Zohouri
 92wu,Meschack Elia
 avgt,Fabian Rieder
 1edm,Pascal Schürpf
@@ -19,18 +19,18 @@ a2md,Kastriot Imeri
 9ro2,Mussa Diallo
 53kf,Birama Ndoye
 44n1,Anto Grgic
-_bkd,Adrián Guerrero
+_bka,Adrián Guerrero
 8boe,Assan Ceesay
 38hf,Antonio Marchesano
 d09k,Leonardo Campana
 bjty,Sebastiano Esposito
 andl,Edon Zhegrova
 6wog,Blaz Kramer
-hy35,
+hy35,Jean N'Guessan
 3uyi,Nikola Boranijasevic
 2se4,Pajtim Kasami
 yuy,Valentin Stocker
-_bke,Sergio López
+_bkb,Sergio López
 6edz,Eray Cömert
 8df2,Arthur Cabral
 9y6b,Filip Stojilkovic
@@ -42,8 +42,8 @@ _agm,M. Facchinetti
 53do,Boris Babic
 7bxr,Silvan Sidler
 6nh5,Varol Tasar
-_bc2,I. Ndiaye
-_bkf,C. Herc
+_bbz,I. Ndiaye
+_bkc,C. Herc
 7tpv,Anel Husic
 d05a,Toti
 1eys,Ermir Lenjani
@@ -84,7 +84,7 @@ _agc,S. Campo
 9f07,Bendegúz Bolla
 1hxn,Anthony Sauthier
 1w7o,Steve Rouiller
-_bkg,O. Diakite
+_bkd,O. Diakite
 3xfz,Boris Céspedes
 4n1v,Fouad Chafik
 7z0f,Wesley Gasolina
@@ -94,12 +94,12 @@ _bkg,O. Diakite
 53du,Silvan Hefti
 avl4,Felix Mambimbi
 8h6r,Wilfried Kanga
-_bci,G. Bares
+_bcf,G. Bares
 ag3d,Liam Millar
 avkn,Darian Males
 8t13,Lorik Emini
 5gq3,Kwadwo Duah
-_bcm,T. Valls
+_bcj,T. Valls
 7tpw,Dan Ndoye
 cges,Joelson Fernandes
 7aob,Zan Celar
@@ -110,16 +110,16 @@ devs,Kaly Sène
 19pq,Luca Zuffi
 3xjr,Grégory Karlen
 g0bi,Mohamed Amoura
-_bkh,K. Sene
+_bke,K. Sene
 5mjd,Hayao Kawabe
 7len,Djibril Diani
 79u3,Jordy Wehrmann
 ru8,Miralem Sulejmani
 avkl,Bledian Krasniqi
 c7nx,Marquinhos Cipriano
-_bki,A. Coric
+_bkf,A. Coric
 3m5i,Marvin Schulz
-_bcs,M. Palacios
+_bcp,M. Palacios
 9mwo,Cameron Puertas
 3uly,Lukas Görtler
 5xqe,Fabian Schubert
@@ -132,7 +132,7 @@ _ap0,P. Pusic
 d2rv,Itaitinga
 2m83,Vincent Sasso
 a9t0,Marco Burch
-_bkj,B. Traore
+_bkg,B. Traore
 p9q,Guillaume Faivre
 5ryu,Basil Stillhart
 8v0f,Allan Arigoni
@@ -143,12 +143,12 @@ a8kx,Musah Nuhu
 cjnm,Baltazar
 3xg0,Olivier Custodio
 586e,Raoul Petretta
-_bkk,Matías Palacios
+_bkh,Matías Palacios
 6u0s,David Domgjoni
 54wv,Aiyegun Tosin
 6bav,Shkelqim Demhasaj
 1p9c,Mickaël Facchinetti
-_bkl,Trae Coyle
+_bki,Trae Coyle
 8su1,Patrick Sutter
 9y66,Lindrit Kamberi
 avkw,Nicolas Vouilloz
@@ -170,7 +170,7 @@ e4pa,Alessio Besio
 esli,Francis Momoh
 4ius,Lei Li
 3zp0,Alex Schalk
-_bkm,E. Cabral
+_bkj,E. Cabral
 60cj,Vincent Sierro
 65lb,Fedor Chalov
 u6a,Ádám Szalai
@@ -181,7 +181,7 @@ cyiw,Ignacio Aliseda
 aqe2,Julian Von Moos
 9aek,Matej Maglica
 2zhk,Karol Mets
-_bcg,K. Duah
+_bcd,K. Duah
 5b0j,Edimilson Fernandes
 avjz,Lewin Blum
 d19o,Ardon Jashari
@@ -206,13 +206,13 @@ avgx,Leonidas Stergiou
 8suk,Betim Fazliji
 9od7,Fabian Rohner
 1exh,Amir Abrashi
-_bcq,A. Abubakar
+_bcn,A. Abubakar
 5vsy,Quentin Maceiras
 874e,Cédric Zesiger
 6q1n,Brayan Riascos
 b978,Goduine Koyalipou
 pyr,Kevin Fickentscher
-_bkn,A. Szalai
+_bkk,A. Szalai
 8syr,Joël Monteiro
 3xjq,Samuele Campo
 avka,Ricardo Alves

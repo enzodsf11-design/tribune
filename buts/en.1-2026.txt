@@ -43,7 +43,7 @@ lo6z,Josh King
 5mc2,Timothy Castagne
 asov,Morgan Rogers
 9b1s,Maxence Lacroix
-_cnr,G. Garcia
+_cng,G. Garcia
 8yyo,Erling Haaland
 ci1j,Antoine Semenyo
 8prf,Phil Foden
@@ -102,7 +102,7 @@ ljyp,Murillo
 ljwv,Alysson
 450c,John McGinn
 99gk,Igor Jesus
-_cup,Yehor Yarmoliuk
+_cue,Yehor Yarmoliuk
 734z,Justin Kluivert
 atc5,Ryan Giles
 6eb1,Oli McBurnie
@@ -119,7 +119,7 @@ js0h,Lewis Miley
 ek8v,Tarik Muharemović
 7fnu,Noah Okafor
 mw00,Bazoumana Touré
-_cnj,J. Anthony
+_cn8,J. Anthony
 jmca,Jannik Schuster
 fuk3,Igor Thiago
 bzj3,Fábio Carvalho
@@ -134,20 +134,20 @@ gnga,Nicolas Jackson
 agtm,Conor Gallagher
 bnd7,Mohammed Kudus
 ccoq,Jan Paul van Hecke
-_cuq,A. Robertson
+_cuf,A. Robertson
 aayi,Lisandro Martínez
 jv8o,Patrick Dorgu
-_cur,E. Fernandez
+_cug,E. Fernandez
 a53l,Brian Brobbey
 25x6,Thomas Meunier
 7rek,Gabriel Gudmundsson
 71le,Kristoffer Ajer
 enxu,Jaidon Anthony
 1bkj,Jordan Henderson
-_cus,P. Chavarria
+_cuh,P. Chavarria
 8f2f,Ryan Sessegnon
 p7qp,Abdoul Kader Ouattara
-8lns,
+8lns,Dara O'Shea
 5jrd,Dominic Solanke
 8icp,Sandro Tonali
 g3ef,Jaouen Hadjam
@@ -157,7 +157,7 @@ fy6t,Adam Wharton
 c6e5,Yéremy Pino
 asvg,Joe Gelhardt
 a6u0,Sorba Thomas
-_cut,A. Maitland-Niles
+_cui,A. Maitland-Niles
 eqkm,Elliot Stroud
 af1d,Jérémy Doku
 c5y0,Elliot Anderson
@@ -237,7 +237,7 @@ dw5f,Enzo Fernández
 nik3,Ayyoub Bouaddi
 909f,Jurriën Timber
 advn,Jeremie Frimpong
-f914,
+f914,Jake O'Brien
 qa9h,Brian Madjo
 902q,Jean-Philippe Mateta
 d5yq,Levi Colwill
@@ -260,7 +260,7 @@ fiqp,Matías Fernández-Pardo
 ikpr,Tyler Dibling
 d1s0,Merlin Röhl
 5jsb,Marcus Rashford
-62bf,
+62bf,Luke O'Nien
 7gje,Nordi Mukiele
 fk48,Antonín Kinský
 dxzc,António Silva
@@ -275,7 +275,7 @@ attv,James Garner
 5n44,Kevin Danso
 86k9,Ilia Gruev
 fl0x,Noah Sadiki
-_cuu,Tymur Tutierov
+_cuj,Tymur Tutierov
 2lm4,John Egan
 dan6,Malo Gusto
 a025,Ephron Mason-Clark

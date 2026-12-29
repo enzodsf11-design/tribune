@@ -10,7 +10,7 @@ pnl,Owen Garvan
 26bg,Matej Vydra
 _9i7,N. Tyson
 11lf,Jake Buxton
-czo,
+czo,Christopher James Ogrady
 18ag,Réda Johnson
 _9rt,J. Simpson
 sea,Colin Kazım-Richards
@@ -207,7 +207,7 @@ m81,Peter Ramage
 _9s8,L. Wilson
 _9gy,C. Skuse
 2rgh,Saido Berahino
-vtm,
+vtm,David Ngog
 7p8,Rob Hulse
 2hk,Jonathan Woodgate
 _9s9,E. Ledesma
@@ -295,7 +295,7 @@ ggm,Stephen McManus
 16nv,Scott Arfield
 1814,Keith Treacy
 rgf,Daniel Pudil
-p64,
+p64,Djombo Dany Gael Nguessan
 1bpt,Adam Smith
 1fwl,Chris Dagnall
 _9sg,S. Wagstaff

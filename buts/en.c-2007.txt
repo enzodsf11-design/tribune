@@ -74,7 +74,7 @@ _29q,Marcus Stewart
 _83y,Danny Stevens
 _7p9,Stuart Fleetwood
 _83z,Stephen Brogan
-czo,
+czo,Christopher James Ogrady
 swh,Scott Golbourne
 _7tf,Nick Rogan
 scf,Jason Walker
@@ -143,7 +143,7 @@ _846,Ian Holmes
 gms,Zhi Zheng
 tx4,Ishmael Miller
 adf,Lee Camp
-c4c,
+c4c,Garry Lawrence John Oconnor
 _5wt,Chris Brandon
 q7f,David Nugent
 34k,Gary Doherty
@@ -235,7 +235,7 @@ _44a,Grzegorz Rasiak
 mp7,Andy Keogh
 dsy,Stephen Elliott
 6bg,Jay Bothroyd
-180t,
+180t,John Joe Otoole
 2hm,Nicolas Anelka
 2ob,Shaun Wright-Phillips
 _50,Antoine Sibierski

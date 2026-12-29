@@ -91,7 +91,7 @@ ewe,Radhi Jaïdi
 2x1,David Prutton
 _48o,Stephen Carr
 2m9,Mikaël Silvestre
-2qc,
+2qc,John Francis Oshea
 351,Lee Hendrie
 2er,Muzzy Izzet
 _5g7,Tomasz Radzinski
@@ -160,7 +160,7 @@ lzf,Dexter Blackstock
 2mm,Ryan Giggs
 2md,Paul Scholes
 _5d0,Chris Riggott
-32z,
+32z,Gary Oneil
 _pe,Paul Bosvelt
 39v,David Dunn
 5nm,Steven Reid

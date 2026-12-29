@@ -45,7 +45,7 @@ _9s5,P. Anderson
 2vlq,Dan Burn
 uhm,Theo Robinson
 3l5t,James Husband
-czo,
+czo,Christopher James Ogrady
 2rgm,Jordan Cousins
 1fnz,Simon Church
 asz,Andrew Crofts
@@ -190,7 +190,7 @@ _7zl,Byron Webster
 11el,Jim O'Brien
 2juh,David Stephens
 5559,Jamal Lowe
-vtm,
+vtm,David Ngog
 9sl,Stephen Dobbie
 2o5,Jermaine Jenas
 18cw,Simon Dawkins
@@ -246,7 +246,7 @@ sgw,Chris McCann
 z4i,Jacques Maghoma
 1eda,Pedro
 te6,Lee Peltier
-1bin,
+1bin,Eunan Charles Okane
 _9s8,L. Wilson
 wge,Greg Halford
 11vx,Gary Taylor-Fletcher
@@ -263,7 +263,7 @@ s9l,Chris Maguire
 16yv,Ritchie De Laet
 3d1y,Jamie Paterson
 3puz,Nahki Wells
-32z,
+32z,Gary Oneil
 q2f,Armand Traoré
 2qr3,Caolan Lavery
 c7y,Elliott Ward

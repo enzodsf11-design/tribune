@@ -151,7 +151,7 @@ b7d,Anestis Anastasiadis
 1m6t,Emanuel Sakic
 4lgp,Dimitrios Konstantinidis
 3e11,Armin Mujakic
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 2tvc,Dimitrios Diamantopoulos
 448,Anastasios Tsokanis
 557e,Jorge Díaz
@@ -197,7 +197,7 @@ l24,Daniel Larsson
 2qmq,Anastasios Karamanos
 3uri,Vajebah Sakor
 2es1,Sérgio Oliveira
-7aos,
+7aos,Christian Durso
 78xm,Matías Orihuela
 4kmw,Pedro Henrique
 35hi,Fran Vélez

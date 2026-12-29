@@ -7,7 +7,7 @@ ci1j,Antoine Semenyo
 7b6s,Federico Chiesa
 36jr,Mohamed Salah
 34w6,Wataru Endo
-8pre,
+8pre,Matt O'Riley
 frkj,Rodrigo Muniz
 kqeq,Eliezer Mayenda
 7keg,Omar Alderete
@@ -176,7 +176,7 @@ js0h,Lewis Miley
 d0je,Loum Tchaouna
 7nl6,Florentino
 414d,Ryan Christie
-fxmd,
+fxmd,Nico O'Reilly
 fxrb,Savinho
 lj8k,Josh Acheampong
 7gje,Nordi Mukiele
@@ -251,7 +251,7 @@ ahlb,Ao Tanaka
 fyzh,Soungoutou Magassa
 8v2b,Nikola Milenković
 k3px,Thierno Barry
-f914,
+f914,Jake O'Brien
 9n9e,Jean-Ricner Bellegarde
 2djk,Sam Johnstone
 eng3,Tolu Arokodare
@@ -362,7 +362,7 @@ efo4,Morato
 7htx,Antonee Robinson
 fxrk,Andrey Santos
 5ucu,Issa Diop
-62bf,
+62bf,Luke O'Nien
 
 20250815,96,78,0,37,,0,1;0,49,,2,0;1,64,,3,4;1,76,,3,5;0,88,,6;0,90,,7,8
 20250816,81,90,0,55,p,9;1,90,,a

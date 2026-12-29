@@ -107,7 +107,7 @@ _6r7,Riccardo Allegretti
 _6r8,Mancini
 _5ka,Emerson
 4ko,Sergio Pellissier
-i0o,
+i0o,Stefano Dallacqua
 _6r9,Nicola Campedelli
 4yu,Cristian Ledesma
 4p7,Fabio Grosso
@@ -124,7 +124,7 @@ _27w,Giovanni Tedesco
 d0q,Emanuele Troise
 9oz,Goran Pandev
 5m,Carsten Jancker
-gqd,
+gqd,Roberto Daversa
 4o3,Carlo Taldo
 _3yu,Jonathan Bachini
 4jp,Giampiero Pinzi

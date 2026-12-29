@@ -13,7 +13,7 @@ b453,Noah Ganaus
 ca2f,Mohamed Sankoh
 5o5c,Kasper Junker
 nkjs,Marcus Younis
-_co1,Mikkel Kupijbida
+_cnq,Mikkel Kupijbida
 8l99,Callum McCowatt
 befr,Mads Søndergaard
 liqm,Frederik Emmery
@@ -27,7 +27,7 @@ b9zo,Kristian Kirkegaard
 p40i,Stanley Iheanacho
 h795,Gustav Fraulo
 bfr4,Mads Frøkjaer-Jensen
-_co2,Bubacarr Tambedou
+_cnr,Bubacarr Tambedou
 p9x8,Mohamed Cherif Haidara
 ivvg,Darío Osorio
 ttak,James Bogere
@@ -41,7 +41,7 @@ aiu2,Ísak Snær Thorvaldsson
 nstx,Markus Walker
 nbx2,Villum Berthelsen
 51jf,Jordi Vanlerberghe
-_co3,Oskar Fenger
+_cns,Oskar Fenger
 a3fg,Luis Binks
 9zx0,Ivan Milicevic
 b1an,Alexander Lind
@@ -59,10 +59,10 @@ n8yy,Robert
 78ad,Alex Král
 cfcc,Simon Colyn
 cpvr,Rami Al Hajj
-_co4,Lucas Thorst Riisgaard
-_clo,Thapelo Maseko
+_cnt,Lucas Thorst Riisgaard
+_cld,Thapelo Maseko
 5l9q,Asger Sörensen
-_co5,Marvin Nasnas
+_cnu,Marvin Nasnas
 owq8,Maher Carrizo
 e370,Osaze De Rosario
 b4w9,Ole Martin Kolskogen
@@ -72,19 +72,19 @@ b4w9,Ole Martin Kolskogen
 mzqn,Viktor Dadason
 dulp,Topi Keskinen
 irmg,Laurits Pedersen
-_co6,Alex Ahl-Holmström
+_cnv,Alex Ahl-Holmström
 m9gt,Ismaïl Seydi
 7x90,Rasmus Kristensen
 fwh7,Max Ejdum
 dzi1,Gue-sung Cho
 9m1j,Magnus Jensen
-_co7,Alexander Madsen
+_cnw,Alexander Madsen
 itlg,Villads Westh
-_co8,Malthe Hansen
+_cnx,Malthe Hansen
 4cyc,Andreas Cornelius
-_co9,Adam Kleis-Kristoffersen
+_cny,Adam Kleis-Kristoffersen
 dyvr,Magnus Knudsen
-_coa,Jacob Bonde
+_cnz,Jacob Bonde
 c76b,Brynjar Ingi Bjarnason
 m31q,Jacob Ambaek
 5l9s,Jens Thomasen
@@ -92,15 +92,15 @@ o6hq,Markus Anderson
 c8tq,Valgeir Lunddal
 iij9,Alagie Saine
 67ir,Frederik Tingager
-_cob,Raphael Canut
+_co0,Raphael Canut
 mcoy,Malte Heyde
 bl85,Dalton Wilkins
 4vfc,Stefan Velkov
 9yel,Teodor Berg Haltvik
 6v8b,Philip Billing
 bbr7,Tobias Bech
-_coc,Giulio
-_cod,Kingsley Bimpong
+_co1,Giulio
+_co2,Kingsley Bimpong
 e2an,Julius Madsen
 rka7,John Batigi
 b1ul,Marko Divkovic
@@ -119,13 +119,13 @@ hkk6,Jacob Andersen
 mphz,Stefen Tchamche
 6aby,Nicklas Røjkjær
 jw0y,Juho Lähteenmäki
-_coe,Julius Körkkö
+_co3,Julius Körkkö
 jegy,Christian Jörgensen
 1wts,Rasmus Falk
 bmqq,Frederik Alves
 4awb,Daníel Leó Grétarsson
 jv9o,Hjalte Bidstrup
-_cof,Davíd Aronsson
+_co4,Davíd Aronsson
 mcop,Noah Markmann
 b7pd,Martin Sjølstad
 54g4,Ulrik Yttergård Jenssen

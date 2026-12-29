@@ -6,14 +6,14 @@ t72,Dejan Lovren
 7dyv,Dayot Upamecano
 1rm2,Olivier Giroud
 6a8g,Nikola Vlašić
-4tob,
+4tob,N'Golo Kanté
 2hyu,Viktor Claesson
 7knq,Benjamin Pavard
 4fda,Robin Quaison
 581u,Kingsley Coman
 2nti,Sergiy Sydorchuk
 66ee,Ousmane Dembélé
-_bh7,Serhiy Malyi
+_bh4,Serhiy Malyi
 
 20200905,2819,2817,1,41,,0
 20200908,2817,2857,1,17,,1;0,43,,2;0,45,c,3;1,55,,4;0,65,,5;0,77,p,6

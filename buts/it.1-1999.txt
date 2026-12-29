@@ -14,7 +14,7 @@ gio,Cristiano Lucarelli
 _w7,Giovanni Stroppa
 _3ew,Diego López
 4ih,Simone Inzaghi
-2sj6,
+2sj6,Fabian Alberto Oneill Dominguez
 5qg,Paolo Poggi
 _3gc,Tomas Locatelli
 3fl4,Aldo Firicano
@@ -165,7 +165,7 @@ _uz,Giovanni Bia
 iko,Runar Berg
 _3fs,Alessandro Grandoni
 4fp,Ciro Ferrara
-324,
+324,Bruno Ngotty
 4je,Roberto Sensini
 _wq,Fabio Galante
 2so,Rui Costa

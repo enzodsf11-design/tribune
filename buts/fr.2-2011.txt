@@ -55,7 +55,7 @@ _91d,L. Guerriero
 74n,Sébastien Grax
 _92v,F. Dja Djedjé
 189o,Lucas Deaux
-t7g,
+t7g,Deme Ndiaye
 19e2,Jean-Pascal Fontaine
 1v2b,Mana Dembélé
 ytw,Ghislain Gimbert
@@ -147,7 +147,7 @@ _9du,M. Soly
 450q,Rachid Alioui
 4u3,Fabrice Pancrate
 _915,M. Traoré
-188u,
+188u,Paul Aloo Efoulou
 3b1z,Kévin Perrot
 q47,Kevin Lejeune
 18dx,Romain Genevois
@@ -227,7 +227,7 @@ _9eb,Rémi Biancardini
 2mr1,Andy Delort
 1o1x,Frédéric Duplus
 4dk6,Romain Saïss
-16qh,
+16qh,Granddi Ngoyi
 2q28,Jason Buaillon
 _90g,M. Fall
 yuc,David De Freitas

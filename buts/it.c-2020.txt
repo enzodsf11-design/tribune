@@ -1,4 +1,4 @@
-_bhe,S. Cori
+_bhb,S. Cori
 7o8j,Simone Canestrelli
 3wtx,Anthony Partipilo
 8ewx,Matteo Rover
@@ -14,12 +14,12 @@ bg2v,Romeo Giovannini
 8f7o,Emmanuel Latte Lath
 3hts,Lorenzo Gonnelli
 3z20,Sven Braken
-7bi2,
+7bi2,Eugenio Dursi
 1sea,Mirco Antenucci
 48vk,Manuel Marras
 7c5h,Leonardo Candellone
 2k3f,Matteo Ciofani
-_bhf,S. Santoro
+_bhc,S. Santoro
 55ey,Matteo Bruzzone
 8s26,Lorenzo Pinzauti
 61hs,Claudio Santini
@@ -30,7 +30,7 @@ rk5,D. Buzzegoli
 36x9,Domenico Franco
 18h4,Giacomo Casoli
 xc6,Massimiliano Carlini
-_bhg,A. Aldè
+_bhd,A. Aldè
 27sn,Adriano Marzeglia
 65or,Alessandro Mastalli
 1c0u,Umberto Eusepi
@@ -101,10 +101,10 @@ ejb8,A. Lunghi
 4489,Roberto Ogunseye
 bg5t,Ilias Koutsoupias
 7xku,Tomi Petrovic
-_bhh,M. Gusu
-_bhi,M. Rossetti
+_bhe,M. Gusu
+_bhf,M. Rossetti
 8bh5,Karlo Butic
-_bhj,F. Secli
+_bhg,F. Secli
 669p,Ernesto Starita
 8clp,Eyob Zambataro
 24pc,Mattia Marchi
@@ -212,12 +212,12 @@ t2a,Arturo Vidal
 993m,Bosko Sutalo
 rkz,Simone Missiroli
 62es,Lorenzo Dickmann
-24kg,
+24kg,Marco D'Alessandro
 1g6v,Andrey Galabinov
 64wp,Lorenzo Pellegrini
 1707,Henrikh Mkhitaryan
 6eow,Borja Mayoral
-55dg,
+55dg,Cristian Dellorco
 48uf,Matteo Ricci
 1t8h,Marco Parolo
 4cxu,Andreas Pereira

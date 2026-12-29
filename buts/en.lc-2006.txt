@@ -17,7 +17,7 @@ _7oz,Shane Cansdell-Sherriff
 _7p0,Ben Burgess
 c9j,Darryl Duffy
 2j8,Eirik Bakke
-czo,
+czo,Christopher James Ogrady
 _7p1,Paddy McCarthy
 amv,Lee Cook
 alb,Kevin Gallen
@@ -31,7 +31,7 @@ _7fs,Jermaine Easter
 81e,Stefan Oakes
 87m,Mike Williamson
 mcd,Darren Pratley
-2x6,
+2x6,James Oconnor
 _6z0,Jo Kuffour
 _7p3,Andy Nicholas
 27tv,Paul Evans
@@ -145,7 +145,7 @@ qi5,Richard Stearman
 qe7,Iain Hume
 _291,Tommy Mooney
 _4pe,Heiðar Helguson
-2sa4,
+2sa4,Ntoya
 uhd,Jonathan Forte
 t0f,Brian Stock
 _3uc,Steve Howard

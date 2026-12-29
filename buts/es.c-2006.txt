@@ -25,7 +25,7 @@ _7su,Perico Pinazo
 cto,Pablo Redondo
 _5ey,Pachón
 1b3g,Juanlu Hens
-2np,
+2np,Andres Nicolas Dalessandro
 52h,Nihat Kahveci
 2mo,Diego Forlán
 _7d5,Kepa
@@ -103,7 +103,7 @@ grh,Filipe Luís
 5v4,Andrés Iniesta
 em8,Gerard Piqué
 llv,Lionel Messi
-3a9,
+3a9,Samuel Etoo
 cb8,Jesús Navas
 eq2,Luís Fabiano
 4yc,Javier Chevantón

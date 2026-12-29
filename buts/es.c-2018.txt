@@ -32,16 +32,16 @@ d7y5,Andrés Navarro
 xzz,Rayco García
 2rb8,Dani Segovia
 3ekc,Julen Castañeda
-_b2s,Souleymane Gassama
+_b2q,Souleymane Gassama
 ctjm,Javi Gómez
 1jq6,Aridane Santana
 1zvm,Hugo Rodríguez
 5rj2,Juan Muñoz
 2y8j,Óscar García
 4ruv,Juan Carlos Menudo
-_b2t,Ton Alcover
+_b2r,Ton Alcover
 4l0z,Juanto Ortuño
-_b2u,Carlos Leto
+_b2s,Carlos Leto
 624x,Santiago Magallán
 13px,Miquel Robusté
 3tka,Manuel Raillo
@@ -50,7 +50,7 @@ a7r0,Xiscu Martínez
 7b05,Javi Sánchez
 1j8h,Eduardo Ubis
 be2l,Xabi Auzmendi
-_b2v,Víctor Armero
+_b2t,Víctor Armero
 8dw0,Javi Zarzo
 48g8,Maikel Mesa
 1dnv,Dani Castellano
@@ -80,7 +80,7 @@ azvh,Marcos Isla
 mii,Nino
 5ebq,David Carmona
 4s8f,Quique Rivero
-_b2w,Jorge Ortiz
+_b2u,Jorge Ortiz
 7m5w,Adrián Mancebo
 bed1,Dani Escriche
 4h69,Paco Aguza
@@ -94,7 +94,7 @@ bed1,Dani Escriche
 cdvx,Ruly García
 2r5a,Pajuelo
 d69e,Losantos
-_b2x,Eztieder
+_b2v,Eztieder
 6dj3,Leandro Martínez
 ct1g,Sergio Pérez
 5a04,Sergio Aguza

@@ -1,6 +1,6 @@
 67na,Ashley Fletcher
 _as6,M. Johnson
-_b6d,S. Bradley
+_b6b,S. Bradley
 lcb,Martin Cranie
 13x1,Andrew Shinnie
 3zng,Britt Assombalonga
@@ -12,7 +12,7 @@ z0z,Jonathan Howson
 _9yl,J. Williams
 dv84,Daniel Phillips
 28mn,Lyle Taylor
-_b6e,J. Pearce
+_b6c,J. Pearce
 7403,Kristian Pedersen
 c381,Steve Seddon
 946u,Matty Cash
@@ -23,7 +23,7 @@ avee,Nathan Ferguson
 2xbp,Kadeem Harris
 2xtp,Liam Palmer
 67bt,Yakou Méïté
-_b6f,J. Barrett
+_b6d,J. Barrett
 _8p8,S. Hutchinson
 1bi1,Barry Bannan
 515v,Lucas João
@@ -81,7 +81,7 @@ rbp,Lewis Grabban
 7qqu,Rafa Mir
 6y9y,Ollie Watkins
 5ebp,Sergi Canós
-_b6g,G. Hall
+_b6e,G. Hall
 5me4,Ryan Manning
 49yf,Jacob Murphy
 r2z,Steven Fletcher
@@ -110,11 +110,11 @@ av5,Ben Watson
 _acq,S. Hogan
 4wmo,Liam Lindsay
 4bjm,Greg Leigh
-_b6h,J. Rafferty
+_b6f,J. Rafferty
 4lmy,Connor Roberts
 558z,George Byers
 2lk2,Jake Bidwell
-_b6i,A. Nagy
+_b6g,A. Nagy
 2dje,Benik Afobe
 4h0y,George Pușcaș
 419c,Andy Yiadom
@@ -139,9 +139,9 @@ z17,André Ayew
 2shh,Billy Bodin
 67n8,Josh Harrop
 1ub3,James McClean
-_b6j,J. Butterfield
+_b6h,J. Butterfield
 6y67,James Bree
-_b6k,M. Wilks
+_b6i,M. Wilks
 62re,Alex Mowatt
 2rgt,Jack Robinson
 _95d,S. Ameobi
@@ -171,7 +171,7 @@ auq,Wayne Routledge
 1bpk,Jake Livermore
 _b0o,B. Johnson
 53yv,Jordan Moore-Taylor
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 26gi,Scott Malone
 47cb,Robert Glatzel
 2g19,Greg Cunningham
@@ -193,22 +193,22 @@ _ais,D. Fisher
 349h,Sam Winnall
 5jr9,Max Lowe
 zm2,Chris Martin
-_b6l,J. Paterson
+_b6j,J. Paterson
 1cs7,Josh Magennis
-_b6m,G. Long
+_b6k,G. Long
 5d8a,Adam Armstrong
 4van,Sam Gallagher
 158c,Atdhe Nuhiu
 svo,Charlie Mulgrew
 1be1,Shaun Hutchinson
-c0mu,
+c0mu,Lewis O'Brien
 wq3,Fraizer Campbell
 2s0r,Charlie Austin
 1271,Elias Kachunga
 7jez,Darnell Furlong
 59nx,Izzy Brown
 xbt,Elliott Bennett
-_b6n,M. Bonne
+_b6l,M. Bonne
 5idj,Duane Holmes
 2djh,Gary Gardner
 4s8p,Dan Crowley
@@ -219,7 +219,7 @@ _b6n,M. Bonne
 1kdn,Adam Clayton
 4kly,Dominic Iorfa
 1fyz,Ashley Williams
-_b6o,N. Baker
+_b6m,N. Baker
 _aca,P. Bauer
 6usz,Mathias Jensen
 7csw,Sylla Sow
@@ -230,7 +230,7 @@ c5ab,Michael Olise
 7h6n,Juninho Bacuna
 9pzu,Adama Diakhaby
 _b0r,A. Pilkington
-_b6p,A. Halme
+_b6n,A. Halme
 ae1,Tom Huddlestone
 7ald,Josh Dasilva
 2003,Henrik Dalsgaard
@@ -283,15 +283,15 @@ _acb,N. Sarr
 a2me,Jacob Brown
 8q25,Mads Andersen
 782u,Ben Thompson
-_b6q,D. Rudd
+_b6o,D. Rudd
 5y9t,Alan Browne
 a0sv,Ben Wilmot
 5wna,Kieffer Moore
 6r11,Pedro Pereira
-_b6r,P. Schmidt
+_b6p,P. Schmidt
 5jr2,Tosin Adarabioyo
 aspx,John Buckley
-_b6s,C. Nelson
+_b6q,C. Nelson
 ausm,Josh Bowler
 6d5m,Tyler Roberts
 3ejk,Jordan Obita
@@ -327,7 +327,7 @@ dt81,Keane Lewis-Potter
 6s93,Jake Clarke-Salter
 d19r,Alfie Doughty
 89k3,Regan Charles-Cook
-36wc,
+36wc,Aiden Obrien
 te6,Lee Peltier
 113i,Sam Vokes
 7f7v,Dujon Sterling
@@ -357,7 +357,7 @@ _9gl,T. Lees
 1ygj,Marley Watkins
 _aj7,T. Blackett
 bdjw,Jason Knight
-_b6t,M. Bird
+_b6r,M. Bird
 z4i,Jacques Maghoma
 2vq0,Nick Powell
 77jj,Joe Lumley
@@ -371,7 +371,7 @@ dv5g,Elliot Simoes
 fefn,Josh Davison
 4gam,Tom Lockyer
 3d1y,Jamie Paterson
-_b6u,M. Clarke
+_b6s,M. Clarke
 5dps,Cameron Dawson
 8tb1,Joe Rankin-Costello
 2lks,Nathan Byrne
@@ -381,7 +381,7 @@ _b6u,M. Clarke
 5j3k,Yuri Ribeiro
 3xfh,Joe Rothwell
 58e2,Ryan Tafazolli
-_b6v,D. Daniels
+_b6t,D. Daniels
 z3o,Craig Forsyth
 2z33,Scott Hogan
 3diq,Michael Hector
@@ -389,12 +389,12 @@ z3o,Craig Forsyth
 8f25,Emile Smith Rowe
 3ya6,Stephen Kingsley
 6qka,Hayden Coulson
-_b6w,S. Sinclair
-_b6x,L. Camp
+_b6u,S. Sinclair
+_b6v,L. Camp
 2vlx,Julian Jeanvier
 496c,Harry Toffolo
 af2s,Jake Walker
-8lns,
+8lns,Dara O'Shea
 4d8o,Dominic Samuel
 1lx7,Liam Cooper
 5ud8,Harold Moukoudi

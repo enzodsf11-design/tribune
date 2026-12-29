@@ -4,7 +4,7 @@
 8ipa,Dennis Man
 e5iu,Gabriel Charpentier
 8h7e,Alessio Tribuzzi
-_b2h,D. Frare
+_b2f,D. Frare
 3i8m,Alessio Vita
 3io4,Jacopo Murano
 8ev7,Simone Santoro
@@ -38,7 +38,7 @@ c9k9,Lorenzo Lucca
 57ct,Filip Jagiello
 907x,Tom van de Looi
 7gzd,Mehdi Léris
-_b2o,G. Gori
+_b2m,G. Gori
 8j4e,Giuseppe Caso
 5zwv,Stefano Moreo
 u63,Rodrigo Palacio
@@ -47,7 +47,7 @@ u63,Rodrigo Palacio
 1rrs,Mirko Carretta
 qf3,Aleandro Rosi
 3ec4,Marcello Falzerano
-73jz,
+73jz,Tommaso Dorazio
 2k3t,Federico Dionisi
 1bgn,Camillo Ciano
 30gf,Raffaele Maiello
@@ -58,7 +58,7 @@ q1v,Massimo Coda
 1muq,Christian Gytkjær
 6r11,Pedro Pereira
 13x4,Marco Mancosu
-7xtv,
+7xtv,Ludovico Dorazio
 agf7,Lorenzo Colombo
 54df,Elio Capradossi
 3k0c,Federico Viviani
@@ -82,10 +82,10 @@ ck5a,Carlos Augusto
 4ueh,Luca Mazzitelli
 48ue,Federico Ricci
 6y5y,Vasile Mogoș
-_b8d,A. De Vitis
+_b8a,A. De Vitis
 149o,Robert Gucher
-_bbw,F. Sørensen
-_blz,Y. Cohen
+_bbt,F. Sørensen
+_blw,Y. Cohen
 433e,Marko Pajac
 4aar,Michele Cavion
 7o8o,Gianluca Gaetano
@@ -99,7 +99,7 @@ mbs,Riccardo Meggiorini
 4me9,Mirko Marić
 1l1z,Alessandro Tuia
 3vid,Zan Majer
-_bm0,A. Ba
+_blx,A. Ba
 17tv,Mattia Mustacchio
 bixx,Pablo Rodríguez
 3fw1,Fabio Lucioni
@@ -130,7 +130,7 @@ z0t,Samuel Di Carmine
 btqg,Demba Seck
 ahsb,Filippo Ranocchia
 54di,Francesco Di Mariano
-_bbj,M. Gargiulo
+_bbg,M. Gargiulo
 9t55,Gabriel Strefezza
 8d1r,Vincenzo Millico
 6dic,Luca Magnino
@@ -165,7 +165,7 @@ mud,Daniel Ciofani
 8q8x,Luca Zanimacchia
 7o8j,Simone Canestrelli
 buag,Nahuel Estévez
-_bm1,M. Eramo
+_bly,M. Eramo
 3spw,Matteo Di Gennaro
 187n,Michele Marconi
 49lq,Tommaso Arrigoni
@@ -180,15 +180,15 @@ _am9,D. Diaw
 54ed,Vittorio Parigini
 7de1,Niccolò Zanellato
 56n5,Antonio Barreca
-_bm2,A. Iliev
+_blz,A. Iliev
 77ds,Andrija Novakovich
 9gob,Daniel Boloca
 1wfk,Federico Furlan
 3rxw,Nicola Falasco
-_b8c,G. Calò
+_b89,G. Calò
 8hlv,Aristidi Kolaj
 75z9,Francesco Orlando
-24kg,
+24kg,Marco D'Alessandro
 3jzl,Federico Barba
 57on,Nikolas Spalek
 awri,Federico Gatti
@@ -214,7 +214,7 @@ awri,Federico Gatti
 48vt,Mattia Proietti
 3c7u,Luca Strizzolo
 73jx,Roberto Zammarini
-_bbn,N. Bianchi
+_bbk,N. Bianchi
 2x1j,Matteo Solini
 3i8d,Filippo Scaglia
 9ur7,Marco Carnesecchi
@@ -240,12 +240,12 @@ y6e,Romano Perticone
 2qlz,Fabrizio Paghera
 8nlx,Mattia Viviani
 24aw,Artur Ioniță
-_b88,A. Barison
-_bbx,G. Beretta
+_b85,A. Barison
+_bbu,G. Beretta
 7ane,Abdelhamid Sabiri
 3lfh,Mattia Valoti
 2o9t,Luca Marrone
-_bm3,G. Rossi
+_bm0,G. Rossi
 55gl,Luca Palmiero
 6gfq,Michele Di Gregorio
 3g7u,Matteo Bianchetti
@@ -253,7 +253,7 @@ _bm3,G. Rossi
 gxxl,Elia Summa
 4we4,Luca Crecco
 3ik4,Marco Pinato
-_bm4,S. Pasa
+_bm1,S. Pasa
 8bh5,Karlo Butic
 3lgx,Simone Branca
 6dny,Alessandro Mattioli
@@ -267,7 +267,7 @@ _bm4,S. Pasa
 8gq0,Filippo Sgarbi
 bjk9,Tommaso Milanese
 5h45,Przemyslaw Szyminski
-7aos,
+7aos,Christian Durso
 64wl,Edoardo Masciangelo
 7jkj,Federico Baschirotto
 5i1f,Diego Peralta
@@ -281,14 +281,14 @@ bjk9,Tommaso Milanese
 48vk,Manuel Marras
 8wm8,Andrea Hristov
 c7cb,Valentin Gendrey
-_bby,N. Pasini
+_bbv,N. Pasini
 3fd7,Ernesto Torregrossa
 4l0e,Cedric Gondo
 63lo,Mattia Finotto
 9oz,Goran Pandev
 2nha,Gastón Ramírez
 7feq,Marco Olivieri
-55dg,
+55dg,Cristian Dellorco
 7sys,Flavio Bianchi
 4645,Simy
 6rpm,Marco Tumminello
@@ -298,7 +298,7 @@ _bby,N. Pasini
 4h0y,George Pușcaș
 9w3c,Morten Hjulmand
 7byq,Idriz Voca
-_b89,S. Esposito
+_b86,S. Esposito
 6yai,Valerio Mantovani
 17v9,Federico Casarini
 3iye,Francesco Forte
@@ -331,20 +331,20 @@ _alr,N. Siega
 82xf,Loris Zonta
 1896,Giuseppe Bellusci
 2ert,Alessandro Bassoli
-_bm5,Danilo
+_bm2,Danilo
 il35,Alessandro Circati
-_b8l,N. Pavan
+_b8i,N. Pavan
 _au3,F. Deli
 8gup,Hamza El Kaouakibi
 83v8,David Schnegg
 amxa,Gianmarco Cangiano
-_bm6,. Helgason
+_bm3,. Helgason
 7dxr,Luca Coccolo
 7o8d,Thomas Schirò
 7aw3,Leonardo Sernicola
 5lgn,Sauli Väisänen
-_bm7,S. Minelli
-_bbg,M. Boben
+_bm4,S. Minelli
+_bbd,M. Boben
 bg3n,Edoardo Pierozzi
 55dq,Davide Mazzocco
 1spx,Diego Farias
@@ -361,7 +361,7 @@ _8q2,G. Denis
 8ueh,Tommaso Cassandro
 7c5h,Leonardo Candellone
 3l8j,Stefano Sabelli
-_bm8,M. Zilli
+_bm5,M. Zilli
 
 20210820,196,182,0,31,,0;1,41,,1,2;1,52,,3,2;0,89,,4,5
 20210821,565,211,0,53,,6,7

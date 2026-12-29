@@ -140,7 +140,7 @@ az1,Aaron Lennon
 _89i,Luke Young
 3db,Brett Emerton
 _388,Andy Johnson
-32z,
+32z,Gary Oneil
 _818,Alex
 33j,Louis Saha
 2zq,Michael Carrick
@@ -178,13 +178,13 @@ mhz,Ross Turnbull
 4pn,Abdoulaye Faye
 2zd,Jonathan Greening
 2lc,Ledley King
-te2,
+te2,Jamie Darryl Ohara
 7q0,Andy Reid
 stv,Lee Cattermole
 cwc,Danny Guthrie
 2r5,Steed Malbranque
 _ly,Nick Barmby
-h3p,
+h3p,Charles Nzogbia
 llk,Luka Modrić
 357,Luke Moore
 b8b,Scott Carson
@@ -227,7 +227,7 @@ zdx,Ryan Shawcross
 _4nw,Stilian Petrov
 9cs,Glenn Whelan
 sft,Ian Ashbee
-vtm,
+vtm,David Ngog
 2gy,Kolo Touré
 1dr8,Manucho
 2s4,El-Hadji Diouf
@@ -243,7 +243,7 @@ p61,Micah Richards
 1biw,James Tomkins
 1br3,Federico Macheda
 1r,Michael Ballack
-36wc,
+36wc,Aiden Obrien
 14i7,Chris Basham
 hm8,Daniel Agger
 _89j,Matthew Bates

@@ -186,7 +186,7 @@ e3ol,Jakob Breum
 4ckt,Bård Finne
 7geh,Fredrik Pallesen Knudsen
 60d5,Shaun Rooney
-51xg,
+51xg,Mark O'Hara
 9bmt,Toyosi Olusanya
 dfa6,Roland Idowu
 90o9,Jonah Ayunga
@@ -569,9 +569,9 @@ n0i8,Mateusz Szczepaniak
 st7,J. Toivio
 6a7w,Branimir Kalaica
 a2fh,David Zec
-_c4h,M. Zabukovnik
+_c4b,M. Zabukovnik
 7m6f,Adrián Diéguez
-_c4i,R. Adeola
+_c4c,R. Adeola
 3fbz,Zoran Kvrzic
 baat,Dino Skorup
 7h4r,Giovani Lo Celso
@@ -582,21 +582,21 @@ dfy4,Franck Surdez
 cf43,Albian Hajdari
 issz,Alberto Costa
 8fty,Jonas Auer
-_c4j,A. Neophytou
+_c4d,A. Neophytou
 aoo1,Miguel Crespo
 g4ui,Mads Enggård
-_c4k,L. Erwin
+_c4e,L. Erwin
 6x82,Lucas Lingman
 dc1o,Kai Meriluoto
 6wzf,Markus Poom
 ol0s,Keita Kosugi
-_c4l,V. Ingimundarson
+_c4f,V. Ingimundarson
 30dy,Aleksey Gavrilovich
-_c4m,G. Zherdev
+_c4g,G. Zherdev
 c437,Vadim Pigas
 747l,Issam Chebake
 49eo,Georgi Kostadinov
-_c4n,R. Petrović
+_c4h,R. Petrović
 84oj,Edgaras Utkus
 2q14,Cédric Bakambu
 63sp,Marc Cucurella
@@ -607,7 +607,7 @@ joni,Paris Brunner
 h7n0,Nikolaus Wurmbrand
 bhfw,Isak Jansson
 9lt5,Amir Saipi
-_c4o,H. Mahmoud
+_c4i,H. Mahmoud
 chch,Mattia Zanotti
 qni,Marek Suchy
 4u8v,Kristoffer Haugen
@@ -619,15 +619,15 @@ f9g8,Solomon John
 4erk,Alexander Jeremejeff
 9d4k,Giannis Kotsiras
 cpxm,Azzedine Ounahi
-_c4p,S. Plătică
-_c4q,V. Ambros
+_c4j,S. Plătică
+_c4k,V. Ambros
 mbpc,James Wilson
-_c4r,V. Mudrac
+_c4l,V. Mudrac
 ehgv,Patric Åslund
 js93,Daniel Davies
-_c4s,R. Brobbel
-_c4t,Edmilson
-_c4u,S. Graham
+_c4m,R. Brobbel
+_c4n,Edmilson
+_c4o,S. Graham
 dud4,Ifet Djakovac
 cwl5,Antony
 1tt4,Isco
@@ -635,11 +635,11 @@ a06p,Sergi Altimira
 6m2w,Jordan Larsson
 aesz,Thomas Keller
 783o,Tim Siersleben
-_c4v,M. Noonan
+_c4p,M. Noonan
 2jxq,Mislav Orsic
 5epl,Ken Sema
-_c4w,D. Atlason
-_c4x,M. Vilhjálmsson
+_c4q,D. Atlason
+_c4r,M. Vilhjálmsson
 2z4y,Stefan Drazic
 6vkq,Sandi Ogrinec
 zre,Stojan Vranjes
@@ -651,7 +651,7 @@ ez04,Marko Lazetić
 c9w1,Ivan Milosavljevic
 eyzs,Viktor Radojević
 zko,Stevan Jovetić
-_c4y,João Teixeira Mendes
+_c4s,João Teixeira Mendes
 a4iv,Reece James
 k2wa,Tyrique George
 fwlr,Gabriel Pereira
@@ -662,21 +662,21 @@ fwlr,Gabriel Pereira
 dgum,Lucas Beltrán
 99ei,Nicolò Fagioli
 c7ca,Logan Delaurier-Chaubet
-_c4z,D. Vuković
+_c4t,D. Vuković
 60rv,Taras Romanczuk
 7fep,Luca Ranieri
 ii1w,Maxi Oyedele
 fio7,Georgios Koutsias
-_c50,Z. Karničnik
+_c4u,Z. Karničnik
 1jre,Rasmus Schüller
 7o59,Pablo Fornals
 piiz,Jesús Rodríguez
 8oqp,Hampus Finndell
 82xe,Michael Folorunsho
 61pc,Marin Pongracic
-_c51,K. Nemanič
+_c4v,K. Nemanič
 1189,Marcus Danielson
-_c52,J. Une Larsson
+_c4w,J. Une Larsson
 gnga,Nicolas Jackson
 c6ep,Cole Palmer
 eqkq,Moisés Caicedo

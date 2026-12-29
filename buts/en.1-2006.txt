@@ -145,7 +145,7 @@ _50,Antoine Sibierski
 2l8,Sylvain Distin
 _5g7,Tomasz Radzinski
 42t,Patrice Evra
-2qc,
+2qc,John Francis Oshea
 _6nd,Matthew Taylor
 afx,Chris Morgan
 2sk,Leon Osman
@@ -198,7 +198,7 @@ stv,Lee Cattermole
 2hf,Chris Kirkland
 3jk,Ji-sung Park
 2zq,Michael Carrick
-32z,
+32z,Gary Oneil
 62a,Yossi Benayoun
 _466,Philippe Christanval
 39t,Joleon Lescott

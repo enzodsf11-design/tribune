@@ -81,7 +81,7 @@ wzg,Jelle Vossen
 8z1h,Abdoulaye Sissako
 1im2,Harlem Gnohéré
 7ydl,Imad Faraj
-9v8b,
+9v8b,Robbie Dhaese
 d08x,Makhtar Gueye
 7jm9,Faïz Selemani
 5d0a,Gilles Dewaele
@@ -130,7 +130,7 @@ arku,Yari Verschaeren
 6xjf,Dimitar Velkovski
 a1ax,Vitinho
 c7p1,Charles Vanhoutte
-3cr4,
+3cr4,Kristof Dhaene
 34j4,Trent Sainsbury
 9p7s,Bruny Nsimba
 44y1,Tim Kleindienst
@@ -161,7 +161,7 @@ f4qv,Matisse Samoise
 757v,Milad Mohammadi
 ai9c,Ismaila Coulibaly
 7wmz,Arthur Theate
-7f76,
+7f76,Maxime Darpino
 55sa,Marko Kvasina
 a8za,Franck Kanouté
 7y0r,Andreas Hanche-Olsen
@@ -264,7 +264,7 @@ dtib,Odilon Kossounou
 7cfi,Michel Vlap
 40ue,Clinton Mata
 a54h,Frank Boya
-_bg1,O. Eppiah
+_bfy,O. Eppiah
 79bs,Alessandro Ciranni
 cbf3,Strahinja Pavlović
 18dm,Teddy Chevalier

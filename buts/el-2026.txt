@@ -3,8 +3,8 @@ dl6w,Enzo Le Fée
 8q4a,Jakub Kaminski
 blji,Souffian El Karouani
 cxk8,Svit Seslar
-_cx1,F. Medina
-_cg5,A. Garcia
+_cwq,F. Medina
+_cfu,A. Garcia
 h783,Noah Nartey
 8ot1,Keito Nakamura
 nqlu,Mohamed Ouédraogo
@@ -12,7 +12,7 @@ j8iu,Mihajlo Cvetkovic
 jqbt,Ali Maamar
 e4a2,Kajetan Szmyt
 a2ey,Nik Prelec
-_cx2,A. Gonzalez
+_cwr,A. Gonzalez
 4r9i,Roman Yaremchuk
 36e4,Remo Freuler
 3vz6,Jure Balkovec
@@ -56,7 +56,7 @@ cpjn,Himad Abdelli
 56rz,Vaclav Cerny
 9qqv,Orkun Kökçü
 7liq,Amir Murillo
-_csg,E. Poku
+_cs5,E. Poku
 o431,Relebohile Mofokeng
 qxt2,Massiré Sylla
 hd7x,Mateo Biondic
@@ -64,7 +64,7 @@ arjb,Louis Patris
 hzsv,Ondrej Kricfalusi
 fc79,Besfort Zeneli
 6xss,Aitor Cantalapiedra
-_cx3,K. Kodro
+_cws,K. Kodro
 bgk3,Georgios Kanellopoulos
 7n42,Borja González
 4cqb,Haris Tabakovic
@@ -73,7 +73,7 @@ ffxk,Alejandro Alfaro
 dmnd,Manu Pozo
 9wdm,Javi Vázquez
 27xq,Thomas Lehne Olsen
-_bq7,Vá
+_bq4,Vá
 42wp,Corentin Tolisso
 kgxq,Ernest Nuamah
 apud,Pavel Sulc
@@ -98,17 +98,17 @@ bux1,Tim Lemperle
 dx0l,Jhon Durán
 9p8f,Alexander Bah
 lg4i,Gianluca Prestianni
-_cmy,Camilo Durán
-_cx4,H. Hassan
+_cmn,Camilo Durán
+_cwt,H. Hassan
 6ydz,Vangelis Pavlidis
 asyf,Tomás Araújo
 7qlu,Peer Koopmeiners
 g0rj,Valdemar Byskov
 dy9s,Amankwah Forson
-_cx5,Zahi Ahmed
+_cwu,Zahi Ahmed
 ejki,Mexx Meerdink
-_cx6,Reinaldo
-_cx7,Svetoslav Vutsov
+_cwv,Reinaldo
+_cww,Svetoslav Vutsov
 1mw6,Tjaronn Chery
 dlj3,Beñat Turrientes
 79ow,Sekou Keita
@@ -116,7 +116,7 @@ knw7,Alphadjo Cissè
 fvxy,Omari Hutchinson
 j0wm,Davide Bartesaghi
 3x4x,Adrien Rabiot
-_cw2,G. Ramos
+_cvr,G. Ramos
 9c3n,Jonatan Braut Brunes
 9tej,Gustav Nordh
 d94e,Dion Beljo
@@ -141,7 +141,7 @@ myw3,Ousmane Sow
 3s4n,Jesús Imaz
 hfhp,Volnei
 6kmk,Amine Oudrhiri
-_cx8,J. Ahoka
+_cwx,J. Ahoka
 7gje,Nordi Mukiele
 fl0x,Noah Sadiki
 2dzz,Granit Xhaka
@@ -168,20 +168,20 @@ p2bn,Luca Weinhandl
 eyff,Everton Bala
 f5sj,Christophe Kabongo
 c7br,Cheick Souaré
-_cx9,Maicon
+_cwy,Maicon
 kg11,Clement Bischoff
 jut1,Noé Lebreton
 jq3f,Matteo Pérez Vinlöf
 1rl6,Bryan Linssen
-_cgy,Dele
-_cxa,M. Gomez
+_cgn,Dele
+_cwz,M. Gomez
 mwvh,Mohamed Ali Diadié
 k02p,Krisztián Lisztes
 hh4v,Lenny Joseph
 n4me,Timur Tuterov
 jd8b,Nilson Angulo
 6xh9,Leo Bengtsson
-_cxb,L. Nego
+_cx0,L. Nego
 ayyz,Andronikos Kakoullis
 4scn,Fredrik Aursnes
 5ix,Jonas Hofmann
@@ -218,10 +218,10 @@ eegb,Enzo Barrenechea
 7q6e,Teun Koopmeiners
 kim1,Elijah Dijkstra
 2pnc,Loïs Diony
-_cxc,Panagiotis Andreou
-_cxd,D. Tadic
+_cx1,Panagiotis Andreou
+_cx2,D. Tadic
 3no6,Ludwig Augustinsson
-_cxe,M. Winkler
+_cx3,M. Winkler
 bbbs,Oliver Antman
 ixqs,Callum Osmand
 2lch,Callum McGregor
@@ -234,8 +234,8 @@ d35b,Jakub Surovcik
 74pt,Tyler Adams
 414d,Ryan Christie
 5hag,Achilleas Poungouras
-_cxf,S. Stoyanchov
-_cxg,D. Kusso
+_cx4,S. Stoyanchov
+_cx5,D. Kusso
 fqz3,Prince Kwabena Adu
 4o47,Patrik Hrosovsky
 dhmx,Jorge Aguirre
@@ -247,7 +247,7 @@ jiux,Mamadou Sarr
 np8y,Job Ochieng
 1jlb,Iago Aspas
 dzcb,Javi Rueda
-_cxh,L. Satka
+_cx6,L. Satka
 ag4y,Francisco Conceição
 k1cu,Jeff Ekhator
 4n3t,Jérémie Boga
@@ -258,12 +258,12 @@ jsnf,Max Moerstedt
 jv8q,Yannick Agnero
 bjxf,Luis Palma
 7nui,Dušan Vlahović
-_cxi,Javon East
-_cxj,João Victor
+_cx7,Javon East
+_cx8,João Victor
 3x4q,Mike Maignan
 e7rg,Jota Silva
 6rnn,Christian Pulisic
-_cvy,D. Moreira
+_cvn,D. Moreira
 nzbt,Bartosz Mazurek
 gv46,Leandro Morgalla
 l7w8,Wassim Bouziane
@@ -287,7 +287,7 @@ e0bu,Igor Paixão
 kh5p,Eli Kroupi
 5xrd,David Brooks
 fm7v,Filip Prebsl
-_cxk,Tobiás Paliscák
+_cx9,Tobiás Paliscák
 26bg,Matej Vydra
 emui,Malik Abubakari
 8qox,Lucas Paes
@@ -302,7 +302,7 @@ lbe0,Claudio Echeverri
 ed1z,Andreas Schjelderup
 5inj,João Palhinha
 nfc4,Anísio Cabral
-_cq8,Bendegúz Kovács
+_cpx,Bendegúz Kovács
 af1f,Marco Kana
 cvuf,Nikolas Veratschnig
 nca4,Soumaïla Diabaté
@@ -316,15 +316,15 @@ bmvx,Kasper Høgh
 dmbu,Carlos França
 6r9v,Kaj Sierhuis
 5ule,Jamiro Monteiro
-_cq4,Kevin Kers
+_cpt,Kevin Kers
 hxhf,Serginho
 2b2m,Ruben Gabrielsen
 cpw8,Mehdi Moubarik
 4rx9,Marko Grujić
 4y4d,Ylldren Ibrahimaj
-_cxl,Seun Akanji
+_cxa,Seun Akanji
 jslj,Gustav Nyheim
-_cxm,Kristian Dimitrov
+_cxb,Kristian Dimitrov
 92qb,Álex Centelles
 
 20260916,112,291,0,66,p,0

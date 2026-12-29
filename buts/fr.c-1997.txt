@@ -59,7 +59,7 @@ _41b,Patrick Suffo
 _7g,Gaetano Giallanza
 _41c,Emmanuel Fluck
 1ueg,Paulo Gomes
-45s,
+45s,Erwan Manach
 _41d,Jean-Philippe Delpech
 _41e,Bruno Roux
 _41f,Thierry Valbin

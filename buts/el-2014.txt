@@ -258,7 +258,7 @@ i0h,Barreto
 4ax7,Yordy Reyna
 20bc,Alexandre Lacazette
 4d0o,Nabil Fekir
-561r,
+561r,Clinton N'Jie
 2r5,Steed Malbranque
 1f6l,Ahmed El Mohamady
 2qxx,Robbie Brady
@@ -305,7 +305,7 @@ nz0,Vladimir Granat
 3dmi,Ryan Laursen
 br5,Lukasz Surma
 a4g,Nuno Assis
-t7l,
+t7l,Ernest Nfor
 3k9s,Jürgen Locadia
 1sxu,Marcel Ritzmaier
 3lii,Memphis Depay
@@ -315,7 +315,7 @@ t7l,
 1h4v,Mauro Icardi
 2c4u,Dodô
 15s5,Jonathan
-1715,
+1715,Danilo D'Ambrosio
 jmp,Zdravko Kuzmanovic
 s2b,Nikola Kalinić
 19i2,Yevgen Shakhov
@@ -454,7 +454,7 @@ l4i,Cleiton Xavier
 1grq,Séamus Coleman
 af7,Leighton Baines
 pyf,Kevin Mirallas
-3a9,
+3a9,Samuel Etoo
 yv4,Grzegorz Krychowiak
 2rwk,Gerard Deulofeu
 l72,Stéphane Mbia

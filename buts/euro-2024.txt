@@ -1,6 +1,6 @@
 8d29,Nedim Bajrami
 6rpp,Alessandro Bastoni
-_c49,L. Pellegrini
+_c43,L. Pellegrini
 5hhi,Nicolò Barella
 2qxr,Álvaro Morata
 7i8b,Fabián Ruiz
@@ -36,9 +36,9 @@ ag4y,Francisco Conceição
 fn4m,Georges Mikautadze
 8oxo,Giorgi Kochorashvili
 igo2,Arda Güler
-_c4a,K. Ayhan
+_c44,K. Ayhan
 875s,Kerem Aktürkoğlu
-_c4b,O. Kökçü
+_c45,O. Kökçü
 cfoj,Jamal Musiala
 15di,İlkay Gündoğan
 623o,Maximilian Mittelstädt
@@ -54,7 +54,7 @@ arz9,Riccardo Calafiori
 2txe,Harry Kane
 9w3c,Morten Hjulmand
 c3ld,Victor Kristiansen
-_c4c,Žan Karničnik
+_c46,Žan Karničnik
 6vkm,Timi Max Elsnik
 5inq,Luka Jović
 a39m,Ivan Ilić
@@ -94,7 +94,7 @@ c5g3,Xavi Simons
 3lii,Memphis Depay
 2ajv,Marcel Sabitzer
 2pji,Hakan Çalhanoğlu
-_c4d,I. Yüksek
+_c47,I. Yüksek
 62uk,Tomáš Souček
 z8n,Cenk Tosun
 4zc2,Ondrej Duda
@@ -112,7 +112,7 @@ ack4,David Strelec
 5e6o,Ivan Toney
 xde,Jan Vertonghen
 7b0v,Merih Demiral
-_c4e,A. Güler
+_c48,A. Güler
 2kr1,Michael Gregoritsch
 4sti,Stefan Posch
 ctv5,Florian Wirtz

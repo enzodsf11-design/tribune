@@ -24,7 +24,7 @@ j0a,David Jones
 r2z,Steven Fletcher
 4pn,Abdoulaye Faye
 2x8,Matthew Etherington
-vtm,
+vtm,David Ngog
 ff1,Javier Mascherano
 61d,Pepe Reina
 1t,Dimitar Berbatov
@@ -157,7 +157,7 @@ _378,Emile Heskey
 5idl,Ben Davies
 rnw,Victor Obinna
 u3m,Jordi Gómez
-h3p,
+h3p,Charles Nzogbia
 _818,Alex
 7hm,Sotiris Kyrgiakos
 od7,Adam Johnson
@@ -342,13 +342,13 @@ f5l,Emmerson Boyce
 sye,Winston Reid
 v0t,Demba Ba
 l87,Gary Cahill
-te2,
+te2,Jamie Darryl Ohara
 2lnt,Grant Hanley
 1br7,Fábio
 te3,Adam Hammill
 _8p7,S. Ward
 17p,Thomas Hitzlsperger
-32z,
+32z,Gary Oneil
 102d,David Luiz
 ek7,Jean Beausejour
 suu,Manuel da Costa

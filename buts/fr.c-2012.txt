@@ -35,7 +35,7 @@ _9tp,Mevludin Cuskić
 12hc,Djamel Bakar
 1890,Thomas Ayasse
 _9tq,Hicham Tabate
-188u,
+188u,Paul Aloo Efoulou
 xvn,André-Pierre Gignac
 ihc,Christophe Mandanne
 us5,Jérôme Le Moigne
@@ -150,7 +150,7 @@ lv3,Christophe Jallet
 11lw,Milos Ninkovic
 1arg,Eric Tié Bi
 4997,Nadjib Baouia
-1v2q,
+1v2q,Mayele Fabrice Nsakala
 dmz,Florian Jarjat
 1cyv,Daniel Wass
 13ro,Henri Saivet

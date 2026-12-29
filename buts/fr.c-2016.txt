@@ -50,7 +50,7 @@ _an2,Antoine Letapissier
 7bm4,Claude Koutob
 _an3,Mohamed Diakhaté
 23xz,Marc Paris
-aba8,
+aba8,El Hassane Mbarki
 20a6,Gaëtan Charbonnier
 4d7z,Mamadou Kamissoko
 4ljq,Damien Mayenga
@@ -129,7 +129,7 @@ ely,Thomas Mangani
 4em2,Thomas Lemar
 7c2d,Kylian Mbappé
 2czu,Anthony Soubervie
-7c1t,
+7c1t,Kévin N'Doram
 zx4,Kamil Glik
 2do1,Romain Padovani
 87mc,Oumar Camara
@@ -158,7 +158,7 @@ wm3,Nabil Dirar
 7cp8,Nicolas Pépé
 16r5,Younousse Sankharé
 8l0l,Adam Ounas
-61my,
+61my,Cheikh Tidiane Ndoye
 6r52,Karl Toko Ekambi
 1hks,Mateo Pavlovic
 7c1z,Safwan Mbaé

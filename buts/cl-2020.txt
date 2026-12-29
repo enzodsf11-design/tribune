@@ -251,7 +251,7 @@ a8n2,Aaron Wan-Bissaka
 4wp9,Abdou Diallo
 2rwh,Rafinha
 13pr,Mateo Kovacic
-4tob,
+4tob,N'Golo Kanté
 7b6s,Federico Chiesa
 1pp4,Alex Sandro
 3nxm,Raphaël Guerreiro

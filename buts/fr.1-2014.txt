@@ -23,7 +23,7 @@ c74,Romaric
 347c,Junior Tallo
 bj8,Brandão
 tlk,Mevlüt Erdinç
-4tob,
+4tob,N'Golo Kanté
 3dj0,Lenny Nangis
 2e1z,Mathieu Duhamel
 42k4,Florian Raspentino
@@ -116,7 +116,7 @@ qcw,Jean-Jacques Pierre
 482,Zoumana Camara
 onk,Guillaume Gillet
 2do2,Mathieu Peybernes
-vtm,
+vtm,David Ngog
 1pqh,Odaïr Fortes
 44k,Florent Balmont
 3qsm,Rony Lopes
@@ -126,7 +126,7 @@ ihc,Christophe Mandanne
 40lc,Thomas Touré
 485,Rod Fanni
 2dcu,Jonathan Mensah
-3j9l,
+3j9l,Clarck Nsumbu Nsikulu
 2knv,Kassim Abdallah
 6ut,Jaroslav Plasil
 45uy,Yeltsin Tejeda
@@ -143,7 +143,7 @@ yha,Yannick Cahuzac
 1h50,Guido Milán
 1a9h,Benjamin Moukandjo
 2pqg,Lucas Digne
-561r,
+561r,Clinton N'Jie
 wm3,Nabil Dirar
 17tm,Fabien Lemoine
 vwr,Ricky van Wolfswinkel
@@ -184,7 +184,7 @@ uvi,Alaixys Romao
 2s27,Cheick Doukouré
 elc,Yoann Gourcuff
 3x3x,Anthony Martial
-4mf3,
+4mf3,Georges Kevin Nkoudou
 mpm,Yohan Cabaye
 mno,João Moutinho
 7l0,Ricardo Carvalho
@@ -192,10 +192,10 @@ mno,João Moutinho
 zhz,Ronnie Schwartz
 bj9,Rio Mavuba
 35gj,Michael Frey
-1aqp,
+1aqp,Nicolas N'Koulou
 luw,Julien Féret
 yx7,Alharbi El Jadeyaoui
-t7g,
+t7g,Deme Ndiaye
 5piv,Benjamin Bourigeaud
 130q,Ezequiel Lavezzi
 q6b,Blaise Matuidi
@@ -210,7 +210,7 @@ fwu,Arnold Mvuemba
 104v,Modibo Maïga
 5o53,Baptiste Guillaume
 9jv,Marc Planus
-17tn,
+17tn,Cheikh Mbengue
 2px,Sylvain Armand
 t5o,Philipp Hosiner
 46v,Pantxi Sirieix

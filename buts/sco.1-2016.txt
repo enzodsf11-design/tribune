@@ -13,7 +13,7 @@ anb,Scott McDonald
 5ips,Martin Smith
 7rr6,Greg Taylor
 ghy,Rory Loy
-51xg,
+51xg,Mark O'Hara
 xqu,Paul McGowan
 4z2c,Michael Duffy
 128f,Craig Curran
@@ -40,8 +40,8 @@ are,Steven MacLean
 5cbs,Jordan Jones
 3spt,Souleymane Coulibaly
 5162,Darren Lyon
-en3,
-2okm,
+en3,Alexandre Dacol
+2okm,Michael Francis Ohalloran
 6g18,Kieran Tierney
 414d,Ryan Christie
 1gpt,Niall McGinn
@@ -129,7 +129,7 @@ ll8,David Raven
 32zv,Lee Lucas
 2u0b,Marcus Fraser
 1lrh,David Wotherspoon
-2lo1,
+2lo1,Anthony Dean Oconnor
 29zg,Adam Barton
 5ssk,Cammy Kerr
 58hd,Craig Wighton
@@ -162,7 +162,7 @@ ad3,Nathan Tyson
 23o3,Zander Clark
 61fz,Liam Smith
 45l7,Liam Henderson
-svq,
+svq,Darren Odea
 1pos,James Vincent
 11qj,Erik Sviatchenko
 2ynv,Craig Clay

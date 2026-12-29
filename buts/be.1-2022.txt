@@ -63,7 +63,7 @@ dcyf,Oleksandr Drambayev
 5o7o,Isaac Christie-Davies
 4o47,Patrik Hrosovsky
 bpyk,Yentl Van Genechten
-9v8b,
+9v8b,Robbie Dhaese
 5p2b,Thierry Ambrose
 dgir,Ken Nkuba
 2rzm,Joris Kayembe
@@ -112,7 +112,7 @@ abyw,Kévin Denkey
 1v2c,Toni Leistner
 u2q,Christian Brüls
 cjnf,Pape Habib Guèye
-3cr4,
+3cr4,Kristof Dhaene
 cqib,Bjorn Meijer
 3lzr,Renaud Emond
 78jq,Alessio da Cruz
@@ -198,7 +198,7 @@ b027,Alioune Ndour
 9xq5,Yann Gboho
 7h3o,Leonardo Lopes
 cmde,Mario Stroeykens
-dwse,
+dwse,Moussa Ndiaye
 6sdh,Marsoni Sambu
 ff4w,Thibo Somers
 a54h,Frank Boya

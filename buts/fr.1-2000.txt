@@ -23,7 +23,7 @@ _2m3,Hubert Fournier
 _2l5,Abdelhafid Tasfaout
 _2j4,Marek Jóźwiak
 _34d,Steve Marlet
-l6e,
+l6e,Pius Ndiefi
 30i,Pape Sarr
 1u6d,Alex Dias
 _2wx,Shabani Nonda
@@ -179,7 +179,7 @@ _ui,Florin Răducioiu
 _4lu,Makthar N'Diaye
 3of,Mauricio Pochettino
 ifw,Pierre-Emmanuel Bourdeau
-4cx,
+4cx,Sylvain Ndiaye
 4l0,Christian Panucci
 46s,Amdy Faye
 _54m,Malher Moreno

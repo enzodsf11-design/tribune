@@ -54,7 +54,7 @@ d3hl,Lukas Cerv
 8hqj,Vasil Kusej
 ee5b,Lukas Masek
 f9g8,Solomon John
-_c55,Uchenna Aririerisim
+_c4z,Uchenna Aririerisim
 4s3f,Gigli Ndefe
 _art,Oscar Dorley
 cgaa,Christos Zafeiris
@@ -123,7 +123,7 @@ l6ho,Dominique Simon
 af1i,Simion Michez
 6vu3,Ondrej Lingr
 e1ms,Patrik Vydra
-_by5,Jakub Matoušek
+_by2,Jakub Matoušek
 d70i,Santiago Eneme
 gp9o,Ivan Varfolomeev
 i3o6,Aziz Kayondo

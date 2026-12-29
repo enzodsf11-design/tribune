@@ -9,7 +9,7 @@ _57b,Lukáš Jarolím
 df8,Mathieu Flamini
 4k0,Vincenzo Iaquinta
 _8ps,Diego
-3a9,
+3a9,Samuel Etoo
 50q,Vitaliy Kutuzov
 _8pt,A. Langella
 4ne,Tommaso Rocchi
@@ -173,7 +173,7 @@ _279,Claudio Bellucci
 4hp,Filippo Inzaghi
 ntl,Germán Denis
 _8q5,S. Lanna
-4r1,
+4r1,Gaetano Dagostino
 m9j,Raffaele Palladino
 hys,Manuel Pasqual
 d17,Paolo Castellini

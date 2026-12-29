@@ -10,7 +10,7 @@ _5dt,Brett Ormerod
 2ch8,Simon Haworth
 _45h,David Graham
 _5wt,Chris Brandon
-2x6,
+2x6,James Oconnor
 _2tf,Mark Williams
 38t,Bobby Zamora
 _47v,Mark Peters
@@ -215,7 +215,7 @@ _2ss,Steffen Iversen
 2g7,Jimmy Floyd Hasselbaink
 3in,Gerald Sibon
 ach,Matt Hamshaw
-32r,
+32r,Phil Odonnell
 2ch6,Trond Soltvedt
 2hy,Andy Cole
 2ij,Damien Duff

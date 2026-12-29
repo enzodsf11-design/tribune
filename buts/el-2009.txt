@@ -248,7 +248,7 @@ _8us,Cristian Scutaru
 j71,Ronnie Stam
 44k,Florent Balmont
 gko,Wederson
-vtm,
+vtm,David Ngog
 5yd,José Antonio Reyes
 _76p,Abdulkader Keïta
 km9,Lucas Biglia

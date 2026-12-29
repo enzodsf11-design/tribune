@@ -2,7 +2,7 @@
 1azs,Scott Allan
 15cx,Lewis Alessandra
 1g0t,Kyle Bartley
-1bin,
+1bin,Eunan Charles Okane
 _9ys,Ben Nugent
 44q6,Farid El Alagui
 _6k0,Martin Fillo
@@ -68,7 +68,7 @@ j0a,David Jones
 16nv,Scott Arfield
 3o4i,Ben Reeves
 2lnm,Jason Banton
-qpx,
+qpx,Roy Simon Odonovan
 1185,Gary Alexander
 ab1,Matt Richards
 1cs6,Nicky Adams

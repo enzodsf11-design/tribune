@@ -131,7 +131,7 @@ bt4,Steven Schumacher
 9sz,Robert Earnshaw
 2tu,Jason Roberts
 _7d0,Jean-Paul Kalala
-32z,
+32z,Gary Oneil
 _4q0,Darren Byfield
 _6nd,Matthew Taylor
 ac5,Jamie Ashdown
@@ -211,7 +211,7 @@ _73c,Gareth Williams
 2h1,David Bentley
 6bq,Cristiano Ronaldo
 33j,Louis Saha
-2qc,
+2qc,John Francis Oshea
 2v3,Franck Queudrue
 _45i,Mark Viduka
 2zb,Szilárd Németh

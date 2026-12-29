@@ -1,6 +1,6 @@
 t9q,Hugo Rodallega
 2tp,Jason Koumas
-h3p,
+h3p,Charles Nzogbia
 6ur,Emmanuel Adebayor
 2ob,Shaun Wright-Phillips
 qvq,Stephen Ireland
@@ -47,7 +47,7 @@ az1,Aaron Lennon
 5zr,Fernando Torres
 2zt,Glen Johnson
 33e,Dirk Kuyt
-vtm,
+vtm,David Ngog
 knf,Abou Diaby
 _8n1,E. Eboue
 kx6,Younès Kaboul
@@ -132,7 +132,7 @@ _8nd,R. Fuller
 q7f,David Nugent
 _8ne,W. Elliott
 _8nf,T. Mears
-c4c,
+c4c,Garry Lawrence John Oconnor
 _8ng,K. Fahey
 hwd,Alessandro Diamanti
 _8nh,R. Babel
@@ -152,7 +152,7 @@ me0,Christopher Samba
 _8nm,A. Riera
 cg7,Ryan Babel
 3bv,John Heitinga
-2qc,
+2qc,John Francis Oshea
 2o5,Jermaine Jenas
 2ey,Titus Bramble
 1c0w,Maynor Figueroa
@@ -171,7 +171,7 @@ oh4,Sebastian Larsson
 3d6,Jan Vennegoor of Hesselink
 34n,Dean Marney
 ocg,Scott Sinclair
-1gpz,
+1gpz,Jay O'Shea
 9j3,Hassan Yebda
 _8np,K. Boateng
 1kw6,Steven Nzonzi
@@ -238,7 +238,7 @@ _7dj,Guillermo Franco
 1frd,Zavon Hines
 _8o5,S. Parker
 csg,Carlos Cuéllar
-te2,
+te2,Jamie Darryl Ohara
 ma6,Ryan Nelsen
 _8o6,D. Dunn
 2dv,Benni McCarthy

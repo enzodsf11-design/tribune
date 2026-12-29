@@ -4,7 +4,7 @@ _dp,Oliver Kreuzer
 3qx,Joël Magnin
 _42y,Armen Shahgeldyan
 _4j2,Ricardo Cabanas
-jdb,
+jdb,Seyni Ndiaye
 _5j,Petar Aleksandrov
 fqz,Lima
 3ri,Pascal Renfer

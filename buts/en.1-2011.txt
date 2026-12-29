@@ -170,14 +170,14 @@ mhs,Danny Graham
 21mo,Kyle Walker
 2ed,Steven Gerrard
 7ei,Vincent Kompany
-h3p,
+h3p,Charles Nzogbia
 1fxj,Russell Martin
 _4pe,Heiðar Helguson
 me0,Christopher Samba
 5559,Jamal Lowe
 368,Rory Delap
 auk,Nigel Reo-Coker
-vtm,
+vtm,David Ngog
 2j0,Shola Ameobi
 sg2,Billy Jones
 2a1,Paul Scharner
@@ -187,7 +187,7 @@ so5,Stéphane Sessègnon
 usl,Sylvain Marveaux
 13p8,Joe Allen
 _9im,S. Vokes
-te2,
+te2,Jamie Darryl Ohara
 181j,Jack Rodwell
 ul6,Bryan Ruiz
 33j,Louis Saha

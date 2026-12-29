@@ -97,7 +97,7 @@ _a8p,A. Danch
 87lx,Przemyslaw Placheta
 d30,Slawomir Peszko
 5551,Lukas Haraslin
-_b44,P. Bryla
+_b42,P. Bryla
 4atn,Dominik Nagy
 8lvo,Michal Karbownik
 5rwm,Jaroslaw Niezgoda
@@ -132,7 +132,7 @@ _awj,Dawid Pakulski
 14qf,Michael Gardawski
 3w4s,Tomas Huk
 bclo,Michal Rakoczy
-_b45,B. Bida
+_b43,B. Bida
 _a0y,R. Pich
 3aai,Bartosz Kopacz
 _awc,D. Bohar
@@ -142,7 +142,7 @@ _awc,D. Bohar
 6dcf,Jakub Wawszczyk
 3avw,Maciej Jankowski
 52sb,Maciej Gajos
-_b46,Hubert Matynia
+_b44,Hubert Matynia
 _af3,C. Stefanczyk
 89gu,Damian Michalski
 _awe,M. Dimun
@@ -169,7 +169,7 @@ _a0t,F. Paixao
 5nx2,Jan Grzesik
 zy6,Szymon Matuszek
 22bv,Mikkel Kirkeskov
-_b47,C. Silva
+_b45,C. Silva
 8lvt,Maciej Rosolek
 11nu,Domagoj Antolic
 6zoy,Suad Sahiti
@@ -188,11 +188,11 @@ oxe,Jakub Tosik
 8ang,Uros Djuranovic
 5hbd,Bartosz Kwiecien
 8al3,Przemysław Wiśniewski
-_b48,W. Golla
+_b46,W. Golla
 6vhn,Jan Sobocinski
 5bnv,Pawel Bochniewicz
 bh8f,Bartosz Bialek
-_b49,P. Malinowski
+_b47,P. Malinowski
 5q4w,Sebastian Musiolik
 _aer,J. Jach
 _ax4,D. Stec
@@ -202,7 +202,7 @@ _ax4,D. Stec
 3ggy,Wojciech Golla
 2fmv,David Jablonsky
 2ko8,Diego Ferraresso
-_b4a,D. Oko
+_b48,D. Oko
 _awz,A. Martins
 _awa,D. Gaska
 _awr,A. Deja
@@ -222,7 +222,7 @@ _9su,Łukasz Burliga
 3ztl,Tomas Vestenicky
 pel,Marcin Pietrowski
 2cit,Daniel Bartl
-_b4b,D. Bartl
+_b49,D. Bartl
 9d3g,Jakub Apolinarski
 b14i,Conrado
 55sl,Filip Raicevic
@@ -243,16 +243,16 @@ _anf,Torgil Gjertsen
 7e1y,Lubomir Tupta
 7a3x,Erik Jirka
 68q7,Dejan Drazic
-_b4c,C. Moros
-_b4d,B. Cecaric
+_b4a,C. Moros
+_b4b,B. Cecaric
 6azz,Piotr Krawczyk
-_b4e,J. Letniowski
+_b4c,J. Letniowski
 3a2x,Maciej Makuszewski
 65p3,Przemyslaw Mystkowski
 15g7,Ariel Borysiuk
 55w0,Hebert
 aofj,Carlos Moros
-_b4f,Antonio Domínguez
+_b4d,Antonio Domínguez
 dh1s,Adam Ratajczyk
 5fc2,Jakub Wrobel
 9c9r,Alasana Manneh
@@ -261,15 +261,15 @@ dh1s,Adam Ratajczyk
 28eg,Evgeniy Bashkirov
 4qbo,Lukasz Zwolinski
 3w50,Jaroslav Mihalik
-_b4g,C. Sheridan
+_b4e,C. Sheridan
 517m,Georgios Giakoumakis
 5jov,Martin Konczkowski
 czf8,Dawid Kocyla
 1l10,Petteri Forsell
 54kv,Marcin Cebula
 smu,Jacek Kielb
-_b4h,K. Saief
-_b4i,Tiago Alves
+_b4f,K. Saief
+_b4g,Tiago Alves
 bap,Cillian Sheridan
 5hgm,Damian Rasak
 4o0n,Jakov Puljic
@@ -283,8 +283,8 @@ wbo,Adam Marciniak
 3ajq,Rafał Janicki
 iwz,Arkadiusz Malarz
 3gi4,Filip Markovic
-_b4j,E. Exposito
-_b4k,Santeri Hostikka
+_b4h,E. Exposito
+_b4i,Santeri Hostikka
 9qlw,Maciej Zurawski
 
 20190719,1424,822,1,6,,0,1;1,18,,1,2;1,80,,3,4

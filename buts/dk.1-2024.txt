@@ -124,7 +124,7 @@ jv9e,Lucas Høgsberg
 f5vb,Emiliano Martínez
 36gp,Jeppe Andersen
 b9sv,Mileta Rajović
-_c56,M. Ingason
+_c50,M. Ingason
 2dot,Yeni Ngbakoto
 2poy,Marc Dal Hende
 du51,Elias Achouri
@@ -186,7 +186,7 @@ mkeb,Yonis Njoh
 51jf,Jordi Vanlerberghe
 qldn,Caleb Yirenkyi
 2rlw,Rasmus Thelander
-_c57,P. Molgaard Jorgensen
+_c51,P. Molgaard Jorgensen
 h781,Kasper Davidsen
 4o9x,André Römer
 bmqq,Frederik Alves
@@ -202,7 +202,7 @@ r6ge,Stephen Acquah
 g0rj,Valdemar Byskov
 4vfc,Stefan Velkov
 n5b1,Frederik Damkjer
-_c58,L. Gretarsson
+_c52,L. Gretarsson
 gvyb,Benjamin Tahirović
 6aar,Oskar Buur
 qdfi,Jesper Cornelius

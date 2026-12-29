@@ -16,7 +16,7 @@ _atw,Fernández
 53ch,Cristian Herrera
 2ppd,Juankar
 9z1l,Hicham Boussefiane
-1nzd,
+1nzd,Alfred John Momar Ndiaye
 1ckh,Luis Hernández
 3d1z,Álvaro Peña
 483v,Marco Sangalli
@@ -164,7 +164,7 @@ k6h,Alberto Zapater
 63hi,Iván Rodríguez
 4ul1,César de la Hoz
 5chr,Saúl García
-_b1y,C. Santos
+_b1w,C. Santos
 3ykr,Gonzalo Verdú
 _akp,Dorca
 1mo0,Aridai Cabrera
@@ -179,7 +179,7 @@ _akp,Dorca
 190a,Víctor Díaz
 5e74,Brandon Thomas
 1cnk,Roberto Torres
-_b1z,E. Fernández
+_b1x,E. Fernández
 dw6,Michael Krohn-Dehli
 2rts,Mario Ortiz
 4kt7,Juanjo Narváez
@@ -188,7 +188,7 @@ dw6,Michael Krohn-Dehli
 4k8z,Fran Varela
 54b5,Eddy Israfilov
 _akw,Bellvís
-_b20,Brugui
+_b1y,Brugui
 a1ng,Neyder Lozano
 595x,Borja Martínez
 2d5q,Sergio Araujo
@@ -242,9 +242,9 @@ bawm,Manu Vallejo
 6iqe,Ricardo Vaz
 5ava,Marcos Mauro
 78qq,Esteban Burgos
-_b21,I. Cofie
+_b1z,I. Cofie
 5fc1,Álvaro Traver
-_b22,Deivid
+_b20,Deivid
 3egg,Jon Ander Garrido
 twa,Tomas Pekhart
 9r4g,Imanol García
@@ -289,7 +289,7 @@ _al4,David Querol
 3eiz,David Timor
 x48,Fran Mérida
 6t8a,Carlos Abad
-_b23,Josete Malagón
+_b21,Josete Malagón
 2ps2,Edu Campabadal
 _akr,Verdés
 1x8j,Iñigo Eguaras
@@ -314,7 +314,7 @@ rgw,Miguel Flaño
 5yrt,Diego Aguirre
 8kq0,Miguel Loureiro
 4wdk,David Simón
-_b24,J. Kanté
+_b22,J. Kanté
 1tv9,Edu Ramos
 77tn,Nacho Gil
 5op5,Alberto Jiménez
@@ -329,7 +329,7 @@ k7r,Verza
 4lcs,Miguel Vieira
 2e4l,Dani Ojeda
 6zv4,Dani Calvo
-_b25,B. Sadik
+_b23,B. Sadik
 5m91,Cristian Ganea
 2s4o,Borja Granero
 5yd,José Antonio Reyes
@@ -347,16 +347,16 @@ _atk,D. Hernández
 3rqp,Álex Menéndez
 4yum,Lolo González
 xyz,Ikechukwu Uche
-_b26,O. Thioune
+_b24,O. Thioune
 d7t,Sulley Muntari
 7ave,Carlos Nieto
 2s4p,José Antonio Pardo
-_b27,D. Jovanović
+_b25,D. Jovanović
 7icc,Joan Sastre
 8dk7,Eric Curbelo
 78m6,Ángel Bastos
 5wgx,Karim Azamoum
-_b28,M. Somma
+_b26,M. Somma
 6bji,Leo Suárez
 5lrp,Cristian Cedrés
 w1x,Danny Blum
@@ -374,12 +374,12 @@ c9vy,Pol Prats
 r44,Steven
 9epn,Viti Rozada
 54bc,Carlos Pomares
-_b29,B. Boulhroud
+_b27,B. Boulhroud
 _akk,Bernardo
 407f,Álex Martínez
-_b2a,N. Aguirre
+_b28,N. Aguirre
 66kr,Luis Valcarce
-_b2b,S. Srnić
+_b29,S. Srnić
 at72,Sergio Montero
 
 20180817,151,150,0,76,,0,1

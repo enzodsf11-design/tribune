@@ -8,7 +8,7 @@ dfq9,Boulaye Dia
 3nvd,Florian David
 4n38,Nicolas Verdier
 7oml,Mehdi Chahiri
-_b8r,Gérard Hubert
+_b8o,Gérard Hubert
 3nwt,Stéphan Raheriharimanana
 ft1l,Ryan Ponti
 4wp8,Moussa Dembélé
@@ -22,35 +22,35 @@ fmuu,Clidis da Silva
 516a,Renaud Ripart
 fqss,Alhassane Camara
 c22u,Théo Bloudeau
-_b8s,Stive Mendy
+_b8p,Stive Mendy
 3yp3,Kalifa Coulibaly
 2doc,Mehdi Abeid
 ft9o,Carnejy Antoine
 9ly5,Ashley Moke Ndedi
-_b8t,Hugo Connan
+_b8q,Hugo Connan
 6r3a,Lucas Franco
 88t7,Kévin Zinga
-_b8u,Benjamin Louvet
+_b8r,Benjamin Louvet
 fr96,Reda Lamrabette
 7ydk,Jad Mouaddib
 c6t9,Lamine Gueye
 6rto,Idrissa Ba
-_b8v,Julien Legendre
-_b8w,Benjamin Riclin
+_b8s,Julien Legendre
+_b8t,Benjamin Riclin
 fmun,Mohamed Bentahar
 fvoi,Esli Mukendi
 3frm,Ludovic Saline
 3ayj,Benjamin Corgnet
-_b8x,Gaetan Bultel
+_b8u,Gaetan Bultel
 b91d,Kévin Zohi
 8hay,Adrien Lebeau
 188w,Romain Armand
 amgl,Lamine Diaby-Fadiga
 f3bw,Nicholas Gioacchini
 23tu,Jonathan Rivierez
-_b8y,Predea Manounou
+_b8v,Predea Manounou
 b8if,Sander Benbachir
-_b8z,Mouloud Meghezel
+_b8w,Mouloud Meghezel
 567h,Edwin Maanane
 c0k1,Hicham Boudaoui
 8l0l,Adam Ounas
@@ -60,7 +60,7 @@ usl,Sylvain Marveaux
 1pv1,Frédéric Sammaritano
 18dm,Teddy Chevalier
 3azb,Wesley Lautoa
-_b34,Abdoulaye Diaby
+_b32,Abdoulaye Diaby
 t1r,Dimitri Payet
 9c0t,Luiz Araújo
 q3p,José Fonte
@@ -77,8 +77,8 @@ fvwr,Quentin Canales
 6ymj,Arnaud Nordin
 a6tv,Wesley Fofana
 3pn,Hilton
-_b90,Matthieu Houlot
-_b91,Mamadou Thioune
+_b8x,Matthieu Houlot
+_b8y,Mamadou Thioune
 c3f5,Michel Adopo
 c7c9,Adil Aouchiche
 9vf9,Colin Dagba
@@ -87,10 +87,10 @@ c7c9,Adil Aouchiche
 1l9y,Pablo Sarabia
 z8c,Eric-Maxim Choupo-Moting
 a0s3,Fred Dembi
-_b92,Adama Sidibé
-_b93,Albert Archi Fataki
-fu9t,
-_b94,Mahamadou Diarra
+_b8z,Adama Sidibé
+_b90,Albert Archi Fataki
+fu9t,Yapo Kader Nchobi
+_b91,Mahamadou Diarra
 ckd2,Moustapha Name
 2pmo,Maxime Poundjé
 7ufz,Yankuba Jarju
@@ -143,7 +143,7 @@ dtbj,Quentin Moutiapoullé
 524t,Denis Bouanga
 4wpa,Franck Honorat
 7f77,James Léa Siliki
-3dj1,
+3dj1,M'Baye Niang
 9xq5,Yann Gboho
 6881,Sada Thioub
 7kon,Romain Del Castillo

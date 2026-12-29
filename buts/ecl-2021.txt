@@ -605,7 +605,7 @@ b8ox,Roger Ibañez
 5j6j,Slobodan Urosevic
 8udk,Giorgi Chakvetadze
 8ot1,Keito Nakamura
-_bhw,Hong Hyeon-seok
+_bht,Hong Hyeon-seok
 ayyz,Andronikos Kakoullis
 4z6j,Brandley Kuwas
 6x82,Lucas Lingman
@@ -632,7 +632,7 @@ c3j4,Daan Huisman
 1lrs,Michal Duris
 7b4x,P. Psaltis
 1p81,A. Tanaka
-2ttr,
+2ttr,Daniel O'Shaughnessy
 6wzf,Markus Poom
 6a6m,Mikkel Kallesøe
 1s9j,M. Susic

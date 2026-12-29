@@ -135,7 +135,7 @@ b5ps,Bruno Guimarães
 a6cw,Facundo Medina
 e2ih,Jean Onana
 7lpi,Florian Sotoca
-h4gf,
+h4gf,Ndri Koffi
 bf3b,Melvin Bard
 1apo,Valère Germain
 625q,Gerson Rodrigues
@@ -219,7 +219,7 @@ e4wm,Elye Wahi
 5j3f,Renato Sanches
 bn0r,Billal Brahimi
 126z,Georginio Wijnaldum
-3dj1,
+3dj1,M'Baye Niang
 dv0t,Jim Allevinah
 e11n,Adrien Truffert
 3yp3,Kalifa Coulibaly

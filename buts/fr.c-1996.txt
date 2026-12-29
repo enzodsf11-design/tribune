@@ -1,5 +1,5 @@
 _3h4,Jean-Louis Lima
-45s,
+45s,Erwan Manach
 _1dq,Samuel Michel
 dur,Arnar Gunnlaugsson
 _3h5,Igor Pamić
@@ -118,7 +118,7 @@ c96,Benoît Cauet
 _23,Raí
 _48,Patrice Loko
 _3ik,Christophe Chastang
-324,
+324,Bruno Ngotty
 48f,Stéphane Pédron
 _3il,Akim Karchaoui
 260v,Franck Sauzée

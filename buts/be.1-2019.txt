@@ -1,5 +1,5 @@
 2rzs,Julien De Sart
-3cr4,
+3cr4,Kristof Dhaene
 a78t,Benjamin Nygren
 61ng,Ianis Hagi
 7h4n,Junya Ito
@@ -16,7 +16,7 @@ q0d,Onur Kaya
 ze0,Ruud Vormer
 7cfi,Michel Vlap
 1jzr,Ronald Vargas
-9v8b,
+9v8b,Robbie Dhaese
 aesh,Fashion Sakala
 79fl,Indy Boonen
 4vc7,Michael Ngadeu

@@ -205,7 +205,7 @@ wjx,Yoni Buyens
 2lsy,Konstantinos Laifis
 5l8m,Isaac Mbenza
 4lze,Thomas Foket
-184s,
+184s,Francis Nganga
 2rzf,Glenn Claes
 2hzw,Guus Hupperts
 32d1,Stefan Mitrovic
@@ -258,7 +258,7 @@ zvo,Tomislav Barbaric
 7t1s,Moussa Wagué
 2de4,Laurens De Bock
 1x5f,Niels De Schutter
-3cr4,
+3cr4,Kristof Dhaene
 u2q,Christian Brüls
 1ek1,Milos Kosanovic
 3wrc,Dorian Dessoleil

@@ -242,7 +242,7 @@ _1er,Emmanuel Petit
 _j0,Mark Hughes
 65n,Yordi
 _2rz,Alessandro Pistone
-324,
+324,Bruno Ngotty
 2sg,Nick Chadwick
 354,Peter Crouch
 2i7,Ugo Ehiogu

@@ -3,7 +3,7 @@
 4aa3,Davide Voltan
 41qx,Matteo Luigi Brunori
 4a3u,Marco Rosafio
-7dar,
+7dar,Santo Dangelo
 scx,Tommaso Silvestri
 1wg9,Luca Tremolada
 8ohv,Davide Diaw
@@ -48,7 +48,7 @@ dwln,Wilfried Singo
 9i24,Reuven Niemeijer
 7sys,Flavio Bianchi
 907x,Tom van de Looi
-7lry,
+7lry,M'Bala Nzola
 560k,Emmanuel Gyasi
 71si,Álex Blanco
 54ed,Vittorio Parigini

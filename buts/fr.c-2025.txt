@@ -4,7 +4,7 @@ l50z,Andrija Bulatovic
 mket,Nolan Bonte
 hf8o,Moustapha Cissé
 he3q,Malik Sellouki
-_ckw,N. Sabihi
+_ckl,N. Sabihi
 3nj0,Jessy Pi
 jo5u,Rémy Labeau Lascary
 7kon,Romain Del Castillo
@@ -18,7 +18,7 @@ ntyg,Adama Bojang
 2q44,Téji Savanier
 axpw,Taylor Luvambo
 bego,Lucas Buadés
-_ckx,R. Rousseau
+_ckm,R. Rousseau
 7ydj,Milan Robin
 kpf9,Brice Oggad
 hp14,Nesta Zahui
@@ -37,12 +37,12 @@ fxrj,Emersonn
 a7xg,Aron Dønnum
 a0ts,Cristian Cásseres Jr.
 qhe3,Amir Etien
-_cky,Q. Mayette
-_ckz,B. Renaux
-_cl0,P. Aubel
-_cl1,N. Sommer
-_cl2,S. Diaby
-_cl3,L. Lassilaa
+_ckn,Q. Mayette
+_cko,B. Renaux
+_ckp,P. Aubel
+_ckq,N. Sommer
+_ckr,S. Diaby
+_cks,L. Lassilaa
 teqf,Elijah Odede
 k00r,Mouhamed Diop
 kxr1,Merwan Ifnaoui
@@ -61,12 +61,12 @@ ks13,Dermane Karim
 d9z9,Mohamed Bamba
 lo7k,Trevan Sanusi
 98z7,Gouné Niangadou
-_cl4,T. Evrard
+_ckt,T. Evrard
 8tyz,Kapit Djoco
 p5k6,Elson Mendes
 c2hm,Boubacar Fofana
 c50j,Benjamin Gomel
-_cl5,T. Verbeke
+_cku,T. Verbeke
 _aqo,C. Traoré
 fowh,Abel Rodrigues
 5dpx,Dramane Koné
@@ -95,16 +95,16 @@ a0pq,Antoine Leautey
 d4bz,Kylian Kaïboue
 je1j,Jordan Morel
 cn09,Fahd El Khoumisti
-_b50,P. Bâ
+_b4y,P. Bâ
 omt2,Esteban Mouton
 ccfy,Leonardo Balerdi
 8f2a,Angel Gomes
 bf4q,Mason Greenwood
-8pre,
+8pre,Matt O'Riley
 3lh3,Pierre-Emile Højbjerg
 e0bu,Igor Paixão
 e4w0,Bilal Nadir
-_cl6,T. Mmadi
+_ckv,T. Mmadi
 p7kn,Bahmed Deuff
 e4wn,Matthis Abline
 aez1,Nicolas Cozza
@@ -114,11 +114,11 @@ gif8,Amadou Samoura
 h90x,Youssouf Soukouna
 jurk,Omar Daf
 klft,Marvin Adélaïde
-_cl7,Q. Jeanpierre
-_bpi,Naissim Ayadi
+_ckw,Q. Jeanpierre
+_bpf,Naissim Ayadi
 c21g,Idris Kadded
 8hbe,Anthony Adel
-_cl8,M. Khaouad
+_ckx,M. Khaouad
 516a,Renaud Ripart
 hgu8,Martin Adeline
 l7k6,Santiago Hidalgo
@@ -135,9 +135,9 @@ mtnr,Joaquín Panichelli
 e1em,Diego Moreira
 l9ym,Martial Godo
 cfh4,Sebastian Nanasi
-_cl9,R. Poncet
-_cla,S. Messili
-_c3t,M. Kone
+_cky,R. Poncet
+_ckz,S. Messili
+_c3n,M. Kone
 gfd8,Théo Le Bris
 fyrr,Ieltsin Camões
 lj26,Yanis Rafii
@@ -160,7 +160,7 @@ e1kh,Samson Baidoo
 gndq,Abdallah Sima
 3ynw,Florian Thauvin
 cpt4,Evens Joseph
-c1na,
+c1na,Oumar Ndiaye
 et0v,Anthony Rouault
 qaua,Elías Legendre Quiñónez
 66e9,Ludovic Blas
@@ -173,7 +173,7 @@ cgth,CJ Egan-Riley
 7knq,Benjamin Pavard
 7y5a,Timothy Weah
 19f4,Pierre-Emerick Aubameyang
-_cef,Y. Benhattab
+_ce4,Y. Benhattab
 8ot1,Keito Nakamura
 nv57,Kojo Peprah Oppong
 nijd,Kaïl Boudache
@@ -183,7 +183,7 @@ e4wm,Elye Wahi
 etx2,Noah Cadiou
 dwsi,Moustapha Mbow
 7lpi,Florian Sotoca
-_clb,N. Donkor
+_cl0,N. Donkor
 o9y2,Ange Martial Tia
 2q51,Geoffrey Kondogbia
 4r9i,Roman Yaremchuk

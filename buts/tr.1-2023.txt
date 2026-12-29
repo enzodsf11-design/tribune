@@ -20,7 +20,7 @@ rvv,Dušan Tadić
 6vho,Sebastian Szymański
 bf6x,Arda Kızıldağ
 4qqt,Furkan Soyalp
-561r,
+561r,Clinton N'Jie
 2tgy,Samu Saiz
 7les,Rick van Drongelen
 1tt7,Soner Aydoğdu
@@ -54,7 +54,7 @@ bjk6,Valon Ethemi
 3slj,Emrah Başsan
 lpo,Max Gradel
 625q,Gerson Rodrigues
-3dj1,
+3dj1,M'Baye Niang
 7bm7,Cengiz Ünder
 4n4r,İrfan Can Kahveci
 4o3r,Guilherme
@@ -185,7 +185,7 @@ d5jx,İsmail Yüksek
 5ud3,Arnaud Lusamba
 7guh,Miguel Cardoso
 d7zp,Taha Şahin
-1aqp,
+1aqp,Nicolas N'Koulou
 43um,Fred
 2pq8,Faouzi Ghoulam
 a1as,Rayane Aabid
@@ -348,7 +348,7 @@ a7d2,Marcão
 8x2k,Youcef Atal
 eabb,Maestro
 b9bb,Carlos Vinícius
-cnym,
+cnym,Salem M'Bakata
 4s35,Gökhan Akkan
 3oub,Uğur Çiftçi
 41y7,Stelios Kitsiou

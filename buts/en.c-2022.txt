@@ -89,7 +89,7 @@ je36,Paddy Lane
 ak5u,Callum Morton
 1c3k,Alfie Potter
 6e7y,Josh Ashby
-67lr,
+67lr,Kieran O'Hara
 7dfy,Aaron Lewis
 9shv,Will Evans
 94ml,Toby Edser
@@ -131,7 +131,7 @@ cw2l,Will Wright
 b3ph,Jack Hamilton
 bcr7,Clarke Oduor
 21mz,Connor Wickham
-6yxq,
+6yxq,Corey James John Okeeffe
 8k2k,Kyle McAllister
 5fa3,Diego De Girolamo
 6v8o,Jason Gilchrist
@@ -160,7 +160,7 @@ fefn,Josh Davison
 7g08,Bradley Ash
 hsow,T. Blair
 98ep,Lewis Walker
-208q,
+208q,Stuart Antony Alan Okeefe
 a9r7,Ryan Barnett
 dekf,James Clarke
 68zw,Reghan Tumilty
@@ -265,7 +265,7 @@ aj34,Anass Zaroury
 3ro4,Luke Young
 6qkw,Ben Sheaf
 1bl6,Martyn Waghorn
-7nz1,
+7nz1,Thomas James Oconnor
 6z43,Viktor Gyökeres
 5j8o,Kasey Palmer
 7djs,Odsonne Édouard
@@ -317,7 +317,7 @@ e3lz,Lewis Richardson
 5jr8,Ryan Ledson
 9lob,Ross Stewart
 bzxu,Jack Clarke
-62bf,
+62bf,Luke O'Nien
 bi83,Amad Diallo
 9okj,Brandon Thomas-Asante
 6qfb,Karlan Grant

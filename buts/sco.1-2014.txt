@@ -11,7 +11,7 @@ aet,Lionel Ainsworth
 1o5o,Nadir Çiftçi
 2j0u,Chris Erskine
 3s8b,Mario Bilate
-2okm,
+2okm,Michael Francis Ohalloran
 are,Steven MacLean
 43it,Scott Brown
 2rle,Jake Jervis
@@ -20,7 +20,7 @@ are,Steven MacLean
 149s,Kallum Higginbotham
 6819,Ben Frempah
 48t9,Gary Fraser
-3zs1,
+3zs1,Stephen O'Donnell
 rgj,Anthony Stokes
 agp,Kris Commons
 2s58,Nir Bitton
@@ -49,7 +49,7 @@ sc0,Jim McAlister
 2lob,Chris Chantler
 2iw1,Liam Boyce
 125m,Joe Cardle
-60t2,
+60t2,Eoghan Oconnell
 1vql,Tony Andreu
 1biq,Daniel Redmond
 9vr,Jason Scotland
@@ -171,7 +171,7 @@ rsp,Mikael Lustig
 bew,Simon Lappin
 1iov,Grant Gillespie
 2k2s,Ross Draper
-51xg,
+51xg,Mark O'Hara
 101n,Frédéric Frans
 b8z,Iain Davidson
 aqn,Simon Ramsden

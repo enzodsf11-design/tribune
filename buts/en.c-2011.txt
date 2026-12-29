@@ -40,7 +40,7 @@ _9lw,Onismor Bhasera
 g6b,Mathias Doumbé
 a8q,Dean Bowditch
 1zqy,Daniel Powell
-1gpz,
+1gpz,Jay O'Shea
 _9lx,George Williams
 _9ly,Craig Watkins
 ni0,Marc Wilson
@@ -98,7 +98,7 @@ _9md,Stefan Brown
 _9me,Anthony Thomas
 1wz7,Michael Rankine
 12dw,Chris Lines
-czo,
+czo,Christopher James Ogrady
 1otb,Laurence Wilson
 742,Matthew Taylor
 mpi,Johnnie Jackson
@@ -284,7 +284,7 @@ wq3,Fraizer Campbell
 xdc,Ludovic Sylvestre
 umm,Liam Trotter
 xl6,Adam Lallana
-p64,
+p64,Djombo Dany Gael Nguessan
 1i81,Liam Feeney
 1bkc,Jack Colback
 pur,Lukas Jutkiewicz
@@ -298,7 +298,7 @@ q7f,David Nugent
 2qk,Kieran Richardson
 32o0,Alex Oxlade-Chamberlain
 2s2g,Ryo Miyaichi
-vtm,
+vtm,David Ngog
 ino,Martin Skrtel
 14kg,Kazenga LuaLua
 vc4,Liam Bridcutt

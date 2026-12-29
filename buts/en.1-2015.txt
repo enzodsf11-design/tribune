@@ -88,7 +88,7 @@ lb2,James Morrison
 1pvp,Salomón Rondón
 18d8,César Azpilicueta
 1bm7,Callum McManaman
-1aql,
+1aql,Yann Mvila
 ocg,Scott Sinclair
 564t,Jordan Amavi
 s5w,Ola Toivonen
@@ -159,7 +159,7 @@ nny,Vurnon Anita
 2zt,Glen Johnson
 wye,Toby Alderweireld
 2txe,Harry Kane
-561r,
+561r,Clinton N'Jie
 2qxx,Robbie Brady
 1136,Andy Carroll
 2lqd,Craig Dawson
@@ -170,14 +170,14 @@ mct,Steven Davis
 1m8f,Yannick Bolasie
 13gw,Aleksandar Mitrović
 3dj6,Jeffrey Schlupp
-4tob,
+4tob,N'Golo Kanté
 yfk,Dieumerci Mbokani
 2pgx,Carl Jenkinson
 jv2,Nikica Jelavic
 17ua,Morgan Schneiderlin
 27sz,Chris Smalling
 1zw8,Marcos Rojo
-1bin,
+1bin,Eunan Charles Okane
 q3p,José Fonte
 12mh,Aaron Ramsey
 43jl,Héctor Bellerín

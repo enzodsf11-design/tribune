@@ -140,7 +140,7 @@ qhe,Sokratis Papastathopoulos
 19i2,Yevgen Shakhov
 69l0,Lazaros Lamprou
 9yfl,Apostolos Diamantis
-1aql,
+1aql,Yann Mvila
 4v02,Andreas Gianniotis
 3izo,Fatjon Andoni
 6e6h,Jonathan Morsay
@@ -214,7 +214,7 @@ uvi,Alaixys Romao
 578s,Paschalis Staikos
 42ui,Lucas
 4301,Vykintas Slivka
-_bm9,Dmitro Chigrinskiy
+_bm6,Dmitro Chigrinskiy
 2q6c,Juan Munafo
 bjxf,Luis Palma
 2s27,Cheick Doukouré
@@ -224,7 +224,7 @@ yv4,Grzegorz Krychowiak
 cn63,Konstantinos Provydakis
 7nl7,Filipe Soares
 17zp,Matias Iglesias
-cnym,
+cnym,Salem M'Bakata
 
 20210911,390,750,0,30,,0;0,45,,1,2;0,73,,1,3;0,83,,4
 20210912,336,749,1,86,,5

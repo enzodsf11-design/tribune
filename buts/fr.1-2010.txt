@@ -50,12 +50,12 @@ z17,André Ayew
 6ut,Jaroslav Plasil
 4dk,Étienne Didot
 h9w,Bafétimbi Gomis
-1qdk,
+1qdk,Ismaila Ndiaye
 4cw,Jean Makoun
 4ab,Gabriel Heinze
 _6kn,Emerse Faé
 182e,Anthony Mounier
-188u,
+188u,Paul Aloo Efoulou
 qmo,Daniel Niculae
 17tu,Vincent Muratori
 19f4,Pierre-Emerick Aubameyang
@@ -248,13 +248,13 @@ _92z,S. Gakpé
 4dg,Anthony Réveillère
 482,Zoumana Camara
 9k0,Alexander Tettey
-1aql,
+1aql,Yann Mvila
 xwh,Éric Chelle
 1o1w,Mathieu Dossevi
 1lkn,Abdelhamid El Kaoutari
 9k2,Grégory Bourillon
 j11,Milan Bisevac
-t7g,
+t7g,Deme Ndiaye
 _930,Fernando
 188p,Karim Aït-Fana
 sgh,Nemanja Pejcinovic
@@ -316,7 +316,7 @@ _535,David Hellebuyck
 16dx,Gilles Sunu
 17ty,Vincent Nogueira
 ifu,Laurent Bonnart
-3dj1,
+3dj1,M'Baye Niang
 3j4y,Raphaël Varane
 2fx,Cris
 9d2,François Clerc

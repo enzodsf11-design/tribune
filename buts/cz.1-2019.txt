@@ -36,7 +36,7 @@ a6cb,Vojtech Smrz
 3tph,Michael Krmencik
 3wkp,Milan Rundic
 2f5g,Jakub Brabec
-_b3p,Michal Petráň
+_b3n,Michal Petráň
 5dbn,Marek Kodr
 4qg6,Ibrahim Keita
 2fbb,Radek Voltr
@@ -58,7 +58,7 @@ c2ft,Pavel Bucha
 3b33,Dyjan Azevedo
 6y15,Tomas Zajic
 1qmg,Costa Nhamoinesu
-_b3q,Benjamin Čolić
+_b3o,Benjamin Čolić
 _axo,Jakub Janetzký
 50o9,Lukas Masopust
 39tj,Martin Sindelar
@@ -139,7 +139,7 @@ ks8,Tomas Sivok
 35ur,Petr Sevcik
 _8hk,Vít Beneš
 4k94,Jakub Fulnek
-_b3r,Soufiane Dramé
+_b3p,Soufiane Dramé
 _9fu,Petr Javorek
 5gco,Andreas Vindheim
 75bq,Jakub Pokorny
@@ -199,7 +199,7 @@ e8p4,Michal Beran
 7qbs,Emmanuel Antwi
 dprs,Matej Polidar
 2v6t,Adam Janos
-_b3s,Bojan Đorđić
+_b3q,Bojan Đorđić
 5oio,Daniel Trubac
 52gj,Till Schumacher
 1clj,Borek Dockal

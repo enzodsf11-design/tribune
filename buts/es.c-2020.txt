@@ -48,7 +48,7 @@ gtwx,Álvaro
 894s,Fran Manzanara
 84zm,Roberto Corral
 ctjm,Javi Gómez
-_bhk,Juanma García
+_bhh,Juanma García
 1lu2,Saúl Berjón
 31l3,Guillermo Fernández
 b3hd,Jaume Pascual
@@ -81,7 +81,7 @@ b46s,Largie Ramazani
 6ohs,Fran Villalba
 7hxh,Javier Añón
 8r6f,Javi Puado
-_b83,Miguelón
+_b80,Miguelón
 63t8,Paolo Fernandes
 9hn3,Iñigo Muñoz
 692l,Jordi Sánchez
@@ -170,7 +170,7 @@ cxtm,Antonio López
 7jsq,Lucho Sánchez
 bdc1,Aarón Sánchez
 7wfv,Juancho Victoria
-_bhl,Miguelete Ramírez
+_bhi,Miguelete Ramírez
 614s,Kenedy
 18m9,Jorge Molina
 dj1z,Antonio Aranda
@@ -270,7 +270,7 @@ zt9,Ante Budimir
 4wih,Jony
 bdxp,Andrés Martín
 285u,Luis Advíncula
-_bhm,Javi Duro
+_bhj,Javi Duro
 70es,Adrián Jiménez
 77ar,Agus Medina
 ab1v,Miguel de la Fuente

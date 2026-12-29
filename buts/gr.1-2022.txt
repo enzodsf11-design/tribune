@@ -67,7 +67,7 @@ di4w,Kevin Rosero
 1e04,Thierry Moutinho
 bqs4,Apostolos Stamatelopoulos
 33cg,Ognjen Ozegovic
-cnym,
+cnym,Salem M'Bakata
 7lln,Levi García
 5ud8,Harold Moukoudi
 7299,Georgios Masouras
@@ -144,7 +144,7 @@ beu4,Fotis Ioannidis
 7nl7,Filipe Soares
 2skx,Hördur Magnússon
 6e96,João Pedro
-1aqp,
+1aqp,Nicolas N'Koulou
 3ica,Moses Odubajo
 73x4,Fiorin Durmishaj
 3w11,Thievy Bifouma
@@ -186,7 +186,7 @@ cnya,Bandiougou Fadiga
 dcrk,Nikolaos Athanasiou
 7lqs,Michaell Chirinos
 9mdz,Alexandros Malis
-1aql,
+1aql,Yann Mvila
 57ba,Giannis Kargas
 2rp8,Georgios Valerianos
 4q9c,László Kleinheisler
@@ -228,7 +228,7 @@ c87s,Jeison Medina
 9fmr,Miguel Mellado
 4erk,Alexander Jeremejeff
 2m0q,Alfredo Mejía
-_bm9,Dmitro Chigrinskiy
+_bm6,Dmitro Chigrinskiy
 aikd,Santiago Mosquera
 5i20,Juanpi
 2xfp,Praxitelis Vouros

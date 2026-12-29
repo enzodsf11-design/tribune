@@ -1,7 +1,7 @@
 rzw,Simon Terodde
 2hko,Marius Bülter
 47cb,Robert Glatzel
-_b5e,M. Heyer
+_b5c,M. Heyer
 9fsy,Maximilian Rohr
 8wd6,Bakery Jatta
 1ox2,Sonny Kittel
@@ -28,7 +28,7 @@ _b5e,M. Heyer
 36cl,Maximilian Dittgen
 cl3,Rouwen Hennings
 6pne,Nicklas Shipnoski
-_bhx,J. Heuer
+_bhu,J. Heuer
 4sic,Kai Pröger
 438v,Mats Møller Dæhli
 84cj,Lino Tempelmann
@@ -52,16 +52,16 @@ d1s0,Merlin Röhl
 44y1,Tim Kleindienst
 7259,Carlo Boukhalfa
 8yrg,Scott Kennedy
-_bhy,K. Faber
+_bhv,K. Faber
 9tck,Joël Zwarts
 airo,Ludovit Reis
 6cq5,Manuel Wintzheimer
 3z5c,Tim Knipping
-_bhz,L. Herrmann
+_bhw,L. Herrmann
 56bp,Thomas Ouwejan
 f1m9,Yaroslav Mikhailov
 157c,Dominick Drexler
-_bi0,S. Härtel
+_bhx,S. Härtel
 52yh,John-Patrick Strauß
 1v96,Simon Makienok
 ah4j,Jakov Medic
@@ -111,9 +111,9 @@ wl2,Daniel Keita-Ruel
 7c64,Babacar Gueye
 20ep,Ben Zolinski
 70za,Janik Bachmann
-_b59,E. Zenga
+_b57,E. Zenga
 1tl4,Cebio Soukou
-_b9i,E. Shuranov
+_b9f,E. Shuranov
 8t8e,Malik Batmaz
 4wu0,Fabian Schleusener
 7wl5,Fatih Kaya
@@ -141,7 +141,7 @@ wgo,Tobias Kempe
 5l4h,Erik Wekesser
 2kql,Nikola Dovedan
 a9t5,Lukas Schleimer
-_bi1,S. Ernst
+_bhy,S. Ernst
 76kf,Linton Maina
 ggf,Ron-Robert Zieler
 9qr4,Róbert Boženík
@@ -164,12 +164,12 @@ b6zb,Omar Sijaric
 1v0g,Matthias Zimmermann
 47j2,Marius Gersbeck
 a4du,Mehmet Aydin
-_bi2,I. Höhn
+_bhz,I. Höhn
 591h,Arne Sicker
 14a0,Dominik Kaiser
 6sm8,Agyemang Diawusie
 3d4u,Marco Friedl
-_b9j,A. Jonjić
+_b9g,A. Jonjić
 7biy,Dirk Carlson
 2o06,Robin Yalçın
 131k,Marc Lorenz
@@ -242,12 +242,12 @@ ceag,Maximilian Beier
 c7e9,Tim Breithaupt
 bbvv,Jonas Sterner
 9lif,Kevin Ehlers
-_bi3,J. Carls
+_bi0,J. Carls
 19ir,Anthony Jung
 210t,Pascal Breier
 3yc9,Haris Duljevic
 1nhw,Jérôme Gondorf
-_b98,E. Berko
+_b95,E. Berko
 69py,Eric Smith
 20ss,Nikola Trujic
 5t6n,Etienne Amenyido
@@ -275,7 +275,7 @@ dorr,Elijah Krahn
 bf3k,Nils Fröling
 635v,Chima Okoroji
 6zt6,Robin Meißner
-_bi4,R. Malone
+_bi1,R. Malone
 g3z,Sören Gonther
 3bgj,Kwasi Wriedt
 62h1,Blendi Idrizi
@@ -284,15 +284,15 @@ g3z,Sören Gonther
 z8t,Julian Börner
 csk1,Florian Flick
 66ho,Dominik Franke
-2ttr,
+2ttr,Daniel O'Shaughnessy
 8xxo,Danylo Sikan
 40oj,Mark Diemers
-_b5j,M. Correia
+_b5h,M. Correia
 752h,Kemal Ademi
 8bmk,Maximilian Thalhammer
 6vqv,Svante Ingelsson
 bve9,Kerim Calhanoglu
-_b11,M. Franke
+_b0z,M. Franke
 19ke,Lukas Hinterseer
 9otw,Ahmed Kutucu
 4s7x,Marius Lode
@@ -307,7 +307,7 @@ ahlb,Ao Tanaka
 3x28,Nicolas Gavory
 hr5w,André Leipold
 76z3,Marco Komenda
-_bi5,D. Đumić
+_bi2,D. Đumić
 99x1,Mario Vuskovic
 bos4,Mikkel Kaufmann
 783f,Erik Majetschak

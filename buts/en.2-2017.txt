@@ -90,7 +90,7 @@ _as4,M. Pearson
 491y,Jed Wallace
 4kly,Dominic Iorfa
 62vb,Grant Ward
-36wc,
+36wc,Aiden Obrien
 1045,Tom Elliott
 1bis,Jordan Spence
 udo,Mario Vrancic
@@ -115,7 +115,7 @@ r2z,Steven Fletcher
 6qe4,Dael Fry
 1hui,Matt Smith
 2cvk,Idrissa Sylla
-4k7x,
+4k7x,Jack William Oconnell
 2tgy,Samu Saiz
 3ei4,Stuart Dallas
 68yg,Jordan Hugill
@@ -136,7 +136,7 @@ md4,Sol Bamba
 77b,Rui Fonte
 312e,Kemar Roofe
 1lx7,Liam Cooper
-1bin,
+1bin,Eunan Charles Okane
 hjc,Craig Bryson
 1u4q,Enda Stevens
 28t1,Steve Morison
@@ -209,7 +209,7 @@ _9h3,R. Keogh
 iwg,Bartosz Bialkowski
 wk6,Sone Aluko
 6lhh,Lynden Gooch
-1nzd,
+1nzd,Alfred John Momar Ndiaye
 _asa,A. Jackson
 15yn,John Fleck
 515v,Lucas João
@@ -269,7 +269,7 @@ vc4,Liam Bridcutt
 pim,Joel Lynch
 z0z,Jonathan Howson
 419c,Andy Yiadom
-5ha7,
+5ha7,Callum Joshua Ryan Odowda
 5be5,Duncan Watmore
 1g4k,Milan Djuric
 uhq,Ben Turner
@@ -420,7 +420,7 @@ z7b,George Boyd
 3rlt,Brad Smith
 ab4r,Chris Mepham
 a7r,Darren Bent
-2qc,
+2qc,John Francis Oshea
 4aa9,Caleb Ekuban
 2ovt,Louis Moult
 2xtp,Liam Palmer

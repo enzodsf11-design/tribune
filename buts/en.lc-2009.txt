@@ -85,7 +85,7 @@ cbp,Adam Boyd
 sup,Paul Anderson
 lzf,Dexter Blackstock
 1247,Lewis McGugan
-p64,
+p64,Djombo Dany Gael Nguessan
 at9,Matty Fryatt
 3np,Teemu Tainio
 7q0,Andy Reid
@@ -139,7 +139,7 @@ cwc,Danny Guthrie
 sny,Simon Cox
 1foy,Gary Madine
 ae1,Tom Huddlestone
-te2,
+te2,Jamie Darryl Ohara
 354,Peter Crouch
 2h1,David Bentley
 jl9,Martin Woods
@@ -157,7 +157,7 @@ dg8,Hérita Ilunga
 36a,Kevin Davies
 l87,Gary Cahill
 3dr,Johan Elmander
-vtm,
+vtm,David Ngog
 2dv,Benni McCarthy
 axu,David Vaughan
 pnk,Billy Clarke

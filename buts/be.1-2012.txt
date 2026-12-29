@@ -49,7 +49,7 @@ u2q,Christian Brüls
 bit,Milan Jovanovic
 e7m,Anthony Portier
 7fq,Hans Cornelis
-t7l,
+t7l,Ernest Nfor
 wz5,Thomas Matton
 12gh,Hamdi Harbaoui
 x6s,Djiby Fall
@@ -98,7 +98,7 @@ vpq,David Destorme
 2die,Hannes Van Der Bruggen
 2z3w,Ibrahima Conté
 1im2,Harlem Gnohéré
-184s,
+184s,Francis Nganga
 t5v,Astrit Ajdarevic
 1b9v,Mijusko Bojovic
 wjx,Yoni Buyens
@@ -146,7 +146,7 @@ xzw,Vusumuzi Nyoni
 c6u,César Arzo
 2sef,Yaya Soumahoro
 zpq,Boubacar Dialiba
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 3ere,Brecht Dejaegere
 16wb,Benjamin Mokulu
 aay,Wim Raymaekers
@@ -163,7 +163,7 @@ wjz,Seth De Witte
 443x,Dylan De Belder
 228z,Ilombe Mboyo
 2jm4,Pablo Chavarría
-20re,
+20re,Mamoutou Ndiaye
 48nw,Derick Ogbu
 a3m,Kenny Thompson
 23u3,Romain Reynaud
@@ -209,7 +209,7 @@ zmx,Dalibor Veselinović
 2o5w,Koen Van Langendonck
 u2b,Bart Buysse
 s8a,Bennard Kumordzi
-3cr4,
+3cr4,Kristof Dhaene
 a92,Thomas Chatelle
 a3z,Björn Vleminckx
 16k,Wesley Sonck

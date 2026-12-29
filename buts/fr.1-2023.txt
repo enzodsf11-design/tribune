@@ -49,7 +49,7 @@ jkuv,Emran Soglo
 19f4,Pierre-Emerick Aubameyang
 c6t4,Cheikh Sabaly
 b5n6,Fali Candé
-7c1t,
+7c1t,Kévin N'Doram
 7zl3,Amine Harit
 6ymj,Arnaud Nordin
 btjl,Mousa Tamari
@@ -189,7 +189,7 @@ d0jb,Rayan Cherki
 764e,Denis Zakaria
 ihb,Steve Mandanda
 60cj,Vincent Sierro
-f914,
+f914,Jake O'Brien
 2pnh,Jonathan Gradit
 8l60,Kevin Van Den Kerkhof
 2zgv,Nicolas Pallois

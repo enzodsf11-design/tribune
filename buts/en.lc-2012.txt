@@ -33,9 +33,9 @@ a8q,Dean Bowditch
 1g0l,Andy Fleming
 cus,Alex Baptiste
 3j5d,Jordan Slew
-16qd,
+16qd,Jean Yves Mvoto Owono
 ch5,Jermaine Johnson
-czo,
+czo,Christopher James Ogrady
 28cc,Michail Antonio
 534l,Jack King
 w7g,Nicky Wroe
@@ -193,7 +193,7 @@ yu2,Mario Balotelli
 2jf,Gareth Barry
 zm4,Aleksandar Kolarov
 snw,Gabriel Agbonlahor
-h3p,
+h3p,Charles Nzogbia
 1568,Jay Rodríguez
 10yt,Andy Williams
 1boy,Troy Archibald-Henville

@@ -15,7 +15,7 @@ gqty,Lasse Nordås
 2lt5,Mushaga Bakenga
 3u1y,Vidar Ari Jónsson
 3v1z,Kristoffer Hansen
-_bb5,Sivert Gussiås
+_bb2,Sivert Gussiås
 _8xm,Joachim Thomassen
 4r9s,Kosuke Kinoshita
 2qsc,Jon-Helge Tveita
@@ -50,7 +50,7 @@ bkeu,Herman Geelmuyden
 _8xj,Alexander Tveter
 cgdx,Odin Holm
 54g6,Ivan Näsberg
-_bho,Sousha Makani
+_bhl,Sousha Makani
 _a84,Shuaibu Ibrahim
 6lzr,Patrick Berg
 39nl,Fredrik Brustad
@@ -59,7 +59,7 @@ _a84,Shuaibu Ibrahim
 _ae1,Gilli Rólantsson
 5lek,Kristoffer Zachariassen
 5u1a,Tobias Lauritsen
-_bbe,Alioune Ndour
+_bbb,Alioune Ndour
 96l8,Peter Therkildsen
 9hey,Sondre Liseth
 _a82,Steffen Skålevik
@@ -87,7 +87,7 @@ a7xg,Aron Dønnum
 99vg,Edvard Tagseth
 8yyr,Kevin Krygård
 2x2e,Christoffer Aasbak
-_bhp,Jørgen Fjeldskår
+_bhm,Jørgen Fjeldskår
 79gw,Ifeanyi Mathew
 da4p,Tobias Gulliksen
 3xno,Herman Stengel
@@ -105,9 +105,9 @@ _99f,Simen Wangberg
 cp37,Sebastian Sebulonsen
 84wk,Snorre Strand Nilsen
 3wkg,Bendik Bye
-_bhq,Kent Eriksen
+_bhn,Kent Eriksen
 4y4f,Anders Jenssen
-_bhr,Martin Høyland
+_bho,Martin Høyland
 9duk,Sander Kartum
 fc3a,Oskar Sivertsen
 4111,Daniel Pedersen
@@ -168,7 +168,7 @@ e1q4,Jordan Kadiri
 ilt,Espen Ruud
 _99k,Fredrik Haugen
 3uxp,Pål Alexander Kirkevold
-_bhs,Jeppe Moe
+_bhp,Jeppe Moe
 2kqt,Martin Kreuzriegler
 _aw2,Jonathan Lindseth
 4llt,Leonard Zuta
@@ -186,7 +186,7 @@ cg1d,Osame Sahraoui
 81ob,Kreshnik Krasniqi
 7geh,Fredrik Pallesen Knudsen
 afuy,Solomon Owusu
-_bb9,Isaac Twum
+_bb6,Isaac Twum
 7j4s,Rashad Muhammed
 wb7,Even Hovland
 1ye6,Liridon Kalludra
@@ -228,7 +228,7 @@ asbc,Sakarias Opsahl
 e2p5,Victor Boniface
 _adr,Deyver Vega
 13pd,Guillermo Molins
-_b3g,Amidou Diop
+_b3e,Amidou Diop
 37qk,Hólmbert Aron Fridjónsson
 6q67,Mikael Ingebrigtsen
 8a99,Sigurd Haugen
@@ -239,7 +239,7 @@ a09y,Vegard Kongsro
 69xo,Hasan Kuruçay
 b1af,Aral Şimşir
 7x82,Mohamed Ofkir
-_bht,Franklin Nyenetue
+_bhq,Franklin Nyenetue
 e8yx,Isak Dybvik Määttä
 _ann,Kristoffer Ødemarksbakken
 5r1h,John Olav Norheim
@@ -255,12 +255,12 @@ alw5,Maï Traoré
 eedy,Philip Slørdahl
 6v0s,Sondre Sørli
 anxi,Sam Rogers
-_bhu,Keanin Ayer Boya
+_bhr,Keanin Ayer Boya
 8z3z,Simen Bolkan Nordli
 avfy,Adrian Pereira
 gvfk,David Datro Fofana
 e8qx,Ole Sæter
-_bhv,Oscar Solnørdal
+_bhs,Oscar Solnørdal
 707v,Joachim Soltvedt
 2a4l,Magnar Ødegaard
 

@@ -109,7 +109,7 @@ hgr,Reynald Lemaître
 495,Jérémy Toulalan
 44h,Youssouf Hadji
 45c,Camel Meriem
-4cx,
+4cx,Sylvain Ndiaye
 44t,Sidney Govou
 _6vq,Luigi Pieroni
 44o,Mahamadou Diarra
@@ -165,7 +165,7 @@ _6vu,Vincent Hognon
 30i,Pape Sarr
 9z0,Gregory Dufer
 385j,Frédéric Mendy
-49c,
+49c,Shiva Nzigou
 _1eq,François Grenet
 4ds,Toifilou Maoulida
 4aj,Jérôme Leroy

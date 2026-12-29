@@ -290,7 +290,7 @@ _a5l,H. Dean
 cl3,Rouwen Hennings
 1kdn,Adam Clayton
 2lk9,Adam Forshaw
-czo,
+czo,Christopher James Ogrady
 1vyb,Alejandro Faurlín
 2nt8,Danny Ward
 65kv,Joe Lolley
@@ -306,7 +306,7 @@ _9sh,D. Batth
 _9ij,L. Hyam
 2rl7,Ethan Ebanks-Landell
 1bi1,Barry Bannan
-4k7x,
+4k7x,Jack William Oconnell
 79h,Ricardo Vaz Tê
 _acg,H. Lennon
 3q3w,Josh Vela
@@ -358,7 +358,7 @@ _ack,J. Walsh
 5fh9,Rob Holding
 mcd,Darren Pratley
 375h,Anthony Knockaert
-208q,
+208q,Stuart Antony Alan Okeefe
 1a4v,Jorge Teixeira
 _a5m,J. Cooper
 3fby,Yoann Barbet
@@ -433,7 +433,7 @@ _a5t,J. Price
 3t9v,Harry Maguire
 _9s3,C. Solly
 1z2l,Ryan Shotton
-12bn,
+12bn,Richard Odonnell
 be8,Kirk Broadfoot
 acz,Steve Sidwell
 sny,Simon Cox

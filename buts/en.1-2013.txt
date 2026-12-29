@@ -62,7 +62,7 @@ edw,Álvaro Negredo
 r2z,Steven Fletcher
 1bkc,Jack Colback
 47my,Dwight Gayle
-208q,
+208q,Stuart Antony Alan Okeefe
 1117,Jason Puncheon
 el0,Hatem Ben Arfa
 ytd,Loïc Rémy
@@ -151,7 +151,7 @@ sye,Winston Reid
 yz6,Claudio Yacob
 1l9r,Jack Wilshere
 3o,Tomas Rosicky
-3a9,
+3a9,Samuel Etoo
 15sq,Ramires
 2jf,Gareth Barry
 1ar3,Yannick Sagbo
@@ -226,7 +226,7 @@ asb,Ashkan Dejagah
 16tw,Lewis Holtby
 2vq1,Raheem Sterling
 12uy,Fabian Delph
-2qc,
+2qc,John Francis Oshea
 10rv,Costel Pantilimon
 26bg,Matej Vydra
 120,Guy Demel

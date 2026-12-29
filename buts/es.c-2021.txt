@@ -1,13 +1,13 @@
-_bpq,Adri Hernández
-_bpr,Cobi
+_bpn,Adri Hernández
+_bpo,Cobi
 2f85,Rubén Pérez
-_bps,Boujemaa Abouzahr
+_bpp,Boujemaa Abouzahr
 _2ef,Chechu
-_bpt,Iago Perez
+_bpq,Iago Perez
 htq,Riki
-_bpu,Oscar Guijarro
+_bpr,Oscar Guijarro
 j3re,Jesús Sánchez
-_bpv,Rubén Bas
+_bps,Rubén Bas
 1r9r,Joselu
 79o3,Putxi
 fifh,Javier Heredia
@@ -82,7 +82,7 @@ axtd,Claudio Medina
 4lpz,Óliver Torres
 axsx,Carlos Cordero
 eiil,Mario Losada
-_b9u,Jorge Fernández
+_b9r,Jorge Fernández
 61x5,Carlos Parra
 1g42,Javi Navas
 ix3o,Musa Drammeh
@@ -112,9 +112,9 @@ f7cr,Marcos Olguín
 b9k2,Alejandro Marqués
 dais,Haissem Hassan
 82kt,Eneko Jauregi
-_bpw,Jime
-_bpx,Iñigo Burusco
-_bpy,Oier Retegui
+_bpt,Jime
+_bpu,Iñigo Burusco
+_bpv,Oier Retegui
 734v,Jon Ander Amelibia
 63tk,Alberto Solís
 hr5e,Diego Percan
@@ -189,7 +189,7 @@ p3e,Antonio Barragán
 5rb2,Gerard Gumbau
 fr95,Portero
 32dg,Joselu Moreno
-_b7v,Canella
+_b7s,Canella
 1jxg,Manu Barreiro
 j2fn,Rafa Salama
 1p88,Quique González

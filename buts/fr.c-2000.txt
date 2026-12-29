@@ -35,7 +35,7 @@ _2m1,Nicolas Savinaud
 4dt,Olivier Monterrubio
 _4gj,Olivier Quint
 _5m0,Réginald Becque
-l6e,
+l6e,Pius Ndiefi
 _5m1,Laurent Guitaud
 38uk,David François
 l0p3,Sébastien Blanc

@@ -53,13 +53,13 @@ bnd7,Mohammed Kudus
 7nl8,Rafael Leão
 brca,Osman Bukari
 4tis,Abdul Rahman Baba
-_bxm,Rouzbeh Cheshmi
+_bxj,Rouzbeh Cheshmi
 41aw,Ramin Rezaeian
 dfq9,Boulaye Dia
 52yt,Famara Diédhiou
 81gh,Ismail Jakobs
 5pyv,Mohammed Muntari
-_bxn,Ismaeel Mohammad
+_bxk,Ismaeel Mohammad
 hmm2,Bamba Dieng
 dd5e,Iliman Ndiaye
 47ys,Andreas Christensen
@@ -70,7 +70,7 @@ dw5f,Enzo Fernández
 3vrk,Piotr Zieliński
 til,Robert Lewandowski
 3t67,Mitchell Duke
-_bxo,Keysher Fuller
+_bxl,Keysher Fuller
 45uy,Yeltsin Tejeda
 1m8x,Niclas Füllkrug
 cfoj,Jamal Musiala
@@ -90,10 +90,10 @@ c35n,Mohammed Salisu
 2blu,Jordan Ayew
 dzi1,Gue-sung Cho
 bxwd,Kang-in Lee
-_bxp,Kim Jin-su
+_bxm,Kim Jin-su
 5h5g,Iñaki Williams
 3x3v,Jean-Charles Castelletto
-1aqp,
+1aqp,Nicolas N'Koulou
 cbf3,Strahinja Pavlović
 rvv,Dušan Tadić
 5pha,Sergej Milinković-Savić
@@ -138,7 +138,7 @@ atjl,Kaoru Mitoma
 _avr,Kim Young-gwon
 69hy,Hee-chan Hwang
 1yv9,Heung-min Son
-_bxq,Jerome Ngom Mbekeli
+_bxn,Jerome Ngom Mbekeli
 4k4z,Djibril Sow
 7nui,Dušan Vlahović
 3me5,Silvan Widmer

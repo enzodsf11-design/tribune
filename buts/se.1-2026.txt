@@ -77,7 +77,7 @@ c7jq,David Kruse
 smxk,Alfons Borén
 k0gt,Waylon Renecke
 ihnu,Samuel Salter
-_cm3,Bonaventure Lendambi
+_cls,Bonaventure Lendambi
 liwi,Victor Svensson
 d3ln,Oliver Zandén
 hzwi,Obilor Denzel Okeke
@@ -109,7 +109,7 @@ j2ch,Max Andersson
 5hco,Nahom Girmai Netabay
 g0do,Jesper Uneken
 j431,William Hofvander
-_cm4,Viggo Elfstrom
+_clt,Viggo Elfstrom
 k1q6,Alexander Simmelhack
 jz0a,Felix Eriksson
 l5q3,Jens Magnusson
@@ -129,7 +129,7 @@ at2r,Rasmus Wikström
 486d,Jacob Une
 ebgp,Omar Faraj
 u6d0,Malte Persson
-_cle,Joackim Åberg
+_cl3,Joackim Åberg
 asi0,Nikola Vasic
 qwy2,Noah Tolf
 27sd,Simon Strand
@@ -159,7 +159,7 @@ h59v,Marcus Baggesen
 cfch,Tony Miettinen
 cous,Victor Eriksson
 4sqd,Piotr Johansson
-_cm5,Charlie Rosenquist
+_clu,Charlie Rosenquist
 5l99,Jonas Bager
 6wij,Thomas Isherwood
 l5tp,Gustav Lundgren

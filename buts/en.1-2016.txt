@@ -175,7 +175,7 @@ mpm,Yohan Cabaye
 1ewo,Hal Robson-Kanu
 2etf,Marcos Alonso
 l87,Gary Cahill
-4tob,
+4tob,N'Golo Kanté
 44l1,Leroy Sané
 2k1s,Emre Can
 4gfh,Alberto Moreno
@@ -293,12 +293,12 @@ n4n,Andrew Surman
 4i3l,Didier Ndong
 yz9,James McCarthy
 8kn,Ramiro Funes Mori
-1nzd,
+1nzd,Alfred John Momar Ndiaye
 4hv9,Oumar Niasse
 y7b,Andrea Ranocchia
 2eon,Manolo Gabbiadini
 263h,Pedro Obiang
-3dj1,
+3dj1,M'Baye Niang
 6or5,Ramadan Sobhi
 5xtm,Jason Denayer
 2qxx,Robbie Brady
@@ -339,7 +339,7 @@ afk,Phil Jagielka
 1f04,Oriol Romeu
 68v2,Lys Mousset
 sg2,Billy Jones
-2qc,
+2qc,John Francis Oshea
 oh4,Sebastian Larsson
 3xgm,Patrick Bamford
 1r44,Sung-yueng Ki

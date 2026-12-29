@@ -4,9 +4,9 @@
 91w3,Jens Petter Hauge
 76pu,Sondre Brunstad Fet
 5t6i,Philip Zinckernagel
-_bb4,Zé Eduardo
+_bb1,Zé Eduardo
 2rpw,Torgeir Børven
-_bb5,Sivert Gussiås
+_bb2,Sivert Gussiås
 169j,Magnus Wolff Eikrem
 8z3z,Simen Bolkan Nordli
 31ay,Etzaz Hussain
@@ -84,7 +84,7 @@ apoz,Kristoffer Velde
 4ks3,Zymer Bytyqi
 4scn,Fredrik Aursnes
 8ud1,John Kitolano
-_b3h,Quint Jansen
+_b3f,Quint Jansen
 2x2x,Gustav Valsvik
 4gkf,Dino Islamovic
 5lek,Kristoffer Zachariassen
@@ -94,7 +94,7 @@ ai9c,Ismaila Coulibaly
 707v,Joachim Soltvedt
 27wv,Pål André Helland
 3y50,Eirik Ulland Andersen
-_bb6,Celorrio
+_bb3,Celorrio
 5570,Viljar Vevatne
 7enm,Kasper Lunding
 e2p5,Victor Boniface
@@ -136,8 +136,8 @@ _7w2,Peter Larsen
 4t6x,Kasper Skaanes
 4qeh,Aliou Coly
 2qsc,Jon-Helge Tveita
-_bb7,Andreas Hellum
-_bb8,Magnus Lundal
+_bb4,Andreas Hellum
+_bb5,Magnus Lundal
 wel,Lars Christopher Vilsvik
 bbdr,Jack Ipalibo
 7eqs,Joe Bell
@@ -147,7 +147,7 @@ fc3a,Oskar Sivertsen
 99vg,Edvard Tagseth
 5nhi,Martin Ellingsen
 73uf,Birk Risa
-_bb9,Isaac Twum
+_bb6,Isaac Twum
 43a2,Darren Maatsen
 54gf,Sondre Rossbach
 5r9o,Henrik Bjørdal
@@ -167,7 +167,7 @@ wag,Tommy Høiland
 _9a1,Jonatan Tollås
 223v,Mikael Dyrestam
 4usi,Bjørn Inge Utvik
-_bba,Lars Markmanrud
+_bb7,Lars Markmanrud
 7wss,Erlend Dahl Reitan
 37yv,Ruben Kristiansen
 3i9m,Yann-Erik de Lanlay
@@ -179,9 +179,9 @@ bkf1,Sebastian Tounekti
 _9u9,Martin Ovenstad
 8kqc,Gaute Vetti
 1bxp,Harmeet Singh
-_bbb,Valdimar Ingimundarson
+_bb8,Valdimar Ingimundarson
 arry,Odin Bjørtuft
-_bbc,Kevin Egell-Johnsen
+_bb9,Kevin Egell-Johnsen
 4sqg,Pa Konate
 7vd8,Christian Borchgrevink
 2kqt,Martin Kreuzriegler
@@ -196,7 +196,7 @@ _a05,Stian Aasmundsen
 2bp0,Benjamin Tiedemann
 5ry7,Sander Svendsen
 16c7,Hólmar Örn Eyjólfsson
-_bbd,Vetle Fiskerstrand
+_bba,Vetle Fiskerstrand
 cp37,Sebastian Sebulonsen
 55i0,Samúel Fridjónsson
 4swg,Morten Konradsen
@@ -206,7 +206,7 @@ cp37,Sebastian Sebulonsen
 ar7t,Sebastian Jarl
 aio8,Tchamba
 vw0,Tore Reginiussen
-_b3l,Jørgen Øveraas
+_b3j,Jørgen Øveraas
 1u23,Mathis Bolly
 _84z,Mattias Moström
 7j8k,Eirik Wichne
@@ -241,7 +241,7 @@ aw9f,Emil Konradsen Ceide
 7it3,Besim Serbecic
 cl3q,Aune Heggebø
 dyls,Moonga Simba
-_bbe,Alioune Ndour
+_bbb,Alioune Ndour
 6abo,Agon Mucolli
 9d5r,Henrik Udahl
 8ruf,Shayne Pattynama

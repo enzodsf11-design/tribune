@@ -179,7 +179,7 @@ xzv,Ervin Zukanovic
 z5p,Luca Antonelli
 425e,Rodrigo Aguirre
 f72,Dusan Basta
-24kg,
+24kg,Marco D'Alessandro
 3q5f,Davide Zappacosta
 gyc,Cristian Molinaro
 28o,Rafa Márquez
@@ -221,7 +221,7 @@ os1,Armando Izzo
 2t4z,Francesco Acerbi
 3xl2,Issa Cissokho
 d0k,Alessandro Gamberini
-3dj1,
+3dj1,M'Baye Niang
 gs4,Alessio Cerci
 wo9,Giuseppe Vives
 3out,Diogo Figueiras
@@ -298,7 +298,7 @@ kew,Mauro Zárate
 uqf,Leandro Greco
 1wfe,Mattia De Sciglio
 10oo,Michel Morganella
-1715,
+1715,Danilo D'Ambrosio
 65zo,Mohamed Fares
 48e,Seydou Keita
 5luz,Ali Adnan

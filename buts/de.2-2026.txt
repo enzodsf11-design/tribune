@@ -1,5 +1,5 @@
 9f34,Sebastian Grönning
-_cog,S. Gouram
+_co5,S. Gouram
 40d5,Budu Zivzivadze
 5vmq,Marcel Costly
 75we,Niklas Wiemann
@@ -10,9 +10,9 @@ cgkt,Jan Schöppner
 44a1,Jonas Föhrenbach
 a3gv,Marvin Pieringer
 6zt6,Robin Meißner
-_coh,G. Balzi
+_co6,G. Balzi
 czon,Phil Harres
-_cd0,A. Kapralik
+_ccq,A. Kapralik
 bowt,Ho-jae Lee
 74nk,Kai Klefisch
 8jr7,Aleksandar Vukotic
@@ -21,9 +21,9 @@ bowt,Ho-jae Lee
 2k9p,Marvin Wanitzek
 531m,Marvin Mehlem
 9auc,Isaiah Young
-_byn,A. Opoku
+_byi,A. Opoku
 fmmw,Max Marie
-_coi,J. Urbich
+_co7,J. Urbich
 hpe8,Samuele Di Benedetto
 a4du,Mehmet Aydin
 a2xz,Mateusz Zukowski
@@ -36,7 +36,7 @@ csk1,Florian Flick
 4jbr,Jannik Dehm
 k238,Mohamed Alì Zoma
 76hj,Finn Becker
-_cg6,T. Cigerci
+_cfv,T. Cigerci
 4mzq,Maurice Neubauer
 9q79,Justin Butler
 lmw2,Luca Erlein
@@ -65,12 +65,12 @@ b1uw,Henri Koudossou
 4v8e,Fabian Reese
 bbvv,Jonas Sterner
 5uou,Vincent Vermeij
-_coj,I. Badjie
+_co8,I. Badjie
 c9gl,Leonhard Münst
 9lif,Kevin Ehlers
 73yz,Jón Dagur Thorsteinsson
 8bel,Luca Schuler
-_cok,M. Heule
+_co9,M. Heule
 esql,Robert Wagner
 e3t0,Ben Bobzien
 63q9,Florian Müller
@@ -85,7 +85,7 @@ opn4,Eric Porstner
 gv4b,Marius Wörl
 n0p9,Shio Fukuda
 39mb,Marcel Franke
-_c5q,L. Ben Farhat
+_c5k,L. Ben Farhat
 7x8q,Joakim Mæhle
 e80t,Vini Souza
 3axv,Hauke Wahl
@@ -93,42 +93,42 @@ e80t,Vini Souza
 e4pa,Alessio Besio
 dnfm,Lucas Copado
 20es,Leonardo Bittencourt
-_col,F. Doumbia
+_coa,F. Doumbia
 8p16,Ole Pohlmann
-_cd5,O. Sillah
+_ccv,O. Sillah
 meo6,Dmytro Bogdanov
 d9jm,Erencan Yardımcı
 c5e1,Semih Sahin
-_com,T. Tazemeta
+_cob,T. Tazemeta
 rfvd,Abdoulie Ceesay
 9rss,Lars Gindorf
 ar6q,Jannik Rochelt
 ct9o,Jonas Kersken
 9ooy,David Nemeth
-_con,M. Hartel
+_coc,M. Hartel
 8el9,Kolja Oudenne
-_cd3,R. Pinto Pedrosa
+_cct,R. Pinto Pedrosa
 a4dv,Lilian Egloff
 de0i,Manu Koné
-_coo,L. Michelbrink
+_cod,L. Michelbrink
 7c79,Mattias Svanberg
 n1x7,Mathys Angély
 7cmw,Christian Kinsombi
-_cdd,J. Fernandez
+_cd2,J. Fernandez
 2b06,Jonas Meffert
 f8it,Mario Sauer
-_cop,Thierry Tazemeta
+_coe,Thierry Tazemeta
 6llg,Mergim Berisha
-_coq,E. Cokaj
-_cor,T. Meyer
+_cof,E. Cokaj
+_cog,T. Meyer
 4elk,Niklas Hauptmann
-_cos,M. Pedersen
+_coh,M. Pedersen
 baue,Falko Michel
 5ubv,Daniel-Kofi Kyereh
 556b,Bjarke Jacobsen
 5v5x,Adrian Beck
 8elf,Noah Weißhaupt
-_cot,M. Smit
+_coi,M. Smit
 ey0t,Joel Chima Fujita
 47uh,Maximilian Wittek
 3z2r,Nicolai Rapp
@@ -140,7 +140,7 @@ aesz,Thomas Keller
 6s9r,Moritz-Broni Kwarteng
 3tub,Dominik Pelivan
 9lp8,Kevin Sessa
-_cfn,Jogo
+_cfc,Jogo
 j8fu,Farid Alfa-Ruprecht
 gxhm,Muhammed Damar
 3zvx,Herbert Bockhorn
@@ -155,14 +155,14 @@ dg2k,Yannik Lührs
 586e,Raoul Petretta
 ascb,Rayan Ghrieb
 7299,Georgios Masouras
-_cou,R. Fabinski
+_coj,R. Fabinski
 lmw1,Felipe Chávez
 b6y7,Connor Metcalfe
 75n3,Lars Ritzka
 69py,Eric Smith
 3xt0,Paul Seguin
 7xeo,Jannis Heuer
-_c5k,A. Keller
+_c5e,A. Keller
 h61o,Benjamin Boakye
 dcsv,Styopa Mkrtchyan
 2v6r,Patrick Mainka
@@ -184,8 +184,8 @@ jnrb,Kevin Wiethaup
 djkw,Anselmo García MacNulty
 7wm4,Torben Müsel
 e491,Roko Simic
-_cov,D. Ofli
-_cow,L. Mergner
+_cok,D. Ofli
+_col,L. Mergner
 3zp5,Giorgi Kvilitaia
 bbsz,Maximilian Großer
 7dhb,Aaron Opoku
@@ -198,15 +198,15 @@ cma3,Tim Civeja
 l662,Alessandro Vogt
 2aqb,Leart Paçarada
 8a99,Sigurd Haugen
-_cox,Marc Kornwachs Barjuan
-_coy,Aaron Keller
-_coz,Friedrich Müller
+_com,Marc Kornwachs Barjuan
+_con,Aaron Keller
+_coo,Friedrich Müller
 6x7y,Benjamin Källman
 41w1,Marcel Hartel
 oj77,Kento Shiogai
 j7je,Guillermo Balzi
 d2zk,William Bøving
-_cp0,Thierry Fidjeu Tazemeta
+_cop,Thierry Fidjeu Tazemeta
 9oac,Berkan Taz
 2zhk,Karol Mets
 783o,Tim Siersleben
@@ -225,7 +225,7 @@ ha1k,Paul Joly
 6v94,Gustaf Nilsson
 azc0,Lasse Rosenboom
 aqm1,Erik Ahlstrand
-_cp1,Kaan Inanoglu
+_coq,Kaan Inanoglu
 9t6o,Mustapha Bundu
 782a,Robin Heußer
 nqdd,Ime Okon
@@ -241,22 +241,22 @@ f5nb,Jarne Steuckers
 h781,Kasper Davidsen
 7cx0,Stefano Russo
 cyod,David Min
-_cp2,Tony Reitz
+_cor,Tony Reitz
 fzb5,Rafael Lubach
 8p15,Merveille Papela
 g0kr,Gyan de Regt
 ict2,Noah Madsen
-_cp3,Rafael Pinto Pedrosa
+_cos,Rafael Pinto Pedrosa
 9psc,Jakob Lemmer
 6ynn,Christoph Daferner
 76hn,Jean Manuel Mbom
 homp,Leon Opitz
-_cp4,Robin Fabinski
+_cot,Robin Fabinski
 ej3j,Ricky-Jade Jones
 52ue,Adam Dzwigala
 ehjl,Noel Eichinger
-_cp5,Aaron Riedel
-_cp6,Marvin Awuah
+_cou,Aaron Riedel
+_cov,Marvin Awuah
 
 20260807,237,229,1,39,,0,1
 20260808,238,614,0,10,,2,3;1,23,,4,5;0,29,,3,6;1,34,,7,5;0,45,,8,9;0,89,,a,3;1,90,p,b

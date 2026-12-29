@@ -14,7 +14,7 @@ _1cq,Philippe Cuervo
 _1cr,Franck Soler
 _p,Nicolas Ouédec
 _35,Enzo Scifo
-324,
+324,Bruno Ngotty
 _l,James Debbah
 _15,Pascal Nouma
 _1cs,Roger Hitoto

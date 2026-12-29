@@ -146,7 +146,7 @@ eg8x,Tim Jabol-Folcarelli
 bscu,Jackson Muleka
 8r8z,Jerome Opoku
 9g0d,Oğulcan Ülgün
-3dj1,
+3dj1,M'Baye Niang
 ehht,Indrit Tuci
 gnxa,Talha Sarıarslan
 9lq2,Giannis Papanikolaou
@@ -156,7 +156,7 @@ ec7c,Habib Keïta
 au0n,Oleksandr Syrota
 2y6o,Okay Yokuşlu
 rfae,Christ Inao Oulaï
-_cdw,J. Rak-Sakyi
+_cdl,J. Rak-Sakyi
 686w,Qazim Laci
 5bmr,Vaclav Jurecka
 awks,Altin Zeqiri
@@ -303,7 +303,7 @@ afmm,Filip Krastev
 3x3q,Fidan Aliti
 9wjq,Elayis Tavsan
 cez8,Joe Mendes
-4tob,
+4tob,N'Golo Kanté
 6ymb,Nicolas Janvier
 hxbk,Nuno Lima
 4v02,Andreas Gianniotis
@@ -322,7 +322,7 @@ b919,Modibo Sagnan
 d96h,Tanguy Coulibaly
 5owx,Youssef Aït Bennasser
 65lb,Fedor Chalov
-_cdx,A. Diabbate
+_cdm,A. Diabbate
 92wu,Meschack Elia
 vavl,Eren Yağmur
 3r63,Luccas Claro

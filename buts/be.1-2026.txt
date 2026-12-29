@@ -2,7 +2,7 @@ apm6,Hugo Vetlesen
 fwvn,Carlos Forbs
 fdht,Nicolò Tresoldi
 e1ej,Lukas Mondele
-_cpi,Dennis Dargahi
+_cp7,Dennis Dargahi
 cett,Christiaan Ravych
 h7lh,Norman Bassette
 j1sh,Promise David
@@ -13,15 +13,15 @@ kcih,Guilherme Smith
 22fs,Ralf Seuntjens
 ia55,Ilias Sebaoui
 mpgw,Mustapha Isah
-_cpj,Joshua-Williame Nga Kana
+_cp8,Joshua-Williame Nga Kana
 7tk0,Adriano Bertaccini
 abmk,Tiago Araújo
-_cpk,Josué Yamir Vergara Ortega
+_cp9,Josué Yamir Vergara Ortega
 ee9n,Chris Lokesa
 35gj,Michael Frey
 de6p,Parfait Guiagon
 bnu2,Óscar Gil
-_cpl,Kevin Guiton
+_cpa,Kevin Guiton
 l2ro,Freddy Mbemba
 k21c,Rafiu Durosinmi
 em9c,Marley Aké
@@ -53,7 +53,7 @@ hwvz,Ayumu Yokoyama
 o8nl,Eran Tuypens
 cjfw,Aiham Ousou
 ee9u,Thomas Claes
-_cpm,István Átrok
+_cpb,István Átrok
 bn7z,Anosike Ementa
 7o9m,Tom Reyners
 6xoy,Lucas Schoofs
@@ -67,10 +67,10 @@ ouwa,Shandre Campbell
 hktu,Check Keita
 9g8p,Antoine Colassin
 k3re,Elias Filet
-_cpn,Adeshina Ibrahim Ayodele
+_cpc,Adeshina Ibrahim Ayodele
 2y5k,Hans Vanaken
 c4qj,Ryotaro Araki
-_cpo,Snayder Porozo
+_cpd,Snayder Porozo
 f8l5,Samed Bazdar
 o3sl,Kaito Matsuzawa
 fc79,Besfort Zeneli
@@ -95,7 +95,7 @@ oqc4,Hemsley Akpa-Chukwu
 bjv2,Jearl Margaritha
 mzax,Elohim Kaboré
 ebff,Tawfik Bentayeb
-_cpp,Ilan Henri Hurtevent
+_cpe,Ilan Henri Hurtevent
 m2gj,Amando Lapage
 9p7s,Bruny Nsimba
 pd93,Pape Diong
@@ -146,7 +146,7 @@ ee64,Lukas Ambros
 b978,Goduine Koyalipou
 5dcv,Arno Verschueren
 jtb3,Tunde Akinsola
-_cpq,Modibo Fofana
+_cpf,Modibo Fofana
 9xct,Wagane Faye
 by9a,Nathanaël Mbuku
 fw7n,Juho Talvitie
@@ -170,7 +170,7 @@ eypg,Freddie Potts
 gvyb,Benjamin Tahirović
 eqku,Kyan Vaesen
 rjcg,Abdoul Karim Traoré
-_cpr,Anthony Philips
+_cpg,Anthony Philips
 fz02,Yllan Okou
 ax3r,Ousseynou Niang
 fe1c,Stephane Keller
@@ -178,18 +178,18 @@ jqbt,Ali Maamar
 fi8v,Mathias Delorge
 c6k5,Aimé Omgba
 hzsv,Ondrej Kricfalusi
-_cps,Luis Narh
+_cph,Luis Narh
 p7qp,Abdoul Kader Ouattara
 m93k,Kevin Amaro
 dwov,Zsombor Gruber
-_c1n,Axel Drouhin
+_c1h,Axel Drouhin
 ee9r,Lenn De Smet
 d0c7,Arbnor Muja
 l13g,Joaquin Seys
 oni6,Dylan Aquino
 3b3j,Colin Coosemans
 4g7b,Visar Musliu
-_cpt,Malcolm Bendele Lohunanu-Mbasi
+_cpi,Malcolm Bendele Lohunanu-Mbasi
 
 20260807,311,323,0,30,,0;0,68,,1;0,74,p,2
 20260808,313,312,1,41,,3;0,48,,4;0,50,,4;1,88,,5

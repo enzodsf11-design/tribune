@@ -26,7 +26,7 @@ a25,Frederik Boi
 3dl,Thomas Buffel
 u28,Karim Belhocine
 c9c,Dániel Tőzsér
-5al,
+5al,Karel Adriaan Roby Korneel Dhaene
 18dm,Teddy Chevalier
 7fv,Karel Geraerts
 _8i5,Daniel Chávez
@@ -53,7 +53,7 @@ ya0,Abdul-Yakuni Iddi
 _7ki,Ebrahima Ibou
 h9l,Fabien Camus
 a9p,Rachid Farssi
-t7l,
+t7l,Ernest Nfor
 lgw,Leon Benko
 onk,Guillaume Gillet
 16k,Wesley Sonck

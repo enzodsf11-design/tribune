@@ -60,7 +60,7 @@ e7x,Denis Epstein
 3wyl,Nikolaos Ioannidis
 nsi,Pablo Vitti
 3tfp,Pedro Arce
-vtm,
+vtm,David Ngog
 9xl,Vangelis Mantzios
 55qr,Alexandros Arnarellis
 dav,Anastasios Venetis

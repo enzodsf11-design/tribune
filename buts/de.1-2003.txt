@@ -51,7 +51,7 @@ _413,Victor Agali
 18,Dirk Lottner
 _309,Sergej Barbarez
 ih,Sven Müller
-2np,
+2np,Andres Nicolas Dalessandro
 gy,Zvonimir Soldo
 167,Angelos Charisteas
 _5st,Tim Borowski

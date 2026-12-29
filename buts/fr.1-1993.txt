@@ -166,7 +166,7 @@ _3z,Jérôme Bonnissel
 _40,Ronan Salaün
 _41,Cyril Serredszum
 _42,Christophe Galtier
-324,
+324,Bruno Ngotty
 _43,Faruk Hadžibegić
 _44,Bernard Casoni
 50cw,Fabrice Henry

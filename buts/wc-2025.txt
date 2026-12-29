@@ -1,4 +1,4 @@
-_be0,Ladislav Krejčí
+_bdx,Ladislav Krejčí
 3dns,Vladimír Coufal
 7txu,In-beom Hwang
 bxwd,Kang-in Lee
@@ -6,17 +6,17 @@ dp8u,Hyeon-gyu Oh
 8x22,Julián Quiñones
 cwr8,Érik Lira
 4ezc,Raúl Jiménez
-_clf,R. Alvarado
+_cl4,R. Alvarado
 ih0c,Damián Bobadilla
 aspm,Folarin Balogun
 6rnn,Christian Pulisic
 a0od,Malik Tillman
-_clg,Maurício
+_cl5,Maurício
 e5xf,Julio Enciso
 at1z,Giovanni Reyna
 l4ni,Alex Freeman
 9t6y,Jovo Lukić
-_clh,S. Kolasinac
+_cl6,S. Kolasinac
 7d0n,Cyle Larin
 j1sh,Promise David
 kid4,Nestory Irankunda
@@ -53,7 +53,7 @@ a6a5,Crysencio Summerville
 7mst,Daichi Kamada
 7j9r,Koki Ogawa
 bi83,Amad Diallo
-_cli,W. Singo
+_cl7,W. Singo
 
 20260611,2830,2847,1,59,,0,1;0,67,,2,3;0,80,,4,2
 20260611,2840,2858,0,9,,5,6;0,67,,7,8

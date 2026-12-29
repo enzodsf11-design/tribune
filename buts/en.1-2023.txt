@@ -205,7 +205,7 @@ a34f,Brennan Johnson
 8f25,Emile Smith Rowe
 73u0,Takehiro Tomiyasu
 46y9,Charlie Taylor
-8lns,
+8lns,Dara O'Shea
 9h8o,Ethan Pinnock
 3nw6,Mario Lemina
 d05a,Toti
