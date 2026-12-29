@@ -1,9 +1,9 @@
 n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
-0,lyon,Lyon,Olympique Lyonnais|OL,FR,#ffffff,#d8232a,:stade-de-gerland 20160109:groupama-stadium,0,1667,0
-1,marseille,Marseille,Olympique de Marseille|Olympique Marseille|OM,FR,#ffffff,#2faee0,:orange-velodrome,0,1534,1
-2,paris-sg,Paris SG,Paris Saint-Germain|Paris Saint-Germain FC|PSG,FR,#0b2a5b,#da291c,:parc-des-princes,0,1720,2
+0,lyon,Lyon,Olympique Lyonnais|OL,FR,#ffffff,#d8232a,:stade-de-gerland 20160109:groupama-stadium,0,1673,0
+1,marseille,Marseille,Olympique de Marseille|Olympique Marseille|OM,FR,#ffffff,#2faee0,:orange-velodrome,0,1536,1
+2,paris-sg,Paris SG,Paris Saint-Germain|Paris Saint-Germain FC|PSG,FR,#0b2a5b,#da291c,:parc-des-princes,0,1723,2
 3,st-etienne,Saint-Étienne,AS Saint-Étienne|ASSE|Saint-Etienne|Les Verts,FR,#00934a,#ffffff,:stade-geoffroy-guichard,0,1436,3
-4,monaco,Monaco,AS Monaco|AS Monaco FC|ASM,FR,#e2001a,#ffffff,:stade-louis-ii,0,1588,4
+4,monaco,Monaco,AS Monaco|AS Monaco FC|ASM,FR,#e2001a,#ffffff,:stade-louis-ii,0,1590,4
 5,lille,Lille,Lille OSC|LOSC|LOSC Lille,FR,#e01e13,#20325f,:stade-grimonprez-jooris 20040715:stadium-lille-metropole 20120815:decathlon-arena-pierre-mauroy,0,1562,5
 6,nice,Nice,OGC Nice|OGCN,FR,#000000,#d50e24,:stade-du-ray 20130922:allianz-riviera,0,1402,6
 7,bordeaux,Bordeaux,Girondins Bordeaux|Girondins de Bordeaux|FCGB,FR,#1b2a57,#ffffff,:stade-chaban-delmas 20150520:matmut-atlantique,0,1447,7
@@ -80,7 +80,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 78,bournemouth,Bournemouth,AFC Bournemouth,EN,#da291c,#000000,:vitality-stadium,0,696,78
 79,bradford,Bradford,Bradford City,EN,#8c1d40,#fdb913,:valley-parade,0,489,79
 80,brentford,Brentford,,EN,#e30613,#ffffff,:gtech-community-stadium,0,684,80
-81,brighton,Brighton,Brighton & Hove Albion,EN,#0057b8,#ffffff,:amex-stadium,0,944,81
+81,brighton,Brighton,Brighton & Hove Albion,EN,#0057b8,#ffffff,:amex-stadium,0,946,81
 82,burnley,Burnley,,EN,#6c1d45,#99d6ea,:turf-moor,0,1363,82
 83,cardiff,Cardiff,Cardiff City,EN,#0070b5,#ffffff,:cardiff-city-stadium,0,1180,83
 84,charlton,Charlton,Charlton Athletic,EN,#d4021d,#ffffff,:the-valley,0,1138,84
@@ -95,10 +95,10 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 93,ipswich,Ipswich,Ipswich Town,EN,#3a64a3,#ffffff,:portman-road,0,1505,93
 94,leeds,Leeds,Leeds United,EN,#ffffff,#1d428a,:elland-road,0,1529,94
 95,leicester,Leicester,Leicester City,EN,#003090,#fdbe11,:filbert-street 20020723:king-power-stadium,0,1559,95
-96,liverpool,Liverpool,,EN,#c8102e,#f6eb61,:anfield,0,1827,96
+96,liverpool,Liverpool,,EN,#c8102e,#f6eb61,:anfield,0,1829,96
 97,luton,Luton,Luton Town,EN,#f78f1e,#002d62,:kenilworth-road,0,645,97
-98,man-city,Manchester City,,EN,#6cabdd,#ffffff,:maine-road 20030801:etihad-stadium,0,1726,98
-99,man-united,Manchester United,,EN,#da291c,#000000,:old-trafford,0,1876,99
+98,man-city,Manchester City,,EN,#6cabdd,#ffffff,:maine-road 20030801:etihad-stadium,0,1727,98
+99,man-united,Manchester United,,EN,#da291c,#000000,:old-trafford,0,1879,99
 100,middlesbrough,Middlesbrough,,EN,#e21a23,#ffffff,:ayresome-park 19950801:riverside-stadium,0,1675,100
 101,newcastle,Newcastle,Newcastle United,EN,#241f20,#ffffff,:st-james-park,0,1624,101
 102,norwich,Norwich,Norwich City,EN,#fff200,#00a650,:carrow-road,0,1613,102
@@ -120,12 +120,12 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 118,west-ham,West Ham,West Ham United,EN,#7a263a,#1bb1e7,:boleyn-ground 20160720:london-stadium,0,1574,118
 119,wigan,Wigan,Wigan Athletic,EN,#1d59af,#ffffff,:brick-community-stadium,0,810,119
 120,wimbledon,Wimbledon,,EN,#0a3f86,#ffd500,:selhurst-park,0,605,120
-121,wolves,Wolverhampton,Wolverhampton Wanderers,EN,#fdb913,#231f20,:molineux,0,1609,121
+121,wolves,Wolverhampton,Wolverhampton Wanderers,EN,#fdb913,#231f20,:molineux,0,1611,121
 122,real-madrid,Real Madrid,,ES,#ffffff,#febe10,:santiago-bernabeu 20200601:estadio-alfredo-di-stefano 20210901:santiago-bernabeu,0,1794,122
-123,barcelona,Barcelone,FC Barcelona|Barça,ES,#a50044,#004d98,:camp-nou 20230801:stade-olympique-de-montjuic 20250912:estadi-johan-cruyff 20250927:stade-olympique-de-montjuic 20251120:camp-nou,0,1825,123
-124,ath-madrid,Atlético Madrid,Club Atlético de Madrid|Atlético,ES,#cb3524,#ffffff,:vicente-calderon 20170910:metropolitano,0,1708,124
+123,barcelona,Barcelone,FC Barcelona|Barça,ES,#a50044,#004d98,:camp-nou 20230801:stade-olympique-de-montjuic 20250912:estadi-johan-cruyff 20250927:stade-olympique-de-montjuic 20251120:camp-nou,0,1826,123
+124,ath-madrid,Atlético Madrid,Club Atlético de Madrid|Atlético,ES,#cb3524,#ffffff,:vicente-calderon 20170910:metropolitano,0,1709,124
 125,ath-bilbao,Athletic Bilbao,Athletic Club,ES,#ee2523,#ffffff,:san-mames-ancien 20130910:san-mames,0,1566,125
-126,sevilla,Séville,Sevilla FC,ES,#ffffff,#d41e26,:ramon-sanchez-pizjuan,0,1671,126
+126,sevilla,Séville,Sevilla FC,ES,#ffffff,#d41e26,:ramon-sanchez-pizjuan,0,1675,126
 127,betis,Betis,Real Betis|Real Betis Balompié,ES,#00954c,#ffffff,:benito-villamarin 20250801:la-cartuja,0,1492,127
 128,valencia,Valence CF,Valencia CF,ES,#ffffff,#000000,:mestalla,0,1657,128
 129,villarreal,Villarreal,Villareal,ES,#ffe667,#005187,:estadio-de-la-ceramica,0,1515,129
@@ -133,7 +133,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 131,celta,Celta Vigo,RC Celta|RC Celta de Vigo,ES,#8ac3ee,#ffffff,:balaidos,0,1512,131
 132,la-coruna,La Corogne,Deportivo La Coruña|RC Deportivo La Coruña,ES,#0067b1,#ffffff,:riazor,0,1362,132
 133,espanol,Espanyol,Espanyol Barcelona|RCD Espanyol de Barcelona,ES,#007fc8,#ffffff,:estadi-de-sarria 19970701:stade-olympique-de-montjuic 20090801:rcde-stadium,0,1419,133
-134,getafe,Getafe,,ES,#005999,#ffffff,:coliseum,0,1171,134
+134,getafe,Getafe,,ES,#005999,#ffffff,:coliseum,0,1174,134
 135,girona,Girona,,ES,#cd2534,#ffffff,:montilivi,0,822,135
 136,mallorca,Majorque,RCD Mallorca,ES,#e20613,#000000,:lluis-sitjar 19990701:son-moix,0,1292,136
 137,osasuna,Osasuna,CA Osasuna,ES,#d91a21,#0a346f,:el-sadar,0,1357,137
@@ -167,11 +167,11 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 165,compostela,Compostela,,ES,#0a5fb4,#ffffff,:san-lazaro,0,338,165
 166,juventus,Juventus,Juventus FC|Juve,IT,#ffffff,#000000,:stadio-delle-alpi 20060701:stade-olympique-grande-torino 20110908:allianz-stadium,0,1611,166
 167,milan,AC Milan,,IT,#fb090b,#000000,:san-siro,0,1564,167
-168,inter,Inter Milan,FC Internazionale Milano,IT,#0068a8,#000000,:san-siro,0,1581,168
+168,inter,Inter Milan,FC Internazionale Milano,IT,#0068a8,#000000,:san-siro,0,1585,168
 169,napoli,Naples,SSC Napoli,IT,#12a0d7,#ffffff,:stade-diego-maradona,0,1390,169
-170,roma,AS Rome,AS Roma,IT,#8e1f2f,#f0bc42,:stadio-olimpico,0,1546,170
+170,roma,AS Rome,AS Roma,IT,#8e1f2f,#f0bc42,:stadio-olimpico,0,1547,170
 171,lazio,Lazio,Lazio Roma|SS Lazio,IT,#87d8f7,#ffffff,:stadio-olimpico,0,1510,171
-172,atalanta,Atalanta,Atalanta BC,IT,#1e71b8,#000000,:new-balance-arena,0,1360,172
+172,atalanta,Atalanta,Atalanta BC,IT,#1e71b8,#000000,:new-balance-arena,0,1363,172
 173,fiorentina,Fiorentina,ACF Fiorentina,IT,#482e92,#ffffff,:artemio-franchi,0,1389,173
 174,bologna,Bologne,Bologna FC|Bologna FC 1909,IT,#a21c26,#1a2f48,:renato-dall-ara,0,1244,174
 175,torino,Torino,Torino FC,IT,#8a1e03,#ffffff,:stadio-delle-alpi 20060701:stade-olympique-grande-torino,0,1313,175
@@ -216,12 +216,12 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 214,padova,Padova,,IT,#ffffff,#d6001c,:euganeo,0,441,214
 215,novara,Novara,,IT,#0a4ea2,#ffffff,:silvio-piola,0,306,215
 216,treviso,Treviso,,IT,#7ab8e6,#ffffff,:omobono-tenni,0,404,216
-217,bayern-munich,Bayern Munich,FC Bayern München|Bayern München,DE,#dc052d,#ffffff,:olympiastadion-munich 20050530:allianz-arena,0,1671,217
+217,bayern-munich,Bayern Munich,FC Bayern München|Bayern München,DE,#dc052d,#ffffff,:olympiastadion-munich 20050530:allianz-arena,0,1674,217
 218,dortmund,Dortmund,Borussia Dortmund|BVB,DE,#fde100,#000000,:signal-iduna-park,0,1534,218
 219,schalke-04,Schalke 04,FC Schalke 04,DE,#004d9d,#ffffff,:parkstadion 20010801:veltins-arena,0,1433,219
-220,leverkusen,Leverkusen,Bayer 04 Leverkusen|Bayer Leverkusen,DE,#e32221,#000000,:bayarena,0,1532,220
-221,ein-frankfurt,Eintracht Francfort,Eintracht Frankfurt|Francfort,DE,#000000,#e1000f,:deutsche-bank-park,0,1368,221
-222,rb-leipzig,RB Leipzig,,DE,#ffffff,#dd0741,:red-bull-arena,0,581,222
+220,leverkusen,Leverkusen,Bayer 04 Leverkusen|Bayer Leverkusen,DE,#e32221,#000000,:bayarena,0,1534,220
+221,ein-frankfurt,Eintracht Francfort,Eintracht Frankfurt|Francfort,DE,#000000,#e1000f,:deutsche-bank-park,0,1369,221
+222,rb-leipzig,RB Leipzig,,DE,#ffffff,#dd0741,:red-bull-arena,0,583,222
 223,leipzig,VfB Leipzig,,DE,#0a4ea2,#ffd500,:zentralstadion,0,178,
 224,m-gladbach,Mönchengladbach,M'Gladbach|Borussia Mönchengladbach|Bor. Mönchengladbach,DE,#ffffff,#000000,:bokelbergstadion 20040730:borussia-park,0,1303,224
 225,stuttgart,Stuttgart,VfB Stuttgart,DE,#ffffff,#e32219,:mhparena,0,1420,225
@@ -231,10 +231,10 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 229,hertha,Hertha,Hertha BSC|Hertha Berlin,DE,#005ca9,#ffffff,:olympiastadion-berlin,0,1322,229
 230,union-berlin,Union Berlin,1. FC Union Berlin,DE,#eb1923,#ffffff,:an-der-alten-forsterei,0,798,230
 231,fc-koln,Cologne,1. FC Köln,DE,#ffffff,#ed1c24,:rheinenergiestadion,0,1262,231
-232,freiburg,Fribourg,SC Freiburg,DE,#000000,#e2001a,:dreisamstadion 20211007:europa-park-stadion,0,1312,232
+232,freiburg,Fribourg,SC Freiburg,DE,#000000,#e2001a,:dreisamstadion 20211007:europa-park-stadion,0,1314,232
 233,mainz,Mayence,1. FSV Mainz 05,DE,#c3141e,#ffffff,:bruchwegstadion 20110701:mewa-arena,0,1262,233
 234,hoffenheim,Hoffenheim,1899 Hoffenheim|TSG 1899 Hoffenheim,DE,#1961b5,#ffffff,:carl-benz-stadion 20090124:prezero-arena,0,780,234
-235,wolfsburg,Wolfsburg,VfL Wolfsburg,DE,#65b32e,#ffffff,:vfl-stadion-am-elsterweg 20021213:volkswagen-arena,0,1347,235
+235,wolfsburg,Wolfsburg,VfL Wolfsburg,DE,#65b32e,#ffffff,:vfl-stadion-am-elsterweg 20021213:volkswagen-arena,0,1348,235
 236,augsburg,Augsbourg,FC Augsburg,DE,#ffffff,#ba3733,:wwk-arena,0,774,236
 237,bochum,Bochum,VfL Bochum 1848,DE,#005ca9,#ffffff,:vonovia-ruhrstadion,0,1248,237
 238,heidenheim,Heidenheim,1. FC Heidenheim 1846,DE,#e2001a,#003b79,:voith-arena,0,483,238
@@ -243,7 +243,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 241,bielefeld,Bielefeld,Arminia Bielefeld,DE,#004e95,#000000,:schucoarena,0,992,241
 242,dusseldorf,Düsseldorf,Fortuna Dusseldorf|Fortuna Düsseldorf,DE,#da0b15,#ffffff,:rheinstadion 20040901:merkur-spiel-arena,0,800,242
 243,greuther-furth,Greuther Fürth,SpVgg Greuther Fürth|SpVgg Greuther Fürth 1903,DE,#ffffff,#00994c,:sportpark-ronhof,0,1083,243
-244,hannover,Hanovre,Hannover 96,DE,#1a1a1a,#0a8f4d,:heinz-von-heiden-arena,0,1187,244
+244,hannover,Hanovre,Hannover 96,DE,#1a1a1a,#0a8f4d,:heinz-von-heiden-arena,0,1189,244
 245,ingolstadt,Ingolstadt,FC Ingolstadt 04,DE,#d6001c,#000000,:audi-sportpark,0,396,245
 246,kaiserslautern,Kaiserslautern,1. FC Kaiserslautern,DE,#e2001a,#ffffff,:fritz-walter-stadion,0,1147,246
 247,nurnberg,Nuremberg,1. FC Nürnberg,DE,#8f1a2d,#ffffff,:max-morlock-stadion,0,1201,247
@@ -260,10 +260,10 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 258,uerdingen,KFC Uerdingen 05,,DE,#0a4ea2,#ffffff,,0,-1,2289
 259,ulm,Ulm,SSV Ulm 1846,DE,#000000,#ffffff,:donaustadion,0,160,259
 260,unterhaching,Unterhaching,,DE,#d6001c,#0a4ea2,:sportpark-unterhaching,0,416,260
-261,benfica,Benfica,SL Benfica|Sport Lisboa e Benfica,PT,#e2001a,#ffffff,:estadio-da-luz,0,1393,261
+261,benfica,Benfica,SL Benfica|Sport Lisboa e Benfica,PT,#e2001a,#ffffff,:estadio-da-luz,0,1399,261
 262,porto,Porto,FC Porto,PT,#00428c,#ffffff,:estadio-das-antas 20031116:estadio-do-dragao,0,1415,262
 263,sp-lisbon,Sporting,Sporting CP|Sporting Clube de Portugal,PT,#008057,#ffffff,:jose-alvalade,0,1344,263
-264,sp-braga,Braga,Sporting Braga|Sporting Clube de Braga,PT,#e2001a,#ffffff,:1-de-maio 20031230:estadio-municipal-de-braga,0,1297,264
+264,sp-braga,Braga,Sporting Braga|Sporting Clube de Braga,PT,#e2001a,#ffffff,:1-de-maio 20031230:estadio-municipal-de-braga,0,1303,264
 265,guimaraes,Guimarães,Vitória Guimarães,PT,#ffffff,#000000,:dom-afonso-henriques,0,1132,265
 266,boavista,Boavista,Boavista FC,PT,#000000,#ffffff,:estadio-do-bessa,0,902,266
 267,gil-vicente,Gil Vicente,Gil Vicente FC,PT,#e2001a,#0a4ea2,:cidade-de-barcelos,0,740,267
@@ -287,16 +287,16 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 285,estrela,Estrela,CF Estrela da Amadora|Est Amadora|Estrela Amadora,PT,#0a7d3c,#e2001a,:jose-gomes,0,534,285
 286,academica,Académica,,PT,#000000,#ffffff,:cidade-de-coimbra,0,518,286
 287,leiria,Leiria,União de Leiria,PT,#ffffff,#e2001a,:dr-magalhaes-pessoa,0,548,287
-288,ajax,Ajax,AFC Ajax,NL,#ffffff,#d2122e,:de-meer 19960801:johan-cruyff-arena,0,1466,288
-289,psv-eindhoven,PSV,,NL,#ed1c24,#ffffff,:philips-stadion,0,1456,289
+288,ajax,Ajax,AFC Ajax,NL,#ffffff,#d2122e,:de-meer 19960801:johan-cruyff-arena,0,1472,288
+289,psv-eindhoven,PSV,,NL,#ed1c24,#ffffff,:philips-stadion,0,1458,289
 290,feyenoord,Feyenoord,Feyenoord Rotterdam,NL,#e2001a,#ffffff,:de-kuip,0,1354,290
-291,az-alkmaar,AZ Alkmaar,AZ,NL,#e2001a,#ffffff,:alkmaarderhout 20060801:afas-stadion,0,1220,291
+291,az-alkmaar,AZ Alkmaar,AZ,NL,#e2001a,#ffffff,:alkmaarderhout 20060801:afas-stadion,0,1221,291
 292,utrecht,Utrecht,FC Utrecht,NL,#e2001a,#ffffff,:galgenwaard,0,1201,292
-293,twente,Twente,FC Twente|FC Twente '65,NL,#e2001a,#ffffff,:de-grolsch-veste,0,1230,293
+293,twente,Twente,FC Twente|FC Twente '65,NL,#e2001a,#ffffff,:de-grolsch-veste,0,1236,293
 294,groningen,Groningue,FC Groningen,NL,#0a7d3c,#ffffff,:oosterpark 20060113:euroborg,0,1070,294
 295,heerenveen,Heerenveen,SC Heerenveen|sc Heerenveen,NL,#0a4ea2,#ffffff,:abe-lenstra-stadion,0,1224,295
 296,vitesse,Vitesse,SBV Vitesse,NL,#ffe500,#000000,:monnikenhuize 19980325:gelredome,0,1102,296
-297,nijmegen,NEC Nimègue,NEC|NEC Nijmegen,NL,#e2001a,#0a7d3c,:goffertstadion,0,972,297
+297,nijmegen,NEC Nimègue,NEC|NEC Nijmegen,NL,#e2001a,#0a7d3c,:goffertstadion,0,976,297
 298,sparta-rotterdam,Sparta Rotterdam,Sparta,NL,#e2001a,#ffffff,:het-kasteel,0,808,298
 299,willem-ii,Willem II,Willem II Tilburg,NL,#e2001a,#0a4ea2,:koning-willem-ii-stadion,0,1000,299
 300,zwolle,PEC Zwolle,,NL,#0a4ea2,#ffffff,:mac-park-stadion,0,538,300
@@ -309,91 +309,91 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 307,volendam,Volendam,FC Volendam,NL,#f58113,#ffffff,:kras-stadion,0,340,307
 308,almere-city,Almere City,Almere City FC,NL,#e2001a,#000000,:yanmar-stadion,0,68,308
 309,waalwijk,Waalwijk,RKC Waalwijk,NL,#ffe500,#0a4ea2,:mandemakers-stadion,0,812,309
-310,anderlecht,Anderlecht,RSC Anderlecht,BE,#4b2e83,#ffffff,:lotto-park,0,1343,310
+310,anderlecht,Anderlecht,RSC Anderlecht,BE,#4b2e83,#ffffff,:lotto-park,0,1349,310
 311,club-brugge,Club Bruges,Club Brugge KV|Bruges,BE,#0078bf,#000000,:stade-jan-breydel,0,1351,311
 312,cercle-brugge,Cercle Bruges,,BE,#0a7d3c,#000000,:stade-jan-breydel,0,775,312
-313,standard,Standard de Liège,Standard Liège,BE,#e2001a,#ffffff,:stade-de-sclessin,0,1203,313
+313,standard,Standard de Liège,Standard Liège,BE,#e2001a,#ffffff,:stade-de-sclessin,0,1205,313
 314,genk,Genk,KRC Genk,BE,#0a4ea2,#ffffff,:cegeka-arena,0,1180,314
-315,gent,La Gantoise,KAA Gent,BE,#0a4ea2,#ffffff,:jules-ottenstadion 20130717:planet-group-arena,0,1237,315
+315,gent,La Gantoise,KAA Gent,BE,#0a4ea2,#ffffff,:jules-ottenstadion 20130717:planet-group-arena,0,1243,315
 316,antwerp,Antwerp,Royal Antwerp FC,BE,#e2001a,#ffffff,:bosuilstadion,0,642,316
-317,st-gilloise,Union Saint-Gilloise,Royale Union Saint-Gilloise,BE,#ffe500,#0a4ea2,:stade-joseph-marien,0,274,317
+317,st-gilloise,Union Saint-Gilloise,Royale Union Saint-Gilloise,BE,#ffe500,#0a4ea2,:stade-joseph-marien,0,276,317
 318,charleroi,Charleroi,Sporting Charleroi,BE,#000000,#ffffff,:stade-du-pays-de-charleroi,0,1044,318
 319,mechelen,Malines,KV Mechelen,BE,#ffe500,#e2001a,:afas-stadion-achter-de-kazerne,0,801,319
 320,westerlo,Westerlo,KVC Westerlo,BE,#ffe500,#0a4ea2,:het-kuipje,0,781,320
 321,oud-heverlee-leuven,OH Louvain,,BE,#ffffff,#e2001a,:den-dreef,0,376,321
-322,st-truiden,Saint-Trond,Sint-Truidense VV|Sint-Truiden,BE,#ffe500,#0a4ea2,:stayen,0,943,322
+322,st-truiden,Saint-Trond,Sint-Truidense VV|Sint-Truiden,BE,#ffe500,#0a4ea2,:stayen,0,945,322
 323,kortrijk,Courtrai,KV Kortrijk,BE,#e2001a,#ffffff,:guldensporenstadion,0,603,323
 324,mouscron,Mouscron,Mouscron-Peruwelz|Royal Excel Mouscron|Excelsior Mouscron,BE,#e2001a,#ffffff,:le-canonnier,0,661,324
 325,louvieroise,La Louvière,RAAL La Louviére|RAAL La Louvière|Raa Louvieroise,BE,#0a7d3c,#ffffff,:easi-arena,0,273,325
 326,waregem,Zulte Waregem,SV Zulte Waregem,BE,#e2001a,#0a7d3c,:elindus-arena,0,697,326
 327,eupen,Eupen,KAS Eupen,BE,#000000,#ffffff,:stade-du-kehrweg,0,287,327
 328,seraing,Seraing,,BE,#e2001a,#000000,:stade-du-pairay,0,102,328
-329,celtic,Celtic,Celtic FC,SC,#018749,#ffffff,:celtic-park,0,1533,329
-330,rangers,Rangers,Rangers FC,SC,#1b458f,#ffffff,:ibrox,0,1346,330
+329,celtic,Celtic,Celtic FC,SC,#018749,#ffffff,:celtic-park,0,1537,329
+330,rangers,Rangers,Rangers FC,SC,#1b458f,#ffffff,:ibrox,0,1351,330
 331,galatasaray,Galatasaray,,TR,#a90432,#fdb912,:rams-park,0,1401,331
-332,fenerbahce,Fenerbahçe,,TR,#002d72,#ffed00,:sukru-saracoglu,0,1380,332
-333,besiktas,Beşiktaş,,TR,#000000,#ffffff,:tupras-stadyumu,0,1355,333
-334,trabzonspor,Trabzonspor,,TR,#7a1b2d,#6cace4,:papara-park,0,1262,334
-335,olympiakos-piraeus,Olympiakos,Olympiacos|PAE Olympiakos SFP,GR,#e2001a,#ffffff,:stade-karaiskaki,0,1348,335
-336,paok-saloniki,PAOK,,GR,#000000,#ffffff,:stade-de-toumba,0,1261,336
-337,aek-athen,AEK Athènes,AEK,GR,#ffe500,#000000,:stade-olympique-d-athenes 20220930:agia-sophia-stadium,0,1170,337
-338,fc-basel-1893,FC Bâle,FC Basel|Bâle,CH,#e2001a,#0a4ea2,:parc-saint-jacques,0,1460,338
-339,bsc-young-boys,Young Boys,,CH,#ffe500,#000000,:wankdorf,0,1237,339
-340,servette-fc,Servette FC,Servette,CH,#8f1a2d,#ffffff,:stade-de-geneve,0,806,340
+332,fenerbahce,Fenerbahçe,,TR,#002d72,#ffed00,:sukru-saracoglu,0,1386,332
+333,besiktas,Beşiktaş,,TR,#000000,#ffffff,:tupras-stadyumu,0,1362,333
+334,trabzonspor,Trabzonspor,,TR,#7a1b2d,#6cace4,:papara-park,0,1264,334
+335,olympiakos-piraeus,Olympiakos,Olympiacos|PAE Olympiakos SFP,GR,#e2001a,#ffffff,:stade-karaiskaki,0,1351,335
+336,paok-saloniki,PAOK,,GR,#000000,#ffffff,:stade-de-toumba,0,1268,336
+337,aek-athen,AEK Athènes,AEK,GR,#ffe500,#000000,:stade-olympique-d-athenes 20220930:agia-sophia-stadium,0,1172,337
+338,fc-basel-1893,FC Bâle,FC Basel|Bâle,CH,#e2001a,#0a4ea2,:parc-saint-jacques,0,1462,338
+339,bsc-young-boys,Young Boys,,CH,#ffe500,#000000,:wankdorf,0,1238,339
+340,servette-fc,Servette FC,Servette,CH,#8f1a2d,#ffffff,:stade-de-geneve,0,807,340
 341,fc-zurich,FC Zürich,Zurich,CH,#ffffff,#0a4ea2,:letzigrund,0,1263,341
-342,rb-salzburg,RB Salzbourg,FC Red Bull Salzburg|Red Bull Salzburg|Salzbourg,AT,#ffffff,#e2001a,:red-bull-arena-salzbourg,0,1428,342
-343,sk-sturm-graz,Sturm Graz,,AT,#000000,#ffffff,:merkur-arena,0,1332,343
-344,rapid-wien,Rapid Wien,SK Rapid Wien|Rapid,AT,#0a7d3c,#ffffff,:allianz-stadion,0,1388,344
-345,sparta-praha,Sparta Prague,AC Sparta Praha,CZ,#8f1a2d,#ffe500,:epet-arena,0,1329,345
+342,rb-salzburg,RB Salzbourg,FC Red Bull Salzburg|Red Bull Salzburg|Salzbourg,AT,#ffffff,#e2001a,:red-bull-arena-salzbourg,0,1434,342
+343,sk-sturm-graz,Sturm Graz,,AT,#000000,#ffffff,:merkur-arena,0,1336,343
+344,rapid-wien,Rapid Wien,SK Rapid Wien|Rapid,AT,#0a7d3c,#ffffff,:allianz-stadion,0,1395,344
+345,sparta-praha,Sparta Prague,AC Sparta Praha,CZ,#8f1a2d,#ffe500,:epet-arena,0,1331,345
 346,slavia-praha,Slavia Prague,SK Slavia Praha,CZ,#e2001a,#ffffff,:fortuna-arena,0,1297,346
-347,viktoria-plzen,Viktoria Plzeň,,CZ,#0a4ea2,#e2001a,:doosan-arena,0,1109,347
-348,dinamo-zagreb,Dinamo Zagreb,GNK Dinamo Zagreb,HR,#0a4ea2,#ffffff,:stade-maksimir,0,1447,348
-349,crvena-zvezda,Étoile rouge,FK Crvena Zvezda|Étoile rouge de Belgrade,RS,#e2001a,#ffffff,:stade-rajko-mitic,0,899,349
-350,fc-kobenhavn,Copenhague,,DK,#ffffff,#0a4ea2,:parken,0,1392,350
-351,malmo-ff,Malmö FF,,SE,#6cace4,#ffffff,:eleda-stadion,0,1100,351
-352,fk-bodo-glimt,Bodø/Glimt,,NO,#ffe500,#000000,:aspmyra,0,861,352
-353,ferencvarosi-tc,Ferencváros,,HU,#0a7d3c,#ffffff,:groupama-arena,0,1181,353
-354,legia-warszawa,Legia Varsovie,,PL,#0a7d3c,#ffffff,:stade-de-l-armee-polonaise,0,1312,354
-355,fc-sion,FC Sion,Sion,CH,#e2001a,#ffffff,:stade-de-tourbillon,0,1059,355
+347,viktoria-plzen,Viktoria Plzeň,,CZ,#0a4ea2,#e2001a,:doosan-arena,0,1112,347
+348,dinamo-zagreb,Dinamo Zagreb,GNK Dinamo Zagreb,HR,#0a4ea2,#ffffff,:stade-maksimir,0,1454,348
+349,crvena-zvezda,Étoile rouge,FK Crvena Zvezda|Étoile rouge de Belgrade,RS,#e2001a,#ffffff,:stade-rajko-mitic,0,907,349
+350,fc-kobenhavn,Copenhague,,DK,#ffffff,#0a4ea2,:parken,0,1400,350
+351,malmo-ff,Malmö FF,,SE,#6cace4,#ffffff,:eleda-stadion,0,1101,351
+352,fk-bodo-glimt,Bodø/Glimt,,NO,#ffe500,#000000,:aspmyra,0,866,352
+353,ferencvarosi-tc,Ferencváros,,HU,#0a7d3c,#ffffff,:groupama-arena,0,1191,353
+354,legia-warszawa,Legia Varsovie,,PL,#0a7d3c,#ffffff,:stade-de-l-armee-polonaise,0,1314,354
+355,fc-sion,FC Sion,Sion,CH,#e2001a,#ffffff,:stade-de-tourbillon,0,1065,355
 356,fc-lausanne-sport,FC Lausanne-Sport,Lausanne-Sport|Lausanne|Lausanne Sports|Lausanne Sport,CH,#0a4ea2,#ffffff,:stade-olympique-de-la-pontaise 20201129:stade-de-la-tuiliere,0,755,356
 357,fc-luzern,FC Luzern,Luzern|Lucerne,CH,#0a4ea2,#ffffff,:swissporarena,0,1137,357
-358,fc-st-gallen,FC St. Gallen,St Gallen|Sankt Gallen|FC St Gallen|Saint-Gall,CH,#0a7d3c,#ffffff,:kybunpark,0,1160,358
-359,fc-lugano,FC Lugano,Lugano,CH,#111111,#ffffff,:stadio-cornaredo,0,739,359
+358,fc-st-gallen,FC St. Gallen,St Gallen|Sankt Gallen|FC St Gallen|Saint-Gall,CH,#0a7d3c,#ffffff,:kybunpark,0,1166,358
+359,fc-lugano,FC Lugano,Lugano,CH,#111111,#ffffff,:stadio-cornaredo,0,745,359
 360,grasshopper,Grasshopper,Grasshoppers|Grasshopper Club Zürich|Grasshopper Zurich|Grasshoppers Zurich|Grasshopper Club,CH,#0a4ea2,#ffffff,:letzigrund,0,1252,360
-361,fc-thun,FC Thun,Thun|Thoune,CH,#e2001a,#ffffff,:stockhorn-arena,0,729,361
+361,fc-thun,FC Thun,Thun|Thoune,CH,#e2001a,#ffffff,:stockhorn-arena,0,735,361
 362,neuchatel-xamax,Neuchâtel Xamax,Xamax|Neuchatel Xamax|Xamax Neuchâtel|Neuchatel Xamax FCS,CH,#e2001a,#111111,:stade-de-la-maladiere,0,720,362
-363,dinamo-kiev,Dynamo Kiev,Dynamo Kyiv|Dinamo Kyiv|Dynamo Kyjiw,UA,#0a4ea2,#ffffff,:stade-olympique-de-kiev,0,1325,363
-364,shakhtar-donetsk,Shakhtar Donetsk,FK Shakhtar Donetsk|Shaktar Donetsk|Shakhtar,UA,#f58113,#111111,:rsc-olimpiyskiy 20090829:donbass-arena 20140701:arena-lviv 20170201:stade-metalist 20200701:stade-olympique-de-kiev 20220801:arena-lviv,0,1293,364
+363,dinamo-kiev,Dynamo Kiev,Dynamo Kyiv|Dinamo Kyiv|Dynamo Kyjiw,UA,#0a4ea2,#ffffff,:stade-olympique-de-kiev,0,1331,363
+364,shakhtar-donetsk,Shakhtar Donetsk,FK Shakhtar Donetsk|Shaktar Donetsk|Shakhtar,UA,#f58113,#111111,:rsc-olimpiyskiy 20090829:donbass-arena 20140701:arena-lviv 20170201:stade-metalist 20200701:stade-olympique-de-kiev 20220801:arena-lviv,0,1296,364
 365,zenit-st-petersburg,Zenit St. Petersburg,Zenit|Zenit St Petersburg|Zenit Petersburg|Zenit Saint Petersburg,RU,#0a7bc1,#ffffff,:stade-petrovski 20170422:gazprom-arena,0,1141,365
 366,spartak-moskva,Spartak Moscou,Spartak Moskva|Spartak Moscow|Spartak Moskau,RU,#e2001a,#ffffff,:stade-loujniki 20140905:lukoil-arena,0,1216,366
 367,cska-moskva,CSKA Moscou,CSKA Moskva|CSKA Moscow|CSKA Moskau,RU,#e2001a,#0a4ea2,:arena-khimki 20160823:veb-arena,0,1193,367
 368,lokomotiv-moskva,Lokomotiv Moscou,Lokomotiv Moskva|Lokomotiv Moscow|Lokomotiv Moskau,RU,#0a7d3c,#e2001a,:rzd-arena,0,1162,368
-369,rosenborg-bk,Rosenborg BK,Rosenborg|Rosenborg Trondheim,NO,#ffffff,#111111,:lerkendal-stadion,0,1218,369
-370,molde-fk,Molde FK,Molde,NO,#0a4ea2,#ffffff,:aker-stadion,0,1050,370
-371,sk-brann,SK Brann,Brann|Brann Bergen,NO,#e2001a,#ffffff,:brann-stadion,0,979,371
+369,rosenborg-bk,Rosenborg BK,Rosenborg|Rosenborg Trondheim,NO,#ffffff,#111111,:lerkendal-stadion,0,1219,369
+370,molde-fk,Molde FK,Molde,NO,#0a4ea2,#ffffff,:aker-stadion,0,1052,370
+371,sk-brann,SK Brann,Brann|Brann Bergen,NO,#e2001a,#ffffff,:brann-stadion,0,985,371
 372,brondby-if,Brøndby IF,Brondby|Brondby IF|Bröndby,DK,#ffd500,#0a4ea2,:brondby-stadion,0,1279,372
-373,fc-midtjylland,FC Midtjylland,Midtjylland,DK,#111111,#e2001a,:mch-arena,0,1035,373
+373,fc-midtjylland,FC Midtjylland,Midtjylland,DK,#111111,#e2001a,:mch-arena,0,1042,373
 374,if-elfsborg,IF Elfsborg,Elfsborg|Elfsborg Boras,SE,#ffd500,#111111,:boras-arena,0,970,374
-375,ifk-goteborg,IFK Göteborg,Göteborg|IFK Goteborg|Goteborg,SE,#0a4ea2,#ffffff,:ullevi,0,1040,375
+375,ifk-goteborg,IFK Göteborg,Göteborg|IFK Goteborg|Goteborg,SE,#0a4ea2,#ffffff,:ullevi,0,1044,375
 376,aik-solna,AIK Solna,AIK|AIK Stockholm,SE,#111111,#ffd500,:rasunda 20130201:strawberry-arena,0,1039,376
-377,lech-poznan,Lech Poznań,Lech Poznan,PL,#0a4ea2,#ffffff,:enea-stadion,0,1185,377
+377,lech-poznan,Lech Poznań,Lech Poznan,PL,#0a4ea2,#ffffff,:enea-stadion,0,1192,377
 378,wisla-krakow,Wisła Kraków,Wisla Krakow|Wisla Kraków,PL,#e2001a,#ffffff,:stade-henryk-reyman,0,989,378
-379,partizan,Partizan,Partizan Belgrade|Partizan Beograd|Partizan Belgrad,RS,#111111,#ffffff,:stadion-partizana,0,911,379
-380,hajduk-split,Hajduk Split,,HR,#ffffff,#0a4ea2,:stade-de-poljud,0,1277,380
-381,hnk-rijeka,Rijeka,HNK Rijeka,HR,#ffffff,#0a4ea2,:stadion-rujevica,0,1253,381
-382,fcsb,FCSB,Steaua Bucureşti|FC Steaua Bucureşti|Steaua Bucharest|Steaua Bukarest|Steaua Bucuresti|Fcsb,RO,#e2001a,#0a4ea2,:arena-nationala,0,1466,382
-383,cfr-cluj,CFR Cluj,Cfr Cluj,RO,#7a1b2d,#ffffff,:stade-dr-constantin-radulescu,0,945,383
-384,pfc-ludogorets-razgrad,Ludogorets,PFC Ludogorets Razgrad|Ludogorets Razgrad,BG,#0a7d3c,#ffffff,:huvepharma-arena,0,706,384
-385,austria-wien,Austria Wien,FK Austria Wien|Austria Vienna,AT,#4b2e83,#ffffff,:generali-arena,0,1345,385
-386,lask,LASK,Lask Linz|LASK Linz,AT,#111111,#ffffff,:linzer-stadion,0,791,386
-387,qarabag-fk,Qarabağ,Qarabağ FK|Qarabag|Qarabag Agdam|Qarabağ Ağdam FK|Karabakh Agdam|FK Qarabag,AZ,#111111,#ffffff,:stade-tofiq-bahramov,0,934,387
-388,apoel-nikosia,APOEL Nikosia,APOEL|APOEL Nicosia|Apoel Nicosia,CY,#ffd500,#0a4ea2,:neo-gsp,0,1148,388
-389,omonia-nikosia,Omonia Nikosia,Omonia|Omonia Nicosia|AC Omonia,CY,#0a7d3c,#ffffff,:neo-gsp,0,1094,389
-390,panathinaikos,Panathinaikos,,GR,#0a7d3c,#ffffff,:stade-apostolos-nikolaidis,0,1286,390
+379,partizan,Partizan,Partizan Belgrade|Partizan Beograd|Partizan Belgrad,RS,#111111,#ffffff,:stadion-partizana,0,918,379
+380,hajduk-split,Hajduk Split,,HR,#ffffff,#0a4ea2,:stade-de-poljud,0,1285,380
+381,hnk-rijeka,Rijeka,HNK Rijeka,HR,#ffffff,#0a4ea2,:stadion-rujevica,0,1259,381
+382,fcsb,FCSB,Steaua Bucureşti|FC Steaua Bucureşti|Steaua Bucharest|Steaua Bukarest|Steaua Bucuresti|Fcsb,RO,#e2001a,#0a4ea2,:arena-nationala,0,1469,382
+383,cfr-cluj,CFR Cluj,Cfr Cluj,RO,#7a1b2d,#ffffff,:stade-dr-constantin-radulescu,0,951,383
+384,pfc-ludogorets-razgrad,Ludogorets,PFC Ludogorets Razgrad|Ludogorets Razgrad,BG,#0a7d3c,#ffffff,:huvepharma-arena,0,710,384
+385,austria-wien,Austria Wien,FK Austria Wien|Austria Vienna,AT,#4b2e83,#ffffff,:generali-arena,0,1351,385
+386,lask,LASK,Lask Linz|LASK Linz,AT,#111111,#ffffff,:linzer-stadion,0,794,386
+387,qarabag-fk,Qarabağ,Qarabağ FK|Qarabag|Qarabag Agdam|Qarabağ Ağdam FK|Karabakh Agdam|FK Qarabag,AZ,#111111,#ffffff,:stade-tofiq-bahramov,0,944,387
+388,apoel-nikosia,APOEL Nikosia,APOEL|APOEL Nicosia|Apoel Nicosia,CY,#ffd500,#0a4ea2,:neo-gsp,0,1149,388
+389,omonia-nikosia,Omonia Nikosia,Omonia|Omonia Nicosia|AC Omonia,CY,#0a7d3c,#ffffff,:neo-gsp,0,1102,389
+390,panathinaikos,Panathinaikos,,GR,#0a7d3c,#ffffff,:stade-apostolos-nikolaidis,0,1292,390
 391,aris-saloniki,Aris Saloniki,Aris|Aris Thessaloniki,GR,#ffd500,#111111,:stade-kleanthis-vikelidis,0,911,391
-392,istanbul-basaksehir,İstanbul Başakşehir,Istanbul Basaksehir|Basaksehir|Istanbul Bb|Buyuksehyr,TR,#f58113,#0a2a66,:stade-fatih-terim,0,729,392
-393,slovan-bratislava,Slovan Bratislava,ŠK Slovan Bratislava,SK,#7ab8e6,#ffffff,:narodny-futbalovy-stadion,0,1027,393
-394,hjk-helsinki,HJK Helsinki,HJK,FI,#0a4ea2,#ffffff,:bolt-arena,0,1129,394
+392,istanbul-basaksehir,İstanbul Başakşehir,Istanbul Basaksehir|Basaksehir|Istanbul Bb|Buyuksehyr,TR,#f58113,#0a2a66,:stade-fatih-terim,0,732,392
+393,slovan-bratislava,Slovan Bratislava,ŠK Slovan Bratislava,SK,#7ab8e6,#ffffff,:narodny-futbalovy-stadion,0,1034,393
+394,hjk-helsinki,HJK Helsinki,HJK,FI,#0a4ea2,#ffffff,:bolt-arena,0,1133,394
 395,fc-bourgoin-jallieu,FC Bourgoin-Jallieu,Bourgoin|Bourgoin-Jallieu|FCBJ,FR,#0a4ea2,#d6001c,:stade-pierre-rajon,0,8,395
 396,bristol-city,Bristol City,,EN,#e2001a,#ffffff,:ashton-gate,0,1100,396
 397,doncaster,Doncaster,,EN,#0a4ea2,#ffffff,:keepmoat-stadium,0,341,397
@@ -403,17 +403,17 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 401,inverness-ct,Inverness CT,Inverness C|Inverness|Inverness Caledonian Thistle FC,SC,#0a4ea2,#ffffff,:caledonian-stadium,0,458,401
 402,dundee-fc,Dundee FC,Dundee,SC,#0a2a66,#ffffff,:dens-park,0,681,402
 403,dunfermline,Dunfermline,Dunfermline Athletic,SC,#0a4ea2,#ffffff,:east-end-park,0,416,403
-404,hibernian-fc,Hibernian FC,Hibernian,SC,#0a7d3c,#ffffff,:easter-road,0,1122,404
+404,hibernian-fc,Hibernian FC,Hibernian,SC,#0a7d3c,#ffffff,:easter-road,0,1128,404
 405,falkirk-fc,Falkirk FC,Falkirk,SC,#0a4ea2,#ffffff,:falkirk-stadium,0,335,405
-406,motherwell-fc,Motherwell FC,Motherwell,SC,#ffb81c,#7a1b2d,:fir-park,0,1262,406
+406,motherwell-fc,Motherwell FC,Motherwell,SC,#ffb81c,#7a1b2d,:fir-park,0,1271,406
 407,partick-thistle,Partick Thistle,Partick,SC,#0a4ea2,#ffffff,:firhill-stadium,0,342,407
 408,st-johnstone-fc,St. Johnstone FC,St Johnstone,SC,#0a4ea2,#ffffff,:mcdiarmid-park,0,842,408
 409,hamilton-academical,Hamilton Academical,Hamilton,SC,#0a4ea2,#ffffff,:new-douglas-park,0,375,409
-410,aberdeen-fc,Aberdeen FC,Aberdeen,SC,#e2001a,#ffffff,:pittodrie-stadium,0,1310,410
+410,aberdeen-fc,Aberdeen FC,Aberdeen,SC,#e2001a,#ffffff,:pittodrie-stadium,0,1311,410
 411,kilmarnock-fc,Kilmarnock FC,Kilmarnock,SC,#0a4ea2,#ffffff,:rugby-park,0,1214,411
 412,st-mirren-fc,St. Mirren FC,St Mirren,SC,#0a4ea2,#ffffff,:st-mirren-park,0,716,412
 413,dundee-united,Dundee United,Dundee Utd,SC,#f58113,#111111,:tannadice-park,0,1031,413
-414,heart-of-midlothian,Heart of Midlothian,Hearts,SC,#7a1b2d,#ffffff,:tynecastle-stadium,0,1216,414
+414,heart-of-midlothian,Heart of Midlothian,Hearts,SC,#7a1b2d,#ffffff,:tynecastle-stadium,0,1222,414
 415,ross-county-fc,Ross County FC,Ross County,SC,#0a4ea2,#ffffff,:victoria-park,0,451,415
 416,charleville,Charleville,,FR,#0a4ea2,#ffffff,:stade-du-petit-bois,0,45,416
 417,perpignan,Perpignan,,FR,#0a7d3c,#ffffff,:stade-jean-laffon,0,48,417
@@ -707,7 +707,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 705,edessaikos,AO Edessaikos,Edessaikos,GR,#ffd500,#ffffff,:dimotiko-stadio-edessas,0,102,705
 706,levadiakos,Levadiakos,,GR,#6cace4,#ffffff,:levadia-municipal-stadium,0,529,706
 707,ethnikos,Ethnikós Le Pirée,,GR,#f58113,#ffffff,,0,-1,720
-708,ofi,OFI Crète,OFI|OFI Heraklion|OFI Crete,GR,#ffd500,#ffffff,:stade-pankritio,0,917,708
+708,ofi,OFI Crète,OFI|OFI Heraklion|OFI Crete,GR,#ffd500,#ffffff,:stade-pankritio,0,919,708
 709,iraklis,Iraklis,Aep Iraklis FC,GR,#f58113,#ffffff,:stade-kaftantzoglio,0,568,709
 710,ionikos,Ionikos Le Pirée,Ionikos|Ionikos Nikea,GR,#7a1b2d,#ffffff,:neapoli-municipal-stadium,0,478,710
 711,larisa,AEL Larissa,,GR,#4b2e83,#ffffff,,0,-1,751
@@ -760,201 +760,201 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 758,ae-kifisias,AE Kifisia,AE Kifisias|Kifisia,GR,#f58113,#ffffff,:stade-apostolos-nikolaidis,0,95,758
 759,otelul-galati,Oțelul Galați,,RO,#7a1b2d,#ffffff,,0,-1,1089
 760,bate-borisov,BATE Borisov,,BY,#ffd500,#ffffff,,0,-1,1007
-761,fc-nordsj-lland,Nordsjælland,FC Nordsjælland,DK,#0a7d3c,#ffffff,:farum-park,0,833,761
-762,nk-maribor,Maribor,NK Maribor,SI,#6cace4,#ffffff,:stadion-ljudski-vrt,0,1369,762
-763,fk-astana,Astana,FK Astana,KZ,#ffd500,#ffffff,:astana-arena,0,634,763
-764,maccabi-tel-aviv,Maccabi Tel Aviv,,IL,#7a1b2d,#ffffff,:bloomfield-stadium,0,1295,764
+761,fc-nordsj-lland,Nordsjælland,FC Nordsjælland,DK,#0a7d3c,#ffffff,:farum-park,0,839,761
+762,nk-maribor,Maribor,NK Maribor,SI,#6cace4,#ffffff,:stadion-ljudski-vrt,0,1370,762
+763,fk-astana,Astana,FK Astana,KZ,#ffd500,#ffffff,:astana-arena,0,637,763
+764,maccabi-tel-aviv,Maccabi Tel Aviv,,IL,#7a1b2d,#ffffff,:bloomfield-stadium,0,1303,764
 765,fk-rostov,Rostov,FK Rostov,RU,#0a4ea2,#ffffff,:rostov-arena,0,1001,765
 766,fk-krasnodar,Krasnodar,FK Krasnodar,RU,#7a1b2d,#ffffff,:stade-fk-krasnodar,0,566,766
-767,cska-sofia,CSKA Sofia,,BG,#111111,#ffffff,:stade-de-l-armee-bulgare,0,1170,767
-768,dundalk-fc,Dundalk,Dundalk FC,IE,#0a7d3c,#ffffff,:oriel-park,0,878,768
-769,hapoel-be-er-sheva,Hapoel Be'er Sheva,,IL,#f58113,#ffffff,:stade-turner,0,951,769
+767,cska-sofia,CSKA Sofia,,BG,#111111,#ffffff,:stade-de-l-armee-bulgare,0,1179,767
+768,dundalk-fc,Dundalk,Dundalk FC,IE,#0a7d3c,#ffffff,:oriel-park,0,879,768
+769,hapoel-be-er-sheva,Hapoel Be'er Sheva,,IL,#f58113,#ffffff,:stade-turner,0,958,769
 770,zorya-lugansk,Zorya Luhansk,,UA,#111111,#ffffff,,0,-1,1395
 771,wolfsberger-ac,Wolfsberg,Wolfsberger AC,AT,#ffd500,#ffffff,:lavanttal-arena,0,525,771
 772,slovan-liberec,Slovan Liberec,,CZ,#111111,#ffffff,:stadion-u-nisy,0,1159,772
-773,fc-sheriff,Sheriff Tiraspol,FC Sheriff,MD,#111111,#ffffff,:complexe-sportif-sheriff,0,996,773
-774,fc-alashkert,Alashkert,FC Alashkert,AM,#c8102e,#ffffff,:stade-nairi,0,429,774
-775,fc-flora,Flora Tallinn,FC Flora,EE,#7a1b2d,#ffffff,:a-le-coq-arena,0,1034,775
+773,fc-sheriff,Sheriff Tiraspol,FC Sheriff,MD,#111111,#ffffff,:complexe-sportif-sheriff,0,1004,773
+774,fc-alashkert,Alashkert,FC Alashkert,AM,#c8102e,#ffffff,:stade-nairi,0,434,774
+775,fc-flora,Flora Tallinn,FC Flora,EE,#7a1b2d,#ffffff,:a-le-coq-arena,0,1041,775
 776,anorthosis-famagusta,Anorthosis Famagusta,,CY,#6cace4,#ffffff,,0,-1,967
 777,randers-fc,Randers,Randers FC,DK,#0a7d3c,#ffffff,:autoc-park-randers,0,724,777
-778,fk-jablonec,Jablonec,FK Jablonec,CZ,#7a1b2d,#ffffff,:stadion-strelnice,0,1074,778
+778,fk-jablonec,Jablonec,FK Jablonec,CZ,#7a1b2d,#ffffff,:stadion-strelnice,0,1080,778
 779,maccabi-haifa,Maccabi Haifa,,IL,#111111,#ffffff,:stade-kiriat-eliezer 20140101:stade-sammy-ofer,0,1246,779
-780,lincoln-red-imps,Lincoln Red Imps,,GI,#0a4ea2,#ffffff,:victoria-stadium,0,590,780
+780,lincoln-red-imps,Lincoln Red Imps,,GI,#0a4ea2,#ffffff,:victoria-stadium,0,600,780
 781,ns-mura,Mura,,SI,#f58113,#ffffff,,0,-1,1119
-782,fk-kairat,Kairat,FK Kairat,KZ,#f58113,#ffffff,:stade-central,0,880,782
+782,fk-kairat,Kairat,FK Kairat,KZ,#f58113,#ffffff,:stade-central,0,889,782
 783,fk-rfs,RFS Riga,,LV,#6cace4,#ffffff,,0,-1,1123
 784,silkeborg-if,Silkeborg,Silkeborg IF,DK,#6cace4,#ffffff,:jysk-park,0,924,784
 785,1-fc-slovacko,1. FC Slovácko,,CZ,#111111,#ffffff,:mestsky-fotbalovy-stadion-miroslava-valenty,0,688,785
-786,fc-vaduz,Vaduz,FC Vaduz,LI,#111111,#ffffff,:rheinpark-stadion,0,317,786
+786,fc-vaduz,Vaduz,FC Vaduz,LI,#111111,#ffffff,:rheinpark-stadion,0,322,786
 787,apollon-limassol,Apollon Limassol,,CY,#c8102e,#ffffff,,0,-1,1052
 788,sk-dnipro-1,Dnipro-1,SK Dnipro-1,UA,#ffd500,#ffffff,:dnipro-arena,0,153,788
-789,shamrock-rovers,Shamrock Rovers,,IE,#c8102e,#ffffff,:tallaght-stadium,0,1220,789
-790,djurgardens-if,Djurgården,Djurgårdens IF,SE,#c8102e,#ffffff,:stade-olympique-de-stockholm 20130101:tele2-arena,0,910,790
-791,kf-ballkani,Ballkani,KF Ballkani,XK,#6cace4,#ffffff,:stade-de-suhareke,0,320,
-792,fk-zalgiris,Žalgiris,FK Žalgiris,LT,#0a4ea2,#ffffff,:stade-lff,0,1221,792
-793,pyunik-fc,Pyunik,Pyunik FC,AM,#111111,#ffffff,:stade-de-l-academie-de-football-d-erevan,0,810,793
-794,aek-larnaca,AEK Larnaca,,CY,#0a7d3c,#ffffff,:stade-gsz,0,997,794
+789,shamrock-rovers,Shamrock Rovers,,IE,#c8102e,#ffffff,:tallaght-stadium,0,1229,789
+790,djurgardens-if,Djurgården,Djurgårdens IF,SE,#c8102e,#ffffff,:stade-olympique-de-stockholm 20130101:tele2-arena,0,911,790
+791,kf-ballkani,Ballkani,KF Ballkani,XK,#6cace4,#ffffff,:stade-de-suhareke,0,324,
+792,fk-zalgiris,Žalgiris,FK Žalgiris,LT,#0a4ea2,#ffffff,:stade-lff,0,1224,792
+793,pyunik-fc,Pyunik,Pyunik FC,AM,#111111,#ffffff,:stade-de-l-academie-de-football-d-erevan,0,814,793
+794,aek-larnaca,AEK Larnaca,,CY,#0a7d3c,#ffffff,:stade-gsz,0,999,794
 795,olimpija-ljubljana,Olimpija Ljubljana,,SI,#0a4ea2,#ffffff,,0,-1,955
 796,ki-klaksvik,KÍ Klaksvík,,FO,#6cace4,#ffffff,,0,-1,1002
 797,brei-ablik,Breiðablik,,IS,#0a4ea2,#ffffff,,0,-1,1086
 798,zrinjski-mostar,Zrinjski Mostar,,BA,#6cace4,#ffffff,,0,-1,1044
 799,fk-cukaricki,Čukarički,FK Čukarički,RS,#4b2e83,#ffffff,:stadion-na-banovom-brdu,0,627,799
-800,spartak-trnava,Spartak Trnava,,SK,#111111,#ffffff,:stade-anton-malatinsky,0,991,800
+800,spartak-trnava,Spartak Trnava,,SK,#111111,#ffffff,:stade-anton-malatinsky,0,993,800
 801,tsc-backa-topola,TSC Bačka Topola,,RS,#ffd500,#ffffff,,0,-1,1127
 802,aris-limassol,Aris Limassol,,CY,#6cace4,#ffffff,:stade-tsirio 20220101:alphamega-stadium,0,606,802
-803,rakow-czestochowa,Raków Częstochowa,,PL,#0a4ea2,#ffffff,:stadion-miejski,0,445,803
+803,rakow-czestochowa,Raków Częstochowa,,PL,#0a4ea2,#ffffff,:stadion-miejski,0,451,803
 804,bk-hacken,Häcken,BK Häcken,SE,#4b2e83,#ffffff,:rambergsvallen,0,787,804
-805,fk-panevezys,Panevėžys,FK Panevėžys,LT,#111111,#ffffff,:stade-aukstaitija,0,269,805
-806,hamrun-spartans,Ħamrun Spartans,Hamrun Spartans,MT,#7a1b2d,#ffffff,:victor-tedesco-stadium,0,656,806
-807,the-new-saints,The New Saints,Llansantffraid,WA,#f58113,#ffffff,,0,997,807
+805,fk-panevezys,Panevėžys,FK Panevėžys,LT,#111111,#ffffff,:stade-aukstaitija,0,271,805
+806,hamrun-spartans,Ħamrun Spartans,Hamrun Spartans,MT,#7a1b2d,#ffffff,:victor-tedesco-stadium,0,658,806
+807,the-new-saints,The New Saints,Llansantffraid,WA,#f58113,#ffffff,,0,1002,807
 808,fk-decic-tuzi,Dečić,,ME,#ffd500,#ffffff,,0,-1,1128
 809,ue-santa-coloma,UE Santa Coloma,,AD,#111111,#ffffff,:estadi-comunal-aixovall,0,418,809
-810,vikingur-reykjavik,Víkingur Reykjavík,,IS,#f58113,#ffffff,:vikingsvollur,0,435,810
-811,ss-virtus,Virtus,SS Virtus,SM,#4b2e83,#ffffff,,0,592,811
+810,vikingur-reykjavik,Víkingur Reykjavík,,IS,#f58113,#ffffff,:vikingsvollur,0,444,810
+811,ss-virtus,Virtus,SS Virtus,SM,#4b2e83,#ffffff,,0,594,811
 812,fk-ordabasy,Ordabasy,,KZ,#0a7d3c,#ffffff,,0,-1,1129
 813,cs-petrocub,Petrocub Hîncești,,MD,#ffd500,#ffffff,,0,-1,1130
-814,nk-celje,Celje,NK Celje,SI,#0a4ea2,#ffffff,:arena-petrol,0,1262,814
+814,nk-celje,Celje,NK Celje,SI,#0a4ea2,#ffffff,:arena-petrol,0,1270,814
 815,fc-struga,Struga,FC Struga,MK,#7a1b2d,#ffffff,:gradska-plaza-stadium,0,241,815
-816,larne-fc,Larne,Larne FC,NI,#6cace4,#ffffff,:inver-park,0,444,816
-817,fc-differdange-03,Differdange 03,FC Differdange 03,LU,#0a4ea2,#ffffff,:stade-municipal-de-la-ville-de-differdange,0,553,817
-818,dinamo-batumi,Dinamo Batumi,,GE,#111111,#ffffff,:chele-arena,0,873,818
-819,dinamo-minsk,Dinamo Minsk,,BY,#6cace4,#ffffff,:stade-dinamo,0,1095,819
-820,borac-banja-luka,Borac Banja Luka,,BA,#111111,#ffffff,:gradski-stadion,0,755,820
-821,egnatia-rrogozhine,Egnatia,Egnatia Rrogozhine,AL,#c8102e,#ffffff,:arena-egnatia,0,236,821
-822,jagiellonia-bialystok,Jagiellonia Białystok,,PL,#4b2e83,#ffffff,:stade-municipal-de-bialystok,0,728,822
-823,fc-noah,Noah,FC Noah,AM,#6cace4,#ffffff,:stade-mika,0,275,823
+816,larne-fc,Larne,Larne FC,NI,#6cace4,#ffffff,:inver-park,0,452,816
+817,fc-differdange-03,Differdange 03,FC Differdange 03,LU,#0a4ea2,#ffffff,:stade-municipal-de-la-ville-de-differdange,0,556,817
+818,dinamo-batumi,Dinamo Batumi,,GE,#111111,#ffffff,:chele-arena,0,874,818
+819,dinamo-minsk,Dinamo Minsk,,BY,#6cace4,#ffffff,:stade-dinamo,0,1102,819
+820,borac-banja-luka,Borac Banja Luka,,BA,#111111,#ffffff,:gradski-stadion,0,764,820
+821,egnatia-rrogozhine,Egnatia,Egnatia Rrogozhine,AL,#c8102e,#ffffff,:arena-egnatia,0,244,821
+822,jagiellonia-bialystok,Jagiellonia Białystok,,PL,#4b2e83,#ffffff,:stade-municipal-de-bialystok,0,732,822
+823,fc-noah,Noah,FC Noah,AM,#6cace4,#ffffff,:stade-mika,0,280,823
 824,fk-mlada-boleslav,Mladá Boleslav,FK Mladá Boleslav,CZ,#0a4ea2,#ffffff,:mestsky-stadion,0,776,824
 825,paphos-fc,Pafos,,CY,#6cace4,#ffffff,,0,-1,911
 826,velez-mostar,Velež Mostar,,BA,#4b2e83,#ffffff,,0,-1,1452
-827,inter-club-d-escaldes,Inter Club d'Escaldes,,AD,#111111,#ffffff,,0,548,827
-828,fk-auda,Auda,FK Auda,LV,#4b2e83,#ffffff,,0,260,828
+827,inter-club-d-escaldes,Inter Club d'Escaldes,,AD,#111111,#ffffff,,0,555,827
+828,fk-auda,Auda,FK Auda,LV,#4b2e83,#ffffff,,0,264,828
 829,b36-torshavn,B36 Tórshavn,,FO,#c8102e,#ffffff,,0,-1,983
 830,fa-siauliai,Šiauliai,,LT,#ffd500,#ffffff,,0,-1,1347
-831,fci-levadia,FCI Levadia,,EE,#7a1b2d,#ffffff,:a-le-coq-arena,0,960,831
-832,kf-malisheva,Malisheva,KF Malisheva,XK,#f58113,#ffffff,,0,185,832
+831,fci-levadia,FCI Levadia,,EE,#7a1b2d,#ffffff,:a-le-coq-arena,0,967,831
+832,kf-malisheva,Malisheva,KF Malisheva,XK,#f58113,#ffffff,,0,189,832
 833,fk-buducnost-podgorica,Budućnost Podgorica,,ME,#f58113,#ffffff,,0,-1,1064
 834,fk-aktobe,Aktobe,FK Aktobe,KZ,#0a7d3c,#ffffff,:stade-central-aktioube,0,808,834
-835,fk-sarajevo,FK Sarajevo,,BA,#0a4ea2,#ffffff,:stade-asim-ferhatovic-hase,0,928,835
-836,fk-liepaja,Liepāja,FK Liepāja,LV,#0a4ea2,#ffffff,:daugava-stadium,0,420,836
-837,vikingur,Víkingur Gøta,Víkingur,FO,#0a7d3c,#ffffff,:serpuger-i-stadium,0,522,837
+835,fk-sarajevo,FK Sarajevo,,BA,#0a4ea2,#ffffff,:stade-asim-ferhatovic-hase,0,932,835
+836,fk-liepaja,Liepāja,FK Liepāja,LV,#0a4ea2,#ffffff,:daugava-stadium,0,424,836
+837,vikingur,Víkingur Gøta,Víkingur,FO,#0a7d3c,#ffffff,:serpuger-i-stadium,0,524,837
 838,fcb-magpies,Magpies,,GI,#0a4ea2,#ffffff,,0,-1,
 839,derry-city,Derry City,,IE,#f58113,#ffffff,,0,-1,3274
-840,nk-bravo,Bravo,NK Bravo,SI,#c8102e,#ffffff,:stadion-zak,0,290,840
+840,nk-bravo,Bravo,NK Bravo,SI,#c8102e,#ffffff,:stadion-zak,0,292,840
 841,connah-s-quay-nomads,Connah's Quay,,WA,#ffd500,#ffffff,,0,-1,3734
 842,kf-shkendija-79,Shkëndija,,MK,#6cace4,#ffffff,,0,-1,1085
 843,jk-tallinna-kalev,Tallinna Kalev,JK Tallinna Kalev,EE,#f58113,#ffffff,:stade-central-de-kalev,0,465,843
 844,fc-urartu,Urartu,FC Urartu,AM,#ffd500,#ffffff,:stade-banants,0,761,844
-845,atletic-escaldes,Atlétic Escaldes,,AD,#7a1b2d,#ffffff,,0,223,
+845,atletic-escaldes,Atlétic Escaldes,,AD,#7a1b2d,#ffffff,,0,227,
 846,f91-dudelange,F91 Dudelange,,LU,#6cace4,#ffffff,:stade-jos-nosbaum,0,769,846
-847,floriana-fc,Floriana,Floriana FC,MT,#f58113,#ffffff,:ta-qali-stadium,0,848,847
-848,sp-tre-penne,Tre Penne,SP Tre Penne,SM,#111111,#ffffff,:stadio-fonte-dell-ovo,0,652,848
+847,floriana-fc,Floriana,Floriana FC,MT,#f58113,#ffffff,:ta-qali-stadium,0,853,847
+848,sp-tre-penne,Tre Penne,SP Tre Penne,SM,#111111,#ffffff,:stadio-fonte-dell-ovo,0,653,848
 849,torpedo-belaz-zhodino,Torpedo-BelAZ Zhodino,,BY,#f58113,#ffffff,,0,-1,1334
-850,fc-milsami,Milsami,FC Milsami,MD,#111111,#ffffff,:complexul-sportiv-raional,0,537,850
-851,torpedo-kutaisi,Torpedo Kutaisi,,GE,#ffd500,#ffffff,:stade-ramaz-shengelia,0,1013,851
+850,fc-milsami,Milsami,FC Milsami,MD,#111111,#ffffff,:complexul-sportiv-raional,0,539,850
+851,torpedo-kutaisi,Torpedo Kutaisi,,GE,#ffd500,#ffffff,:stade-ramaz-shengelia,0,1015,851
 852,kf-tirane,KF Tirana,,AL,#ffffff,#0a4ea2,,0,-1,993
-853,una-strassen,UNA Strassen,,LU,#0a7d3c,#ffffff,,0,275,853
+853,una-strassen,UNA Strassen,,LU,#0a7d3c,#ffffff,,0,279,853
 854,kuopion-ps,KuPS,,FI,#0a7d3c,#ffffff,,0,-1,1131
 855,vaasan-ps,VPS,,FI,#c8102e,#ffffff,,0,-1,1192
-856,caernarfon-town,Caernarfon Town,,WA,#c8102e,#ffffff,:the-oval,0,600,856
+856,caernarfon-town,Caernarfon Town,,WA,#c8102e,#ffffff,:the-oval,0,602,856
 857,crusaders-fc,Crusaders,Crusaders FC,NI,#7a1b2d,#ffffff,:seaview-stade,0,1144,857
-858,bala-town,Bala Town,,WA,#ffd500,#ffffff,:maes-tegid,0,561,858
+858,bala-town,Bala Town,,WA,#ffd500,#ffffff,:maes-tegid,0,562,858
 859,paide-linnameeskond,Paide Linnameeskond,,EE,#0a7d3c,#ffffff,,0,-1,1451
 860,fk-partizani,Partizani Tirana,,AL,#c8102e,#ffffff,,0,-1,962
-861,marsaxlokk-fc,Marsaxlokk,Marsaxlokk FC,MT,#ffd500,#ffffff,:marsaxlokk-ground,0,383,861
+861,marsaxlokk-fc,Marsaxlokk,Marsaxlokk FC,MT,#ffd500,#ffffff,:marsaxlokk-ground,0,385,861
 862,gfk-tikvesh,GFK Tikveš,GFK Tikvesh,MK,#7a1b2d,#ffffff,:gradski-stadion-kavadarci,0,343,862
-863,sp-la-fiorita,S.P. La Fiorita,SP La Fiorita,SM,#6cace4,#ffffff,:stadio-olimpico-serravalle,0,647,863
+863,sp-la-fiorita,S.P. La Fiorita,SP La Fiorita,SM,#6cace4,#ffffff,:stadio-olimpico-serravalle,0,650,863
 864,fk-isloch-minsk,Isloch Minsk Raion,,BY,#4b2e83,#ffffff,,0,-1,1466
-865,shelbourne-fc,Shelbourne,Shelbourne FC,IE,#4b2e83,#ffffff,:tolka-park,0,791,865
-866,st-joseph-s-fc,St. Joseph's,St. Joseph's FC,GI,#7a1b2d,#ffffff,:victoria-stadium,0,540,
-867,fk-mornar,Mornar,FK Mornar,ME,#0a4ea2,#ffffff,:stadion-topolica,0,392,867
-868,dinamo-tbilisi,Dinamo Tbilisi,,GE,#c8102e,#ffffff,:dinamo-arena,0,1183,868
-869,valur-reykjavik,Valur,Valur Reykjavík,IS,#f58113,#ffffff,:vodafonevollurinn,0,671,869
+865,shelbourne-fc,Shelbourne,Shelbourne FC,IE,#4b2e83,#ffffff,:tolka-park,0,795,865
+866,st-joseph-s-fc,St. Joseph's,St. Joseph's FC,GI,#7a1b2d,#ffffff,:victoria-stadium,0,543,
+867,fk-mornar,Mornar,FK Mornar,ME,#0a4ea2,#ffffff,:stadion-topolica,0,394,867
+868,dinamo-tbilisi,Dinamo Tbilisi,,GE,#c8102e,#ffffff,:dinamo-arena,0,1190,868
+869,valur-reykjavik,Valur,Valur Reykjavík,IS,#f58113,#ffffff,:vodafonevollurinn,0,675,869
 870,fk-vllaznia,Vllaznia Shkodër,,AL,#c8102e,#0a4ea2,,0,-1,984
-871,umf-stjarnan,Stjarnan,UMF Stjarnan,IS,#0a4ea2,#ffffff,:stjornuvollur,0,500,871
-872,linfield-fc,Linfield,Linfield FC,NI,#f58113,#ffffff,:windsor-park,0,1219,872
-873,riga-fc,Riga FC,,LV,#7a1b2d,#ffffff,:skonto-stadions,0,688,873
+871,umf-stjarnan,Stjarnan,UMF Stjarnan,IS,#0a4ea2,#ffffff,:stjornuvollur,0,504,871
+872,linfield-fc,Linfield,Linfield FC,NI,#f58113,#ffffff,:windsor-park,0,1224,872
+873,riga-fc,Riga FC,,LV,#7a1b2d,#ffffff,:skonto-stadions,0,697,873
 874,slask-wroclaw,Śląsk Wrocław,,PL,#ffd500,#ffffff,:tarczynski-arena,0,766,874
 875,cliftonville-fc,Cliftonville,Cliftonville FC,NI,#111111,#ffffff,:stade-de-solitude,0,1178,875
 876,tromso-il,Tromsø,,NO,#0a7d3c,#ffffff,,0,-1,1281
 877,sumgayit-fk,Sumgayit,,AZ,#4b2e83,#ffffff,,0,-1,1453
-878,fehervar-fc,Fehérvár (Videoton),Fehérvár FC,HU,#0a7d3c,#ffffff,:stade-sostoi,0,1068,878
+878,fehervar-fc,Fehérvár (Videoton),Fehérvár FC,HU,#0a7d3c,#ffffff,:stade-sostoi,0,1069,878
 879,ilves-tampere,Ilves,,FI,#6cace4,#ffffff,,0,-1,1429
 880,fk-transinvest,Transinvest,,LT,#0a7d3c,#ffffff,,0,-1,1467
 881,sliema-wanderers,Sliema Wanderers,,MT,#6cace4,#ffffff,:ta-qali-stadium,0,834,881
-882,fc-iberia-1999,Iberia 1999,FC Iberia 1999,GE,#f58113,#ffffff,:stade-mikheil-meskhi,0,394,882
-883,zira-fk,Zira,Zira FK,AZ,#0a4ea2,#ffffff,:zira-olympic-sport-complex-stadium,0,353,883
-884,fc-dac-1904,DAC 1904 Dunajská Streda,FC DAC 1904,SK,#111111,#ffffff,:mol-arena,0,626,884
-885,fc-zimbru,Zimbru Chișinău,FC Zimbru,MD,#c8102e,#ffffff,:stade-zimbru,0,1033,885
-886,fc-ararat-armenia,Ararat-Armenia,FC Ararat-Armenia,AM,#ffd500,#ffffff,:stade-de-l-academie-de-football-d-erevan,0,276,886
+882,fc-iberia-1999,Iberia 1999,FC Iberia 1999,GE,#f58113,#ffffff,:stade-mikheil-meskhi,0,403,882
+883,zira-fk,Zira,Zira FK,AZ,#0a4ea2,#ffffff,:zira-olympic-sport-complex-stadium,0,357,883
+884,fc-dac-1904,DAC 1904 Dunajská Streda,FC DAC 1904,SK,#111111,#ffffff,:mol-arena,0,631,884
+885,fc-zimbru,Zimbru Chișinău,FC Zimbru,MD,#c8102e,#ffffff,:stade-zimbru,0,1035,885
+886,fc-ararat-armenia,Ararat-Armenia,FC Ararat-Armenia,AM,#ffd500,#ffffff,:stade-de-l-academie-de-football-d-erevan,0,285,886
 887,polissya-zhytomyr,Polissya Zhytomyr,,UA,#ffd500,#ffffff,,0,-1,1468
-888,puskas-fc,Puskás Akadémia,Puskás FC,HU,#4b2e83,#ffffff,:pancho-arena,0,436,888
-889,progres-niedercorn,Progrès Niederkorn,Progrès Niedercorn,LU,#4b2e83,#ffffff,:stade-jos-haupert,0,575,889
+888,puskas-fc,Puskás Akadémia,Puskás FC,HU,#4b2e83,#ffffff,:pancho-arena,0,437,888
+889,progres-niedercorn,Progrès Niederkorn,Progrès Niedercorn,LU,#4b2e83,#ffffff,:stade-jos-haupert,0,576,889
 890,cherno-more-varna,Cherno More Varna,,BG,#0a4ea2,#ffffff,:ticha-stadium,0,897,890
 891,banik-ostrava,Baník Ostrava,,CZ,#c8102e,#ffffff,:bazaly,0,1055,891
 892,kf-llapi,Llapi,KF Llapi,XK,#0a4ea2,#ffffff,:city-stadium,0,390,892
-893,sabah-fk,Sabah,Sabah FK,AZ,#c8102e,#ffffff,:bank-respublika-arena,0,267,893
-894,cska-1948-sofia,CSKA 1948 Sofia,,BG,#c8102e,#ffffff,:bistritsa-stadium,0,236,894
+893,sabah-fk,Sabah,Sabah FK,AZ,#c8102e,#ffffff,:bank-respublika-arena,0,275,893
+894,cska-1948-sofia,CSKA 1948 Sofia,,BG,#c8102e,#ffffff,:bistritsa-stadium,0,240,894
 895,neman-grodno,Neman Grodno,,BY,#6cace4,#ffffff,:neman-stadium,0,984,895
 896,nk-osijek,Osijek,NK Osijek,HR,#0a4ea2,#ffffff,:opus-arena,0,1192,896
-897,tobyl-kostanay,Tobol,Tobyl Kostanay,KZ,#0a7d3c,#ffffff,:kostanay-central-stadium,0,882,897
+897,tobyl-kostanay,Tobol,Tobyl Kostanay,KZ,#0a7d3c,#ffffff,:kostanay-central-stadium,0,886,897
 898,fk-radnicki-1923,Radnički Kragujevac,,RS,#ffd500,#ffffff,,0,-1,1469
 899,paksi-se,Paks,,HU,#6cace4,#ffffff,,0,-1,1358
 900,cs-universitatea-craiova,Universitatea Craiova,,RO,#c8102e,#ffffff,,0,-1,1148
 901,st-patrick-s-athletic,St Patrick's Athletic,,IE,#111111,#ffffff,:richmond-park,0,1204,901
 902,hb-torshavn,HB Tórshavn,,FO,#7a1b2d,#ffffff,,0,-1,997
 903,drita-gjilan,Drita,,XK,#111111,#ffffff,,0,-1,910
-904,mfk-ruzomberok,Ružomberok,MFK Ružomberok,SK,#7a1b2d,#ffffff,:stadion-mfk-ruzomberok,0,951,904
+904,mfk-ruzomberok,Ružomberok,MFK Ružomberok,SK,#7a1b2d,#ffffff,:stadion-mfk-ruzomberok,0,952,904
 905,fc-corvinul-hunedoara,Corvinul Hunedoara,FC Corvinul Hunedoara|Corvinul,RO,#ffd500,#ffffff,:stadionul-michael-klein,0,36,905
 906,maccabi-petach-tikva,Maccabi Petah Tikva,Maccabi Petach-Tikva,IL,#c8102e,#ffffff,:stade-hamoshava,0,952,906
 907,botev-plovdiv,Botev Plovdiv,,BG,#4b2e83,#ffffff,:stade-hristo-botev,0,913,907
-908,vojvodina,Vojvodina,,RS,#111111,#ffffff,:stade-kara-or-e,0,754,908
+908,vojvodina,Vojvodina,,RS,#111111,#ffffff,:stade-kara-or-e,0,758,908
 909,kryvbas-kryvyi-rih,Kryvbas Kryvyi Rih,,UA,#0a4ea2,#ffffff,,0,-1,1200
-910,kf-drita,Drita,KF Drita|Drita Gjilan,XK,#111111,#ffffff,:city-stadium-xk,0,487,910
-911,pafos-fc,Pafos,Pafos FC|Paphos FC,CY,#6cace4,#ffffff,:geroskipou-municipal-stadium 20150101:stade-pafiako,0,407,911
+910,kf-drita,Drita,KF Drita|Drita Gjilan,XK,#111111,#ffffff,:city-stadium-xk,0,497,910
+911,pafos-fc,Pafos,Pafos FC|Paphos FC,CY,#6cace4,#ffffff,:geroskipou-municipal-stadium 20150101:stade-pafiako,0,413,911
 912,haverfordwest-county,Haverfordwest County,,WA,#0a7d3c,#ffffff,:bridge-meadow-stadium,0,670,912
 913,sjk-seinajoki,SJK Seinäjoki,,FI,#c8102e,#ffffff,,0,-1,1104
-914,kauno-zalgiris,Kauno Žalgiris,,LT,#111111,#ffffff,:s-dariaus-ir-s-gireno-stadionas,0,418,914
-915,penybont-fc,Penybont,Penybont FC,WA,#f58113,#ffffff,:bryntirion-park,0,245,915
+914,kauno-zalgiris,Kauno Žalgiris,,LT,#111111,#ffffff,:s-dariaus-ir-s-gireno-stadionas,0,427,914
+915,penybont-fc,Penybont,Penybont FC,WA,#f58113,#ffffff,:bryntirion-park,0,247,915
 916,rfcu-luxemburg,Racing FC Union Luxembourg,,LU,#0a7d3c,#ffffff,,0,-1,1312
 917,dila-gori,Dila Gori,,GE,#0a7d3c,#ffffff,,0,-1,1103
-918,jk-nomme-kalju,Nõmme Kalju,JK Nõmme Kalju,EE,#6cace4,#ffffff,:stade-hiiu,0,700,918
+918,jk-nomme-kalju,Nõmme Kalju,JK Nõmme Kalju,EE,#6cace4,#ffffff,:stade-hiiu,0,704,918
 919,bfc-daugavpils,BFC Daugavpils,,LV,#0a7d3c,#ffffff,:celtnieks-stadium,0,346,919
 920,birkirkara-fc,Birkirkara,Birkirkara FC,MT,#111111,#ffffff,:ta-qali-stadium,0,886,920
 921,sileks-kratovo,Sileks,,MK,#ffd500,#ffffff,,0,-1,973
 922,fk-rabotnicki,Rabotnički,FK Rabotnički,MK,#ffd500,#ffffff,:stade-national-tose-proeski,0,909,922
 923,zeljeznicar-sarajevo,Željezničar Sarajevo,,BA,#0a4ea2,#ffffff,,0,-1,1018
-924,fc-koper,Koper,FC Koper,SI,#ffd500,#ffffff,:bonifika-stadium,0,1008,924
-925,vardar-skopje,Vardar,Vardar Skopje,MK,#7a1b2d,#ffffff,:stade-national-tose-proeski,0,913,925
-926,fk-sutjeska,Sutjeska,FK Sutjeska,ME,#c8102e,#ffffff,:stadion-kraj-bistrice,0,694,926
-927,dinamo-brest,Dynamo Brest,Dinamo Brest,BY,#ffd500,#ffffff,:regional-sport-complex-brestsky,0,975,927
+924,fc-koper,Koper,FC Koper,SI,#ffd500,#ffffff,:bonifika-stadium,0,1010,924
+925,vardar-skopje,Vardar,Vardar Skopje,MK,#7a1b2d,#ffffff,:stade-national-tose-proeski,0,917,925
+926,fk-sutjeska,Sutjeska,FK Sutjeska,ME,#c8102e,#ffffff,:stadion-kraj-bistrice,0,699,926
+927,dinamo-brest,Dynamo Brest,Dinamo Brest,BY,#ffd500,#ffffff,:regional-sport-complex-brestsky,0,977,927
 928,nsi-runavik,NSÍ Runavík,,FO,#0a7d3c,#ffffff,,0,-1,1066
-929,fc-hegelmann,Hegelmann,FC Hegelmann,LT,#6cace4,#ffffff,,0,204,929
-930,sp-tre-fiori,Tre Fiori,SP Tre Fiori,SM,#6cace4,#ffffff,,0,641,930
-931,fc-santa-coloma,Santa Coloma,FC Santa Coloma,AD,#0a4ea2,#ffffff,:estadi-comunal-aixovall,0,619,931
+929,fc-hegelmann,Hegelmann,FC Hegelmann,LT,#6cace4,#ffffff,,0,206,929
+930,sp-tre-fiori,Tre Fiori,SP Tre Fiori,SM,#6cace4,#ffffff,,0,646,930
+931,fc-santa-coloma,Santa Coloma,FC Santa Coloma,AD,#0a4ea2,#ffffff,:estadi-comunal-aixovall,0,624,931
 932,ka-akureyri,KA Akureyri,,IS,#0a4ea2,#ffffff,,0,-1,1464
-933,fc-dinamo-city,Dinamo City,FC Dinamo City,AL,#0a4ea2,#ffffff,:stade-selman-stermasi,0,637,933
+933,fc-dinamo-city,Dinamo City,FC Dinamo City,AL,#0a4ea2,#ffffff,:stade-selman-stermasi,0,645,933
 934,banga-gargzdai,Banga Gargždai,,LT,#0a4ea2,#ffffff,,0,-1,1355
-935,gyori-eto-fc,Győr,Győri ETO FC,HU,#4b2e83,#ffffff,:eto-park,0,819,935
-936,universitatea-cluj,Universitatea Cluj,,RO,#4b2e83,#ffffff,:cluj-arena,0,610,936
-937,hibernians-fc,Hibernians,Hibernians FC,MT,#111111,#ffffff,:hibernians-stadium,0,877,937
+935,gyori-eto-fc,Győr,Győri ETO FC,HU,#4b2e83,#ffffff,:eto-park,0,825,935
+936,universitatea-cluj,Universitatea Cluj,,RO,#4b2e83,#ffffff,:cluj-arena,0,614,936
+937,hibernians-fc,Hibernians,Hibernians FC,MT,#111111,#ffffff,:hibernians-stadium,0,878,937
 938,arda-kardzhali,Arda Kardjali,Arda Kardzhali,BG,#ffd500,#ffffff,:arena-arda,0,272,938
 939,araz-naxcivan-pfk,Araz Nakhitchevan,,AZ,#ffd500,#ffffff,,0,-1,1470
-940,viking-fk,Viking,Viking FK,NO,#f58113,#ffffff,:sr-bank-arena,0,984,940
-941,hammarby-if,Hammarby,Hammarby IF,SE,#0a4ea2,#ffffff,:tele2-arena,0,779,941
+940,viking-fk,Viking,Viking FK,NO,#f58113,#ffffff,:sr-bank-arena,0,986,940
+941,hammarby-if,Hammarby,Hammarby IF,SE,#0a4ea2,#ffffff,:tele2-arena,0,784,941
 942,fk-novi-pazar,Novi Pazar,FK Novi Pazar,RS,#7a1b2d,#ffffff,:gradski-stadion-novi-pazar,0,421,942
 943,fk-oleksandriya,Oleksandriya,FK Oleksandriya,UA,#0a4ea2,#ffffff,:csc-nika-stadium,0,420,943
 944,dungannon-swifts,Dungannon Swifts,,NI,#f58113,#ffffff,:stangmore-park,0,831,944
 945,fc-kosice,Košice,FC Košice,SK,#0a4ea2,#ffffff,:kosicka-futbalova-arena,0,276,945
-946,nk-varazdin,Varaždin,NK Varaždin,HR,#0a4ea2,#ffffff,:stade-an-elko-herjavec,0,890,946
+946,nk-varazdin,Varaždin,NK Varaždin,HR,#0a4ea2,#ffffff,:stade-an-elko-herjavec,0,892,946
 947,spaeri-fc,Spaeri,Spaeri FC,GE,#ffd500,#ffffff,,0,26,947
-948,beitar-jerusalem,Beitar Jerusalem,,IL,#0a4ea2,#ffffff,:teddy-kollek-memorial-stadium,0,1139,948
-949,fc-prishtina,Prishtina,FC Prishtina,XK,#f58113,#ffffff,:stade-de-fadil-vokrri,0,467,949
-950,msk-zilina,MŠK Žilina,,SK,#f58113,#ffffff,:stade-pod-dubnom,0,1012,950
-951,levski-sofia,Levski Sofia,,BG,#4b2e83,#ffffff,:stade-georgi-asparoukhov,0,1214,951
+948,beitar-jerusalem,Beitar Jerusalem,,IL,#0a4ea2,#ffffff,:teddy-kollek-memorial-stadium,0,1144,948
+949,fc-prishtina,Prishtina,FC Prishtina,XK,#f58113,#ffffff,:stade-de-fadil-vokrri,0,468,949
+950,msk-zilina,MŠK Žilina,,SK,#f58113,#ffffff,:stade-pod-dubnom,0,1017,950
+951,levski-sofia,Levski Sofia,,BG,#4b2e83,#ffffff,:stade-georgi-asparoukhov,0,1222,951
 952,fredrikstad-fk,Fredrikstad,Fredrikstad FK,NO,#ffd500,#ffffff,:fredrikstad-stadion,0,332,952
 953,sigma-olomouc,Sigma Olomouc,,CZ,#4b2e83,#ffffff,:andruv-stadion,0,1044,953
 954,skonto-fc,Skonto,Skonto FC,LV,#ffd500,#ffffff,:skonto-stadions,0,649,954
-955,olimpija,Olimpija Ljubljana,Olimpija,SI,#0a4ea2,#ffffff,:stadion-stozice,0,1144,955
+955,olimpija,Olimpija Ljubljana,Olimpija,SI,#0a4ea2,#ffffff,:stadion-stozice,0,1145,955
 956,cwmbran-town,Cwmbrân Town,,WA,#f58113,#ffffff,,0,-1,3739
 957,cork-city,Cork City,,IE,#ffd500,#ffffff,:turners-cross,0,993,957
 958,avenir-beggen,Avenir Beggen,,LU,#c8102e,#ffffff,:stade-henri-dunant,0,212,958
@@ -963,7 +963,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 961,fk-ekranas,Ekranas,FK Ekranas,LT,#4b2e83,#ffffff,:stade-aukstaitija,0,744,961
 962,partizani-tirana,Partizani Tirana,FK Partizani,AL,#c8102e,#ffffff,:stade-selman-stermasi,0,867,962
 963,ia,ÍA Akranes,ÍA,IS,#f58113,#ffffff,:akranesvollur,0,595,963
-964,budapest-honved,Honvéd,Budapest Honved,HU,#4b2e83,#ffffff,:stade-jozsef-bozsik,0,1003,964
+964,budapest-honved,Honvéd,Budapest Honved,HU,#4b2e83,#ffffff,:stade-jozsef-bozsik,0,1004,964
 965,dunakanyar-vac-fc,Vác FC,Dunakanyar Vac FC,HU,#111111,#ffffff,:ligeti-stadion,0,259,965
 966,aab,AaB Aalborg,AaB,DK,#7a1b2d,#ffffff,:energi-nord-arena,0,1099,966
 967,anorthosis,Anorthosis Famagusta,Anorthosis,CY,#6cace4,#ffffff,:stade-antonis-papadopoulos,0,1045,967
@@ -972,18 +972,18 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 970,rapid,Rapid Wien,,AT,#0a7d3c,#ffffff,,0,-1,344
 971,kareda-kaunas,Kareda Kaunas,,LT,#0a4ea2,#ffffff,,0,42,
 972,barry-town-united,Barry Town,,WA,#7a1b2d,#ffffff,,0,-1,3740
-973,sileks,Sileks,Sileks Kratovo,MK,#ffd500,#ffffff,:gradski-stadion-kratovo,0,863,973
+973,sileks,Sileks,Sileks Kratovo,MK,#ffd500,#ffffff,:gradski-stadion-kratovo,0,866,973
 974,lantana-tallinn,Lantana Tallinn,,EE,#4b2e83,#ffffff,:viimsi-stadium,0,50,974
 975,fc-jazz-pori,Jazz,FC Jazz Pori,FI,#f58113,#ffffff,:uk-tekonurmi,0,318,975
 976,fc-tiraspol,FC Tiraspol,,MD,#0a7d3c,#ffffff,:complexe-sportif-sheriff,0,423,976
-977,slavia,Slavia-Mozyr,Slavia,BY,#ffd500,#ffffff,:yunost-stadium,0,678,977
+977,slavia,Slavia-Mozyr,Slavia,BY,#ffd500,#ffffff,:yunost-stadium,0,682,977
 978,gi-goeta,GÍ Gøta,Gi Goeta,FO,#ffd500,#ffffff,:serpuger-i-stadium,0,227,978
 979,jeunesse-esch,Jeunesse Esch,,LU,#0a4ea2,#ffffff,:stade-de-la-frontiere,0,699,979
 980,mtk,MTK Budapest,MTK,HU,#0a4ea2,#ffffff,:stade-nandor-hidegkuti,0,976,980
-981,neftci,Neftchi Baku,Neftçi,AZ,#0a4ea2,#ffffff,:bakcell-arena,0,815,981
-982,valletta-fc,Valletta,Valletta FC,MT,#111111,#ffffff,:ta-qali-stadium,0,853,982
-983,b36,B36 Tórshavn,B36,FO,#c8102e,#ffffff,:gundadalur,0,751,983
-984,vllaznia-shkoder,Vllaznia Shkodër,FK Vllaznia,AL,#c8102e,#0a4ea2,:stade-loro-borici,0,970,984
+981,neftci,Neftchi Baku,Neftçi,AZ,#0a4ea2,#ffffff,:bakcell-arena,0,818,981
+982,valletta-fc,Valletta,Valletta FC,MT,#111111,#ffffff,:ta-qali-stadium,0,856,982
+983,b36,B36 Tórshavn,B36,FO,#c8102e,#ffffff,:gundadalur,0,753,983
+984,vllaznia-shkoder,Vllaznia Shkodër,FK Vllaznia,AL,#c8102e,#0a4ea2,:stade-loro-borici,0,972,984
 985,fk-yerevan,Yerevan,FK Yerevan,AM,#111111,#ffffff,:stade-hrazdan,0,30,985
 986,ofk-beograd,OFK Belgrade,OFK Beograd,RS,#0a7d3c,#ffffff,:omladinski-stadion,0,412,986
 987,ibv,ÍBV,,IS,#6cace4,#ffffff,:hasteinsvollur,0,609,987
@@ -992,44 +992,44 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 990,lks-lodz,ŁKS Łódź,LKS Lodz,PL,#4b2e83,#ffffff,:stade-municipal-de-lodz,0,432,990
 991,kapaz,Kapaz,,AZ,#0a4ea2,#ffffff,:ganja-city-stadium,0,467,991
 992,ujpest,Újpest,,HU,#4b2e83,#ffffff,:stade-ferenc-szusza,0,1124,992
-993,tirana,KF Tirana,Tirana|KF Tiranë,AL,#ffffff,#0a4ea2,:stade-selman-stermasi,0,973,993
+993,tirana,KF Tirana,Tirana|KF Tiranë,AL,#ffffff,#0a4ea2,:stade-selman-stermasi,0,975,993
 994,fk-sloga-jugomagnat,Sloga Jugomagnat,FK Sloga Jugomagnat,MK,#f58113,#ffffff,:cair-stadium,0,246,
 995,araks-ararat,Araks Ararat,,AM,#f58113,#ffffff,:ayg-stadium,0,73,995
-996,glentoran,Glentoran,,NI,#0a4ea2,#ffffff,:the-oval-belfast,0,1174,996
-997,hb,HB Tórshavn,HB,FO,#7a1b2d,#ffffff,:gundadalur,0,748,997
+996,glentoran,Glentoran,,NI,#0a4ea2,#ffffff,:the-oval-belfast,0,1178,996
+997,hb,HB Tórshavn,HB,FO,#7a1b2d,#ffffff,:gundadalur,0,751,997
 998,haka,Haka,,FI,#0a4ea2,#ffffff,:tehtaan-kentta,0,704,998
 999,hapoel-haifa,Hapoel Haifa,,IL,#111111,#ffffff,:stade-sammy-ofer,0,891,999
 1000,rapid-bucuresti,Rapid Bucarest,Rapid Bucureşti,RO,#6cace4,#ffffff,:stade-rapid-giulesti,0,996,1000
 1001,teplice,Teplice,,CZ,#7a1b2d,#ffffff,:na-stinadlech,0,998,1001
-1002,ki,KÍ Klaksvík,KÍ,FO,#6cace4,#ffffff,:vi-djupumyrar,0,723,1002
+1002,ki,KÍ Klaksvík,KÍ,FO,#6cace4,#ffffff,:vi-djupumyrar,0,733,1002
 1003,llansantffraid,The New Saints,,WA,#f58113,#ffffff,,0,-1,807
-1004,kr,KR Reykjavík,KR,IS,#6cace4,#ffffff,:kr-vollur,0,749,1004
+1004,kr,KR Reykjavík,KR,IS,#6cace4,#ffffff,:kr-vollur,0,750,1004
 1005,nk-brotnjo,Brotnjo Čitluk,Nk Brotnjo,BA,#6cace4,#ffffff,,0,146,1005
-1006,shirak,Shirak,,AM,#111111,#ffffff,:gyumri-city-stadium,0,745,1006
-1007,bate,BATE Borisov,BATE,BY,#ffd500,#ffffff,:stade-gorodskoi 20140101:borisov-arena,0,1011,1007
+1006,shirak,Shirak,,AM,#111111,#ffffff,:gyumri-city-stadium,0,746,1006
+1007,bate,BATE Borisov,BATE,BY,#ffd500,#ffffff,:stade-gorodskoi 20140101:borisov-arena,0,1015,1007
 1008,shamkir-fk,Shamkir,Shamkir FK,AZ,#7a1b2d,#ffffff,:shamkir-olympic-sport-complex-stadium,0,109,1008
 1009,inter-bratislava,Inter Bratislava,,SK,#ffd500,#ffffff,:stadion-pasienky,0,308,1009
 1010,helsingborgs-if,Helsingborg,Helsingborgs If,SE,#111111,#ffffff,:olympia,0,811,1010
 1011,dinamo-bucuresti,Dinamo Bucarest,Dinamo Bucureşti,RO,#4b2e83,#ffffff,:stade-dinamo-bucarest,0,1229,1011
 1012,polonia-warszawa,Polonia Varsovie,Polonia Warszawa,PL,#111111,#ffffff,:stade-kazimierz-sosnkowski,0,519,1012
-1013,hapoel-tel-aviv,Hapoel Tel Aviv,,IL,#111111,#ffffff,:bloomfield-stadium,0,1114,1013
+1013,hapoel-tel-aviv,Hapoel Tel Aviv,,IL,#111111,#ffffff,:bloomfield-stadium,0,1120,1013
 1014,dunaujvaros-fc,Dunaújváros,Dunaujvaros FC,HU,#0a7d3c,#ffffff,:dunaferr-arena,0,180,1014
 1015,fc-wacker-innsbruck,Wacker Innsbruck,FC Wacker Innsbruck,AT,#f58113,#ffffff,:tivoli-neu,0,673,1015
 1016,herfolge-bk,Herfølge Boldklub,Herfolge Bk,DK,#0a7d3c,#ffffff,:seas-nve-park,0,272,1016
 1017,tsv-1860-muenchen,Munich 1860,,DE,#6cace4,#ffffff,,0,-1,251
 1018,zeljeznicar,Željezničar Sarajevo,Željezničar,BA,#0a4ea2,#ffffff,:stade-grbavica,0,913,1018
-1019,fbk-kaunas,FBK Kaunas,Fbk Kaunas,LT,#c8102e,#ffffff,:s-dariaus-ir-s-gireno-stadionas,0,560,1019
+1019,fbk-kaunas,FBK Kaunas,Fbk Kaunas,LT,#c8102e,#ffffff,:s-dariaus-ir-s-gireno-stadionas,0,564,1019
 1020,vb-vagur,Vb Vagur,,FO,#6cace4,#ffffff,,0,155,
-1021,slavia-sofia,Slavia Sofia,,BG,#7a1b2d,#ffffff,:ovcha-kupel-stadium,0,1080,1021
-1022,bohemians,Bohemian FC,Bohemians,IE,#111111,#ffffff,:dalymount-park,0,1196,1022
-1023,levadia-maardu,Levadia Maardu,,EE,#4b2e83,#ffffff,,0,116,
+1021,slavia-sofia,Slavia Sofia,,BG,#7a1b2d,#ffffff,:ovcha-kupel-stadium,0,1077,1021
+1022,bohemians,Bohemian FC,Bohemians,IE,#111111,#ffffff,:dalymount-park,0,1203,1022
+1023,levadia-maardu,Levadia Maardu,,EE,#4b2e83,#ffffff,,0,114,
 1024,tampere-united,Tampere United,,FI,#ffd500,#ffffff,:pyynikki-sports-field,0,330,1024
 1025,portadown,Portadown,,NI,#111111,#ffffff,:shamrock-park,0,941,1025
 1026,belshina-bobruisk,Belshina Bobruisk,,BY,#111111,#ffffff,:spartak-stadium,0,682,1026
 1027,fc-zhenis-astana,Zhenis,FC Zhenis Astana,KZ,#0a4ea2,#ffffff,:kazhimukan-munaitpasov-stadium,0,317,1027
 1028,zalaegerszeg,Zalaegerszeg,,HU,#c8102e,#ffffff,:zte-arena,0,848,1028
 1029,nk-zagreb,NK Zagreb,Nk Zagreb,HR,#ffd500,#ffffff,:stade-kranjcevic,0,719,1029
-1030,lillestroem-sk,Lillestrøm,Lillestroem SK,NO,#7a1b2d,#ffffff,:arasen-stadion,0,946,1030
+1030,lillestroem-sk,Lillestrøm,Lillestroem SK,NO,#7a1b2d,#ffffff,:arasen-stadion,0,948,1030
 1031,grazer-ak,Grazer AK,,AT,#6cace4,#ffffff,:merkur-arena,0,574,1031
 1032,cs-grevenmacher,Grevenmacher,CS Grevenmacher,LU,#0a4ea2,#ffffff,:op-flohr-stadion,0,454,1032
 1033,leotar-trebinje,Leotar,Leotar Trebinje,BA,#f58113,#ffffff,:police-city-stadium,0,467,1033
@@ -1040,38 +1040,38 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1038,wit-georgia,WIT Georgia,Wit Georgia,GE,#f58113,#ffffff,:mtskheta-park,0,607,1038
 1039,rhyl-fc,Rhyl,,WA,#ffd500,#ffffff,,0,-1,3733
 1040,nd-gorica,Gorica,Nd Gorica,SI,#ffd500,#ffffff,:parc-des-sports-de-nova-gorica,0,1027,1040
-1041,lokomotiv-plovdiv,Lokomotiv Plovdiv,,BG,#0a4ea2,#ffffff,:stade-hristo-bonev,0,1029,1041
+1041,lokomotiv-plovdiv,Lokomotiv Plovdiv,,BG,#0a4ea2,#ffffff,:stade-hristo-bonev,0,1030,1041
 1042,fc-petrzalka-akademia,Petrzalka Akademia,FC Petrzalka Akademia,SK,#f58113,#ffffff,,0,425,1042
-1043,fh,FH Hafnarfjörður,FH,IS,#f58113,#ffffff,:kaplakrikavollur,0,672,1043
-1044,zrinjski,Zrinjski Mostar,Zrinjski,BA,#6cace4,#ffffff,:stade-pod-bijelim-brijegom,0,950,1044
+1043,fh,FH Hafnarfjörður,FH,IS,#f58113,#ffffff,:kaplakrikavollur,0,673,1043
+1044,zrinjski,Zrinjski Mostar,Zrinjski,BA,#6cace4,#ffffff,:stade-pod-bijelim-brijegom,0,953,1044
 1045,valerenga,Vålerenga,,NO,#6cace4,#ffffff,:intility-arena,0,889,1045
-1046,debrecen,Debrecen,,HU,#c8102e,#ffffff,:stade-d-olah-gabor-utca,0,1148,1046
-1047,ks-elbasani,AF Elbasani,KS Elbasani,AL,#ffd500,#0a4ea2,:elbasan-arena,0,466,1047
+1046,debrecen,Debrecen,,HU,#c8102e,#ffffff,:stade-d-olah-gabor-utca,0,1152,1046
+1047,ks-elbasani,AF Elbasani,KS Elbasani,AL,#ffd500,#0a4ea2,:elbasan-arena,0,468,1047
 1048,fc-tvmk,TVMK Tallinn,FC Tvmk,EE,#0a4ea2,#ffffff,:stade-de-kadriorg,0,342,1048
 1049,sioni-bolnisi,Sioni Bolnisi,,GE,#f58113,#ffffff,:tamaz-stephania-stadium,0,771,1049
 1050,fk-baku,Baku,FK Baku,AZ,#0a7d3c,#ffffff,:stade-tofiq-bahramov,0,350,1050
 1051,mypa-kouvola,MYPA,Mypa Kouvola,FI,#f58113,#ffffff,:saviniemi,0,638,1051
-1052,apollon-cy1052,Apollon Limassol,Apollon,CY,#c8102e,#ffffff,:stade-tsirio 20220101:alphamega-stadium,0,1045,1052
+1052,apollon-cy1052,Apollon Limassol,Apollon,CY,#c8102e,#ffffff,:stade-tsirio 20220101:alphamega-stadium,0,1050,1052
 1053,fk-liepajas-metalurgs,Liepājas Metalurgs,FK Liepajas Metalurgs,LV,#7a1b2d,#ffffff,:daugava-stadium,0,560,1053
-1054,shakhter-soligorsk,Shakhtyor Soligorsk,Shakhter Soligorsk,BY,#111111,#ffffff,:stroitel-stadium,0,975,1054
+1054,shakhter-soligorsk,Shakhtyor Soligorsk,Shakhter Soligorsk,BY,#111111,#ffffff,:stroitel-stadium,0,976,1054
 1055,metalurgi-rustavi,Metalurgi Rustavi,Rustavi Rustavi,GE,#0a4ea2,#ffffff,:poladi-stadium,0,709,1055
 1056,khazar-lankaran,Khazar Lankaran,,AZ,#4b2e83,#ffffff,:lankaran-city-stadium,0,427,1056
-1057,fk-ventspils,Ventspils,FK Ventspils,LV,#0a7d3c,#ffffff,:ventspils-olimpiskais-stadions,0,782,1057
-1058,fk-zeta,Zeta,FK Zeta,ME,#ffd500,#ffffff,:stade-tresnjica,0,564,1058
+1057,fk-ventspils,Ventspils,FK Ventspils,LV,#0a7d3c,#ffffff,:ventspils-olimpiskais-stadions,0,785,1057
+1058,fk-zeta,Zeta,FK Zeta,ME,#ffd500,#ffffff,:stade-tresnjica,0,566,1058
 1059,murata,S.S. Murata,Murata,SM,#c8102e,#ffffff,:stadio-fonte-dell-ovo,0,617,1059
 1060,ranger-s,Rànger's,Ranger's,AD,#6cace4,#ffffff,:estadi-comunal-aixovall,0,215,1060
 1061,domzale,Domžale,,SI,#0a7d3c,#ffffff,:stadion-domzale,0,990,1061
 1062,zaglebie-lubin,Zagłębie Lubin,,PL,#4b2e83,#ffffff,:stade-du-zaglebie-lubin,0,1037,1062
-1063,samaxi,Shamakhi,Şamaxı,AZ,#0a4ea2,#ffffff,:ask-arena,0,671,1063
-1064,buducnost,Budućnost Podgorica,Budućnost|FK Budućnost Podgorica,ME,#f58113,#ffffff,:stade-pod-goricom,0,718,1064
+1063,samaxi,Shamakhi,Şamaxı,AZ,#0a4ea2,#ffffff,:ask-arena,0,672,1063
+1064,buducnost,Budućnost Podgorica,Budućnost|FK Budućnost Podgorica,ME,#f58113,#ffffff,:stade-pod-goricom,0,719,1064
 1065,fk-modrica,Modriča,FK Modrica,BA,#f58113,#ffffff,:stadion-dr-milan-jelic,0,248,
-1066,nsi,NSÍ Runavík,NSÍ,FO,#0a7d3c,#ffffff,:runavik-stadium,0,692,1066
+1066,nsi,NSÍ Runavík,NSÍ,FO,#0a7d3c,#ffffff,:runavik-stadium,0,700,1066
 1067,drogheda-united,Drogheda United,,IE,#6cace4,#ffffff,:hunky-dorys-park,0,864,1067
 1068,fk-mogren-budva,Mogren,FK Mogren Budva,ME,#4b2e83,#ffffff,:stadion-lugovi,0,309,1068
 1069,ue-sant-julia,Ue Sant Julia,,AD,#111111,#ffffff,,0,548,
 1070,fk-makedonija-skopje,Makedonija GP,FK Makedonija SKopje|Makedonija Gp,MK,#ffd500,#ffffff,:gorce-petrov-stadium,0,546,1070
 1071,eb-streymur,EB/Streymur,EB / Streymur,FO,#0a7d3c,#ffffff,:vi-margair,0,623,1071
-1072,inter-turku,Inter Turku,,FI,#0a7d3c,#ffffff,:veritas-stadium,0,901,1072
+1072,inter-turku,Inter Turku,,FI,#0a7d3c,#ffffff,:veritas-stadium,0,910,1072
 1073,stabaek-if,Stabæk,Stabaek If,NO,#4b2e83,#ffffff,:nadderud-stadion,0,765,1073
 1074,kalmar-ff,Kalmar,Kalmar Ff,SE,#111111,#ffffff,:guldfageln-arena,0,742,1074
 1075,fc-timisoara,Timisoara,FC Timisoara,RO,#ffd500,#ffffff,,0,343,
@@ -1079,22 +1079,22 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1077,rubin-kazan,Rubin Kazan,,RU,#4b2e83,#ffffff,:stade-central-kazan,0,782,1077
 1078,fc-unirea-valahorum-urziceni,Unirea Urziceni,FC Unirea Valahorum Urziceni,RO,#0a7d3c,#ffffff,:stadionul-tineretului,0,184,1078
 1079,fk-rudar-pljevlja,Rudar Pljevlja,FK Rudar Pljevlja,ME,#0a4ea2,#ffffff,:gradski-stadion-pljevlja,0,630,1079
-1080,fk-renova,Renova,FK Renova,MK,#0a4ea2,#ffffff,:gradski-stadion-tetovo,0,566,1080
+1080,fk-renova,Renova,FK Renova,MK,#0a4ea2,#ffffff,:gradski-stadion-tetovo,0,567,1080
 1081,fc-zestafoni,Zestaponi,FC Zestafoni,GE,#4b2e83,#ffffff,:david-abashidze-stadium,0,370,1081
 1082,dacia-chisinu,Dacia Chișinău,Dacia Chisinu,MD,#111111,#ffffff,:stade-zimbru,0,516,1082
 1083,bangor-city,Bangor City,,WA,#0a7d3c,#ffffff,,0,-1,3732
 1084,skenderbeu-korce,Skënderbeu Korçë,,AL,#c8102e,#ffffff,:stade-skenderbeu,0,763,1084
-1085,shkendija,Shkëndija,Shkendija|KF Shkëndija 79,MK,#6cace4,#ffffff,:gradski-stadion-tetovo,0,756,1085
-1086,breidablik,Breiðablik,Breidablik,IS,#0a4ea2,#ffffff,:kopavogsvollur,0,630,1086
+1085,shkendija,Shkëndija,Shkendija|KF Shkëndija 79,MK,#6cace4,#ffffff,:gradski-stadion-tetovo,0,763,1085
+1086,breidablik,Breiðablik,Breidablik,IS,#0a4ea2,#ffffff,:kopavogsvollur,0,631,1086
 1087,fc-vaslui,Vaslui,FC Vaslui,RO,#7a1b2d,#ffffff,:stade-municipal-de-vaslui,0,328,1087
-1088,odense-bk,OB Odense,Odense Bk,DK,#6cace4,#ffffff,:odense-stadium,0,1131,1088
+1088,odense-bk,OB Odense,Odense Bk,DK,#6cace4,#ffffff,:odense-stadium,0,1133,1088
 1089,otelul,Oțelul Galați,Oţelul|Oţelul Galaţi,RO,#7a1b2d,#ffffff,:stadionul-otelul,0,896,1089
 1090,fc-lusitans,Lusitanos,FC Lusitans,AD,#111111,#ffffff,:estadi-comunal-aixovall,0,415,
 1091,ulisses-fc,Ulisses,Ulisses FC,AM,#0a7d3c,#ffffff,:stade-hrazdan,0,330,1091
 1092,fc-shakhter-karagandy,Shakhter Karagandy,FC Shakhter Karagandy,KZ,#0a4ea2,#ffffff,:stade-chakhtar,0,823,1092
 1093,ironi-kiryat-shmona,Ironi Kiryat Shmona,,IL,#ffd500,#ffffff,:stade-municipal-de-kiryat-shmona,0,625,1093
 1094,ael,AEL Limassol,AEL,CY,#7a1b2d,#ffffff,:stade-tsirio 20220101:alphamega-stadium,0,952,1094
-1095,cs-fola-esch,Fola Esch,CS Fola Esch,LU,#c8102e,#ffffff,:stade-emile-mayrisch,0,486,1095
+1095,cs-fola-esch,Fola Esch,CS Fola Esch,LU,#c8102e,#ffffff,:stade-emile-mayrisch,0,487,1095
 1096,sligo-rovers,Sligo Rovers,,IE,#c8102e,#ffffff,:showgrounds,0,927,1096
 1097,fc-daugava-daugavpils,Daugava Daugavpils,FC Daugava Daugavpils,LV,#0a4ea2,#ffffff,:stade-daugava,0,222,1097
 1098,metalist-kharkov,Metalist Kharkiv,Metalist Kharkov,UA,#f58113,#ffffff,:stade-metalist,0,587,1098
@@ -1102,35 +1102,35 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1100,dnipro-dnipropetrovsk,Dnipro Dnipropetrovsk,,UA,#4b2e83,#ffffff,:dnipro-arena,0,814,1100
 1101,folgore,S.S. Folgore Falciano,Folgore,SM,#7a1b2d,#ffffff,:stadio-olimpico-serravalle,0,621,1101
 1102,trencin,Trenčín,,SK,#6cace4,#ffffff,:stadion-na-sihoti,0,861,1102
-1103,dila,Dila Gori,Dila,GE,#0a7d3c,#ffffff,:tengiz-burjanadze-stadium,0,956,1103
+1103,dila,Dila Gori,Dila,GE,#0a7d3c,#ffffff,:tengiz-burjanadze-stadium,0,960,1103
 1104,sjk,SJK Seinäjoki,SJK,FI,#c8102e,#ffffff,:seinajoen-keskuskentta 20160101:omasp-stadion,0,414,1104
 1105,norrkoping,IFK Norrköping,Norrköping,SE,#0a4ea2,#ffffff,:ostgotaporten,0,767,1105
 1106,fk-mladost-podgorica,Mladost Podgorica (Titograd),Fk Mladost Podgorica,ME,#0a4ea2,#ffffff,:stadion-cvijetni-brijeg,0,456,1106
 1107,astra-giurgiu,Astra Giurgiu,,RO,#4b2e83,#ffffff,:stadionul-marin-anastasovici,0,619,1107
 1108,kf-trepca89,Trepça 89,KF Trepca89,XK,#111111,#ffffff,:riza-lushta-stadium,0,305,1108
 1109,fc-infonet-tallinn,Infonet Tallinn,FC Infonet Tallinn,EE,#c8102e,#ffffff,,0,184,
-1110,europa,Europa,,GI,#c8102e,#ffffff,:victoria-stadium,0,331,
+1110,europa,Europa,,GI,#c8102e,#ffffff,:victoria-stadium,0,334,
 1111,fc-samtredia,Samtredia,FC Samtredia,GE,#ffd500,#ffffff,:erosi-manjgaladze-stadium,0,571,1111
 1112,spartaks-jurmala,Spartaks Jūrmala,Spartaks Jurmala,LV,#f58113,#ffffff,:sloka,0,345,1112
-1113,ks-perparimi-kukes,Kukësi,KS Perparimi Kukes,AL,#7a1b2d,#ffffff,:zeqir-ymeri-stadium,0,450,1113
+1113,ks-perparimi-kukes,Kukësi,KS Perparimi Kukes,AL,#7a1b2d,#ffffff,:zeqir-ymeri-stadium,0,451,1113
 1114,mariehamn,IFK Mariehamn,Mariehamn,FI,#6cace4,#ffffff,:wiklof-holding-arena,0,641,1114
 1115,fc-viitorul-constanta,Viitorul Constanța,FC Viitorul Constanta,RO,#7a1b2d,#ffffff,,0,339,
-1116,suduva,Sūduva,,LT,#6cace4,#ffffff,:arvi-football-arena,0,866,1116
+1116,suduva,Sūduva,,LT,#6cace4,#ffffff,:arvi-football-arena,0,868,1116
 1117,feronikeli,Feronikeli,,XK,#0a4ea2,#ffffff,:rexhep-rexhepi-stadium,0,382,1117
-1118,piast-gliwice,Piast Gliwice,,PL,#c8102e,#ffffff,:stade-municipal-de-gliwice,0,590,1118
+1118,piast-gliwice,Piast Gliwice,,PL,#c8102e,#ffffff,:stade-municipal-de-gliwice,0,591,1118
 1119,mura,Mura,NŠ Mura,SI,#f58113,#ffffff,:fazanerija-city-stadium,0,405,1119
-1120,teuta-durres,Teuta Durrës,,AL,#0a4ea2,#ffffff,:niko-dovana-stadium,0,985,1120
+1120,teuta-durres,Teuta Durrës,,AL,#0a4ea2,#ffffff,:niko-dovana-stadium,0,986,1120
 1121,connah-s-quay,Connah's Quay,,WA,#ffd500,#ffffff,,0,-1,3734
-1122,shkupi,Shkupi,,MK,#f58113,#ffffff,:cair-stadium,0,354,1122
-1123,rigas-fs,RFS Riga,Rīgas FS|FK RFS,LV,#6cace4,#ffffff,:lnk-sporta-parks,0,425,1123
-1124,valmiera-glass-fk-bss,Valmiera,Valmiera Glass FK Bss,LV,#111111,#ffffff,,0,428,1124
+1122,shkupi,Shkupi,,MK,#f58113,#ffffff,:cair-stadium,0,355,1122
+1123,rigas-fs,RFS Riga,Rīgas FS|FK RFS,LV,#6cace4,#ffffff,:lnk-sporta-parks,0,432,1123
+1124,valmiera-glass-fk-bss,Valmiera,Valmiera Glass FK Bss,LV,#111111,#ffffff,,0,429,1124
 1125,fcv-farul-constanta,Farul Constanța,FCV Farul Constanţa,RO,#0a4ea2,#ffffff,:stade-central-academia-gheorghe-hagi,0,742,1125
 1126,swift-hesperange,Swift Hesperange,,LU,#6cace4,#ffffff,:stade-alphonse-theis,0,468,1126
-1127,tsc,TSC Bačka Topola,TSC,RS,#ffd500,#ffffff,:tsc-arena,0,272,1127
-1128,decic,Dečić,FK Dečić Tuzi,ME,#ffd500,#ffffff,:stadion-tusko-polje,0,535,1128
-1129,ordabasy-shymkent,Ordabasy,Ordabasy Shymkent|FK Ordabasy,KZ,#0a7d3c,#ffffff,:kazhimukan-munaitpasov-stadium-chimkent,0,777,1129
-1130,petrocub,Petrocub Hîncești,Petrocub|CS Petrocub,MD,#ffd500,#ffffff,:stadionul-municipal-hincesti,0,334,1130
-1131,kups,KuPS,Kuopion PS,FI,#0a7d3c,#ffffff,:savon-sanomat-areena,0,793,1131
+1127,tsc,TSC Bačka Topola,TSC,RS,#ffd500,#ffffff,:tsc-arena,0,273,1127
+1128,decic,Dečić,FK Dečić Tuzi,ME,#ffd500,#ffffff,:stadion-tusko-polje,0,537,1128
+1129,ordabasy-shymkent,Ordabasy,Ordabasy Shymkent|FK Ordabasy,KZ,#0a7d3c,#ffffff,:kazhimukan-munaitpasov-stadium-chimkent,0,778,1129
+1130,petrocub,Petrocub Hîncești,Petrocub|CS Petrocub,MD,#ffd500,#ffffff,:stadionul-municipal-hincesti,0,339,1130
+1131,kups,KuPS,Kuopion PS,FI,#0a7d3c,#ffffff,:savon-sanomat-areena,0,802,1131
 1132,union-luxembourg,Union Luxembourg,,LU,#f58113,#ffffff,:stade-achille-hammerel,0,144,1132
 1133,fc-kuusysi,Kuusysi,FC Kuusysi,FI,#7a1b2d,#ffffff,:lahden-kisapuisto,0,56,1133
 1134,ksv-waregem,KSV Waregem,,BE,#111111,#ffffff,,0,2,1134
@@ -1142,12 +1142,12 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1140,pfc-sevastopol,Sevastopol,PFC Sevastopol,UA,#0a7d3c,#ffffff,:sevastopol-sports-complex,0,61,1140
 1141,fc-ararat,Ararat Yerevan,FC Ararat,AM,#0a7d3c,#ffffff,:stade-hanrapetakan,0,735,1141
 1142,turan,Turan Tovuz,Turan,AZ,#0a7d3c,#ffffff,:tovuz-city-stadium,0,473,1142
-1143,gornik-zabrze,Górnik Zabrze,,PL,#c8102e,#ffffff,:stade-ernest-pohl,0,1047,1143
+1143,gornik-zabrze,Górnik Zabrze,,PL,#c8102e,#ffffff,:stade-ernest-pohl,0,1053,1143
 1144,trelleborgs-ff,Trelleborg,Trelleborgs Ff,SE,#0a7d3c,#ffffff,:vangavallen,0,433,1144
 1145,cardiff-mu,Cardiff Met,,WA,#ffd500,#ffffff,,0,-1,3745
-1146,gks-katowice,GKS Katowice,,PL,#0a7d3c,#ffffff,:stadion-gks-katowice 20250330:arena-katowice,0,451,1146
+1146,gks-katowice,GKS Katowice,,PL,#0a7d3c,#ffffff,:stadion-gks-katowice 20250330:arena-katowice,0,455,1146
 1147,fk-mazeikiai,Mazeikiai,FK Mazeikiai,LT,#4b2e83,#ffffff,,0,110,
-1148,fc-universitatea-craiova,Universitatea Craiova,FC Universitatea Craiova|CS Universitatea Craiova,RO,#c8102e,#ffffff,:stade-ion-oblemenco,0,1101,1148
+1148,fc-universitatea-craiova,Universitatea Craiova,FC Universitatea Craiova|CS Universitatea Craiova,RO,#c8102e,#ffffff,:stade-ion-oblemenco,0,1110,1148
 1149,bekescsaba-1912-eloere-se,Békéscsaba 1912 Előre,Bekescsaba 1912 Eloere Se,HU,#0a7d3c,#ffffff,:stadion-korhaz-utcai,0,294,1149
 1150,rotor-volgograd,Rotor Volgograd,,RU,#0a4ea2,#ffffff,:volgograd-arena,0,412,1150
 1151,rfc-seraing-alt,Rfc Seraing Alt,,BE,#f58113,#ffffff,,0,2,
@@ -1183,13 +1183,13 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1181,hapoel-petach-tikva,Hapoel Petah Tikva,Hapoel Petach Tikva,IL,#6cace4,#ffffff,:stade-hamoshava,0,675,1181
 1182,fc-zbrojovka-brno,Zbrojovka Brno,FC Zbrojovka Brno,CZ,#4b2e83,#ffffff,:mestsky-fotbalovy-stadion-srbska,0,843,1182
 1183,tiligul-tiraspol,Tiligul-Tiras Tiraspol,Tiligul Tiraspol,MD,#c8102e,#ffffff,:stadionul-municipal,0,451,
-1184,coleraine,Coleraine,,NI,#c8102e,#ffffff,:the-showgrounds,0,1119,1184
+1184,coleraine,Coleraine,,NI,#c8102e,#ffffff,:the-showgrounds,0,1123,1184
 1185,odra-wodzislaw,Odra Wodzisław,Odra Wodzislaw,PL,#7a1b2d,#ffffff,:mosir-stadium,0,432,1185
 1186,neftochimik-burgas,Neftochimic Burgas,Neftochimik Burgas,BG,#111111,#ffffff,:lazur-stadium,0,282,1186
 1187,ce-principat,CE Principat,Ce Principat,AD,#c8102e,#ffffff,:estadi-comunal-aixovall,0,300,1187
 1188,vejle,Vejle,,DK,#ffd500,#ffffff,:vejle-stadium,0,464,1188
 1189,excelsior-mouscron,Mouscron,,BE,#e2001a,#ffffff,,0,-1,324
-1190,agf,AGF Aarhus,AGF,DK,#ffd500,#ffffff,:ceres-park-arena,0,1045,1190
+1190,agf,AGF Aarhus,AGF,DK,#ffd500,#ffffff,:ceres-park-arena,0,1052,1190
 1191,arge-piteti,Argeș Pitești,Arge Piteti|Sc Municipal Piteti,RO,#c8102e,#ffffff,:stade-nicolae-dobrin,0,648,1191
 1192,vps,VPS,Vaasan PS,FI,#c8102e,#ffffff,:stade-elisa,0,821,1192
 1193,sadam-tallinn,Sadam Tallinn,,EE,#111111,#ffffff,,0,16,
@@ -1198,7 +1198,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1196,bylis,Bylis Ballsh,Bylis,AL,#f58113,#ffffff,:adush-muca-stadium,0,507,1196
 1197,bray-wanderers,Bray Wanderers,,IE,#0a7d3c,#ffffff,:carlisle-grounds,0,637,1197
 1198,if-leiftur,Leiftur Olafsjordur,,IS,#0a4ea2,#ffffff,,0,-1,
-1199,lokomotiv-tbilisi,Lokomotivi Tbilisi,Lokomotiv Tbilisi,GE,#111111,#ffffff,:stade-mikheil-meskhi,0,657,1199
+1199,lokomotiv-tbilisi,Lokomotivi Tbilisi,Lokomotiv Tbilisi,GE,#111111,#ffffff,:stade-mikheil-meskhi,0,658,1199
 1200,fk-krivbas,Kryvbas Kryvyi Rih,FK Krivbas|Kryvbas KR,UA,#0a4ea2,#ffffff,:hirnyk-stadium-kryvyi-rih,0,764,1200
 1201,tulevik-viljandi,Viljandi JK Tulevik,Tulevik Viljandi,EE,#4b2e83,#ffffff,:viljandi-linnastaadion,0,606,1201
 1202,mke-ankaraguecue,MKE Ankaragücü,,TR,#7a1b2d,#ffffff,,0,-1,639
@@ -1274,13 +1274,13 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1272,nk-epce,Žepče,Nk Epce,BA,#0a7d3c,#ffffff,:gradski-stadion-ba,0,190,
 1273,partizan-minsk,Partizan Minsk,,BY,#111111,#ffffff,:traktor-stadium,0,211,
 1274,carmarthen-town,Carmarthen Town,,WA,#111111,#ffffff,,0,-1,3743
-1275,union-titus-petange,Union Titus Pétange,Union Titus Petange,LU,#0a4ea2,#ffffff,:stade-municipal-petange,0,459,1275
+1275,union-titus-petange,Union Titus Pétange,Union Titus Petange,LU,#0a4ea2,#ffffff,:stade-municipal-petange,0,460,1275
 1276,keflavik-if,Keflavík,Keflavik If,IS,#7a1b2d,#ffffff,:keflavikurvollur,0,560,1276
 1277,nk-inter-zapresic,Inter Zaprešić,Nk Inter Zapresic,HR,#6cace4,#ffffff,:stade-src-zapresic,0,597,1277
 1278,ashdod,Ashdod,,IL,#0a4ea2,#ffffff,:stade-yud-alef,0,891,1278
 1279,krylya-sovetov,Krylia Sovetov Samara,Krylya Sovetov,RU,#111111,#ffffff,:stade-de-samara,0,957,1279
 1280,fc-sopron,Sopron,FC Sopron,HU,#4b2e83,#ffffff,:kaposztas-street-stadium,0,264,
-1281,tromso,Tromsø,Tromsø IL,NO,#0a7d3c,#ffffff,:romssa-arena,0,919,1281
+1281,tromso,Tromsø,Tromsø IL,NO,#0a7d3c,#ffffff,:romssa-arena,0,925,1281
 1282,ksv-roeselare,Roeselare,,BE,#f58113,#ffffff,,0,-1,473
 1283,ameri-tbilisi,Ameri Tbilisi,,GE,#6cace4,#ffffff,,0,88,
 1284,skala-if,Skála ÍF,Skala If,FO,#111111,#ffffff,:skala-stadium,0,382,1284
@@ -1305,7 +1305,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1303,maccabi-netanya,Maccabi Netanya,,IL,#0a7d3c,#ffffff,:stade-de-netanya,0,863,1303
 1304,ac-bellinzona,AC Bellinzona,,CH,#ffd500,#ffffff,:stadio-comunale,0,142,1304
 1305,rfsolimps-riga,JFK Olimps,Rfsolimps Riga,LV,#0a4ea2,#ffffff,:stade-daugava,0,179,
-1306,fc-honka,Honka,FC Honka,FI,#ffd500,#ffffff,:tapiolan-urheilupuisto,0,461,1306
+1306,fc-honka,Honka,FC Honka,FI,#ffd500,#ffffff,:tapiolan-urheilupuisto,0,462,1306
 1307,juvenes-dogana,A.C. Juvenes/Dogana,Juvenes / Dogana,SM,#ffd500,#ffffff,:stadio-olimpico-serravalle,0,581,1307
 1308,azal-pfk-baku,Shuvalan (AZAL),AZAL PFK Baku,AZ,#0a7d3c,#ffffff,:azal-arena,0,366,
 1309,fk-vetra,Vėtra,FK Vetra,LT,#7a1b2d,#ffffff,:stade-lff,0,277,1309
@@ -1325,13 +1325,13 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1323,naftan,Naftan Novopolotsk,Naftan,BY,#7a1b2d,#ffffff,:atlant-stadium,0,720,1323
 1324,ks-flamurtari-vlore,Flamurtari Vlorë,KS Flamurtari Vlore,AL,#c8102e,#111111,:flamurtari-stadium,0,685,1324
 1325,fk-sevojno,Sevojno,FK Sevojno,RS,#ffd500,#ffffff,:stadion-kraj-valjaonice,0,124,
-1326,petrovac,Petrovac,,ME,#7a1b2d,#ffffff,:stadion-mitar-mico-golis,0,658,1326
+1326,petrovac,Petrovac,,ME,#7a1b2d,#ffffff,:stadion-mitar-mico-golis,0,660,1326
 1327,fc-iskra-stali-ribnita,Iskra-Stal,FC Iskra Stali Ribnita,MD,#0a7d3c,#ffffff,:stade-oranesc,0,240,
 1328,slavija-istocno-sarajevo,Slavija Istočno Sarajevo,Slavija Istocno Sarajevo,BA,#6cace4,#ffffff,:city-stadium-src-slavija,0,398,
 1329,gandzasar-fc,Gandzasar-Kapan,Gandzasar FC,AM,#4b2e83,#ffffff,:stade-gandzasar,0,457,1329
 1330,apop-kinyras,APOP Kinyras,Apop Kinyras,CY,#ffd500,#ffffff,:peyia-municipal-stadium 20070101:stade-pafiako,0,150,
 1331,fk-amkar-perm,Amkar Perm,FK Amkar Perm,RU,#6cace4,#ffffff,:zvezda,0,438,1331
-1332,laci,Laçi,,AL,#111111,#ffffff,:laci-stadium,0,701,1332
+1332,laci,Laçi,,AL,#111111,#ffffff,:laci-stadium,0,702,1332
 1333,dnepr-mogilev,Dnepr Mogilev,Dnyapro,BY,#c8102e,#ffffff,:spartak-stadium-voblast-de-mahiliow,0,800,1333
 1334,torpedo-belaz,Torpedo-BelAZ Zhodino,Torpedo BelAZ,BY,#f58113,#ffffff,:stade-torpedo,0,737,1334
 1335,fc-zaria,Zaria Bălți,FC Zaria,MD,#111111,#ffffff,,0,637,
@@ -1341,8 +1341,8 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1339,metalurg-skopje,Metalurg Skopje,Metalurg SKopje,MK,#111111,#ffffff,:avtokomanda-stadium,0,269,
 1340,fc-nitra,Nitra,FC Nitra,SK,#0a4ea2,#ffffff,:stadion-pod-zoborom,0,467,1340
 1341,sibenik,Šibenik,,HR,#c8102e,#ffffff,:stade-subicevac,0,658,1341
-1342,gefle-if,Gefle,Gefle If,SE,#7a1b2d,#ffffff,:stromvallen,0,362,1342
-1343,fk-tauras-taurage,Tauras Tauragė,FK Tauras Taurage,LT,#7a1b2d,#ffffff,:vytautas-stadium,0,265,1343
+1342,gefle-if,Gefle,Gefle If,SE,#7a1b2d,#ffffff,:stromvallen,0,364,1342
+1343,fk-tauras-taurage,Tauras Tauragė,FK Tauras Taurage,LT,#7a1b2d,#ffffff,:vytautas-stadium,0,267,1343
 1344,fk-teteks,Teteks,FK Teteks,MK,#4b2e83,#ffffff,:gradski-stadion-tetovo,0,164,
 1345,jk-kalev-sillamae,Sillamäe Kalev,JK Kalev Sillamae,EE,#0a7d3c,#ffffff,:sillamae-kalevi-stadium,0,368,
 1346,spartak-subotica,Spartak Subotica,,RS,#0a7d3c,#ffffff,:gradski-stadion-subotica,0,591,1346
@@ -1357,7 +1357,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1355,banga,Banga Gargždai,Banga,LT,#0a4ea2,#ffffff,:gargzdai-stadium,0,635,1355
 1356,fk-rad-beograd,Rad Belgrade,FK Rad Beograd,RS,#6cace4,#ffffff,:stade-roi-pierre-ier,0,437,1356
 1357,neath-fc,Neath,,WA,#4b2e83,#ffffff,,0,-1,
-1358,paks,Paks,Paksi SE,HU,#6cace4,#ffffff,:fehervari-uti-stadion,0,685,1358
+1358,paks,Paks,Paksi SE,HU,#6cace4,#ffffff,:fehervari-uti-stadion,0,687,1358
 1359,itrottarfelag-fuglafjardhar,ÍF Fuglafjørður,Itrottarfelag Fuglafjardhar,FO,#7a1b2d,#ffffff,:fuglafjordur-stadium,0,519,1359
 1360,ask-olympiakos,Olympiakos Volos,,GR,#0a4ea2,#ffffff,,0,-1,742
 1361,gaz-metan-medias,Gaz Metan Mediaș,Gaz Metan Medias,RO,#0a7d3c,#ffffff,:stadionul-gaz-metan,0,508,1361
@@ -1380,7 +1380,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1378,airbus-uk,Airbus UK Broughton,,WA,#0a7d3c,#ffffff,,0,-1,3752
 1379,prestatyn-town,Prestatyn Town,,WA,#f58113,#ffffff,,0,-1,3756
 1380,pandurii-targu-jiu,Pandurii Târgu Jiu,Pandurii Targu Jiu,RO,#0a4ea2,#ffffff,:stadionul-tudor-vladimirescu,0,426,1380
-1381,lokomotiva-zagreb,Lokomotiva Zagreb,,HR,#0a4ea2,#ffffff,:stade-maksimir,0,642,1381
+1381,lokomotiva-zagreb,Lokomotiva Zagreb,,HR,#0a4ea2,#ffffff,:stade-maksimir,0,643,1381
 1382,petrolul-ploiesti,Petrolul Ploiești,Petrolul Ploiesti|Petrolul 52,RO,#ffd500,#ffffff,:stade-ilie-oana,0,704,1382
 1383,il-hoedd,Hødd,Il Hoedd,NO,#4b2e83,#ffffff,:hoddvoll-stadion,0,28,1383
 1384,kuban-krasnodar,Kuban Krasnodar,,RU,#f58113,#ffffff,:stade-kouban,0,266,
@@ -1402,9 +1402,9 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1400,ermis-fc-aradippou,Ermis Aradippou,Ermis FC Aradippou,CY,#ffd500,#ffffff,:aradippou-municipal-stadium 20090101:stade-dhasaki-achnas 20100101:stade-ammochostos 20120101:stade-antonis-papadopoulos 20170101:stade-gsz 20180101:stade-ammochostos,0,366,1400
 1401,balzan,Balzan,,MT,#f58113,#ffffff,:ta-qali-stadium,0,442,1401
 1402,olimpik-sarajevo,Olimpik Sarajevo,,BA,#6cace4,#ffffff,:otoka-stadium,0,349,1402
-1403,riteriai,Riteriai,,LT,#6cace4,#ffffff,:stade-lff,0,407,1403
+1403,riteriai,Riteriai,,LT,#6cace4,#ffffff,:stade-lff,0,408,1403
 1404,fc-saxan,Saxan,FC Saxan,MD,#0a4ea2,#ffffff,:ceadir-lunga-stadium,0,108,1404
-1405,botosani,Botoșani,,RO,#0a7d3c,#ffffff,:stade-municipal-de-botosani,0,538,1405
+1405,botosani,Botoșani,,RO,#0a7d3c,#ffffff,:stade-municipal-de-botosani,0,539,1405
 1406,spartaki-tskhinvali,Tskhinvali,Spartaki Tskhinvali,GE,#c8102e,#ffffff,:stade-mikheil-meskhi,0,282,1406
 1407,uc-dublin,UCD Dublin,Uc Dublin,IE,#ffd500,#ffffff,:ucd-bowl,0,734,1407
 1408,inverness-caledonian-thistle-fc,Inverness CT,,SC,#0a4ea2,#ffffff,,0,-1,401
@@ -1415,7 +1415,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1413,sloboda-tuzla,Sloboda Tuzla,,BA,#0a4ea2,#ffffff,:stade-de-tusanj,0,730,1413
 1414,llandudno-fc,Llandudno,,WA,#111111,#ffffff,,0,-1,3757
 1415,radnik-bijeljina,Radnik Bijeljina,,BA,#111111,#ffffff,:bijeljina-city-stadium,0,504,1415
-1416,cracovia,Cracovia,,PL,#ffd500,#ffffff,:stade-jozef-pilsudski,0,732,1416
+1416,cracovia,Cracovia,,PL,#ffd500,#ffffff,:stade-jozef-pilsudski,0,733,1416
 1417,sonderjyske,Sønderjyske,SønderjyskE,DK,#f58113,#ffffff,:sydbank-park,0,625,1417
 1418,politehnica-iasi,Politehnica Iași,,RO,#111111,#ffffff,:stadionul-emil-alexandrescu,0,613,1418
 1419,fc-dunav-ruse,Dunav Ruse,FC Dunav Ruse,BG,#f58113,#ffffff,:gradski-stadium,0,158,1419
@@ -1426,9 +1426,9 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1424,arka-gdynia,Arka Gdynia,,PL,#7a1b2d,#ffffff,:stade-municipal-de-gdynia,0,334,1424
 1425,fc-fastav-zlin,Zlín,FC Fastav Zlin,CZ,#7a1b2d,#ffffff,:letna-stadion,0,679,1425
 1426,gzira-united,Gżira United,Gzira United,MT,#4b2e83,#ffffff,:ta-qali-stadium,0,295,1426
-1427,ue-engordany,UE Engordany,Ue Engordany,AD,#0a4ea2,#ffffff,:estadi-comunal-aixovall,0,348,
+1427,ue-engordany,UE Engordany,Ue Engordany,AD,#0a4ea2,#ffffff,:estadi-comunal-aixovall,0,349,
 1428,luftetari-gjirokaster,Luftëtari Gjirokastër,Luftetari Gjirokaster,AL,#0a7d3c,#ffffff,:subi-bakiri-stadium,0,291,
-1429,ilves,Ilves,Ilves Tampere,FI,#6cace4,#ffffff,:tammelan-stadion,0,454,1429
+1429,ilves,Ilves,Ilves Tampere,FI,#6cace4,#ffffff,:tammelan-stadion,0,461,1429
 1430,fc-stumbras,Stumbras,FC Stumbras,LT,#6cace4,#ffffff,:s-dariaus-ir-s-gireno-stadionas,0,160,
 1431,sarpsborg-08,Sarpsborg 08,,NO,#7a1b2d,#ffffff,:sarpsborg-stadion,0,479,1431
 1432,radnicki-nis,Radnički Niš,,RS,#4b2e83,#ffffff,:gradski-stadion-cair,0,503,1432
@@ -1441,7 +1441,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1439,lechia-gdansk,Lechia Gdańsk,,PL,#4b2e83,#ffffff,:stadion-energa-gdansk,0,649,1439
 1440,arsenal-tula,Arsenal Tula,,RU,#111111,#ffffff,:arsenal-stadium,0,216,1440
 1441,kaisar-kyzylorda,Kaisar,Kaisar Kyzylorda,KZ,#7a1b2d,#ffffff,:gany-muratbayev-stadium,0,665,1441
-1442,fc-sfintul-gheorghe,Sfîntul Gheorghe,FC Sfintul Gheorghe,MD,#4b2e83,#ffffff,:stade-suruceni,0,272,
+1442,fc-sfintul-gheorghe,Sfîntul Gheorghe,FC Sfintul Gheorghe,MD,#4b2e83,#ffffff,:stade-suruceni,0,273,
 1443,hartberg,TSV Hartberg,Hartberg,AT,#0a4ea2,#ffffff,:profertil-arena-hartberg,0,285,1443
 1444,kolos-kovalivka,Kolos Kovalivka,,UA,#4b2e83,#ffffff,:kolos-stadium,0,229,1444
 1445,fc-desna-chernihiv,Desna Chernihiv,FC Desna Chernihiv,UA,#c8102e,#ffffff,:stade-de-tchernihiv,0,109,
@@ -1450,24 +1450,24 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1448,mosta-fc,Mosta,Mosta FC,MT,#0a4ea2,#ffffff,:mosta-ground,0,484,1448
 1449,mons-calpe,Mons Calpe,,GI,#0a7d3c,#ffffff,:victoria-stadium,0,231,
 1450,mladost-ljekopolje,Mladost Lješkopolje,Mladost Ljekopolje,ME,#111111,#ffffff,:stari-ribnjak-stadium,0,105,
-1451,paide,Paide Linnameeskond,Paide,EE,#0a7d3c,#ffffff,:paide-linnastaadion,0,641,1451
-1452,velez,Velež Mostar,Velež,BA,#4b2e83,#ffffff,:stade-ro-eni,0,680,1452
-1453,sumqayit,Sumgayit,Sumqayıt|Sumgayıt FK,AZ,#4b2e83,#ffffff,:mehdi-huseynzade-stadium,0,499,1453
+1451,paide,Paide Linnameeskond,Paide,EE,#0a7d3c,#ffffff,:paide-linnastaadion,0,648,1451
+1452,velez,Velež Mostar,Velež,BA,#4b2e83,#ffffff,:stade-ro-eni,0,684,1452
+1453,sumqayit,Sumgayit,Sumqayıt|Sumgayıt FK,AZ,#4b2e83,#ffffff,:mehdi-huseynzade-stadium,0,500,1453
 1454,dinamo-st-petersburg,Dynamo Saint Petersburg,Dinamo St Petersburg,RU,#0a7d3c,#ffffff,:stade-dinamo-spb,0,186,
 1455,sepsi,Sepsi OSK,Sepsi,RO,#0a7d3c,#ffffff,:stadionul-municipal-sfantu-gheorghe,0,356,1455
 1456,magpies,Magpies,FCB Magpies,GI,#0a4ea2,#ffffff,:victoria-stadium,0,158,
-1457,iskra-danilovgrad,Iskra Danilovgrad,,ME,#c8102e,#ffffff,:braca-velasevic-stadium,0,279,1457
-1458,gjilani,Gjilani,,XK,#c8102e,#ffffff,:city-stadium-xk,0,385,1458
+1457,iskra-danilovgrad,Iskra Danilovgrad,,ME,#c8102e,#ffffff,:braca-velasevic-stadium,0,281,1457
+1458,gjilani,Gjilani,,XK,#c8102e,#ffffff,:city-stadium-xk,0,387,1458
 1459,sloga,Sloga,,BA,#0a7d3c,#ffffff,,0,191,
 1460,kyzyl-zhar,Kyzylzhar,Kyzyl-Zhar,KZ,#0a7d3c,#ffffff,:karasay-stadium,0,552,1460
 1461,varda-se,Kisvárda,Varda Se,HU,#c8102e,#ffffff,:varkerti-stadion,0,267,1461
 1462,arsenal-tivat,Arsenal Tivat,,ME,#0a7d3c,#ffffff,:stadion-u-parku,0,118,
-1463,dukagjini,Dukagjini,,XK,#f58113,#ffffff,,0,217,
+1463,dukagjini,Dukagjini,,XK,#f58113,#ffffff,,0,219,
 1464,ka,KA Akureyri,KA,IS,#0a4ea2,#ffffff,:akureyrarvollur,0,292,1464
 1465,bohemians-1905,Bohemians 1905,,CZ,#f58113,#ffffff,:stade-dolicek,0,787,1465
 1466,isloch,Isloch Minsk Raion,Isloch|FK Isloch Minsk,BY,#4b2e83,#ffffff,:city-stadium-maladzietchna 20170101:fc-minsk-stadium,0,313,1466
 1467,transinvest-vilnius,Transinvest,Transinvest Vilnius|FK TransINVEST,LT,#0a7d3c,#ffffff,:fk-transinvest-stadium,0,57,1467
-1468,polissya,Polissya Zhytomyr,Polissya,UA,#ffd500,#ffffff,:central-stadium,0,126,1468
+1468,polissya,Polissya Zhytomyr,Polissya,UA,#ffd500,#ffffff,:central-stadium,0,128,1468
 1469,radnicki-kragujevac,Radnički Kragujevac,FK Radnički 1923,RS,#ffd500,#ffffff,:cika-daca-stadium,0,311,1469
 1470,araz-naxcivan,Araz Nakhitchevan,Araz Naxçıvan|Araz-Naxçıvan PFK,AZ,#ffd500,#ffffff,:nakhchivan-city-stadium,0,109,1470
 1471,,,,GE,#ffd500,#ffffff,,0,-1,
@@ -1500,7 +1500,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 1498,msk-rimavska-sobota,MŠK Rimavská Sobota,MSk Rimavska Sobota,SK,#111111,#ffffff,:na-zahradkach-stadium,0,54,
 1499,omagh-town-fc,Omagh Town,Omagh Town FC,NI,#4b2e83,#ffffff,,0,276,
 1500,cs-hobscheid,Hobscheid,CS Hobscheid,LU,#7a1b2d,#ffffff,,0,56,
-1501,hradec-kralove,Hradec Králové,,CZ,#111111,#ffffff,:vsesportovni-stadion 20170101:mestsky-stadion 20230805:vsesportovni-stadion,0,629,1501
+1501,hradec-kralove,Hradec Králové,,CZ,#111111,#ffffff,:vsesportovni-stadion 20170101:mestsky-stadion 20230805:vsesportovni-stadion,0,635,1501
 1502,suduroy,Suðuroy,Suduroy,FO,#0a4ea2,#ffffff,:vesturi-a-ei-inum-stadium,0,160,1502
 1503,baki-fahlasi,Baki Fahlasi,,AZ,#6cace4,#ffffff,,0,2,
 1504,impuls-dilijan,Impuls FC Dilijan,Impuls Dilijan,AM,#c8102e,#ffffff,:dilijan-city-stadium,0,100,
@@ -3068,7 +3068,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3066,ruh-brest,Rukh Brest,Ruh Brest,BY,#6cace4,#ffffff,:regional-sport-complex-brestsky,0,60,
 3067,sputnik,Sputnik,,BY,#c8102e,#ffffff,:central-stadium-retchytsa,0,30,
 3068,arsenal-fc,Arsenal Dzerzhinsk,Arsenal FC,BY,#f58113,#ffffff,:stade-gorodskoi,0,106,3068
-3069,ml-vitebsk,ML Vitebsk,,BY,#7a1b2d,#ffffff,,0,46,3069
+3069,ml-vitebsk,ML Vitebsk,,BY,#7a1b2d,#ffffff,,0,52,3069
 3070,alki-larnaca,Alki Larnaca,,CY,#c8102e,#ffffff,:stade-ammochostos 20090101:stade-antonis-papadopoulos 20110101:stade-gsz,0,368,3070
 3071,nea-salamis,Nea Salamis Famagusta,Nea Salamis|Nea Salamina,CY,#0a4ea2,#ffffff,:stade-ammochostos 20040101:stade-antonis-papadopoulos 20050101:stade-ammochostos,0,771,3071
 3072,apep-pitsilia,APEP,Apep Pitsilia,CY,#f58113,#ffffff,:en-thoi-stadium 20060101:kyperounda-community-stadium,0,110,
@@ -3273,7 +3273,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3271,-hu3271,,,HU,#ffd500,#ffffff,,0,-1,
 3272,galway-united,Galway United,,IE,#c8102e,#ffffff,:terryland-park,0,604,3272
 3273,monaghan-united,Monaghan United,,IE,#ffd500,#ffffff,:kingspan-century-park,0,94,
-3274,derry-city-ie3274,Derry City,,IE,#f58113,#ffffff,:brandywell-stadium,0,1152,3274
+3274,derry-city-ie3274,Derry City,,IE,#f58113,#ffffff,:brandywell-stadium,0,1157,3274
 3275,cobh-ramblers,Cobh Ramblers,,IE,#0a4ea2,#ffffff,,0,96,3275
 3276,limerick-fc,Limerick,Limerick FC,IE,#0a4ea2,#ffffff,:thomond-park,0,199,
 3277,athlone-town,Athlone Town,,IE,#c8102e,#ffffff,,0,99,3277
@@ -3316,13 +3316,13 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3314,ungmennafelagid-vikingur-olafsvik,Víkingur Ólafsvík,Ungmennafelagid Vikingur Olafsvik,IS,#f58113,#ffffff,,0,66,3314
 3315,leiknir-reykjavik,Leiknir Reykjavík,Leiknir Reykjavik,IS,#ffd500,#ffffff,,0,71,3315
 3316,grotta-seltjarnarnes,Grotta Seltjarnarnes,,IS,#ffd500,#ffffff,,0,18,3316
-3317,vestri,Vestri,,IS,#111111,#ffffff,,0,50,3317
+3317,vestri,Vestri,,IS,#111111,#ffffff,,0,54,3317
 3318,afturelding,Afturelding,,IS,#111111,#ffffff,,0,23,3318
 3319,fk-cska-almaty,CSKA Almaty,FK CSKA Almaty,KZ,#7a1b2d,#ffffff,,0,57,
 3320,fc-ekibastuzets-ekibastuz,Ekibastuzets,FC Ekibastuzets Ekibastuz,KZ,#0a7d3c,#ffffff,:shakhtyor-stadium,0,220,
 3321,fc-taraz,Taraz,FC Taraz,KZ,#4b2e83,#ffffff,:taraz-central-stadium,0,629,3321
 3322,fc-vostok-ust-kamenogorsk,Vostok,FC Vostok Ust Kamenogorsk,KZ,#ffd500,#ffffff,:vostok-stadium,0,398,3322
-3323,yelimai,Yelimai,Yelimay Semey,KZ,#7a1b2d,#ffffff,:stade-spartak-semey,0,244,3323
+3323,yelimai,Yelimai,Yelimay Semey,KZ,#7a1b2d,#ffffff,:stade-spartak-semey,0,246,3323
 3324,zhiger-shymkent,Zhiger Shymkent,,KZ,#c8102e,#ffffff,,0,44,
 3325,tomiris-shymkent,Tomiris Shymkent,,KZ,#0a4ea2,#ffffff,,0,44,
 3326,kaspyi-aktau,Kaspiy Aktau,Kaspyi Aktau,KZ,#c8102e,#ffffff,:jas-qanat-stadium,0,159,3326
@@ -3378,7 +3378,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3376,jeunesse-canach,Jeunesse Canach,,LU,#ffd500,#ffffff,:stade-rue-de-lenningen,0,130,3376
 3377,us-hostert,Hostert,US Hostert,LU,#f58113,#ffffff,,0,241,3377
 3378,union-05-kayl-tetange,Union 05 Kayl Tetange,,LU,#111111,#ffffff,,0,52,
-3379,us-mondorf-les-bains,Mondorf-les-Bains,US Mondorf-les-Bains,LU,#6cace4,#ffffff,,0,297,3379
+3379,us-mondorf-les-bains,Mondorf-les-Bains,US Mondorf-les-Bains,LU,#6cace4,#ffffff,,0,299,3379
 3380,us-esch,Esch,Us Esch,LU,#6cace4,#ffffff,,0,26,
 3381,fc-blue-boys-muhlenbach,Blue Boys Muhlenbach,Fc Blue Boys Muhlenbach,LU,#ffd500,#ffffff,,0,17,
 3382,fc-schifflingen-95,Schifflingen 95,Fc Schifflingen 95,LU,#4b2e83,#ffffff,,0,30,3382
@@ -3440,7 +3440,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3438,fc-academia-utm-chisinau,Academia Chișinău,FC Academia Utm Chisinau,MD,#6cace4,#ffffff,:ghidighici-stadium,0,282,
 3439,fc-costuleni,Costuleni,FC Costuleni,MD,#f58113,#ffffff,:complexul-sportiv-raional,0,138,
 3440,sperana-crihana-veche,Sperana Crihana Veche,,MD,#111111,#ffffff,,0,66,
-3441,dinamo-auto,Dinamo-Auto Tiraspol,Dinamo Auto,MD,#c8102e,#ffffff,:dinamo-auto-stadium,0,278,3441
+3441,dinamo-auto,Dinamo-Auto Tiraspol,Dinamo Auto,MD,#c8102e,#ffffff,:dinamo-auto-stadium,0,279,3441
 3442,cf-ungheni,Ungheni,CF Ungheni,MD,#0a7d3c,#ffffff,,0,30,
 3443,spicul-chicreni,Spicul Chicreni,,MD,#0a4ea2,#ffffff,,0,18,
 3444,codru,Codru,,MD,#0a7d3c,#ffffff,,0,64,
@@ -3497,7 +3497,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3495,pembroke-athleta-fc,Pembroke Athleta,Pembroke Athleta FC,MT,#4b2e83,#ffffff,,0,66,
 3496,saint-andrews-fc,St. Andrews,Saint Andrews FC,MT,#4b2e83,#ffffff,:luxol-stadium,0,118,
 3497,senglea-athletic-fc,Senglea Athletic,Senglea Athletic FC,MT,#ffd500,#ffffff,:ta-qali-stadium,0,95,
-3498,sirens,Sirens,,MT,#0a7d3c,#ffffff,:sirens-stadium,0,122,
+3498,sirens,Sirens,,MT,#0a7d3c,#ffffff,:sirens-stadium,0,123,
 3499,st-lucia-fc,St Lucia,St Lucia FC,MT,#6cace4,#ffffff,,0,122,
 3500,gudja-united-fc,Gudja United,Gudja United FC,MT,#7a1b2d,#ffffff,,0,122,
 3501,zejtun-corinthians,Zejtun Corinthians,,MT,#0a4ea2,#ffffff,,0,23,
@@ -3612,7 +3612,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3610,fk-kolubara-lazarevac,Kolubara Lazarevac,Fk Kolubara Lazarevac,RS,#ffd500,#ffffff,,0,74,3610
 3611,mladost-novi-sad,Mladost Novi Sad,,RS,#f58113,#ffffff,:gat-arena,0,39,
 3612,imt-novi-beograd,IMT Novi Beograd,,RS,#c8102e,#ffffff,,0,113,
-3613,zeleznicar-pancevo,Železničar Pančevo,,RS,#0a7d3c,#ffffff,:sc-mladost,0,115,3613
+3613,zeleznicar-pancevo,Železničar Pančevo,,RS,#0a7d3c,#ffffff,:sc-mladost,0,117,3613
 3614,jedinstvo-ub,Jedinstvo Ub,,RS,#0a7d3c,#ffffff,,0,37,3614
 3615,tekstilac-odzaci,Tekstilac Odžaci,,RS,#f58113,#ffffff,,0,39,3615
 3616,luch-energia,Luch-Energiya Vladivostok,Luch Energia,RU,#ffd500,#ffffff,:dynamo-stadium,0,111,
@@ -3645,11 +3645,11 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3643,umea-fc,Umeå,Umea FC,SE,#f58113,#ffffff,:gammliavallen,0,26,3643
 3644,ljungskile-sk,Ljungskile,Ljungskile SK,SE,#f58113,#ffffff,:skarsjovallen,0,60,3644
 3645,vaesteras-sk,Västerås SK,Vaesteras SK,SE,#4b2e83,#ffffff,:hitachi-energy-arena,0,100,3645
-3646,gais,GAIS,,SE,#f58113,#ffffff,:gamla-ullevi,0,334,3646
+3646,gais,GAIS,,SE,#f58113,#ffffff,:gamla-ullevi,0,336,3646
 3647,gif-sundsvall,GIF Sundsvall,Gif Sundsvall,SE,#4b2e83,#ffffff,:np3-arena,0,402,3647
 3648,enkopings-sk-fk,Enköpings,Enkopings SK FK,SE,#4b2e83,#ffffff,:enavallen,0,26,
 3649,assyriska-foreningen,Assyriska,Assyriska Foreningen,SE,#6cace4,#ffffff,:sodertalje-fotbollsarena,0,28,3649
-3650,mjallby,Mjällby,,SE,#7a1b2d,#ffffff,:strandvallen,0,380,3650
+3650,mjallby,Mjällby,,SE,#7a1b2d,#ffffff,:strandvallen,0,386,3650
 3651,syrianska-fc,Syrianska,Syrianska FC,SE,#0a7d3c,#ffffff,:sodertalje-fotbollsarena,0,90,3651
 3652,falkenbergs-ff,Falkenberg,Falkenbergs Ff,SE,#0a7d3c,#ffffff,:falcon-alkoholfri-arena,0,166,3652
 3653,joenkoepings-soedra-if,Jönköpings Södra,Joenkoepings Soedra If,SE,#ffd500,#ffffff,:stadsparksvallen,0,64,3653
@@ -3677,7 +3677,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3675,nk-zagorje,Zagorje,NK Zagorje,SI,#ffd500,#ffffff,:zagorje-city-stadium,0,32,
 3676,nafta,Nafta Lendava,Nafta,SI,#7a1b2d,#ffffff,:lendava-sports-park,0,326,3676
 3677,nk-ivancna-gorica,Ivančna Gorica,NK Ivancna Gorica,SI,#f58113,#ffffff,:ivancna-gorica-stadium,0,36,
-3678,nk-aluminij,Aluminij,Nk Aluminij,SI,#c8102e,#ffffff,:kidricevo-sports-park,0,360,3678
+3678,nk-aluminij,Aluminij,Nk Aluminij,SI,#c8102e,#ffffff,:kidricevo-sports-park,0,364,3678
 3679,nk-zavrc,Zavrč,NK Zavrc,SI,#7a1b2d,#ffffff,:zavrc-sports-park,0,108,
 3680,radomlje,Radomlje,,SI,#111111,#ffffff,:stadion-domzale,0,286,3680
 3681,nk-krsko,Krško,NK Krsko,SI,#c8102e,#ffffff,:matija-gubec-stadium,0,144,3681
@@ -3727,19 +3727,19 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3725,veres-rivne,Veres Rivne,,UA,#111111,#ffffff,,0,-1,3706
 3726,metalist-1925-kharkiv,Metalist 1925 Kharkiv,,UA,#7a1b2d,#ffffff,:stade-metalist,0,110,3726
 3727,fc-obolon-kyiv,Obolon Kyiv,,UA,#0a4ea2,#ffffff,,0,-1,3717
-3728,lnz-cherkasy,LNZ Cherkasy,,UA,#c8102e,#ffffff,:stade-central-de-tcherkassy,0,118,3728
+3728,lnz-cherkasy,LNZ Cherkasy,,UA,#c8102e,#ffffff,:stade-central-de-tcherkassy,0,120,3728
 3729,livyi-bereh,Livyi Bereh,,UA,#c8102e,#ffffff,,0,65,3729
 3730,-ua3730,,,UA,#ffd500,#ffffff,,0,-1,
 3731,caersws-fc-wa3731,Caersws,Caersws FC,WA,#ffd500,#ffffff,,0,384,3731
 3732,bangor-city-wa3732,Bangor City,,WA,#0a7d3c,#ffffff,:nantporth,0,667,3732
 3733,rhyl-fc-wa3733,Rhyl,Rhyl FC,WA,#ffd500,#ffffff,:belle-vue-rhyl,0,526,3733
-3734,connah-s-quay-wa3734,Connah's Quay,Connah's Quay Nomads,WA,#ffd500,#ffffff,:deeside-stadium,0,868,3734
+3734,connah-s-quay-wa3734,Connah's Quay,Connah's Quay Nomads,WA,#ffd500,#ffffff,:deeside-stadium,0,871,3734
 3735,rhayader-town,Rhayader Town,,WA,#7a1b2d,#ffffff,,0,128,
 3736,newtown-wa3736,Newtown,,WA,#0a7d3c,#ffffff,:latham-park,0,878,3736
 3737,aberystwyth-town-wa3737,Aberystwyth Town,,WA,#6cace4,#ffffff,:park-avenue,0,865,3737
 3738,afan-lido-fc-wa3738,Afan Lido,Afan Lido FC,WA,#6cace4,#ffffff,:lido-ground,0,322,3738
 3739,cwmbran-town-wa3739,Cwmbrân Town,Cwmbran Town,WA,#f58113,#ffffff,:cwmbran-stadium,0,296,3739
-3740,barry-town-united-wa3740,Barry Town,Barry Town United,WA,#7a1b2d,#ffffff,:jenner-park-stadium,0,488,3740
+3740,barry-town-united-wa3740,Barry Town,Barry Town United,WA,#7a1b2d,#ffffff,:jenner-park-stadium,0,489,3740
 3741,holywell-town-fc,Holywell Town,Holywell Town FC,WA,#f58113,#ffffff,,0,55,3741
 3742,llansantffraid-wa3742,The New Saints,,WA,#f58113,#ffffff,,0,-1,807
 3743,carmarthen-town-wa3743,Carmarthen Town,,WA,#111111,#ffffff,:richmond-park-carmarthen,0,707,3743
@@ -3757,7 +3757,7 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 3755,llangefni-town-fc,Llangefni Town,Llangefni Town FC,WA,#111111,#ffffff,,0,32,
 3756,prestatyn-town-wa3756,Prestatyn Town,,WA,#f58113,#ffffff,:bastion-road,0,259,3756
 3757,llandudno-fc-wa3757,Llandudno,Llandudno FC,WA,#111111,#ffffff,:maesdu-park,0,153,3757
-3758,llanelli-afc,Llanelli,Llanelli Afc,WA,#0a7d3c,#ffffff,:stebonheath-park,0,128,3758
+3758,llanelli-afc,Llanelli,Llanelli Afc,WA,#0a7d3c,#ffffff,:stebonheath-park,0,140,3758
 3759,flint-town-united,Flint Town United,,WA,#ffd500,#ffffff,:cae-y-castell,0,183,3759
 3760,pontypridd-town-afc,Pontypridd United,Pontypridd Town Afc,WA,#7a1b2d,#ffffff,:cardiff-international-sports-stadium,0,64,3760
 3761,colwyn-bay-fc,Colwyn Bay,Colwyn Bay Fc,WA,#6cace4,#ffffff,,0,63,3761
@@ -4113,3 +4113,4 @@ n,id,name,aliases,country,c1,c2,venues,national,games,ecusson
 4111,audace-cerignola,Audace Cerignola,,IT,#6cace4,#ffffff,,0,2,4111
 4112,union-brescia,Union Brescia,,IT,#6cace4,#ffffff,,0,1,4112
 4113,stade-poitevin-fc,Stade Poitevin,Poitiers|Stade Poitevin FC,FR,#0a4ea2,#ffffff,,0,6,
+4114,fc-atert-bissen,Atert Bissen,FC Atert Bissen|Bissen,LU,#d2122e,#ffffff,,0,4,

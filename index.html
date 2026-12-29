@@ -580,11 +580,18 @@ function parse(q){let t=strip(q),D={};
  t=t.replace(/\b(19[89]\d|20[0-4]\d)\b/,(_,y)=>{D.y=y;return ' '});
  t=t.replace(/\b(\d{1,2})\s*-\s*(\d{1,2})\b/,(_,a,b)=>{D.r=[a+'-'+b,b+'-'+a];return ' '});
  let W=norm(t).split(' ').filter(w=>w&&!SW.includes(w));
+ W=W.filter(w=>{if(/^(barrages?|qualifs?|qualifications?|preliminaires?)$/.test(w)){D.b=1;return false}return true});if(D.b)W=W.filter(w=>!/^(tours?|europe|europeens?|coupe)$/.test(w));
  W=W.filter((w,i)=>{if(MOIS[w]&&(D.y||W.length>1)){D.m=String(MOIS[w]).padStart(2,'0');return false}return true});
  if(D.m)W=W.filter(w=>{if(/^\d{1,2}$/.test(w)){D.j=w.padStart(2,'0');return false}return true});
  const X=[];for(let i=0;i<W.length;){let hit=null;for(let n=Math.min(5,W.length-i);n>0&&!hit;n--){const k=W.slice(i,i+n).join(' '),t=byName[k],v=VN[k];if(CN[k])hit={c:CN[k]};else if(v&&(n>1||!t))hit={v};else if(t)hit={t:t.n};if(hit)i+=n}if(hit)X.push(hit);else{const w=W[i++];const ex=T.some(t=>t.words.includes(w));X.push({set:new Set(T.filter(t=>t.words.some(k=>w.length<=3&&ex?k===w:k.startsWith(w))).map(t=>t.n)),vs:new Set(Object.values(V).filter(v=>v.w.some(k=>k.startsWith(w))).map(v=>v.id)),cs:new Set(Object.keys(COMP).filter(c=>norm(COMP[c]+(c==='el'?' uefa':'')).split(' ').some(k=>k.startsWith(w))))})}}
  return{D,X}}
 const vOf=m=>{if(m.v)return V[m.v]||null;const t=T[m.h];if(t.nat)return null;return venueAt(t,m.d)||[...mine.values()].find(x=>x.hi===t.id&&x.v)?.v||null};
+/* Tour preliminaire ou barrage europeen, d'apres la date (B : barrages, Q : qualifications) */
+const TOP5=['FR','DE','ES','IT','EN'];
+function tourE(m){const c=m.c;if(c!=='cl'&&c!=='el'&&c!=='ecl')return '';const y=+m.d.slice(0,4),j=m.d.slice(4);
+ if(j>='0201'&&j<='0229')return y>=(c==='cl'?2025:2022)?'B':'';
+ if(y===2020){if(j<(c==='cl'?'0808':'0818')||j>'1003'||j<'0901'&&(TOP5.includes(T[m.h].cc)||TOP5.includes(T[m.a].cc)))return '';return j>=(c==='cl'?'0922':'0930')?'B':'Q'}
+ if(j<'0615'||j>'0831')return '';return y>=2009&&j>=(y===2023?'0818':y===2017?'0815':'0816')?'B':'Q'}
 const midOf=m=>m.d+'-'+T[m.h].id+'-'+T[m.a].id;
 let res=[],sT=0,sel=null,grp='fr.1';
 const seaOf=d=>+d.slice(4,6)>=7?+d.slice(0,4):+d.slice(0,4)-1;
@@ -610,12 +617,12 @@ function search(){
  const {D,X}=parse(q);if(dt)D.d=dt;{const N=[];for(const x of X){if(x.t!=null)N.push(F3[T[x.t].cc]);else if(x.c)N.push(...x.c.filter(c=>Object.values(F3).includes(c)));else if(x.v)N.push(F3[V[x.v].p]);else{for(const n of x.set)if(T[n].g>0)N.push(F3[T[n].cc]);for(const v of x.vs)N.push(F3[V[v].p]);for(const c of x.cs)if(Object.values(F3).includes(c))N.push(c)}}if(!X.length&&(D.d||D.j&&D.m&&D.y))N.push(...Object.values(F3));pays(N)}const ts=X.filter(x=>x.t!=null),one=ts.length===1&&X.length===1;$('side').hidden=!one;
  const k=norm(q.replace(/\d[\d\/.\-]*/g,' ')),K=k.length>1?T.filter(t=>t.keys.some(w=>w===k||w.startsWith(k)||(k.length>3&&w.includes(' '+k)))).sort((a,b)=>b.keys.includes(k)-a.keys.includes(k)||b.g-a.g).slice(0,6):[];
  if(K.length)drawRes.top=`<div class="chips" style="margin-top:12px">${K.map(t=>`<button data-club="${t.n}" style="display:flex;align-items:center;gap:8px;padding-left:10px">${ecu(t.id,t.name)}${esc(t.name)}${F3[t.cc]&&!t.nat?` <span class="mut small">${esc(PAYS[t.cc]||'')}</span>`:''}</button>`).join('')}</div>`;
- res=DATA.filter(m=>{if(D.d&&m.d!==D.d||D.y&&m.d.slice(0,4)!==D.y||D.m&&m.d.slice(4,6)!==D.m||D.j&&m.d.slice(6)!==D.j||D.s&&seaOf(m.d)!==D.s||D.r&&!D.r.includes(m.s))return false;
+ res=DATA.filter(m=>{if(D.d&&m.d!==D.d||D.y&&m.d.slice(0,4)!==D.y||D.m&&m.d.slice(4,6)!==D.m||D.j&&m.d.slice(6)!==D.j||D.s&&seaOf(m.d)!==D.s||D.r&&!D.r.includes(m.s)||D.b&&!tourE(m))return false;
   if(one&&side&&m[side]!==ts[0].t)return false;let vid;
   for(const x of X){if(x.t!=null){if(m.h!==x.t&&m.a!==x.t)return false}else if(x.c){if(!x.c.includes(m.c))return false}else if(x.v){if((vid??=vOf(m)?.id||'')!==x.v)return false}else if(!(x.set.has(m.h)||x.set.has(m.a)||x.cs.has(m.c))){if(!x.vs.size)return false;vid??=vOf(m)?.id||'';if(!x.vs.has(vid))return false}}return true});
  drawRes()}
 function drawRes(){const R=$('res');
- R.innerHTML=(drawRes.top||'')+(res.length||!full||attend?`<p class="mut small" style="margin-top:10px">${pl(res.length,'match trouvé','matchs trouvés')}</p>`:'<p style="margin-top:16px;font-weight:700">Aucun match trouvé.</p>')+(full&&!attend?'':'<p class="mut small">Autres championnats en cours de chargement…</p>')+res.slice(0,shown).map((m,i)=>{const v=vOf(m),k=mine.has(midOf(m));return `<div class="r"><button data-r="${i}"><span class="d">${esc(fmt(m.d))}, ${esc(compName(m.c,m.d))}</span><br><span class="eq">${[m.h,m.a].map((n,j)=>`<span>${ecu(T[n].id,T[n].name)}<b>${esc(T[n].name)}</b><em>${m.s?esc(m.s.split('-')[j]):'–'}</em></span>`).join('')}</span><span class="d">${m.p?(m.p==='tab'?'Tirs au but. ':`${esc(m.p)} aux tirs au but. `):''}${v?esc(v.n+', '+v.c):'Stade à préciser'}${m.s?'':'. Score à saisir, date à vérifier'}</span></button><button class="plus ${k?'in':''}" data-q="${i}" aria-label="${k?'Déjà dans ton carnet':'Ajouter ce match'}">${k?OK:PLUS}</button></div>`}).join('')+(res.length>shown?'<p style="margin-top:16px"><button class="btn alt" id="more">Afficher plus</button></p>':'')+man}
+ R.innerHTML=(drawRes.top||'')+(res.length||!full||attend?`<p class="mut small" style="margin-top:10px">${pl(res.length,'match trouvé','matchs trouvés')}</p>`:'<p style="margin-top:16px;font-weight:700">Aucun match trouvé.</p>')+(full&&!attend?'':'<p class="mut small">Autres championnats en cours de chargement…</p>')+res.slice(0,shown).map((m,i)=>{const v=vOf(m),k=mine.has(midOf(m));return `<div class="r"><button data-r="${i}"><span class="d">${esc(fmt(m.d))}, ${esc(compName(m.c,m.d))}${({B:', barrage',Q:', qualifications'})[tourE(m)]||''}</span><br><span class="eq">${[m.h,m.a].map((n,j)=>`<span>${ecu(T[n].id,T[n].name)}<b>${esc(T[n].name)}</b><em>${m.s?esc(m.s.split('-')[j]):'–'}</em></span>`).join('')}</span><span class="d">${m.p?(m.p==='tab'?'Tirs au but. ':`${esc(m.p)} aux tirs au but. `):''}${v?esc(v.n+', '+v.c):'Stade à préciser'}${m.s?'':'. Score à saisir, date à vérifier'}</span></button><button class="plus ${k?'in':''}" data-q="${i}" aria-label="${k?'Déjà dans ton carnet':'Ajouter ce match'}">${k?OK:PLUS}</button></div>`}).join('')+(res.length>shown?'<p style="margin-top:16px"><button class="btn alt" id="more">Afficher plus</button></p>':'')+man}
 const toDoc=m=>{const [a,b]=m.s?m.s.split('-').map(Number):[null,null],v=vOf(m),h=T[m.h],w=T[m.a];return{d:m.d,h:h.name,a:w.name,hi:h.id,ai:w.id,hs:a,as:b,p:m.p,c:m.c,v:v?vDoc(v):null,place:'',avec:'',amb:0,txt:'',media:[],src:m.s?1:2,t:Date.now()}};
 const vDoc=v=>({id:v.id,n:v.n,c:v.c,p:v.p,la:v.la??null,lo:v.lo??null});
 

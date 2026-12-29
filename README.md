@@ -15,6 +15,8 @@ Résultats, noms harmonisés et doublons retirés :
 
 Coupe de la Ligue (`matchs/fr.lc.csv`, `buts/fr.lc-*`) : Wikipédia en français et en anglais, CC BY-SA 4.0.
 
+Qualifications et barrages européens (étés 2020 et 2026, buteurs des années 2000 à 2011) : Wikipédia en anglais, CC BY-SA 4.0.
+
 Clubs et stades : Wikidata (CC0). Photos de stades : Wikimedia Commons, crédits dans matchs/photos.csv.
 
 Buteurs et passeurs (`buts/`, un fichier par compétition et par saison) : schochastics/football-data, mactahmin-data, open-matchday, martj42/international_results et [dcaribou/transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0). Joueurs identifiés avec salimt/football-datasets.
