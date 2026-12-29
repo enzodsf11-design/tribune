@@ -1,0 +1,215 @@
+10h,Aydın Çetin
+4f,Thijs Waterink
+_4ne,Ervin Skela
+oy,Danijel Stefulj
+_49w,Ilija Aračić
+ju,Massimilian Porcello
+45,Bruno Labbadia
+_5ea,Manuel Cornelius
+_5eb,Tomas Medved
+_4s9,Rainer Scharinger
+j6,Ivan Klasnic
+kq,Christian Rahn
+_5ec,Marquinhos
+_3wj,Sven Demandt
+l3,Bernd Hobsch
+_1p2,Thomas Ziemer
+ld,Rajko Tavcar
+xm,Christian Fährmann
+xv,Harun Isa
+_4nf,Ionel Ganea
+_5ed,Noel Kipre
+o1,Petr Ruman
+_dw,Michael Preetz
+_1vt,Dariusz Wosz
+_4mj,Olivier Djappa
+_4sd,Kostas Konstantinidis
+_1vn,Peter Peschel
+_49b,Delron Buckley
+h6,Yıldıray Baştürk
+_5ee,Marco Küntzel
+_4ct,Achim Weber
+_4cw,Zoltán Sebescen
+_4mv,Marco Zernicke
+_5ef,Taifour Diane
+1rj,Sead Mehic
+_5eg,Timo Dörflinger
+qq,Andreas Zimmermann
+_1u7,Musemestre Bamba
+mc,Peter Van Houdt
+61,Mehmet Scholl
+6b,Alexander Zickler
+5j,Thorsten Fink
+5m,Carsten Jancker
+dc,Altin Rraklli
+dh,Oliver Straube
+a9,Dietmar Hirsch
+cw,André Breitenreiter
+_e0,Andreas Herzog
+_3iv,Rade Bogdanović
+_hm,Lars Ricken
+_36q,Giuseppe Reina
+_fg,Heiko Herrlich
+_5eh,Angelo Vaccaro
+gw,Jörn Schmiedel
+_mw,Jan Åge Fjørtoft
+10y,Robert Vujevic
+g7,Ioannis Amanatidis
+_4n3,Goran Milovanovic
+at,Michael Zeyer
+_an,Peter Közle
+_5ei,Peter Berhorst
+_31g,Kreso Kovacec
+6y,Peter Wibran
+_5ej,Wilken Harf
+_3wz,Werner Protzel
+_5ek,Fatmir Vata
+_5el,Christoph Dengel
+8p,Marcel Ketelaer
+8t,Mehdi Mahdavikia
+8i,Marek Heinz
+22e,Armando Zani
+1c,Matthias Scherz
+_2gl,Dirk Hannemann
+_e8,Vlado Papic
+1e,Christian Springer
+_5em,Adolphus Ofodile
+1u,Thomas Brdaric
+23,Robert Kovac
+2g,Paulo Rink
+6s4i,Max Martin
+fp,Thomas Riedl
+_5en,Achim Pfuderer
+_1l1,Harald Cerny
+_5o,Paul Agostino
+_5eo,Ferenc Horváth
+4k,Bruno Akrapović
+4y,Toni Micevski
+_42o,Ebbe Sand
+_3aa,Niels Oude Kamphuis
+_to,Andreas Möller
+76,Gerald Asamoah
+_dq,Youri Mulder
+bc,Alexander Iashvili
+bf,Levan Kobiashvili
+_5ep,Gentian Stojku
+h,Hany Ramzy
+e,Vratislav Lokvenc
+g,Jörgen Pettersson
+2,Mario Basler
+_34r,Adel Sellimi
+hh,Marijo Maric
+_49g,Sebastian Schindzielorz
+l8,Christian Möckel
+lm,Martin Driller
+_3t5,Dimtcho Beliakov
+_5eq,Vitus Nagorny
+_2f9,Carsten Ramelow
+qa,Hui Xie
+_gz,Peter Nielsen
+_36w,Arie van Lent
+_5er,Igor Demo
+md,Benjamin Auer
+_2eo,Jörg Böhme
+ku,Thomas Meggle
+_h3,Mike Büskens
+_e5,Jonathan Akpoborie
+_o3,Stefan Beinlich
+_324,Brian O'Neil
+_1ie,Krzysztof Nowak
+p2,Altin Lala
+6e,Magnus Arvidsson
+_5es,Sascha Rösler
+_4nh,Leandro
+_2kd,Alfonso García
+f6,Markus Beierle
+1a3,Dennis Kruppke
+a7,Sercan Güvenisik
+5y,Hasan Salihamidzic
+h1,Christian Tiffert
+_4sf,Jochen Endress
+_5et,Božidar Đurković
+xj,Tom Persich
+_49c,Charles Akonnor
+103,Marco Grimm
+_5eu,Petr Mašlej
+frw,Tobias Weis
+_5ev,Ronny Scholze
+_5ew,David Mydlo
+_49q,Nico Van Kerckhoven
+_2ew,Sean Dundee
+p3,Jan Simak
+_1be,Krasimir Balakov
+_4n9,Robson Ponte
+be,Sebastian Kehl
+_bv,Ulf Kirsten
+b5,Régis Dorn
+hn,Mike Rietpietsch
+_49l,Zdravko Drinčić
+ws,Daniel Ernemann
+xo,Steffen Menze
+7k,Emile Mpenza
+
+20000825,252,2243,0,15,,0;0,22,,1;1,48,,2
+20000825,614,244,1,40,,3
+20000825,2245,241,1,25,,4;1,35,,5;1,66,,6;0,90,,7
+20000825,2273,259,1,8,,8;1,58,,9
+20000825,2297,228,1,32,,a;1,38,,b;0,49,,c
+20000825,2298,233,1,85,,d
+20000825,2337,247,1,14,,e;1,37,,f;1,56,,f;1,62,,g;1,77,,e
+20000826,230,2295,0,6,,h;0,83,,i
+20000826,595,225,1,30,,j;1,38,,j;0,85,,k;1,87,,j
+20000826,602,243,1,77,,l
+20000826,615,229,1,8,,m;1,54,,n;0,57,,o;0,62,,o;1,93,,p
+20000826,616,237,1,13,,q;1,26,,r;1,41,,s;0,47,,t;1,63,,u;1,85,,u;1,87,,u
+20000826,2230,235,1,64,,v
+20000826,2279,256,1,32,,w;1,71,,x
+20000826,2302,2266,0,7,,y;0,9,,y;1,52,,z
+20000826,2327,224,1,26,,10;0,30,,11;1,86,,12
+20000826,2333,217,1,30,,13;1,43,,14;1,51,,15;1,90,,16
+20000826,2338,260,1,19,,17;1,21,,18;1,64,,19;1,66,,18;1,81,,1a
+20000826,2339,226,1,70,,1b;1,90,,1c
+20000826,2340,218,1,13,,1d;1,53,,1e;1,66,,1f;1,87,,1f
+20000826,2341,221,0,16,,1g;0,34,,1h;1,39,,1i;0,50,,1j;0,67,,1j;0,78,,1k;0,90,,1k
+20000826,2342,254,1,7,,1l;1,80,,1m;1,82,,1n
+20000827,248,255,0,2,,1o;1,64,,1p;1,87,,1q
+20000827,607,2249,0,26,,1r;1,49,,1s;1,97,,1t;0,103,,1u
+20000827,620,227,1,30,,1v;1,53,,1w;1,88,,1x
+20000827,630,231,0,3,,1y;1,11,,1z;0,13,,20;0,49,,21;0,54,,21;1,62,,22;0,86,,23
+20000827,2248,220,1,8,,24;1,30,,25;1,87,,26;1,90,,26
+20000827,2259,251,1,10,,27;1,53,,27;1,62,,28;1,64,,29;1,77,,2a;1,85,,2b;1,88,,2b
+20000827,2328,253,1,14,,2c;1,16,,2d;1,37,,2c;1,43,,2c;1,63,,2d;1,73,,2e
+20000827,2343,219,1,3,,2f;1,18,,2g;1,38,,2h;1,63,,2i;1,80,,2i;1,84,,2j;1,86,,2i
+20000827,2344,232,1,61,,2k;1,62,,2k;1,85,,2l;0,88,,2m
+20000828,2265,246,1,38,,2n;1,41,,2o;1,53,,2p;1,76,,2q
+20001031,232,226,0,90,,2r
+20001031,241,237,1,4,,2s;1,59,,2t;1,61,,s;1,77,,q
+20001031,247,233,0,18,,2u;0,22,,2v;0,41,,2u;0,76,,2w
+20001031,252,227,0,70,,2x
+20001031,256,220,1,13,,2y;0,68,,2z;1,71,,24
+20001031,2302,218,1,92,,1f
+20001101,224,246,1,6,,2p;0,23,,30;0,43,,31;0,45,,31;0,84,,32;0,87,,33
+20001101,228,219,1,8,,34;0,44,,35;1,111,,36;1,114,,2f
+20001101,230,243,0,37,,i
+20001101,235,229,0,9,,37;1,20,,38;0,30,,39;0,83,,3a
+20001101,244,255,0,3,,3b;1,54,,3c;0,74,,3
+20001101,259,253,0,52,,3d;0,90,,3e
+20001101,260,251,0,41,,3f;1,90,,3g;1,120,,2b
+20001101,607,254,0,60,,3h;1,66,,3i
+20001101,630,217,0,66,,23;1,79,,3j
+20001101,2341,225,1,9,,3k;1,33,,3l;1,83,c,1k
+20001128,230,259,1,26,,9;0,30,,i;0,44,,i;0,73,,3m;1,75,,3e;0,81,,3n
+20001128,235,254,1,116,,1l;0,120,,3o
+20001128,630,252,1,17,,3p;0,33,,3q;1,44,,3r;0,77,,3q;1,78,,2x;0,90,,20;0,95,,3s;0,117,,3t
+20001129,219,218,1,3,,1e;0,6,,2f;0,42,,3u
+20001129,224,247,0,51,,31
+20001129,225,244,0,7,,3v;1,52,,3w;0,56,,3x
+20001129,232,220,1,23,,3y;0,34,,2l;0,36,,3z;1,74,,40;0,78,,41
+20001129,251,237,1,32,,r;1,69,,s;1,75,,42;1,81,,43;1,89,,42
+20001220,225,232,0,29,,3x;1,31,,3z;0,95,,j
+20001220,230,237,0,90,,44
+20001220,254,224,1,67,,31
+20001220,630,219,1,34,,34
+20010206,230,224,0,27,,3m;1,61,,31;1,67,,31;0,80,,45
+20010207,225,219,1,3,,2f;1,6,,2i;1,18,,46
+20010526,230,219,1,53,,34;1,58,,34

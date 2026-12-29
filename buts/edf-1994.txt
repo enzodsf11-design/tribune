@@ -1,0 +1,9 @@
+_2,Jean-Pierre Papin
+_48,Patrice Loko
+_29p,Ondrej Krištofík
+28xt,David Ginola
+2eh,Laurent Blanc
+_28,Vincent Guérin
+
+19941213,2850,2817,1,25,,0;1,56,,1
+19950426,2817,2848,0,27,c,2;0,42,,3;0,57,,4;0,62,,5

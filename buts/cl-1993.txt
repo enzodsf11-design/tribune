@@ -1,0 +1,183 @@
+_13r,Michalis Vlachos
+_tn,Emil Kostadinov
+_13s,José Semedo
+_13t,Dave McPherson
+_13u,Mark Hateley
+_13v,Daniel Borimirov
+_13w,Nikolai Todorov
+_13x,Kubilay Türkyilmaz
+_13y,Arif Erdem
+_13z,Dave Barry
+_140,Pavlo Shkapenko
+_11c,Ronald Koeman
+_141,Viktor Leonenko
+_142,Rune Tangen
+_143,Manfred Zsak
+_144,Øyvind Leonhardsen
+_145,Kalle Løken
+_146,Dick Lidman
+_147,Kazimierz Moskal
+_148,Jerzy Podbrożny
+_149,Mirosław Trzeciak
+_14a,Igor Cvitanović
+_14b,Nica Panduru
+_14c,Joško Jeličić
+_14d,John Bosman
+_14e,Bruno Versavel
+a8o,Danny Boffin
+_14f,Garry Haylock
+_14g,John McConnell
+_14h,Ritchie Johnston
+_14i,Sergey Pogodin
+_14j,Sergey Rodionov
+_14k,Vladimir Beschastnykh
+_2,Jean-Pierre Papin
+_14l,Ólafur Þórðarson
+2mc,Roy Keane
+_14m,József Szabados
+_0,Éric Cantona
+_14n,István Stefanov
+l3,Bernd Hobsch
+_14o,Sergey Gerasimets
+_dx,Wynton Rufer
+_14p,Valeriy Velichko
+_14q,Goran Vlaović
+_14r,Ion Vlădoiu
+_14s,Željko Adžic
+_ka,Steve Bruce
+_14t,István Sallói
+_11p,Michael Laudrup
+_10a,Bakero
+_14u,Serhiy Rebrov
+_14v,Errol Refos
+_qf,Mike Obiku
+_qp,Regi Blinker
+_14w,Luc Nilis
+4,Youri Djorkaeff
+_14x,Zoran Slišković
+_14y,Horst Siegl
+_14z,Peter Møller
+_150,Martin Johansen
+_151,Lars Højer Nielsen
+_152,Kim Mikkelsen
+_153,Ilia Tsymbalar
+_154,Nikolay Pisarev
+_155,Viktor Onopko
+_156,Arminas Narbekovas
+_157,Tore André Dahlum
+_158,Manfred Schmid
+_159,Walter Kogler
+_15a,Damian Łukasik
+_15b,Eli Ohana
+_15c,Jacek Dembiński
+_15d,Yaakov Schwartz
+_15e,Nasko Sirakov
+_15f,Ian Durrant
+_15g,Ilie Dumitrescu
+_n,Victor Ikpeba
+_o,Jürgen Klinsmann
+_it,Bryan Robson
+2lf,Hakan Şükür
+_zd,Quique Estebaranz
+_15h,Domingos Paciência
+_v5,Marco Simone
+_vq,Brian Laudrup
+_15i,Alessandro Orlando
+5rk,Valeriy Karpin
+_eh,Marco Bode
+_15j,Zlatko Yankov
+_15k,Gosho Ginchev
+2,Mario Basler
+_15l,Viktor Dvirnyk
+1fs6,Dmitriy Khlestov
+64i,Hristo Stoichkov
+_15m,Andreas Ogris
+2pt,Lilian Thuram
+4ep,Rui Pataca
+27wq,Zé Carlos
+_ui,Florin Răducioiu
+4l0,Christian Panucci
+_u3,Daniele Massaro
+_zc,Begiristáin
+_15n,Philippe Albert
+_hb,Rune Bratseth
+_35,Enzo Scifo
+4h7,Paolo Maldini
+_15o,Dejan Savićević
+_y6,Romário
+_11b,Guillermo Amor
+_15p,Ljubinko Drulović
+_15q,Secretário
+_m,Jérôme Gnako
+_15r,Eusebio Sacristán
+_15s,Rui Filipe
+_15t,Ion Timofte
+_15u,Cihat Arslan
+2fm,Marcel Desailly
+_vf,Demetrio Albertini
+
+19930915,4,337,0,80,c,0
+19930915,262,847,0,8,,1;0,78,,2
+19930915,330,951,0,45,,3;0,58,,4;0,78,,4;1,79,,5;1,83,,6
+19930915,331,957,0,30,,7;0,51,,8;1,67,,9
+19930915,363,123,0,6,,a;1,27,,b;0,45,,c;0,56,,c
+19930915,369,385,0,28,,d;1,33,,e;0,35,,f;0,42,,g
+19930915,376,345,0,36,,h
+19930915,377,948,0,8,,i;0,32,,j;0,60,,k
+19930915,382,348,1,15,,l;0,34,,m;1,62,,n
+19930915,394,310,1,50,,o;1,77,,p;1,84,,q
+19930915,872,350,0,38,,r;0,43,,s;0,60,,t
+19930915,954,366,1,2,,u;1,7,,v;1,40,,v;1,43,,v;1,70,,w
+19930915,960,167,1,54,,x
+19930915,963,290,0,75,,y
+19930915,964,99,1,9,,z;0,41,,10;1,42,,z;1,44,,11;0,69,,12
+19930916,226,819,0,26,,13;0,32,,13;1,51,,14;0,55,,15;0,60,,13;1,76,,16;0,90,,15
+19930928,348,382,0,8,,17;1,40,,m;1,49,,18;1,61,,18;0,71,,19
+19930929,99,964,0,55,,1a;0,64,,1a;1,78,,1b
+19930929,123,363,0,9,,1c;0,17,,1d;1,28,,1e;0,47,,1d;0,67,,b
+19930929,290,963,0,26,,1f;0,61,,1g;0,79,,1h
+19930929,310,394,0,16,,1i;0,21,,1i;0,42,,1i
+19930929,337,4,1,5,,1j;0,12,,1k
+19930929,345,376,0,15,,1l;0,81,,1l
+19930929,350,872,0,2,,1m;0,26,,1n;0,90,,1o;0,96,,1p
+19930929,366,954,0,7,,1q;0,14,,1r;0,39,,1q;0,89,,1s
+19930929,385,369,0,12,,1t;1,32,,1u;0,50,,1v;0,74,,e;0,81,,1w
+19930929,819,226,0,41,,14;1,81,,15
+19930929,948,377,1,4,,1x;0,12,,1y;1,24,,k;1,31,,j;1,70,,1z;0,73,,20
+19930929,951,330,0,36,,21;1,43,,22;0,90,,6
+19930929,957,331,1,76,,7
+19931020,4,382,1,22,,23;0,50,,24;0,52,,25;0,64,,25;0,75,,24
+19931020,99,331,0,3,,26;0,13,c,27;1,16,,8;1,31,,7;1,63,,7;0,81,,11
+19931020,123,385,0,33,,b;0,67,,b;0,89,,28
+19931020,262,290,0,90,,29
+19931020,345,310,1,74,,1i
+19931020,350,167,1,1,,x;1,5,,2a;1,16,,2a;1,44,,2b;1,61,,2c;1,72,,x
+19931020,377,366,1,8,,1r;1,10,,2d;1,30,,1s;0,44,,j;1,53,,1s;1,62,,1r
+19931020,951,226,1,50,,2e;1,52,,15;0,75,,2f;0,90,,2g
+19931103,167,350,0,45,,x
+19931103,226,951,0,73,,2h
+19931103,310,345,0,2,,o;1,17,,2i;0,47,,1i;1,69,,2i;0,73,,1i;0,87,,p
+19931103,366,377,0,7,,2d;1,30,,1z;0,81,,2j
+19931103,382,4,0,85,,23
+19931103,385,123,1,5,,2k;0,40,,2l;1,78,,2k
+19931124,4,366,0,17,,25;0,40,,24;1,49,,1r;0,62,,1j;0,90,,2m
+19931124,262,226,0,7,,29;0,34,,2n;0,83,,2o;1,85,,13;1,86,,15
+19931201,167,262,0,16,,2p;0,39,,2q;0,63,,2r
+19931208,123,4,0,15,,2s;0,26,,2s
+19931208,226,310,1,16,,2t;1,18,,q;1,33,,q;0,66,,15;0,72,,2u;0,80,,13;0,83,,2e;0,89,,15
+19940302,4,331,0,36,,2v;0,41,,1j;0,55,,25
+19940302,167,226,0,48,,2w;1,54,,2h;0,68,,2x
+19940302,310,262,0,88,,1i
+19940302,366,123,1,11,,2k;1,67,,2y;0,77,,v;0,88,,2d
+19940316,123,366,1,3,,2d;0,33,,2k;0,75,,2z;0,77,,b;0,80,,b;0,86,,2y
+19940316,226,167,0,52,,15;1,75,,2x
+19940316,262,310,0,9,,30;0,90,,31
+19940316,331,4,1,54,,2v;1,88,,32
+19940330,123,331,0,21,,2z;0,70,,b;0,77,,33
+19940330,226,262,1,11,,34;1,35,,1;1,70,,31;1,74,,29;1,89,,35
+19940413,4,123,1,13,,2k
+19940413,310,226,1,33,,2e;0,45,,o;1,65,,2e
+19940413,331,366,1,55,,1s;1,83,,2d;0,86,,36
+19940427,123,262,0,10,,2k;0,35,,2k;0,73,,b
+19940427,167,4,0,14,,37;0,48,,38;0,65,,2r
+19940518,167,123,0,22,,2r;0,45,,2r;0,47,,2x;0,59,,37

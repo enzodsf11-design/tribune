@@ -1,0 +1,219 @@
+48sf,Jefté Betancor
+1pfg,Stefan Schwab
+2xva,Magomed Ozdoev
+c9e8,Juan Camilo Salazar
+bwe2,Mathías Tomás
+3zhq,Rodinei
+5inc,Gelson Martins
+7299,Georgios Masouras
+7lln,Levi García
+16wz,Nordin Amrabat
+ca1b,Stavro Pilo
+5kix,Damian Szymanski
+1ght,Steven Zuber
+8dyc,Xesc Regis
+5tp9,Franz Brorsson
+53d5,Amr Warda
+dcud,Anestis Vlachomitros
+brmc,Gustavo Furtado
+40p3,Artem Bykov
+5ud8,Harold Moukoudi
+2e4u,Erik Lamela
+7n42,Borja González
+j7a9,Dimitrios Kaloskamis
+9ndv,José Cifuentes
+5ext,Pione Sisto
+7icc,Joan Sastre
+4qxw,Kiril Despodov
+597w,Tarik Tissoudali
+4fln,Andrija Zivkovic
+3us4,Andraz Sporar
+5c5o,Márk Koszta
+5inw,Nemanja Glavcic
+apoz,Kristoffer Velde
+bv7j,Francisco Ortega
+7c08,Roberts Uldrikis
+hici,Andrei Motoc
+4r9i,Roman Yaremchuk
+7lpx,Loren Morón
+1gyt,Martín Montoya
+bx1q,Sebastián Lomónaco
+f09i,Facundo Pérez
+7ahf,Sergio Díaz
+abnw,Georgios Liavas
+7mi9,Giannis Bouzoukis
+b63r,Ayoub El Kaabi
+7659,Chiquinho
+91wp,Aboubakary Koita
+5eat,Niclas Eliasson
+4mk8,Mijat Gacinovic
+2qrv,Petros Mantalos
+ab9x,Mady Camara
+44gp,Taxiarchis Fountas
+7oxp,Filip Bainovic
+72ce,Levan Shengelia
+7al0,Ilias Chatzitheodoridis
+8kap,Andrew Jung
+i085,Thiago Nuss
+af3o,Júnior Mendieta
+1e04,Thierry Moutinho
+cf2h,Demethryus
+20rn,Filip Djuricic
+4f8y,Tin Jedvaj
+ve7,Mathieu Valbuena
+7ygo,Tetê
+ehum,Facundo Pellistri
+4j2p,Mansur
+4wlx,Carlitos
+d34a,Julián Bartolo
+1czl,Vasilios Lampropoulos
+9uod,Eddie Salcedo
+dt3o,Enis Cokaj
+j7je,Guillermo Balzi
+3zpb,Fabricio Pedrozo
+6mae,José Romo
+akd7,Frantzdy Pierrot
+ade4,Lazaros Rota
+7kv6,Robert Ljubicic
+5xtq,Manu García
+pq61,Clayton Diandy
+6aob,Evgeniy Yablonskiy
+9eof,Pedro Silva Torrejón
+3a7a,Thomas Murg
+1mnw,Taison
+65lb,Fedor Chalov
+3lof,Filip Mladenovic
+65zo,Mohamed Fares
+9w9h,Vedad Radonja
+716g,Nedim Mekic
+780e,Makana Baku
+21tl,Tom van Weert
+dcrk,Nikolaos Athanasiou
+3wyi,Lefteris Choutesiotis
+dml7,Oluwatobiloba Alagbe
+1kv8,Nikolaos Kaltsas
+4jwu,Diamantis Chouchoumis
+9zk4,Elia Giani
+ko5m,Christos Mouzakitis
+d6ro,Nikola Stajic
+bgk5,Giannis Christopoulos
+514d,Panagiotis Deligiannidis
+9yfr,Zisis Chatzistravos
+2y85,Jason Davidson
+625j,Monchu
+as19,Denzel Jubitana
+9yfm,Theocharis Tsingaras
+d6oe,Maximiliano Comba
+7nl5,Miguel Luís
+2xfr,Charalampos Mavrias
+r73,Vieirinha
+5hvp,Bressan
+7lpy,Pepe Castaño
+mka7,Darnell Eric Bile
+1br3,Federico Macheda
+8mxm,Dimitrios Stavropoulos
+4d3s,Milos Deletic
+593i,Alen Ozbolt
+2xfn,Giannis Gianniotas
+4tis,Abdul Rahman Baba
+2f5g,Jakub Brabec
+b0tu,Toshio Lake
+2255,Pedro Conde
+8bs7,Kike Saverio
+3dzu,Peter Michorl
+4s3x,Quini
+fio2,Athanasios Karamanis
+771p,Shapi Suleymanov
+2kip,Hugo Mallo
+fe3n,Zini
+dd55,Triantafyllos Tsapras
+1nu3,Ehsan Hajsafi
+9c45,Cristopher Núñez
+4ylr,Theofanis Tzandaris
+3x3x,Anthony Martial
+63t8,Paolo Fernandes
+75qy,Orbelín Pineda
+hgv3,Mattheos Mountes
+6539,Epaminondas Pantelakis
+bvs3,Christos Belevonis
+mpyv,Charalampos Kostoulas
+aofx,David Carmo
+3hfv,Anastasios Bakasetas
+bl0y,Franco Ferrari
+ckqi,Marios Vichos
+iijb,Lamarana Jallow
+mfyd,Georgios Katris
+29nd,Giannis Loukinas
+akno,Nikolaos Kenourgios
+1kj9,Javier Matilla
+
+20240817,336,740,1,31,p,0;0,35,p,1;0,45+3,,2;1,49,,3,4;0,60,p,1
+20240817,755,335,1,13,,5,6;1,73,,7,6
+20240818,337,708,0,11,,8,9;0,14,,a,b;0,82,,c,a
+20240818,390,737,1,52,,d
+20240818,736,391,1,66,c,e;0,74,p,f
+20240819,743,748,1,65,,g
+20240824,337,748,1,39,,h,i;0,87,,j,k
+20240824,708,736,0,9,,l;1,90+2,,m
+20240824,740,391,1,35,,n,o
+20240825,336,743,0,51,,p,q;0,79,,r,s
+20240825,390,706,0,90+6,,t
+20240825,737,755,1,12,,u,v
+20240826,335,757,0,14,,w,x;1,60,,y,z;0,79,,10
+20240831,391,737,0,63,,11,12;1,81,,d
+20240831,743,740,0,27,,13,14;0,50,,15,16;0,75,,17
+20240831,748,335,1,41,,18,19;1,79,,18,5;1,81,,6,18
+20240901,706,337,1,45,,1a;1,53,,1b,8;1,82,,1c,1d
+20240901,736,336,1,45+1,,s;0,85,p,f;1,90+4,,1e,q
+20240901,755,708,1,11,,1f,1g;1,50,,1h,1i;1,60,,1j,1k;0,82,,1l
+20240901,757,390,0,28,,1m,1n;1,33,,1o,1p;0,80,,1q,1m;1,90+2,,1r,1s
+20240914,737,736,1,6,,1t,1u;1,23,,1u;0,42,p,1v
+20240915,708,391,0,21,p,1j;0,57,,1w,1h;1,68,p,11;0,82,,1x,1h;1,88,p,11
+20240915,740,706,0,27,,3,4;0,44,c,1y;1,55,,1z,20;1,75,,21,1z
+20240916,337,755,0,22,,22,23;0,62,,1a,24
+20240921,391,335,0,3,,25,26;0,41,,11,25;1,90+6,,18,5
+20240921,743,737,1,28,,27;0,35,,13,28
+20240921,755,336,1,24,p,1;1,54,,29,1e;0,57,,1l,v;1,60,,2a,r;1,89,,2b
+20240922,390,740,0,10,,1r,2c;1,15,,0,2d;0,81,,1o,1r;0,88,,1o
+20240922,706,708,0,46,,1z;1,90+5,,1w,1h
+20240922,736,748,0,5,,1u;1,40,,2e,2f;0,50,,2g,f;0,70,,2h,2g;0,77,,2i,f;1,88,c,2j
+20240928,737,706,1,8,c,2k;0,43,,2l,2m
+20240928,755,757,1,22,,2n;0,37,,1l,u
+20240929,335,736,0,40,p,5;0,74,,18,2o
+20240929,336,391,1,63,,25,12
+20240929,337,390,0,30,,22,23;0,90+4,p,9
+20240929,708,743,0,18,,1g,1h;1,65,,2p,16;1,82,c,2q
+20240930,748,740,1,36,,2r,2s;1,63,,0,2d;0,67,c,2t
+20241005,391,748,0,4,,11,2u;0,43,,11,n
+20241005,736,755,0,41,,2v,2w;1,66,,v,u;1,68,,u,2x
+20241005,743,337,0,73,,2y,2z
+20241006,706,336,1,86,,1e,30;1,90+2,p,1
+20241006,740,708,1,8,,31,1k;1,26,,1k,1x;0,28,,0,2r;0,45,,2d;1,90,p,1f
+20241006,757,737,1,19,,1v,32;0,45+4,p,2n;1,71,,2l,33;1,77,,34,1v
+20241019,736,743,1,14,c,35;1,37,,17,2z
+20241019,755,740,1,63,,0,36
+20241020,335,706,0,4,,19,w;0,21,p,18;1,45+1,p,37;1,57,,38,20
+20241020,337,336,1,15,,39;0,25,,22,1a
+20241020,391,757,0,65,,3a,25;0,88,,25,11
+20241020,708,390,1,6,,1r,1o
+20241026,706,748,1,3,,h,i;0,25,p,37;0,58,p,21;1,71,,3b,h
+20241026,740,337,0,23,p,0
+20241026,743,755,1,90+11,p,3c
+20241027,336,708,0,35,,q;1,77,,1f,1x;1,79,,1x
+20241027,390,391,0,33,,1r;1,72,,11,3d
+20241027,737,335,0,21,,27,d
+20241027,757,736,1,45,,1t,3e;1,53,,2w,3f;1,90+4,,2i,3g
+20241102,335,740,0,12,,w,6;1,63,,3,2s;0,66,,18,5
+20241102,757,743,1,19,p,16;0,35,c,28
+20241103,391,706,0,9,,3h,3i;1,30,,3j,3k;0,33,,2u;0,63,p,11
+20241103,736,337,1,45+1,,8,3l
+20241103,748,336,0,33,,h,3m;1,59,,s;1,75,,r
+20241103,755,390,1,14,,1o,2c
+20241104,737,708,0,47,,2m,1v;0,56,,34,d;0,75,,2k,3n
+20241109,337,737,0,9,,3l,3o;0,31,,3p;0,58,,8,3q
+20241109,740,736,1,8,,2g,f;1,13,,3r;0,19,p,0;1,25,,2v;0,64,,0,2d
+20241109,743,391,0,17,,3s,17;1,41,,25,n;0,90+10,,3t,2p
+20241110,336,335,1,32,,3u,19;1,50,,18,6;0,59,,39;1,69,,6,19;0,81,c,3v
+20241110,390,748,0,73,,3w
+20241110,706,755,1,13,,u,3x;0,34,,3y;1,63,,1l,2x;0,88,,38,3z;0,90,,40,3y
+20241110,708,757,0,14,p,1x;0,29,,1h;1,57,,41,2n;1,77,,42,43

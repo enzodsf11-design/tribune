@@ -1,0 +1,197 @@
+189o,Lucas Deaux
+_a6w,Florian Narcissot
+74ux,Valentin Rongier
+16md,Oswaldo Vizcarrondo
+1o5y,Floyd Ayité
+dvff,Adama Coulibaly
+xdb,Rydell Poepon
+jdl,Bruno Grougi
+yx2,Youssef Adnane
+_6rs,Bryan Bergougnoux
+2vy0,Billy Ketkeophomphone
+_a6x,Isaac Ibongo
+42pu,Xavier Mercier
+2dow,Martial Riff
+_a6y,Henry Gbizie
+_a6z,Lahcen Belktati
+7jhm,Rachid Hayef
+7jgo,Ismaël Bennacer
+se1,Hamer Bouazza
+_a70,Nicolas Belvito
+_a71,Mathieu Géran
+3nwb,Adama Sarr
+277v,Wilfried Louisy-Daniel
+3nvo,Loïc Puyo
+_a72,Herman Koré
+3z6u,Maguette Diongue
+_a73,Maxime Oliveri
+_a74,Marius Mbaiam
+_a75,Julien Araújo
+_a76,Lilian Lorthiois
+7jvy,Jérémy Bekhechi
+_a77,Sofiane Oumedjeber
+16gy,Diego Rigonato
+_a78,Sitou Ayi
+20a6,Gaëtan Charbonnier
+2m84,Nicolas de Préville
+_a79,Axel Bellec
+uyj,Kévin Das Neves
+30i,Pape Sarr
+_a7a,Armin Causevic
+_a7b,Sekou Mangara
+1918,Damien Plessis
+4tnj,Jean-Pierre Nsame
+_a7c,Laurent Gireault
+1cyv,Daniel Wass
+h9l,Fabien Camus
+zhy,Nicki Bille Nielsen
+1f8t,Franck Tabanou
+40lc,Thomas Touré
+1f8v,Abdou Traoré
+35ba,Wissam Ben Yedder
+4d0o,Nabil Fekir
+20bc,Alexandre Lacazette
+q62,Mouhamadou Dabo
+yx7,Alharbi El Jadeyaoui
+157b,Adamo Coulibaly
+igs,Vincent Gragnic
+4tob,
+2yfe,Zakaria Diallo
+4wm3,Jordan Adéoti
+2pnc,Loïs Diony
+4ryj,Florent Mollet
+56g9,Bernardo Silva
+1apo,Valère Germain
+xvn,André-Pierre Gignac
+_a7d,Mourad Nasrallah
+_a7e,Farès Hachi
+z17,André Ayew
+_a7f,Selim Bengriba
+2q4z,Abdoulaye Doucouré
+_a7g,Abdel Aabiza
+2lo8,Youcef Touati
+1h50,Guido Milán
+9nn,
+3o9q,Abdoul Diawara
+ygw,Marek Amiri
+lzz,David Gigliotti
+7jwm,Benjamin Sohier
+_a7h,Adrien Chastan
+_a7i,Raphael Hernandez
+19du,Claudio Beauvue
+1aqv,Jérémy Pied
+xj6,Clément Chantôme
+2nz,Zlatan Ibrahimović
+1nho,Lucas Moura
+12ou,Vincent Bessat
+326,Djibril Cissé
+_a7j,Christophe Gourmelon
+434t,Bouna Sarr
+7l3o,Kévin Schur
+_6kq,Julien Viale
+_a7k,Rémy Jous
+20ca,Marvin Rousseau
+_a7l,Romain Frossard
+7jvs,Fares Hassani
+1194,Edinson Cavani
+16lr,Javier Pastore
+45n6,Diego Rolán
+4269,Lucas Ocampos
+3x3x,Anthony Martial
+5e2,Thibault Giresse
+6gwh,Julien Begue
+xv2,Moustapha Sall
+xzh,Kévin Monnet-Paquet
+vwr,Ricky van Wolfswinkel
+tlk,Mevlüt Erdinç
+6r4g,Damien Fachan
+3vya,Gaëtan Laborde
+_a7m,Pape N'Doye
+183c,Chahir Belghazouani
+2px,Sylvain Armand
+6w6n,Grejohn Kyei
+9by,Samuel Allegro
+23tk,Farid Beziouen
+3t6d,Georges Gope-Fenepej
+2doj,Pierrick Cros
+2azg,Livio Nabab
+1apg,Loïc Dufau
+mpm,Yohan Cabaye
+4mt1,Almamy Touré
+4tvb,Wallace
+4kmw,Pedro Henrique
+_a7n,Francis Dady Ngoye
+ihc,Christophe Mandanne
+2czu,Anthony Soubervie
+3ayj,Benjamin Corgnet
+1aqi,Yohan Mollo
+102d,David Luiz
+274u,Marco Verratti
+18br,Vincent Richetin
+1pv1,Frédéric Sammaritano
+3ufk,Cheick Diarra
+23vx,Romain Hamouma
+130q,Ezequiel Lavezzi
+q6b,Blaise Matuidi
+5ofw,Jean-Kévin Augustin
+z58,Gregory van der Wiel
+
+20150103,9,1775,0,15,,0;0,32,c,1;0,77,,2;0,90+1,,3
+20150103,18,5,0,5,,4;0,25,,4
+20150103,26,6,0,11,,5;0,44,,6
+20150103,28,48,0,18,p,7
+20150103,29,59,1,21,,8;1,35,p,9;1,46,,a;0,71,,b
+20150103,42,1777,0,32,,c;0,45,,c;0,45+2,,c;1,46,,d;0,52,,e;1,62,,f;1,66,,g;0,73,,c;1,84,,g
+20150103,46,43,1,27,,h;0,47,,i;0,65,,j
+20150103,55,51,0,1,,k;0,14,,l;0,21,,k;1,45+2,,m;1,62,,m;1,67,,n
+20150103,421,49,0,28,,o
+20150103,1587,16,0,61,,p
+20150103,1607,1576,0,5,,q;0,70,,r;0,84,,r
+20150103,1642,1770,1,20,,s;1,43,,t;1,68,,u;1,80,,v;1,84,,u
+20150103,1660,23,1,39,,w;0,46,,x;1,48,,y;1,57,,z
+20150103,1722,1672,1,27,,10;0,80,p,11;0,83,,12;0,89,,12
+20150103,1727,1573,0,86,,13;0,90+1,,14
+20150103,1752,45,1,59,,15
+20150103,1768,38,1,8,,16;0,25,,17;0,30,,17
+20150103,1776,33,1,9,,18;1,70,,19;1,76,,1a
+20150104,3,21,0,97,,1b
+20150104,7,13,0,10,p,1c;0,71,,1d;1,84,p,1e
+20150104,10,0,1,5,,1f;1,14,p,1g;1,30,,1h;0,76,p,1i;0,90,,1j
+20150104,14,11,0,45,,1k
+20150104,19,30,0,17,,1l;1,38,,1m;0,45,,1n;1,80,,1o;1,105,,1p
+20150104,37,4,1,33,,1q;1,90+5,,1r
+20150104,39,1,1,6,,1s;0,10,,1t;1,33,,1s;0,48,,1u;1,98,,1v;0,120+1,,1w
+20150104,52,8,1,2,,1x;0,3,,1y;1,27,,1x
+20150104,62,15,0,11,,1z;1,14,,20;1,50,,21
+20150104,1754,27,0,35,,22;0,43,,23;0,79,c,24
+20150104,1778,1659,1,35,,25;1,60,,26;1,69,,26;0,84,,27
+20150104,1779,20,1,51,,28;1,64,,28;1,81,,29
+20150105,12,2,1,63,,2a;1,79,,2b;1,90+1,,2c
+20150120,9,0,1,5,,1g;0,19,,2d;0,21,,2d;1,59,,1f;0,89,,2d
+20150120,55,18,1,106,,2e;0,114,,l
+20150120,421,30,0,105,,2f
+20150120,1587,15,1,94,,21;1,96,,2g;1,115,c,2h
+20150120,1607,14,1,36,,2i
+20150120,1659,26,0,27,p,2j;0,46,,2k
+20150120,1727,1770,1,31,,u;0,39,,2l;1,89,,2m
+20150121,2,7,0,13,,2n;0,33,,2o;1,46,,2p
+20150121,4,33,0,63,,2q;0,88,,2r
+20150121,20,45,0,61,,28;0,90+3,p,2s
+20150121,42,39,0,3,,2t
+20150121,59,3,0,10,c,2u;1,64,,2v;1,71,,2w;1,73,,2w;0,75,,8;0,80,p,9;1,105,,2x;1,118,,2v
+20150121,1768,1722,1,110,,2y
+20150121,1780,28,1,27,,2z;0,90+4,,30;1,118,,2z;1,120,,31
+20150122,8,23,0,29,p,32;1,70,,33
+20150123,46,1754,0,51,,34;0,85,,35
+20150210,42,55,0,28,,e;0,77,,36
+20150210,46,3,1,18,,2w;0,28,,i;1,80,c,37
+20150210,1722,14,1,55,,38;0,90+2,p,39
+20150211,2,9,0,19,,2n;0,34,,3a
+20150211,4,8,0,9,,3b;0,11,,3c;1,34,,3d;0,67,p,2r
+20150211,1659,20,0,62,,3e;1,90+3,,3f;1,97,,3f;1,100,,29
+20150303,42,3,0,80,p,3g;1,84,,3h,3i
+20150304,2,4,0,3,,3j;0,52,,2n,3k
+20150305,421,20,1,3,,3f;0,22,,2f,3l;1,90+2,,28
+20150407,14,20,0,15,,3m,3n
+20150408,2,3,0,21,p,2b;1,25,,3o,3i;0,60,,3p,2o;0,81,,2b,3q;0,90+2,,2b,3r
+20150530,14,2,1,64,,2n,3s

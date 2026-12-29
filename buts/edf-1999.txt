@@ -1,0 +1,12 @@
+_4u8,Karapet Mikaelyan
+4,Youri Djorkaeff
+2ef,Zinédine Zidane
+_2s,Lilian Laslandes
+_42y,Armen Shahgeldyan
+_4ef,Ríkharður Daðason
+_f5,Eyjólfur Sverrisson
+7ml,Brynjar Gunnarsson
+376,David Trezeguet
+
+19990908,2851,2817,0,6,,0;1,45,p,1;1,67,,2;1,74,,3;0,90,p,4
+19991009,2817,2864,0,17,c,5;0,38,,1;1,47,,6;1,56,,7;0,71,,8

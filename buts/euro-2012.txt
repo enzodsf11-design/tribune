@@ -1,0 +1,48 @@
+1136,Andy Carroll
+2zt,Glen Johnson
+2e2,Olof Mellberg
+q0h,Theo Walcott
+1fqv,Danny Welbeck
+d41,Jérémy Ménez
+mpm,Yohan Cabaye
+4pm,Georgios Karagounis
+1d6h,Petr Jiracek
+bpt,Lukas Podolski
+dw6,Michael Krohn-Dehli
+n6z,Lars Bender
+38g,Rafael van der Vaart
+6bq,Cristiano Ronaldo
+4lm,Antonio Cassano
+yu2,Mario Balotelli
+cb8,Jesús Navas
+2nz,Zlatan Ibrahimović
+_9ni,Seb Larsson
+2kk,Wayne Rooney
+1pn,Philipp Lahm
+5af,Georgios Samaras
+mop,Sami Khedira
+a,Miroslav Klose
+r5z,Marco Reus
+box,Dimitrios Salpingidis
+5ro,Xabi Alonso
+rio,Mesut Özil
+rem,David Silva
+1htj,Jordi Alba
+5zr,Fernando Torres
+y04,Juan Mata
+
+20120615,2819,2852,1,23,,0;0,49,c,1;0,59,,2;1,64,,3;1,78,,4
+20120615,2866,2817,1,53,,5;1,56,,6
+20120616,2845,2820,0,45,,7
+20120616,2849,2847,1,72,,8
+20120617,2853,2827,1,19,,9;0,24,,a;1,80,,b
+20120617,2854,2842,1,11,,c;0,28,,d;0,74,,d
+20120618,2823,2833,0,35,,e;0,90,,f
+20120618,2857,2829,1,88,,g
+20120619,2819,2817,0,54,,h;0,90,,i
+20120619,2866,2852,1,48,,j
+20120621,2847,2854,1,79,,d
+20120622,2827,2845,0,39,,k;1,55,,l;0,61,,m;0,68,,n;0,74,,o;1,89,p,p
+20120623,2829,2817,0,19,,q;0,90,p,q
+20120628,2827,2823,1,20,,f;1,36,,f;0,90,p,r
+20120701,2829,2823,0,14,,s;0,41,,t;0,84,,u;0,88,,v

@@ -1,0 +1,299 @@
+3kz1,Christoffer Nyman
+2con,Onel Hernández
+157c,Dominick Drexler
+2oj3,Marvin Ducksch
+1s8j,Steven Lewerenz
+2jpb,Dominik Kohr
+40o4,Julian Brandt
+3pv7,Joel Pohjanpalo
+1ra1,Kevin Volland
+8b3e,Leon Bailey
+11wo,Benjamin Baier
+842,Dennis Malura
+5ix,Jonas Hofmann
+faj,Raffael
+26vm,Thorgan Hazard
+2k8n,Dejan Bozic
+2nzm,Erich Berko
+3zst,Sascha Horvath
+2ew9,Philip Heise
+4crj,Dimitrios Popovic
+2o75,Aias Aosman
+1oar,Fabian Klos
+2077,Florian Hartherz
+cl3,Rouwen Hennings
+8p0,Oliver Fink
+1w8e,Timo Beermann
+ef0,Marc Schnatterer
+47cb,Robert Glatzel
+2kql,Nikola Dovedan
+1ube,Kolja Pusch
+12bp,M. Titsch Rivero
+4c1g,Milos Veljkovic
+1yvd,Thomas Delaney
+rx2,Max Kruse
+29zy,Florian Kainz
+42to,Maximilian Eggestein
+1md4,Artur Sobiech
+wgo,Tobias Kempe
+1s6s,Marc Lais
+3bvy,Jonas Nietfeld
+onr,Marco Grüttner
+2064,Jann George
+til,Robert Lewandowski
+581u,Kingsley Coman
+h10,Franck Ribéry
+42wp,Corentin Tolisso
+unk,Mats Hummels
+3d4,Arjen Robben
+4zd2,Nadiem Amiri
+2p42,Kerem Demirbay
+12d7,Timothy Chandler
+3vy7,Sébastien Haller
+4mk8,Mijat Gacinovic
+34uq,Jetro Willems
+x4o,Nils Petersen
+3a0z,Florian Niederlechner
+1qpx,Adli Lachheb
+5w9i,Kay Michel
+46xe,Tom Nattermann
+4xvx,Yoshinori Muto
+2rxl,Alexandru Maxim
+507o,Felix Vobejda
+3c3y,K. Krottke
+xxs,Daniel Brosinski
+20es,Leonardo Bittencourt
+3fod,Milos Jojic
+1yro,Frederik Sørensen
+3yxp,Jhon Córdoba
+1ppb,Simon Zoller
+5sr1,Serhou Guirassy
+253m,Marc Bartra
+7cmv,Niklas Beste
+19f4,Pierre-Emerick Aubameyang
+43pa,Mahmoud Dahoud
+3py1,Osayamen Osawe
+3ga8,Baris Atik
+2qfp,Phillipp Mwene
+71ow,Robin Koch
+16u7,Christoph Moritz
+6ajc,Brandon Borrello
+1pr3,Darío Lezcano
+2sn9,Tobias Schröck
+34sb,Felix Weber
+47kh,Nicolas Andermatt
+13el,Stefan Kutschke
+1n5e,Fabio Viteritti
+1rub,Maximilian Zimmer
+6a7l,Josip Brekalo
+2rta,Marcin Kaminski
+2my0,José-Junior Matuwila
+of8,Fabian Schönheim
+1mkx,Christopher Trimmel
+2im0,Kevin Behrens
+k0u,Martin Dausch
+2i78,Simon Hedlund
+dta,Halil Savran
+3d89,Nazım Sangaré
+oo0,Marc Heider
+wni,Konstantin Engel
+4hsm,Ahmet Arslan
+1jyf,Bobby Wood
+5c4n,Lucas Höler
+qa4,Nejmeddin Daghfous
+1qx2,Marius Willsch
+16wv,P. Wolf
+3bcd,Steffen Krautschneider
+p3y,Adam Jabiri
+uec,Christian Beck
+3akw,Tobias Schwede
+2ajv,Marcel Sabitzer
+3dmr,Yussuf Poulsen
+3nkv,Timo Werner
+6h6v,Naby Keïta
+tm2,David Blacha
+1aaf,Stephan Andrist
+6tr,Alf Mintzel
+5dxt,Görkem Sağlam
+3b4s,Danilo Soares
+19ke,Lukas Hinterseer
+2jdb,Timo Brenner
+2ago,Kevin Stöger
+20h2,Johannes Wurtz
+40up,Mario Bilger
+42d7,Jannik Bandowski
+19fe,Ignacio Camacho
+1tuw,Yunus Mallı
+945f,Lars Lokotsch
+3bz6,V. Jesic
+1m8x,Niclas Füllkrug
+1x4n,Felix Klaus
+o1j,Martin Harnik
+b7p,Pirmin Schwegler
+2isg,Nico Perrey
+2hk2,A. Pranjes
+2k91,Kenan Karaman
+2pfx,Sebastian Maier
+2jul,Philipp Hofmann
+6tj0,David Raum
+44cq,Tolcay Cigerci
+1prv,Serdar Dursun
+2bhi,Sebastian Ernst
+3fqw,Manuel Torres
+vbz,Massih Wassey
+674u,Christopher Antwi-Adjei
+40a4,Sven Michel
+sk5,Sami Allagui
+35pb,Jeremy Dudziak
+181v,Hanno Behrens
+2o2t,Sebastian Kerk
+13lp,Georg Margreitter
+wzh,Kevin Wolze
+2jzf,Mitchell Weiser
+2pdy,Mathew Leckie
+gc7,Vedad Ibisevic
+19hh,Yevgen Konoplyanka
+3a4c,Leon Goretzka
+34s4,Max Meyer
+1eyy,Admir Mehmedi
+ua0,Dennis Daube
+t5o,Philipp Hosiner
+45iu,Lucas Alario
+4w9d,Wendell
+1x7p,Charles Aránguiz
+21vv,Viktor Fischer
+3aku,Kingsley Schindler
+3m1r,Levin Öztunali
+17rb,Almog Cohen
+2i48,Stefan Lex
+2jww,Robert Leipertz
+1950,Alfredo Morales
+45m4,Marius Wolf
+nyz,Jonathan de Guzmán
+w1x,Danny Blum
+5inq,Luka Jović
+mc3,Gonzalo Castro
+7hca,Alexander Isak
+330z,Maximilian Philipp
+1h93,Andriy Yarmolenko
+1r3t,Shinji Kagawa
+1a4n,Franco Di Santo
+158d,Bastian Oczipka
+11zr,Guido Burgstaller
+20et,P. Breitkreuz
+2dpi,Emil Forsberg
+1an0,Thiago Alcántara
+kfp,Jérôme Boateng
+2dof,Ishak Belfodil
+vnj,Dominic Maroh
+yi1,Christian Clemens
+3hc2,Niklas Stark
+3wvn,Karim Rekik
+1uh8,Rico Benatelli
+n1l,Julian Schuster
+3t6b,Janik Haberer
+1rml,Yoric Ravet
+5yrr,Felix Uduokhai
+18qz,Daniel Didavi
+3cc8,Lukas Spalvis
+1pcd,Daniel Ginczek
+5axv,Chadrac Akolo
+o26,Andreas Beck
+rzw,Simon Terodde
+10zs,Marcos Álvarez
+3ajp,Mikael Ishak
+20mx,Kevin Möhwald
+3zab,Tim Leibold
+1924,Christian Groß
+_at4,B. Renneke
+vbx,Enrico Valentini
+5l4f,Eduard Löwen
+2ktp,Maximilian Thiel
+47v3,Joshua Mees
+eqw,Christian Gentner
+50uf,Emil Berggreen
+4wp9,Abdou Diallo
+5m35,Suat Serdar
+1m7q,Pablo de Blasis
+20ep,Ben Zolinski
+3evb,Dennis Srbeny
+1912,Thomas Müller
+1nhw,Jérôme Gondorf
+wfl,Philipp Bargfrede
+1uaa,Danny da Costa
+2jy9,Aron Jóhannsson
+n6z,Lars Bender
+1b4v,Karim Bellarabi
+6mqg,Kai Havertz
+3g9s,Joshua Kimmich
+1vzb,James Rodríguez
+180r,Sebastian Rudy
+40qr,Ante Rebić
+2pft,Alexander Hack
+31lb,Omar Mascarell
+xyp,Javi Martínez
+d22,Kevin-Prince Boateng
+
+20170811,240,250,1,48,,0,1;0,71,p,2;0,77,,3,4
+20170811,252,220,1,93,,5,6;1,99,,7,8;1,105,,9,6
+20170811,2264,224,0,29,,a,b;1,79,,c;1,82,,d,e
+20170811,2379,257,0,6,,f;1,11,,g,h;1,49,,i;0,80,,j;1,84,,k,i
+20170812,241,242,0,56,,l,m;1,68,,n;1,96,,n,o;1,120+1,,o,n
+20170812,260,238,1,44,,p,q;1,74,,p,q;1,80,,r,s;1,86,,t,u
+20170812,629,226,1,50,,v,w;1,74,,x,y;1,77,,z
+20170812,631,239,1,41,,10,11;0,45+2,p,12;0,86,,13;0,90+4,,14,15
+20170812,2243,217,1,20,,16;1,51,,17,18;1,60,,16,19;1,79,,18;1,89,,1a,1b
+20170812,2273,234,1,55,,1c,1d
+20170812,2444,221,1,35,,1e,1f;1,72,,1g,1f;1,76,,1f,1h
+20170812,2452,232,1,34,,1i,1j;1,42,c,1k;0,87,,1l,1m
+20170812,2453,233,1,13,,1n,1o;0,31,,1p,1q;1,44,p,1r;1,60,,1n,1r
+20170812,2454,231,1,28,,1s,1t;1,34,,1u;1,50,p,1v;1,69,,1w;1,75,,1x,1w
+20170812,2455,218,1,12,,1y,1z;1,41,p,20;1,56,,20,21;1,80,,20
+20170812,2456,246,1,17,,22;1,40,,23,24;1,69,,22,25;1,85,,26,27
+20170813,251,245,1,20,,28,29;0,66,,2a,2b;1,82,p,2c
+20170813,253,225,0,6,,2d;0,28,,2e;1,49,,2f,2g;1,77,c,2h
+20170813,602,230,1,23,,2i,2j;0,40,,2k,2l;1,101,,2m
+20170813,614,227,0,39,,2n,2o;0,61,,2p,2q;0,71,,2r,2o;1,74,p,2s
+20170813,617,628,1,11,,2t,2u;0,53,,2v,2w;0,62,,2x,2y
+20170813,630,236,0,87,,2z;0,90+1,,30
+20170813,2320,222,1,4,,31,32;1,47,,31,32;1,56,,33,32;1,59,p,32;1,65,,34,32
+20170813,2394,620,0,4,,35;0,7,,36,37
+20170813,2427,237,1,1,,38,39;1,3,,3a,38;0,51,p,3b;1,65,,3a,3c;1,75,,3a,3d;0,85,,3e;1,87,,3f,3c
+20170813,2449,235,1,60,,3g,3h
+20170813,2457,244,0,20,,3i,3j;1,34,,3k,3l;1,60,,3m,3l;1,74,,3k,3n;0,83,,3o,3p;1,90,,3q,3l;1,90+1,,3r,3m;1,90+3,,3m,3q
+20170813,2458,243,1,16,,3s,3t;1,19,,3s,3u;1,59,,3t;1,85,,3v,3w;1,86,,3w,3x
+20170814,248,228,0,41,,3y;0,79,,3z,40;1,90+1,,41,42
+20170814,254,247,1,21,,43,44;1,41,,45,44;0,90+4,p,46
+20170814,255,229,1,86,,47,48;1,90,,49,48
+20170814,2331,219,1,78,,4a,4b;1,90+1,,4a,4c
+20171024,220,230,0,36,,6,4d;1,46,,4e,4f;0,59,,4g;0,89,p,4h;0,90+2,,4i
+20171024,233,240,0,22,,4j,1r;1,54,p,4k;0,67,,4j,4l;1,75,p,2;0,101,,1r
+20171024,242,224,1,52,,e,d
+20171024,243,245,0,46,,3t,3u;1,48,p,4m;1,83,,4n,4o;1,87,,4p,28
+20171024,248,237,0,7,,40,3z;0,86,,3y,40
+20171024,617,221,1,14,,1f;1,58,,1f;1,63,,4q,4r;1,85,,4s,4t
+20171024,630,218,1,42,,4u,4v;1,47,,4v,4w;1,73,p,4x;1,79,,1y,4y;1,90,,4y,4w
+20171024,2394,219,1,26,,4z,50;1,30,,51,50;1,53,c,37;0,76,,35,52
+20171025,222,217,0,68,p,53;1,73,,54,55
+20171025,226,234,0,31,,56,w
+20171025,229,231,1,35,,1w,1x;1,42,,57,1t;1,64,,58;0,69,,59,5a
+20171025,232,257,1,48,,5b;0,50,,1i,1j;0,61,,5c;0,81,,5d,5e
+20171025,235,244,0,49,,5f,5g
+20171025,246,225,0,6,,5h;1,21,p,5i;1,67,,5j,5k;1,72,,5l,5j
+20171025,614,247,0,4,p,5m;1,38,,5n,5o;1,50,,5p;0,63,,5q,5r;1,72,,5s,5t
+20171025,631,238,1,30,,5u,r;1,32,,r,q;0,45+1,,13,5v;1,50,,5u,r;0,54,,14;1,55,,t,5u;1,82,,r
+20171219,219,231,0,63,,4c,50
+20171219,233,225,1,42,,5w,5j;0,62,,5x,1r;0,72,,5y,5x;0,90+3,,5z,60
+20171219,247,235,1,96,,5f;1,118,,5g
+20171219,248,245,0,56,,61,62
+20171220,217,218,0,12,,55;0,40,,63,16;1,77,,4x,4y
+20171220,224,220,1,70,,9,8
+20171220,226,232,0,3,,56,64;0,20,,y,64;1,28,p,1i;0,69,,65;1,86,,5e,5d
+20171220,238,221,1,95,,1g,4q;0,96,,q,u;1,109,,1f,66
+20180206,220,226,1,4,p,x;1,7,,67,x;0,31,,6,5;0,55,,6,68;0,111,,69,4g;0,118,,6a,69
+20180206,248,217,1,19,,17,1b;1,25,,16,17;1,42,,6b,1a;1,55,,19,6c;1,86,,1b,6d;1,89,,1b,18
+20180207,219,235,0,10,,51
+20180207,221,233,0,17,,6e,4q;0,53,c,6f;0,62,,6g
+20180417,220,217,1,3,,16,6h;1,9,,16,18;0,16,,68;1,52,,63,54;1,61,,54,1b;1,64,,63,1b;0,72,,9;1,79,,63,54
+20180418,219,221,1,75,,4t,4r
+20180519,217,221,1,11,,6e,6i;0,53,,16,6b;1,82,,6e,66;1,90+6,,1g,1h

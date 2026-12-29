@@ -1,0 +1,57 @@
+_222,Patrick Kluivert
+2pr,Ronald de Boer
+_23a,Boudewijn Zenden
+2h3,Thierry Henry
+_2wt,Karel Poborský
+4,Youri Djorkaeff
+_4yu,Costinha
+_k6,Alan Shearer
+_2q5,Savo Milošević
+5o5,Raúl
+a7m,Zlatko Zahovic
+5w8,Joseba Etxeberria
+647,Luigi Di Biagio
+2pm,Henrik Larsson
+3b5,Alessandro Del Piero
+2lf,Hakan Şükür
+3bu,Cristian Chivu
+12t,Michael Owen
+_1ac,Dorinel Munteanu
+_4nf,Ionel Ganea
+63s,Sérgio Conceição
+_18,Christophe Dugarry
+376,David Trezeguet
+_rz,Frank de Boer
+2hd,Vladimir Smicer
+cu2,Álvaro Mejía
+_2py,Dejan Govedarica
+62g,Pedro Munitis
+d,Slobodan Komljenovic
+_4yv,Gaizka Mendieta
+4li,Francesco Totti
+4hp,Filippo Inzaghi
+2sq,Nuno Gomes
+2ef,Zinédine Zidane
+_oj,Marc Overmars
+_26y,Marco Delvecchio
+_1dr,Sylvain Wiltord
+
+20000616,2842,2853,0,57,,0;0,66,,1;0,77,,2
+20000616,2847,2817,1,7,,3;0,35,p,4;1,60,,5
+20000617,2832,2854,1,90,,6
+20000617,2852,2827,0,53,,7
+20000618,2839,2861,1,8,,8
+20000618,2868,2829,1,4,,9;0,59,,a;1,60,,b
+20000619,2823,2819,0,39,,c;1,77,,d;0,88,,e
+20000619,2836,2856,1,45,,f;1,70,,f
+20000620,2852,2832,1,22,,g;0,41,p,7;0,45,,h;1,48,,i;1,89,p,j
+20000620,2854,2827,0,35,,k;0,54,,k;0,71,,k
+20000621,2842,2817,1,8,,l;0,14,,0;1,31,,m;0,51,,n;0,59,,2
+20000621,2853,2847,1,64,,o;1,67,,o
+20000621,2861,2829,0,30,,8;1,38,,p;0,50,,q;1,51,,r;0,75,,s;1,90,,p;1,90,p,t
+20000624,2823,2832,0,33,,u;0,43,,v
+20000624,2856,2854,1,44,,w;1,56,,w
+20000625,2829,2817,1,32,,x;0,38,p,t;1,44,,5
+20000625,2842,2861,0,24,,0;0,38,,0;0,51,c,q;0,54,,0;0,78,,y;0,90,,y;1,90,,8
+20000628,2817,2854,1,19,,w;0,51,,3;0,117,,x
+20000702,2817,2823,1,55,,z;0,90,,10;0,103,,m

@@ -1,0 +1,213 @@
+65o,David Villa
+5v4,Andrés Iniesta
+6sm,Cesc Fàbregas
+cb3,Dani Alves
+12ov,Jonas
+ftm,Andrés Guardado
+1ky,Nelson Valdez
+19yh,Dani Parejo
+3w11,Thievy Bifouma
+zbj,Nauzet Alemán
+61t,Carlos Aranda
+c74,Romaric
+3qsy,Jonathan Zongo
+3avf,Charles
+1kh0,Abel Molinero
+yjv,Diego Costa
+z0n,Adrián López
+hq1,Gabi
+qp5,Raúl García
+1t7j,Sílvio
+elm,Karim Benzema
+2li,Kaká
+3jbo,José Rodríguez
+2kau,Javi Lara
+2qxr,Álvaro Morata
+9np,Oguchi Onyewu
+606,Duda
+5z,Roque Santa Cruz
+1dsx,Sebastián Fernández
+2r55,Jaraíz
+3thq,Chapi
+599w,Esteve
+yyq,Federico Fazio
+p1v,Ivan Rakitic
+4cpw,Christian Alfonso
+1cu2,Víctor Sánchez
+1frl,Juan Cala
+2knz,José Campaña
+edw,Álvaro Negredo
+5s4,Manuel Pablo
+p4o,Pedro Geromel
+jlv,Javier Arizmendi
+yzb,Alberto Bueno
+4xmq,Lolo Plá
+ffj,Gastón Sangoy
+3rqp,Álex Menéndez
+42zs,Javier Patiño
+3h27,Fede Vico
+1bdl,Vincenzo Rennella
+bxh,Jaime Gavilán
+18ne,Adrián Colunga
+1l9y,Pablo Sarabia
+rd2,Jordi Codina
+2prw,Paco Alcácer
+cl7,Rafa López
+1j2l,Fernando Velasco
+yyw,Ángel Di María
+1b9h,José Callejón
+rio,Mesut Özil
+1jhc,Antonio Amaya
+3bwj,Salvador Agra
+jj8,Rubén Castro
+3h22,Álvaro Vadillo
+17mn,Jesús Rueda
+2p1x,Antoine Griezmann
+24ns,Rubén Pardo
+13v7,Kiko Olivas
+mfd,Abel Gómez
+173u,Sebastián Dubarbier
+sxp,Imanol Agirretxe
+10rk,Dani Estrada
+5rs,Joseba Llorente
+20yy,Manu Onwu
+5sv,Rubén González
+1bc0,Borja Viguera
+qm7,Adriano
+1an0,Thiago Alcántara
+31fu,Cristian Tello
+13fy,Adil Rami
+2prz,Juan Bernat
+9g9,Éver Banega
+4k1w,Nico
+16fc,Diego Perotti
+cb8,Jesús Navas
+1hvf,Baba
+_9th,Chota
+x4n,Nikolaos Karabelas
+1eer,Míchel Herrero
+4jvr,Roger Martí
+1eij,Vicente Iborra
+nwm,Chu-young Park
+u7j,Augusto Fernández
+dhv,Roberto Lago
+c4j,Borja Oubiña
+2g4,Quique de Lucas
+1jlb,Iago Aspas
+1bxl,Odion Ighalo
+10eo,Gabriel Torje
+4tyu,José Mari
+3zl,Hélder Postiga
+18t2,Diego Maínz
+1d5b,Dani Benítez
+qwm,Roberto Soldado
+grh,Filipe Luís
+ghl,Arda Turan
+13s7,Mikel Arruabarrena
+mh0,Aritz Aduriz
+2qn1,Ibai Gómez
+13rt,Mario Bermejo
+dw6,Michael Krohn-Dehli
+18oy,Cristian Bustos
+6bq,Cristiano Ronaldo
+5ro,Xabi Alonso
+suv,Manu del Moral
+1azd,Gary Medel
+14yd,Alberto Botía
+5yd,José Antonio Reyes
+2pmc,Antonio Luna
+llv,Lionel Messi
+v75,Alexis Sánchez
+18m9,Jorge Molina
+1c9k,Macauley Chrisantus
+21og,Edu Oriol
+1j8x,Txema Añibarro
+z7y,Diego Buonanotte
+1nez,Tino Costa
+63h,Nano
+1mep,Rubén Arroyo
+5vf,Javier Saviola
+2z3n,Francisco Portillo
+x6j,Nacho Monreal
+2psh,Juanmi
+lt0,Álvaro Arbeloa
+llk,Luka Modrić
+u7l,Gonzalo Higuaín
+mop,Sami Khedira
+5e74,Brandon Thomas
+2exo,Tomer Hemed
+up3,Alejandro Alfaro
+1ke3,Franco Zuculini
+2s49,Víctor Rodríguez
+v7e,Paco Montañés
+l4y,Alex Song
+1tve,Sergi Roberto
+v70,Manuel Iturra
+5uy,Carles Puyol
+19fe,Ignacio Camacho
+u7k,Radamel Falcao
+1eda,Pedro
+5wv,Joaquín
+em8,Gerard Piqué
+3j4y,Raphaël Varane
+1htj,Jordi Alba
+4gfh,Alberto Moreno
+2q51,Geoffrey Kondogbia
+pql,Miranda
+1l9x,Koke
+
+20121030,139,123,1,40,,0,1;1,50,,1,0;1,88,,2,3
+20121030,2547,128,1,44,,4,5;1,68,,6,7
+20121031,140,138,0,19,,8,9
+20121031,144,149,0,78,,a,b
+20121031,150,131,0,53,,c,d;0,86,,e
+20121031,512,124,1,27,p,f;1,62,,g,h;1,90,,i,j
+20121031,535,122,1,20,,k;1,34,,l,k;1,67,,m,k;0,76,,n;1,87,,k,o
+20121031,2518,148,1,4,,p,q;1,21,,r,s;0,36,,t;0,42,,u;1,60,p,q;1,72,,r,s;0,86,,v
+20121101,126,133,0,3,,w,x;1,68,,y,z;0,82,,10,11;0,90,p,12
+20121101,132,136,0,54,,13;1,70,,14,15
+20121101,143,127,0,39,,16,17
+20121101,147,137,0,13,,18,19
+20121101,155,130,0,42,,1a,1b;0,77,p,1c
+20121101,526,134,1,12,,1d,1e;1,44,,1f,1g;1,64,,1d;1,68,,1h,1i
+20121101,2548,142,0,39,p,1j
+20121127,122,535,0,71,,1k,k;0,88,,1l,1m;0,90,,1l,1k
+20121127,127,143,0,26,,1n,1o;0,61,,1p,1q;0,86,c,1r
+20121127,130,155,0,21,,1s,1t;1,65,,1u,1v;1,72,,1w;0,85,,1x,1y
+20121127,137,147,0,70,,1z,20;0,73,,21
+20121127,148,2518,1,36,,u
+20121128,123,139,1,17,,22;0,35,,23,24;0,55,,0;0,59,,0,25
+20121128,124,512,0,15,,i,g
+20121128,128,2547,0,14,,26,7;0,57,,6,7;0,78,,27,28;1,83,,29
+20121128,133,126,1,26,p,2a;1,44,,x,2b;1,49,,2c,x
+20121128,142,2548,1,21,,2d;0,25,,2e,2f;0,62,,2g,2f;0,76,,2f;0,85,p,2h
+20121129,131,150,0,54,,2i,2j;0,90,,2k,2l;0,106,,2m,2n
+20121129,149,144,0,27,,2o,2p;1,55,,2q,2r;0,65,,2s,2t
+20121211,137,128,1,48,,7;1,90,,2u
+20121212,124,134,0,19,p,f;0,80,,2v,2w;0,87,,f,h
+20121212,125,152,1,73,p,2x;0,88,,2y,2z
+20121212,131,122,0,56,,30,31;0,78,,32,30;1,87,,33,34
+20121212,136,126,1,13,,12,x;1,18,,12,35;1,26,,36,2b;1,48,,37,38;1,85,,39,2b
+20121212,155,123,1,10,,3a,0;1,73,,3a,3b
+20121213,140,127,1,66,,1p,3c;0,84,,3d,8
+20121213,142,144,1,90,,a,3e
+20121218,152,148,0,74,,3f;1,90,,p,3g
+20130108,128,137,0,34,,3h;1,37,,1z,3i;0,90,,2u,28
+20130108,148,152,1,11,,3j;0,73,,3g,3k;0,76,,s,3g;0,81,,3l,3m;0,90,,3g,3n
+20130109,122,131,0,2,,33,3o;0,24,,33,3p;0,87,,33,3q;0,89,,3r,33
+20130109,126,136,0,22,,35,10;1,52,,3s,3t;1,56,,3u
+20130109,144,142,0,24,,3v,3w;0,59,,3x
+20130110,123,155,0,16,,24,3y;0,20,,0,24;0,25,,0,3z;0,54,,3b,24;0,84,,3b
+20130110,127,140,0,85,,1p
+20130115,122,128,0,36,,k,3r;0,73,c,5
+20130116,123,148,1,25,,40;0,29,,3a;0,30,,41,24;1,90,,42,q
+20130117,124,127,0,11,,43,i;0,22,,2v
+20130123,126,144,0,36,,12,x;0,44,,x;0,66,p,12;0,90,,35
+20130123,128,122,1,44,,k,34;0,52,,3h
+20130124,127,124,1,44,,f;0,90,p,3c
+20130124,148,123,1,8,,44,3;0,11,,45,q;1,48,,46,1;0,66,,r,45;1,75,,1,2;1,79,,3a,3
+20130130,122,123,1,50,,2,3a;0,81,,47,1m
+20130131,124,126,0,49,p,f;1,56,p,12;0,71,p,f
+20130226,123,122,1,12,p,33;1,57,,33;1,67,,47,1m;0,87,,48,1
+20130227,126,124,1,5,,f,i;1,28,,43,f;0,38,,2b,49;0,90,,x,4a
+20130517,122,124,0,14,,33,1m;1,35,,f,43;1,99,,4b,4c

@@ -1,0 +1,67 @@
+eo,Torsten Frings
+2mn,Ruud van Nistelrooy
+bvw,Maris Verpakovskis
+2hc,Milan Baros
+8i,Marek Heinz
+5t7,Fernando Morientes
+167,Angelos Charisteas
+_4bq,Maniche
+2so,Rui Costa
+2kk,Wayne Rooney
+2ed,Steven Gerrard
+4fs,Igor Tudor
+9p3,Milan Rapaic
+_4m8,Dado Pršo
+376,David Trezeguet
+37t,Jon Dahl Tomasson
+2f5,Jesper Grønkjær
+4lm,Antonio Cassano
+2nz,Zlatan Ibrahimović
+3ci,Wilfred Bouma
+w5,Jan Koller
+2hd,Vladimir Smicer
+c0v,Dmitriy Kirichenko
+bv7,Dmitriy Bulykin
+4pb,Zisis Vryzas
+2sq,Nuno Gomes
+2ef,Zinédine Zidane
+3mc,Johan Vonlanthen
+2h3,Thierry Henry
+_36p,Niko Kovač
+2md,Paul Scholes
+2fv,Frank Lampard
+im,Martin Petrov
+4ki,Simone Perrotta
+2pm,Henrik Larsson
+blw,Mattias Jonson
+1r,Michael Ballack
+32y,Roy Makaay
+12t,Michael Owen
+3zl,Hélder Postiga
+6bq,Cristiano Ronaldo
+avy,João Paulo
+_5i2,Traianos Dellas
+
+20040615,2827,2842,0,30,,0;1,81,,1
+20040615,2847,2879,1,45,,2;0,73,,3;0,85,,4
+20040616,2845,2829,1,28,,5;0,66,,6
+20040616,2854,2820,0,7,,7;0,89,,8
+20040617,2852,2835,0,23,,9;0,75,,9;0,82,,a
+20040617,2857,2817,1,22,c,b;0,48,p,c;0,52,,d;1,64,,e
+20040618,2822,2853,1,44,,f;1,90,,g
+20040618,2823,2819,0,37,,h;1,85,,i
+20040619,2842,2847,0,4,,j;0,19,,1;1,23,,k;1,71,,3;1,88,,l
+20040620,2820,2845,0,2,,m;0,17,,n;1,43,,o
+20040620,2854,2829,0,57,,p
+20040621,2835,2817,1,20,,q;0,26,,r;1,76,,s;1,84,,s
+20040621,2857,2852,0,5,,t;1,40,,u;1,45,,9;1,68,,9;0,73,,b;1,79,,v
+20040622,2823,2822,1,45,p,w;0,48,,x;0,90,,h
+20040622,2853,2819,0,28,,f;1,47,p,y;0,66,,f;1,89,,z
+20040623,2827,2847,0,21,,10;1,30,,4;1,77,,3
+20040623,2842,2879,0,27,p,1;0,35,,1;0,84,,11
+20040624,2854,2852,1,3,,12;0,83,,13;0,110,,8;1,115,,v
+20040625,2817,2845,1,65,,6
+20040627,2847,2853,0,49,,k;0,63,,3;0,65,,3
+20040630,2854,2842,0,26,,14;0,58,,7;1,63,c,15
+20040701,2845,2847,0,105,,16
+20040704,2854,2845,1,57,,6

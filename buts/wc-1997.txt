@@ -1,0 +1,54 @@
+2yo,Mustapha Hadji
+_41v,Tahar El Khalej
+_3l7,Youssef Chippo
+_41w,Abdeljalil Hadda
+_3j7,Dan Eggen
+_41x,César Sampaio
+_1aj,Bebeto
+_34b,John Collins
+2618,Tom Boyd
+4h1,Christian Vieri
+_uc,Roberto Baggio
+2mv,Marcelo Salas
+_41y,Clarence Acuña
+_41z,Pedro Reyes
+4c1,Pierre Njanka
+_b0,Toni Polster
+_1n6,Anton Pfeffer
+_18,Christophe Dugarry
+2ef,Zinédine Zidane
+mc6,Pierre Issa
+2h3,Thierry Henry
+_1xp,Marc Rieper
+_vq,Brian Laudrup
+_1bh,Fernando Hierro
+_420,Mutiu Adepoju
+_3bf,Garba Lawal
+5o5,Raúl
+_421,Andoni Zubizarreta
+_27x,Sunday Oliseh
+_422,Ha Seok-ju
+_423,Ricardo Peláez
+15hj,Luis Rolando Ramírez
+ugx,Ramón Ramírez
+lnm,Cuauhtémoc Blanco
+_1an,Gabriel Batistuta
+2fw,Mario Stanic
+_kv,Robbie Earle
+_424,Ricardo Gardner
+_11d,Robert Prosinečki
+mt0,Robert Jarni
+133,Davor Suker
+_26f,Siniša Mihajlović
+
+19980610,2837,2839,0,37,,0,1;1,45,c,2;0,60,,3,1;1,61,,4
+19980610,2841,2855,0,5,,5,6;1,38,p,7;0,74,c,8
+19980611,2823,2824,0,10,,9,a;1,45,,b,c;1,50,,b,d;0,84,p,a
+19980611,2838,2818,0,77,,e;1,90,,f,g
+19980612,2817,2858,0,36,,h,i;0,77,c,j;0,90,,k
+19980612,2843,2853,1,69,,l,m
+19980613,2829,2846,0,21,,n;1,24,,o,p;0,47,,q,n;1,73,c,r;1,78,,s
+19980613,2830,2840,0,27,,t;1,50,,u;1,75,,v,w;1,84,,v,x
+19980614,2844,2826,0,28,,y
+19980614,2860,2857,1,27,,z;0,45,,10,11;1,53,,12,13;1,69,,14,z
+19980614,2861,2862,0,73,,15

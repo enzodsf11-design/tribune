@@ -1,0 +1,30 @@
+_k6,Alan Shearer
+_13x,Kubilay Türkyilmaz
+_dr,Christian Ziege
+_to,Andreas Möller
+64i,Hristo Stoichkov
+_2wk,Alfonso Pérez
+_vq,Brian Laudrup
+_2wl,Ricardo Sá Pinto
+_18,Christophe Dugarry
+272t,Pierluigi Casiraghi
+_1b8,Ilya Tsymbalar
+_14q,Goran Vlaović
+_244,Jordi Cruyff
+_ud,Dennis Bergkamp
+2s3,Pavel Nedved
+_27a,Enrico Chiesa
+_2wm,Radek Bejbl
+_26g,Fernando Couto
+
+19960608,2852,2835,0,23,,0;1,83,p,1
+19960609,2827,2847,0,26,,2;0,32,,3
+19960609,2829,2822,1,65,p,4;0,74,,5
+19960609,2853,2854,0,22,,6;1,53,,7
+19960610,2832,2817,1,25,,8
+19960611,2823,2820,0,5,,9;1,21,,a;0,52,,9
+19960611,2856,2857,1,86,,b
+19960613,2822,2832,0,3,,4
+19960613,2835,2842,1,66,,c;1,79,,d
+19960614,2847,2823,0,5,,e;1,18,,f;0,35,,g
+19960614,2854,2856,0,66,,h

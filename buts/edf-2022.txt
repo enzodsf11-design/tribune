@@ -1,0 +1,12 @@
+7c2d,Kylian Mbappé
+1rm2,Olivier Giroud
+62ik,Kasper Dolberg
+9a3a,Andreas Skov Olsen
+2p1x,Antoine Griezmann
+7dyv,Dayot Upamecano
+7knq,Benjamin Pavard
+
+20220922,2817,2818,0,56,,0;0,65,,1
+20220925,2853,2817,0,34,,2;0,39,,3
+20230324,2817,2842,0,2,,4;0,8,,5;0,21,,0;0,88,,0
+20230327,2833,2817,1,50,,6

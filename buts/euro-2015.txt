@@ -1,0 +1,35 @@
+1rm2,Olivier Giroud
+1002,Bogdan Stancu
+t1r,Dimitri Payet
+3rl6,Eric Dier
+buq,Vasiliy Berezutski
+2wfj,Fabian Schär
+udx,Gareth Bale
+4zc2,Ondrej Duda
+1ewo,Hal Robson-Kanu
+1wcu,Shkodran Mustafi
+1xu,Bastian Schweinsteiger
+442b,Arkadiusz Milik
+llk,Luka Modrić
+em8,Gerard Piqué
+iz1,Wes Hoolahan
+23sw,Ciaran Clark
+1tgj,Emanuele Giaccherini
+mu2,Graziano Pellè
+u6a,Ádám Szalai
+1biv,Zoltán Stieber
+q0a,Nani
+ql1,Birkir Bjarnason
+
+20160610,2817,2832,0,57,,0;1,65,p,1;0,89,,2
+20160611,2852,2820,0,73,,3;1,90,,4
+20160611,2894,2835,1,5,,5
+20160611,2896,2848,0,10,,6;1,61,,7;0,81,,8
+20160612,2827,2866,0,19,,9;0,90,,a
+20160612,2849,2867,0,51,,b
+20160612,2856,2857,1,41,,c
+20160613,2829,2847,0,87,,d
+20160613,2833,2819,0,48,,e;1,71,c,f
+20160613,2836,2823,1,32,,g;1,90,,h
+20160614,2818,2882,1,62,,i;1,87,,j
+20160614,2854,2864,0,31,,k;1,50,,l

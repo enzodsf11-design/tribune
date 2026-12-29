@@ -1,0 +1,43 @@
+1hrn,Alan Dzagoev
+11gm,Roman Shirokov
+1dcj,Vaclav Pilar
+bmo,Roman Pavlyuchenko
+til,Robert Lewandowski
+box,Dimitrios Salpingidis
+4uo,Mario Gómez
+dw6,Michael Krohn-Dehli
+4nj,Antonio Di Natale
+6sm,Cesc Fàbregas
+qoc,Mario Mandžukić
+_9iv,Sean St Ledger
+jv2,Nikica Jelavic
+39t,Joleon Lescott
+elz,Samir Nasri
+2nz,Zlatan Ibrahimović
+2pu,Andriy Shevchenko
+1d6h,Petr Jiracek
+cnm,Theofanis Gekas
+n0r,Jakub Blaszczykowski
+3do,Robin van Persie
+awk,Pepe
+3zl,Hélder Postiga
+qnx,Nicklas Bendtner
+o5w,Varela
+4hl,Andrea Pirlo
+5zr,Fernando Torres
+rem,David Silva
+
+20120608,2820,2847,0,15,,0;0,24,,1;1,52,,2;0,79,,0;0,82,,3
+20120608,2849,2845,0,17,,4;1,51,,5
+20120609,2827,2854,0,72,,6
+20120609,2842,2853,1,24,,7
+20120610,2829,2823,1,61,,8;0,64,,9
+20120610,2833,2857,1,3,,a;0,19,,b;1,43,,c;1,49,,a
+20120611,2817,2852,1,30,,d;0,39,,e
+20120611,2866,2819,1,52,,f;0,55,,g;0,62,,g
+20120612,2845,2847,1,3,,h;1,6,,2;0,53,,i
+20120612,2849,2820,1,37,,0;0,57,,j
+20120613,2842,2827,1,24,,6;1,38,,6;0,73,,k
+20120613,2853,2854,1,24,,l;1,36,,m;0,41,,n;0,80,,n;1,87,,o
+20120614,2823,2857,0,39,,p;1,72,,a
+20120614,2829,2833,0,4,,q;0,49,,r;0,70,,q;0,83,,9

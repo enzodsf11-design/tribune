@@ -1,0 +1,7 @@
+_avm,Yury Gazinsky
+5nn2,Aleksandr Golovin
+23v6,Denis Cheryshev
+3kat,Roman Zobnin
+1137,Artem Dzyuba
+
+20180614,2820,2843,0,12,,0,1;0,43,,2,3;0,71,,4,1;0,90,,2,4;0,90,,1

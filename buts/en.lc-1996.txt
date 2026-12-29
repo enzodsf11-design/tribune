@@ -1,0 +1,458 @@
+2ts,Bob Taylor
+_2ts,Carl Dale
+_29q,Marcus Stewart
+_380,Tony Daws
+_381,Gregor Rioch
+_js,Andy Ritchie
+_382,Mike Quigley
+_il,Ian Marshall
+1139,Steve Fletcher
+_im,Paul Mason
+_18n,Kim Grant
+all,Tony Thorpe
+_16i,David Oldfield
+_16a,Clive Mendonca
+2o8,Deon Burton
+_17m,Jimmy Quinn
+_jr,John Williams
+_kd,Michel Vonk
+_le,David White
+_19x,Andy Walker
+2zu0,Steve Torpey
+_19j,Wayne Allison
+9ru,Scott Leitch
+_383,Graham Lancashire
+_384,Stephen Wilkinson
+_385,Graeme Jones
+_2tw,Neil Tolson
+_386,Colin Cramb
+_2sz,Gary Jones
+_387,David Pugh
+_388,Andy Johnson
+_lo,Nigel Jemson
+_194,Mike Conroy
+_389,Paul Watson
+6vnv,Tony Naylor
+_ks,Andy Mutch
+im84,Tony Lormor
+_38a,Kyle Lightbourne
+34w,Mark Kinsella
+_2uh,Andy Hunt
+_38b,Ian Hamilton
+_38c,Chris Fry
+_16q,Kevin Donovan
+3j6,James Quinn
+_28t,David Moss
+_38d,Phil Clarkson
+_15v,Owen Archdeacon
+_38e,Philip Simpson
+_38f,Sean Devine
+_38g,Robert Codner
+_38h,Mickey Tomlinson
+1fwf,Andrew Cooke
+_17e,Kurt Nogan
+_17n,David Eyres
+_38i,David Norton
+_38j,Adrian Foster
+ad0,Dean Smith
+_17f,Paul Wilkinson
+_38k,John Deary
+_38l,Steve Whitehall
+2oy,Robbie Blake
+_38m,David Baker
+2l5,Shaun Goater
+_5o,Paul Agostino
+_38n,Scott Partridge
+_38o,Gijsbert Bos
+_38p,Colin Alcide
+_38q,Glen Davies
+_38r,Joe Allon
+_18z,Paul Devlin
+_18c,Chris Malkin
+_166,John Aldridge
+_2uf,Ivano Bonetti
+_28w,Neil Redfearn
+_38s,Tony Ellis
+_38t,Lee Philpott
+3ah,James Scowcroft
+_kg,Alex Mathie
+_lh,Mick Stockwell
+4a11,Mitch Ward
+akt,Mark Stallard
+_38u,Damian Matthew
+_38v,John Nielsen
+_197,Andy Rammell
+i0g,Wayne Andrews
+_17s,Gary Porter
+_38w,Robert Reinelt
+_38x,Joe Dunne
+6inn,Paul Groves
+3rh6,Darren Barnard
+_19i,Kenneth Charlery
+_m1,Carl Griffiths
+_2tr,Darren Rowbotham
+7pe,Graham Branch
+_n1,Sean McCarthy
+_2tn,Mark Carter
+7q5,Dele Adebola
+_2ut,Ian Bogie
+_2v0,Jon McCarthy
+_2uo,Martin Foyle
+_1a3,Lee Mills
+_38y,Leo Fortune-West
+_2a2,Steve Butler
+_29t,Simon Davey
+_2a7,Colin Greenall
+_38z,Graeme Atkinson
+_390,Neil McDonald
+_391,Darren Roberts
+_17b,Terry Evans
+5qu8,Andy Payton
+c78,Rob Edwards
+_392,Craig Skinner
+_393,Jae Martin
+_394,Steven Holmes
+_395,Chris Beech
+_396,David Reeves
+_195,Warren Aspinall
+_397,Steven Hayward
+_398,Kevin Noteman
+_399,Jamie Campbell
+_39a,Paul Wilson
+36n,David Thompson
+7pp,Gareth Williams
+_16c,Gary Bennett
+_39b,Gavin Gordon
+_39c,Nigel Pepper
+_39d,Stephen Bushell
+_39e,Steve Gaughan
+_39f,Paul Ware
+_39g,Christian Lee
+_ii,Mike Newell
+_1wm,Neil Adams
+2b69,Matt Elliott
+_28o,Mike Ford
+_39h,Martin Aldridge
+anc,Simon Osborn
+5erv,Andy Gurney
+_39i,Lee Archer
+_39j,Colin West
+_39k,Simon Ratcliffe
+91w,Iffy Onuora
+_ik,Gary Flitcroft
+5r1,Chris Sutton
+33b,Nicky Forster
+_161,Carl Leaburn
+_2te,John Robinson
+_la,Bradley Allen
+_39l,Simon Morgan
+_kz,Simon Milton
+9w9,Tom Cowan
+_17x,Tony Adcock
+_39m,Julian James
+_m6,Steve Redmond
+_39n,John Morrissey
+_299,Lee Richardson
+_ke,Niall Quinn
+39r,Alex Rae
+_39o,Mike Flynn
+_39p,Tom Bennett
+_39q,Marc Edworthy
+_39r,Michael Jackson
+_nj,David Hopkin
+2j1,Darren Anderton
+_39s,Michael Holt
+140,Uwe Rösler
+4uz7,Terry Fleming
+_39t,Jonathan Whitney
+2er,Muzzy Izzet
+ac5,Jamie Ashdown
+2g3,Jody Morris
+_un,Dan Petrescu
+_j0,Mark Hughes
+ku4,John Spencer
+ala,Paul Furlong
+_2qr,Liam Daish
+2vy,Andrey Kanchelskis
+anf,Rod Wallace
+_39u,Robert Painter
+_uq,Fabrizio Ravanelli
+_37b,Emerson
+_1bp,Branco
+8rd,Curtis Fleming
+_uh,Bryan Roy
+_k7,Guy Whittingham
+_2ub,Paul Moody
+_jy,Matt Le Tissier
+_lx,Gordon Watson
+_nu,Nigel Worthington
+_39v,Mark Walters
+2tf,Danny Dichio
+3a2,Andy Impey
+_jh,Dean Holdsworth
+_j9,Tony Cottee
+_km,Gary McAllister
+_jq,Kevin Gallacher
+339,Tim Sherwood
+_19f,John McGinlay
+_39w,Gary Owers
+_ne,Nathan Blake
+2ot,Alan Thompson
+_160,David Whyte
+_2ta,Carl Veart
+_39x,Rob Quinn
+_39y,Kevin Muscat
+amz,Dougie Freedman
+7pq,Danny Sonner
+_jf,Steve Sedgley
+5fb,Paul Brooker
+_2tg,Jim Gannon
+_2th,Alun Armstrong
+6wq,Gareth Taylor
+3srs,Brett Angell
+_39z,Petr Kachuro
+_37d,Martin Scott
+_1w7,Nicky Banger
+_3a0,David Puttnam
+_2sv,Simon Collins
+_29g,Paul McCarthy
+afl,Jason Jarrett
+_3a1,Rod Thomas
+_1nv,Mikkel Beck
+9q7,Phil Stamp
+_iv,Paul Rideout
+_1xc,Gary Bull
+acq,Graeme Murty
+2o3,Gary Speed
+_2a4,John Gayle
+ghe,Mike Sheron
+2sy,Ian Harte
+39i,Dean Sturridge
+_16t,Paul Simpson
+_m3,Garry Parker
+_3a2,Jimmy Carter
+2f3,Marcus Gayle
+_3a3,Wayne O’Sullivan
+_2qi,Matt Brazier
+_29o,Peter Thorne
+_37g,Rory Allen
+_h5,Slaven Bilić
+_l6,Simon Charlton
+_162,Sean Farrell
+_1a0,Jim Magilton
+_37c,Richard Dryden
+2zw,Scott Minto
+_3a4,Ceri Hughes
+_198,Paul Telfer
+7bu,Neil Lennon
+2af0,Simon Grayson
+_l8,Robbie Fowler
+_jn,Lee Sharpe
+2tv,Ian Taylor
+2hj,Dwight Yorke
+_2wt,Karel Poborský
+2md,Paul Scholes
+2pd,Juninho Paulista
+_lj,Peter Beardsley
+_3a5,Mark Hone
+_ri,Ulrich van Gobbel
+akx,Gareth Ainsworth
+_iu,Ian Wright
+3rs5,Kevin Ball
+_16w,Chris Armstrong
+2gu,Sol Campbell
+_je,Iain Dowie
+2zf,Colin Cooper
+_2b0,Porfirio
+_ms,Julian Dicks
+_3a6,Dean Blackwell
+_ns,Stewart Castledine
+_nn,Peter Fear
+2hr,Eyal Berkovic
+_ts,David Platt
+_ud,Dennis Bergkamp
+2ia,Paul Merson
+_3a7,Neil Smith
+_m4,Mark Wright
+2n4,Jamie Redknapp
+72r,Shaun Newton
+a84,Richard Naylor
+2m8,Teddy Sheringham
+3ag,Gerry Taggart
+_29s,Scott Taylor
+mpn,Steve Claridge
+_378,Emile Heskey
+_jk,Steve McManaman
+2he,Patrik Berger
+8rz,Derek Whyte
+_k6,Alan Shearer
+_ui,Florin Răducioiu
+kzg,Cavaco
+2ux,Egil Østenstad
+_2uc,Bobby Ford
+26y3,Efan Ekoku
+_144,Øyvind Leonhardsen
+2x7,Craig Hignett
+31b,Steve Vickers
+aj0,Mark Robins
+e2a,Sean Connelly
+
+19960820,80,495,0,63,,0
+19960820,83,2070,0,54,,1
+19960820,91,502,0,12,,2;0,25,,2;0,53,,2
+19960820,92,2059,1,12,,3;0,40,,4;1,48,,5;0,60,,6
+19960820,93,78,0,32,,7;1,57,,8;0,71,,9
+19960820,97,2054,0,36,,a;0,45,,b;0,57,,c
+19960820,104,483,1,21,,d
+19960820,105,2075,0,9,,e;0,56,,e
+19960820,107,501,0,57,,f;1,64,,g
+19960820,108,79,0,8,,h;0,69,,i;0,76,,j
+19960820,113,492,1,73,,k
+19960820,114,121,0,42,,l;0,66,,m
+19960820,119,493,0,7,,n;1,13,,o;1,26,,o;1,36,,o;0,86,,p
+19960820,397,2067,1,37,,q;0,42,,r
+19960820,484,489,0,64,,s;1,75,,t
+19960820,485,102,1,29,,u;0,30,,v
+19960820,486,90,1,3,,w;1,89,,x
+19960820,487,490,0,22,,y
+19960820,488,2068,0,20,,z;0,53,,z;1,64,,10
+19960820,491,116,0,54,,11
+19960820,496,117,0,1,,12;1,22,,13;1,71,,14;0,77,,15;1,85,,16
+19960820,497,76,1,12,,17;0,16,,18;0,18,,19
+19960820,2044,2045,0,40,,1a
+19960820,2047,2051,1,6,,1b;1,26,,1c;1,29,,1d;1,74,,1e
+19960820,2055,82,1,31,,1f;1,50,,1g;1,74,,1h
+19960820,2062,2052,0,69,,1i;0,80,,1j;0,81,,1k
+19960820,2063,73,1,24,,1l;0,61,,1m;0,74,,1n
+19960820,2072,494,0,2,,1o
+19960820,2077,396,0,44,,1p;0,46,,1p;1,51,,1q;0,56,,1p;1,70,,1r;1,82,,1s
+19960820,2084,503,1,16,,1t;1,58,,1u;0,73,,1v;0,80,,1w
+19960821,81,74,1,49,,1x
+19960821,398,399,0,9,,1y
+19960821,2060,482,1,30,,1z;1,56,,20
+19960903,73,2063,0,17,,21;0,74,,1l
+19960903,76,497,0,9,,22;0,64,,23
+19960903,78,93,1,12,,24;1,61,,25;1,66,,26
+19960903,79,108,1,66,,27;0,68,,28;1,77,,j
+19960903,82,2055,0,2,,29;0,45,,1h
+19960903,90,486,1,16,,2a;1,28,,2b;0,88,,w
+19960903,116,491,0,16,,2c;0,69,,2d
+19960903,117,496,1,22,,2e;1,49,,2e;1,54,,2f;0,84,,2g
+19960903,396,2077,0,70,,2h
+19960903,399,398,0,15,,2i;0,114,,2j
+19960903,482,2060,1,70,,2k;0,71,,2l
+19960903,483,104,1,57,,2m
+19960903,489,484,0,25,,2n
+19960903,490,487,0,16,,2o;1,26,,2p;1,34,,2q;1,75,,2r;1,84,,y;1,85,,2s
+19960903,492,113,0,20,,2t;0,73,,2u
+19960903,493,119,1,2,,n;0,18,,2v;0,34,,o;1,63,,2w;0,74,,2x;1,83,,n;1,89,,n;0,120,,2y
+19960903,494,2072,1,57,,2z
+19960903,501,107,0,65,,30;0,75,,g
+19960903,502,91,1,10,,31;1,55,,32;0,62,,33
+19960903,503,2084,0,12,,34;0,25,,35;1,46,,1w;1,58,,36;0,77,,1u
+19960903,2045,2044,1,42,,37;1,61,,38;1,72,,39;0,90,,3a
+19960903,2051,2047,0,11,,3b;0,36,,3c
+19960903,2052,2062,1,50,,1k;0,52,,3d
+19960903,2059,92,0,13,,3e;0,20,,3f;0,51,,3f;1,63,,4;1,90,,3g
+19960903,2067,397,0,30,,3h;0,81,,3i
+19960903,2068,488,0,61,,3j;1,76,,3k;1,84,,z
+19960903,2070,83,0,62,,3l;0,78,,3l
+19960904,74,81,0,40,,3m;0,86,,3m
+19960904,102,485,0,11,,3n;1,52,,3o;1,95,,3p;1,103,,3q;0,116,,3n
+19960904,121,114,0,5,,3r
+19960904,2054,97,0,6,,3s;0,20,,3t;1,63,,c
+19960904,2075,105,0,59,,3u
+19960917,73,492,1,64,,3v;0,89,c,3w
+19960917,80,75,1,17,,3x;1,20,,3y;0,44,,3z
+19960917,84,82,0,5,,40;1,7,,1h;0,41,,41;0,45,,42;0,48,,41
+19960917,90,93,0,4,,43;1,78,,44
+19960917,91,496,0,45,,45;1,46,,46
+19960917,97,88,0,26,,47
+19960917,104,482,1,13,,1z;0,31,,48;1,33,,49;0,84,,4a
+19960917,116,112,1,11,,4b;1,34,,4c
+19960917,487,2044,0,49,,y
+19960917,488,108,0,23,,4d;0,39,,4e;1,49,,h
+19960917,489,87,1,10,,4f;0,12,,4g;1,15,,4h;1,90,,4h
+19960917,493,115,1,2,,4i;0,90,,4j
+19960917,503,98,1,1,,4k;0,30,,4l;0,45,,35;0,48,,1t;0,79,,4m
+19960917,2059,95,1,9,,4n;1,81,,4o
+19960918,76,85,0,1,,17;1,16,,4p;1,46,,4q;1,64,,4r;1,85,,4s
+19960918,86,74,1,37,,4t;0,88,,4u
+19960918,89,2067,1,55,,q;0,58,,4v
+19960918,94,2072,0,15,,4w;1,40,,2z;0,50,,4w;1,73,,4x
+19960918,100,2062,0,21,,4y;0,32,,4z;0,37,,4y;0,55,,4y;0,57,,50;0,69,,51;0,73,,4y
+19960918,103,501,0,48,,52
+19960918,109,485,0,13,,53;1,85,,54
+19960918,110,399,0,18,,55;0,81,,56
+19960918,111,2070,0,50,,57
+19960918,114,106,0,63,,58;1,77,,59;1,79,,5a
+19960918,120,105,0,56,,5b
+19960918,2051,118,0,13,,1b;1,77,,5c
+19960924,74,86,1,63,,5d
+19960924,75,80,0,43,,5e;0,74,,5f
+19960924,77,396,0,47,,5g;1,57,,5h;0,92,,5i;0,107,,5j
+19960924,82,84,1,15,,42;0,45,,1g;1,90,,5k
+19960924,87,489,0,21,,5l;0,30,,5m;0,41,,5n;0,47,,5o
+19960924,93,90,0,28,,5p;1,31,c,5q;0,50,,5q;0,63,,25;0,69,,25;1,72,,5r
+19960924,98,503,1,17,,1t
+19960924,108,488,1,25,,5s;1,30,,5t;1,33,,4e;0,34,,5u;1,62,,5v;0,65,,5w;1,81,,5t
+19960924,112,116,0,6,,5x
+19960924,482,104,1,50,,5y
+19960924,485,109,0,85,,v
+19960924,492,73,0,97,,5z
+19960924,496,91,1,98,,2;1,110,,60
+19960924,501,103,0,38,,61;1,102,,62
+19960924,2044,487,0,8,,63;1,41,,2q;0,74,,63;1,78,,2s
+19960924,2062,100,1,24,,64;1,48,,65;1,51,,50
+19960924,2067,89,1,24,,66;0,35,,q;0,57,,67;0,86,,68;1,90,,69
+19960924,2070,111,0,89,,6a;1,100,,6b;1,108,,6b
+19960924,2072,94,1,18,,4w;1,30,,6c
+19960925,85,76,1,35,,22;1,46,,17;1,61,,22;0,63,,4s
+19960925,88,97,1,12,,a;0,40,,6d;0,45,,6e;1,68,,b
+19960925,95,2059,0,40,,4o;1,77,,5;0,90,,6f
+19960925,105,120,0,41,,6g;1,47,,6h
+19960925,106,114,1,45,,6i;0,55,,6j;1,66,,l;1,102,,6k
+19960925,115,493,0,31,,4i;0,62,,6l;0,76,,6l
+19960925,118,2051,0,48,,6m
+19960925,399,110,1,33,,56;1,36,,6n;0,50,,6o;1,56,,6p;1,78,,6q
+19961022,75,488,1,23,c,5f
+19961022,77,85,1,2,,6r;0,22,,5g;0,43,,5i
+19961022,93,87,1,4,,5l;0,25,,9;0,37,,25;0,68,,25;0,76,,9
+19961022,120,97,0,24,,5b;1,41,c,6s
+19961022,492,86,1,25,,6t;1,27,,6t;0,58,,3w;0,75,,3v
+19961022,2067,95,1,60,,6u;1,86,,6v
+19961023,84,96,0,18,,5k;1,21,,6w
+19961023,94,72,0,69,,6x;1,70,,6y;1,77,,6z
+19961023,99,114,0,19,,70;1,52,,6k;0,72,,71
+19961023,100,91,0,17,,72;0,42,,4z;0,72,,4y;0,76,,4y;0,85,,64;1,87,,31
+19961023,101,104,0,25,,73
+19961023,110,503,1,21,,74;0,46,,55;0,54,,75;1,85,,76
+19961023,111,71,0,26,,6b;1,78,,77
+19961023,115,112,1,31,,78;0,71,,79;0,90,,7a
+19961023,118,103,0,16,,7b;1,29,,7c;0,56,,7b;0,67,,7d;0,73,,7e
+19961105,485,487,0,13,,v;0,39,,v
+19961112,97,120,0,28,,7f;1,90,,7g;1,98,,7h
+19961112,503,110,0,9,,76;1,75,,6p;1,84,,56;1,90,,7i
+19961113,71,111,1,35,,6b;0,41,,77;0,46,,7j;0,63,,77;0,68,,7k;0,73,,7l;1,88,,6b
+19961113,86,492,1,71,,7m
+19961113,96,84,0,14,,7n;0,18,,7o;1,21,,7p;0,48,,6w;0,73,,6w
+19961126,93,492,0,73,,7q
+19961126,120,72,0,44,,6h
+19961126,485,110,1,26,,6q;0,90,,54
+19961127,77,115,0,6,,5g;1,19,,7r;0,37,,5g;0,60,,7s;0,74,,5g;0,79,,5i;0,86,,7t
+19961127,95,99,0,38,,7u;0,77,,7v
+19961127,96,71,1,13,,77;0,26,,7w;0,39,,6w;0,52,,6w;1,68,,77;0,72,,7x
+19961127,100,101,0,27,,7y;1,45,,7z;0,61,,64;0,89,,4y
+19961127,118,488,0,12,,80;1,51,,81
+19961218,110,485,0,21,,7i;1,42,,v;0,52,,6q;0,58,,82;1,59,,83
+19961218,488,118,1,22,,7e;0,23,c,7b;0,27,,5v
+19970108,77,120,1,3,,84;1,22,,85
+19970108,100,96,0,14,,86;0,27,,87;1,65,,7w
+19970121,93,95,1,42,,88
+19970122,488,110,1,16,,82;0,25,,5t;0,26,,81;1,85,,82
+19970129,110,488,0,8,,55;1,62,,5v;1,83,,z
+19970226,488,100,1,73,,64;1,79,,4y
+19970311,120,95,0,23,,6h;1,53,,6v
+19970312,100,488,1,6,,89
+19970406,95,100,1,95,,4y;0,118,,7v
+19970416,95,100,0,100,,7u

@@ -1,0 +1,172 @@
+2us,Frédéric Kanouté
+_7qb,Llera
+_5py,Cámara
+rfw,Fernando Llorente
+5vl,Asier del Horno
+2h3,Thierry Henry
+2g8,Eidur Gudjohnsen
+ygz,Bojan Krkic
+4yc,Javier Chevantón
+_7wa,Pablo Vidal
+_7dj,Guillermo Franco
+2gh,Robert Pirès
+18oi,Sergio Suárez
+18oh,Francis Suárez
+y9o,Bruno Soriano
+3f5,Riga Mustapha
+13o0,Natalio
+_6kz,Fernando Baiano
+hvx,Diego Camacho
+_7qc,Marquitos
+176h,Víctor Ormazabal
+5xn,Walter Pandiani
+rgw,Miguel Flaño
+_7wb,Juan Cobo
+l6u,Mariano Pavone
+_7d5,Kepa
+2mo,Diego Forlán
+bxg,Mista
+_11i,Luque
+6mf1,Sergio González
+_6hm,Coro
+_5pp,Borja
+ri0,Javier Balboa
+1don,Sergio Francisco
+f81,Nikola Zigic
+3d4,Arjen Robben
+_6fz,Guti
+_3jj,Ezquerro
+_72l,Perona
+_5pu,Arnau
+_6bg,Aranda
+_6bc,Muñoz
+mh0,Aritz Aduriz
+eq2,Luís Fabiano
+yyq,Federico Fazio
+_7wc,José Jaime
+1caz,Gregory
+1kis,Migue
+_5n0,Xisco Muñoz
+gs6,Mark González
+_5f6,Edu
+5wv,Joaquín
+eqo,Giuseppe Rossi
+66e,Luis García
+63f,Raúl Tamudo
+_2e2,Mario Cotelo
+req,Rubén de la Red
+xyz,Ikechukwu Uche
+1dor,Nacho Garrido
+bxh,Jaime Gavilán
+k3z,Juan Arango
+_5fw,Güiza
+13rg,Kike Sola
+18i3,Iván Bolado
+_773,Sergio Sánchez
+4au,Bartholomew Ogbeche
+_6cg,Richi
+ref,Fabián Estoyanoff
+17du,Iñigo Vélez
+1by8,Antoñito
+b73,Carlos Martins
+arr,Igor
+h4q,Diego Milito
+_6g0,Ricardo Oliveira
+642,Sergio García
+_7dn,Pulido
+31fv,Álvaro Vázquez
+639,Jonathan Soriano
+15ut,Markel Susaeta
+l73,Diego Capel
+4hc,Cosmin Contra
+_5mx,Casquero
+_7w4,Pablo Hernández
+rqb,Ezequiel Garay
+16dz,Martín Cáceres
+ne9,Oscar Trejo
+u7l,Gonzalo Higuaín
+5xe,Ariel Ibagaza
+1dov,Vicente Guaita
+60j,Juanito
+61s,Marcos Senna
+c70,Andoni Iraola
+kdb,Sergio Agüero
+_4hx,Llorente
+emd,Mémé Tchité
+_72g,Oriol
+kcl,Óscar Serrano
+rem,David Silva
+_5ax,Ebi Smolarek
+_3jw,Miguel
+_7wd,Cléber Santana
+y04,Juan Mata
+_7di,Valera
+y01,Esteban Granero
+rfg,Fernando Amorebieta
+31u,Aldo Duscher
+65o,David Villa
+5vb,Xavi
+suv,Manu del Moral
+_z8,Rubén Baraja
+3a9,
+605,Alexis Ruano
+_24v,Morientes
+
+20070623,126,134,0,10,,0
+20071113,162,125,0,9,,1;0,36,,2;1,71,,3;1,77,,4
+20071113,535,123,1,24,,5;1,88,,6;1,89,,7
+20071113,2538,126,1,75,,8;0,76,,9
+20071114,140,129,1,4,,a;1,21,,b;0,39,,c;0,59,,d;1,83,,e;1,89,,a
+20071114,142,150,0,3,,f;1,20,,g;0,42,,f
+20071114,143,159,1,47,,h;0,54,,i
+20071114,161,160,1,87,,j
+20071114,523,144,0,79,,k
+20071212,137,136,0,11,,l;0,19,,m
+20071212,153,127,0,28,,n;1,64,,o
+20071212,518,134,1,17,,p
+20071212,528,124,1,44,,q;1,46,,r;0,58,,s
+20071219,133,132,1,29,,t;0,85,,u
+20071219,530,122,0,60,,v;1,87,,w
+20071219,532,128,0,11,,x;1,61,,y;1,70,,y
+20080102,122,530,0,31,,z;1,65,,v;0,90,,10
+20080102,123,535,0,1,,11;0,10,,11;1,69,,12;1,89,,13
+20080102,124,528,0,75,,r;1,89,,14
+20080102,125,162,0,72,,15;0,88,,16
+20080102,126,2538,0,15,,17;0,28,,18;1,51,,19;1,74,,1a;1,80,,1b;0,88,,8;0,89,,0
+20080102,127,153,0,4,,1c;0,60,,1d;0,77,,1e
+20080102,128,532,0,65,,y;0,77,,1f;0,89,,1f
+20080102,129,140,1,11,,c;0,69,,1g;0,89,,a
+20080102,132,133,1,15,,1h;0,59,,t;1,114,,1i
+20080102,134,518,0,38,,1j;0,49,,1k;0,58,,1l;1,61,,1m;0,78,,1n
+20080102,136,137,0,64,,1o;0,69,,1p;0,80,c,1q;0,89,,1p
+20080102,146,148,0,13,,1r;0,26,,1s
+20080102,159,143,1,11,,1t;0,38,,1u;1,56,,i;1,62,,1v;0,78,,1w
+20080102,160,161,1,28,,1x;0,34,,1y
+20080103,144,523,1,18,,1z;0,54,,20;0,74,,21;0,87,,22
+20080103,150,142,0,90,,23;1,90,,24
+20080109,125,133,1,68,,25;0,78,,26
+20080109,126,123,1,24,,5;0,44,,27
+20080109,127,128,1,5,,1f;1,12,,1f;0,47,,o
+20080109,134,142,0,35,,28;0,73,,29;0,77,,2a
+20080109,144,146,0,21,,21;1,74,,2b
+20080109,160,129,0,2,,2c
+20080110,136,122,0,23,,2d;1,24,,2e;0,49,,1o
+20080116,122,136,1,82,,2f
+20080116,128,127,0,9,,y;0,68,,2g;1,78,,2h
+20080116,129,160,0,9,,2i;0,101,,1g
+20080116,133,125,0,10,,1h;1,83,,2j
+20080116,142,134,1,64,,1n
+20080116,143,124,1,49,,2k;0,68,,2l
+20080116,146,144,1,6,,21;0,24,,2m;0,33,,2n;0,67,,2o;1,80,,20;0,87,,2b
+20080123,128,124,0,32,,2p
+20080123,134,136,0,51,,1k
+20080124,146,125,0,75,,2m;0,78,,2q
+20080130,124,128,0,10,c,2r;0,19,,2k;1,28,,2s;1,35,,2t;0,60,,2u
+20080130,136,134,0,8,,2f;0,55,,1o;1,80,,2v
+20080131,123,129,0,41,,5
+20080131,125,146,0,19,,2w;0,25,,15;1,54,,2x;0,56,,26;1,73,,2m;1,88,,2o
+20080227,123,128,1,64,,2y;0,90,,2z
+20080228,134,146,0,24,,1k;1,28,,2q;0,37,,29;0,82,,30
+20080319,146,134,0,6,,2o;1,80,,29
+20080320,128,123,0,18,,31;0,44,,2t;1,72,,5;0,73,,2t;1,80,,32
+20080416,128,134,0,3,,2t;0,10,,33;1,44,,2v;0,83,,34

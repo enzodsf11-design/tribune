@@ -1,0 +1,209 @@
+_378,Emile Heskey
+315,Darren Carter
+113e,Shaun Maher
+sfz,Wade Elliott
+d0x,Kevin Ellison
+kaa,Morten Pedersen
+_5ws,Alan Lee
+_3gj,Bryan Hughes
+_5x1,Jonathan Fortune
+ack,Grant Holt
+2hh,Danny Murphy
+ock,Paul Hayes
+_5ad,Mateja Kežman
+_73b,Andy Crosby
+2g8,Eidur Gudjohnsen
+jl3,Gary McSheffrey
+2xd,Stern John
+2or,Alan Mahon
+_25n,Iñigo Idiakez
+_6de,José Júnior
+_73c,Gareth Williams
+_6n3,Craig Fagan
+_3zt,Stylianos Giannakopoulos
+31n,Henrik Pedersen
+a83,Tommy Miller
+_73d,Rob Edwards
+jg1,Peter Clarke
+ypm,Keith Southern
+_4uv,Chris Hargreaves
+wmk,Jay Tabb
+zya,Scott Vernon
+6lr,Yakubu Aiyegbeni
+7q0,Andy Reid
+agp,Kris Commons
+5f1,Yoann Folly
+d0w,Paul Connor
+5qi,Ívar Ingimarsson
+2jf,Gareth Barry
+lr6,Danny Cullip
+_3ts,Andy Liddell
+h3m,Neill Collins
+qmr,Andy Welsh
+_29q,Marcus Stewart
+2lc,Ledley King
+_3uq,Richard Carpenter
+2fc,Robbie Keane
+_6y4,Zat Knight
+_4pe,Heiðar Helguson
+7q3,Marlon Harewood
+_6z3,Ki-hyeon Seol
+_3tm,Carl Cort
+_73e,Tony Scully
+_73f,Doriva
+2te,Joseph-Désiré Job
+9sz,Robert Earnshaw
+110u,Phil Jevons
+1fcs,Darren Way
+_6dg,Andrejs Štolcers
+2sk,Leon Osman
+7ok,James McFadden
+_5e9,Bjarni Guðjónsson
+2sg,Nick Chadwick
+a7x,Richard Logan
+_73g,Mark Arber
+2ez,Kevin Phillips
+106u,Lee Williamson
+354,Peter Crouch
+2n4,Jamie Redknapp
+ai4,Wayne Thomas
+5yd,José Antonio Reyes
+3do,Robin van Persie
+_2sy,Lee Bowyer
+2j0,Shola Ameobi
+33b,Nicky Forster
+_4rm,Jóhannes Guðjónsson
+2ry,Djimi Traoré
+36n,David Thompson
+au7,Jobi McAnuff
+_73h,James Collins
+_6y6,Moritz Volz
+_5g7,Tomasz Radzinski
+6bq,Cristiano Ronaldo
+2kk,Wayne Rooney
+cbp,Adam Boyd
+2gf,Patrick Vieira
+2f2,Freddie Ljungberg
+ad4,Kevin Watson
+qw3,Jemal Johnson
+_4a8,Dominic Matteo
+7pi,Ian Thomas-Moore
+_6fn,Paul Terry
+_4a9,Francis Jeffers
+_426,Shaun Bartlett
+cq4,Arron Davies
+aer,Marcus Tudgay
+3me,Collins John
+2eg,James Beattie
+agk,Tim Cahill
+2qc,
+_k6,Alan Shearer
+7q5,Dele Adebola
+2fl,Celestine Babayaro
+atx,Marlon King
+3ah,James Scowcroft
+_2v3,Matt Oakley
+2zn,Jermain Defoe
+afk,Phil Jagielka
+2ba,Robert Huth
+2fs,John Terry
+79h,Ricardo Vaz Tê
+_44a,Grzegorz Rasiak
+48d,Papa Bouba Diop
+2n2,Luís Boa Morte
+ag0,Paul Peschisolido
+_48u,Claus Jensen
+2f1,Nwankwo Kanu
+cq7,Isaiah Rankin
+2m8,Teddy Sheringham
+2gh,Robert Pirès
+ah3,Andy Gray
+36a,Kevin Davies
+_3u1,Nikolaos Dabizas
+2wj,Dion Dublin
+2qd,Quinton Fortune
+30c,Henri Camara
+_73i,Sam Sodje
+_222,Patrick Kluivert
+6wq,Gareth Taylor
+2uv,Tugay Kerimoğlu
+_3uy,Micah Hyde
+_73j,Eddie Hutchinson
+49n,Noé Pamarot
+3c9,Mido
+2mc,Roy Keane
+2md,Paul Scholes
+745,Paul Dickov
+2mn,Ruud van Nistelrooy
+
+20050108,74,94,0,11,,0;0,21,,1;0,65,,1
+20050108,78,2045,0,33,,2;0,56,,3;1,69,,4
+20050108,83,75,1,5,,5;0,35,,6
+20050108,84,2063,0,19,,7;0,44,,8;1,51,,9;0,56,,7;0,64,,a
+20050108,85,497,1,8,,b;0,26,,c;0,58,,d;0,86,,e
+20050108,86,490,0,25,,f;0,45,,g;0,69,,f
+20050108,88,119,1,30,,h;0,71,,i;0,79,,j
+20050108,92,496,1,27,,k;1,29,,l
+20050108,93,77,1,60,,m;1,65,,n;1,68,,n;0,70,,o
+20050108,95,76,0,15,,p;1,32,,q;1,77,,r;0,82,,k
+20050108,97,80,1,71,,s;1,89,,t
+20050108,104,98,0,14,,u
+20050108,105,492,0,49,,v
+20050108,106,103,1,24,,w;1,25,,x;1,82,,y
+20050108,107,113,1,32,,z;0,88,,10
+20050108,108,72,1,47,,11;0,55,,12;0,82,,13;0,83,,13
+20050108,112,87,1,41,c,14;0,44,,15;0,60,,16
+20050108,115,81,0,40,,17;1,48,,18;0,83,,19
+20050108,116,90,1,17,,1a;0,42,,1b
+20050108,118,102,0,81,,1c
+20050108,121,398,0,8,,1d;0,11,,1e
+20050108,484,100,0,2,,1f;1,54,,1g;1,76,,1h
+20050108,493,117,1,76,,1i;1,83,,1i
+20050108,494,498,1,61,,1j;1,87,,1k;1,90,,1l
+20050108,495,89,1,16,,1m;1,18,,1n;0,34,,1o;1,84,,1p
+20050108,499,399,1,45,,1q;1,57,,1r
+20050108,2070,110,1,29,,1s;0,30,,1t;1,41,,1u;1,53,,1v
+20050109,71,111,1,45,,1w;0,50,,1x;0,70,,1y
+20050109,2086,101,1,51,,1z;1,61,,20
+20050117,113,107,1,95,,21
+20050118,76,95,1,16,,22
+20050118,82,96,0,51,,23
+20050119,75,83,0,9,,24;1,24,,25;0,32,,24;0,47,,5;1,54,,26
+20050119,90,116,0,13,,27;0,65,,28
+20050119,2047,99,1,9,,29;1,87,,2a
+20050119,2087,2084,1,72,,2b
+20050129,71,121,0,53,,2c;0,82,,2d
+20050129,75,496,0,21,c,2e;0,27,,2f;0,51,,2g
+20050129,82,78,0,17,,2h;0,89,,2h
+20050129,84,498,0,37,,7;1,44,,2i;0,51,,2j;0,57,,2k;1,66,,2l
+20050129,88,90,0,56,,2m;1,71,,2n
+20050129,89,112,0,9,,1n;0,27,,2o;0,80,,2p
+20050129,99,100,0,10,,2q;0,72,,2a;0,82,,2a
+20050129,101,86,0,37,,2r;0,42,,20;1,45,,2s;0,52,,2t
+20050129,103,399,0,10,,2u
+20050129,107,95,0,10,,21;1,32,,k;1,90,,2v
+20050129,110,105,0,54,,2w;1,57,,v;0,90,,1u
+20050129,117,115,0,17,,1i;1,31,,2x
+20050129,118,108,0,39,,1c;1,57,,2y
+20050130,85,74,0,6,,2z;0,80,,30
+20050130,104,77,1,9,,31
+20050212,90,88,1,4,,32;0,45,,33;0,50,,34;1,86,,35;0,94,,2n;0,105,,36
+20050212,115,117,1,12,,37;0,45,,19;0,50,,2x;0,55,,2x
+20050212,2084,80,1,48,,38
+20050213,108,118,0,8,,13;1,63,,39
+20050219,71,108,0,78,,3a;1,90,,3b
+20050219,77,90,0,12,,3c
+20050219,84,95,1,38,,3d;0,45,,2k;1,90,,3e
+20050219,89,99,1,23,,3f;1,58,,29
+20050219,110,80,0,4,,3g;0,36,,3g;1,40,,38;1,58,,3h
+20050220,101,85,0,4,,3i
+20050220,115,103,0,45,,2x;1,56,,3j
+20050301,75,82,0,31,,3k;1,42,,3l;0,86,,5
+20050301,80,110,0,4,,3m;1,11,,1u;1,67,,1s;1,90,,1u
+20050302,103,115,1,60,,3n;1,72,,19;1,90,,3o
+20050312,77,71,1,3,,2d
+20050312,110,99,1,2,,3p;1,45,,29;1,48,,3q;1,87,,3q
+20050313,75,95,0,83,,3r
+20050313,101,115,0,5,,3i
+20050416,71,75,0,42,,3a;0,86,,1y;0,90,,1y
+20050417,101,99,1,19,,3s;1,45,,3q;1,58,,3s;0,59,,20;1,76,,29

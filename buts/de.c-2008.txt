@@ -1,0 +1,206 @@
+121,Roda Antar
+aql,Petit
+_87o,Enrico Simon
+_87p,Daniel Paulus
+cgy,Milivoje Novakovic
+1c,Matthias Scherz
+9a8,Jonathan Jäger
+4c2,Yacine Abdessadki
+zut,David Ulm
+v7,Dennis Hillebrand
+11wo,Benjamin Baier
+f7r,Marko Pantelic
+_87q,Kevin Lacroix
+wkb,Fabian Lustenberger
+p66,Patrick Ebert
+388,Robert Lechleiter
+_7yc,Kevin Schindler
+_4cv,Ersin Demir
+5qb,Ivica Olic
+2b1,Paolo Guerrero
+a7,Sercan Güvenisik
+2de,Imre Szabics
+cuh,Jefferson Farfán
+1dr,Halil Altıntop
+10z,Kevin Kuranyi
+_7qv,Patrick Moritz
+1j6,Markus Feulner
+_87r,Dragan Bogavac
+uso,Dimitar Rangelov
+_80h,Branko Jelić
+y1m,André Schembri
+_87s,Marco Riemer
+qoj,Srdjan Lakic
+7c,Tamás Hajnal
+_6qd,Stefan Lorenz
+_6l4,Florian Kringe
+1ky,Nelson Valdez
+2ei,Jan Schlaudraff
+mv,Hanno Balitsch
+3cy,Arnold Bruggink
+13o,Mike Hanke
+2ht,Chris
+_4fd,Nikos Liberopoulos
+l81,Markus Rosenberg
+7kw,Hugo Almeida
+_87t,Dennis Brode
+pnh,Boubacar Sanogo
+2k,Jurica Vranjes
+_87u,Herion Novaku
+1ahm,Bertino Nacar
+r77,Marko Marin
+ivj,Roberto Colautti
+_5es,Sascha Rösler
+3jz,Roel Brouwers
+_87v,Sami Önen
+4v1,Andreas Lasnik
+_87w,Michael Meven
+md,Benjamin Auer
+1v,Markus Daun
+_76r,Grafite
+1w5,Mahir Saglik
+f7q,Sanibal Orahovac
+6d,Abdelaziz Ahanfouf
+_87x,Andreas Richter
+_87y,Nils Laabs
+gc7,Vedad Ibisevic
+1pn,Philipp Lahm
+j1,Massimo Cannizzaro
+bpt,Lukas Podolski
+et6,Albert Bunjaku
+a,Miroslav Klose
+omd,Toni Kroos
+4z34,Renato Augusto
+_87z,Julian Lüttmann
+_880,Mike Terranova
+cnm,Theofanis Gekas
+4vm,Patrick Helmes
+unz,Sandro Wagner
+mjo,Dorge Kouemaha
+_881,Nicky Adler
+hm6,Ibrahim Salou
+_882,Sascha de la Cuesta
+12y,Benjamin Lauth
+czi,Mustafa Kucukovic
+1hb,Antônio da Silva
+jng,Sebastian Freis
+bc,Alexander Iashvili
+e2w,Edmond Kapllani
+ju,Massimilian Porcello
+_2y0,Artur Wichniarek
+11qa,Berat Sadik
+_883,Murat Cetinkaya
+31i,Martin Lanig
+2ig,Roberto Hilbert
+4uo,Mario Gómez
+_884,Andre Berger
+1by,Heiko Westermann
+g7x,Martin Fenin
+_5xv,Enrico Kern
+by6,Aristide Bancé
+z2,Miroslav Karhan
+gf6,Youssef Mohamad
+1as,Milorad Pekovic
+4t9,Stefan Kießling
+t2a,Arturo Vidal
+_4ne,Ervin Skela
+ocx,Fabian Müller
+es,Claudio Pizarro
+_5st,Tim Borowski
+3u9,Alexander Frei
+_3do,Diego Klimowicz
+13m,Cacau
+czl,Ciprian Marica
+27u,Mladen Petric
+77u,Sejad Salihovic
+tnm,Daniel Schwaab
+3vs,Suat Türker
+17q,Mohamadou Idrissou
+lws,Edin Džeko
+6f1,Marcel Schäfer
+asb,Ashkan Dejagah
+15rt,Caiuby
+x4o,Nils Petersen
+1of,Ronny König
+1xu,Bastian Schweinsteiger
+h10,Franck Ribéry
+4m4,Luca Toni
+_3zs,Zé Roberto
+f3,Daniel Bierofka
+n7a,Niko Bungert
+7hd,Pavel Krmas
+vl5,Elkin Soto
+p1v,Ivan Rakitic
+g8i,Michal Kadlec
+dm4,Kai Bülow
+_885,Mario Fillinger
+eqw,Christian Gentner
+54l,Tranquillo Barnetta
+_593,Lúcio
+3w9,Marko Kopilas
+_886,Sandro Schwarz
+_7nl,Diego
+rio,Mesut Özil
+167,Angelos Charisteas
+j7,Simon Rolfes
+56e,Per Mertesacker
+
+20080807,2400,231,1,15,,0;1,22,,1;0,27,,2;1,43,,3;1,71,,4;1,79,,5
+20080808,260,232,1,41,,6;1,90,,7
+20080808,626,614,0,51,,8;0,67,,9
+20080808,2265,243,0,13,,a
+20080808,2313,229,1,8,,b;0,26,,c;1,60,,d;1,81,,e
+20080809,240,255,1,22,,f;1,83,,g
+20080809,245,227,0,33,,h;1,50,,i;1,54,,i;1,90,,j
+20080809,248,236,0,102,,k;1,116,,l
+20080809,597,219,1,45,,m;1,55,,n;1,67,,o
+20080809,616,233,0,90,,p;1,90,,q;1,107,,r
+20080809,2245,253,1,20,,s;1,28,,t;1,72,,s
+20080809,2250,246,0,50,,u;0,56,,v;1,78,,w
+20080809,2264,218,1,14,,x;0,18,,y;1,59,,z;1,71,,10
+20080809,2268,244,1,10,,11;1,47,,12;1,69,,13;1,77,,14;1,86,,13
+20080809,2344,221,1,2,,15;1,19,,16;1,53,,15
+20080809,2401,226,1,6,,17;1,15,,18;1,22,,18;1,31,,17;0,37,,19;1,50,,18;1,55,,17;1,72,,1a;1,74,,17;1,75,,1b;0,81,,1c;0,90,,1d
+20080809,2402,224,1,7,,1e;1,10,,1f;1,12,,1e;1,17,,1e;1,19,,1g;1,24,,1f;1,36,,1h;1,54,,1g;0,66,,1i
+20080809,2403,256,1,13,,1j;0,45,,1k;1,49,,1l;1,73,,1l;1,90,,1m
+20080810,238,235,1,53,,1n;1,57,,1o;1,75,,1o
+20080810,239,2394,1,68,,1p;1,85,,1q
+20080810,2242,2379,1,70,,1r;0,84,,1s
+20080810,2243,234,1,77,,1t
+20080810,2273,217,1,6,,1u;0,22,,1v;1,23,,1w;0,47,,1x;1,57,,1y;0,67,,1x;1,80,,1z
+20080810,2295,220,1,68,,20;0,90,,21;0,97,,22;1,104,,23;1,110,,24
+20080810,2361,254,1,10,,25;1,49,,26;1,59,,25;1,71,,27;1,76,,28;0,85,,29
+20080810,2397,251,1,21,,2a;1,23,,2b
+20080810,2404,252,1,12,,2c;1,15,,2d;1,37,,2e;1,55,,2f;1,76,,2g
+20080810,2405,241,1,45,,2h;1,51,,2i;0,77,,2j
+20080810,2406,225,1,11,,2k;1,27,,2l;1,57,,2m;1,78,,2m;1,83,,2n
+20080923,219,244,0,56,,2o;0,78,,2o
+20080923,221,255,0,44,,2p;1,53,,2q;1,101,,2q
+20080923,233,231,0,61,,2r;0,68,,2s;1,73,,2t;0,79,,2u
+20080923,236,220,1,36,,2v;1,78,,2w
+20080923,253,224,0,42,,s;0,73,,2x;0,89,,2x
+20080923,620,226,0,7,,2y;1,26,,2z;1,54,,17
+20080924,217,247,0,7,,1y;0,69,,30
+20080924,218,229,0,7,,31;1,22,,b;0,102,,32
+20080924,225,241,0,17,,33;0,65,,34
+20080924,227,237,0,9,,35;0,90,,35
+20080924,232,234,1,37,,36;0,68,,37;0,84,,38;0,90,,39
+20080924,2242,235,1,15,,3a;1,20,,3a;1,26,,3b;1,57,,3a;1,67,,3c;1,75,,3a;1,89,,3d
+20080924,2250,626,0,26,,3e
+20080924,2265,252,1,45,,2e;1,58,,2g
+20080924,2394,256,0,72,,3f
+20090127,225,217,1,14,,3g;1,16,,3h;1,43,,3i;1,55,,3g;1,59,,3j;0,85,,2m
+20090127,227,251,0,44,,i;0,78,,i;0,85,,i;1,87,,3k
+20090127,232,233,1,47,,3l;1,65,,2r;0,71,,3m;1,81,,3n
+20090127,2250,219,1,19,,m;1,66,,m;0,68,,u;1,71,,3o;1,90,,o
+20090128,218,226,0,11,,31;1,62,,18;1,80,,2z
+20090128,220,253,0,12,,24;0,29,,3p;0,43,,20;1,90,,2x
+20090128,235,255,0,58,,1n;0,65,c,3q;1,68,,3r;0,79,,3s;0,86,,1n;0,90,,1n
+20090128,252,2394,1,73,,3f
+20090303,233,219,0,88,,2r
+20090304,220,217,0,54,,3t;0,61,,2w;0,70,,24;1,72,,3u;1,74,,1y;0,90,,2v
+20090304,227,2394,0,17,,3v;0,37,,35;1,85,,3w
+20090304,235,226,1,3,,3x;1,6,,3y;0,10,,3a;0,42,,3a;1,55,,3x;1,72,,2z;1,89,,2z
+20090421,220,233,0,82,,3z;1,88,,2r;0,93,,2w;0,104,,40;0,117,,3p
+20090422,227,226,1,11,,41;0,67,,i
+20090530,220,226,1,58,,3y

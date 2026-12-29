@@ -1,0 +1,222 @@
+36s2,Somália
+7knp,Marcus Coco
+4d0o,Nabil Fekir
+ut0,Antony Robic
+6ymj,Arnaud Nordin
+14u0,Marcelo
+515p,Maxwel Cornet
+6czz,Ezequiel Ponce
+7cp8,Nicolas Pépé
+7l3o,Kévin Schur
+2e0t,Vincent Créhin
+6bix,Thiago Maia
+2wn5,Thiago Mendes
+_aql,Ibrahima Touré
+8rwq,Arsène Elogo
+747j,Jessy Benet
+cpjj,Woyo Coulibaly
+_ava,Reyza Soudant
+_8w4,Thomas Vauvy
+8tyz,Kapit Djoco
+37da,Michaël Barreto
+5gxg,Romain Philippoteaux
+nzx,Mickaël Tacalfred
+8219,Ibrahim Sangaré
+7ysm,Carlens Arcus
+2ril,Oumare Tounkara
+686c,Saïd Benrahma
+_avb,Mehdi Feqrache
+3yhs,Guido Carrillo
+20ck,Malick Seck
+zko,Stevan Jovetić
+3b1p,Jérémy Hardouin
+4u59,Fabinho
+_avc,Rodrigue Bongongui
+_avd,Clément Dorangeon
+3nvd,Florian David
+h9u,Daniel Congré
+2ckh,Carlos Miranda
+5jt7,Max Hilaire
+8jhp,Romain Montiel
+8yzm,Guillaume Heinry
+e372,Jordan Kassa
+5bee,Christopher Martins
+_ave,Maki Tall
+_avf,Julien Delonglée
+b8ia,Julio Donisa
+4iak,Said Id Azza
+m32h,Morgan Barbier
+_avg,Bastien Posteraro
+_avh,Pierre Mahieu
+_avi,Joseph Milié
+_avj,Kévin Cardinali
+c1yo,Tony Patrao
+1mon,Ronny Rodelin
+bre4,Yoël Armougom
+564t,Jordan Amavi
+1yjb,Robert Beric
+69xu,Jonathan Bamba
+7c2d,Kylian Mbappé
+1goy,Neymar
+yyw,Ángel Di María
+5piv,Benjamin Bourigeaud
+2e20,Anthony Gonçalves
+2xeq,Papy Djilobodji
+mlc,Jérémy Blayac
+6k8m,Nuno Da Costa
+4mzu,Julio Tavarès
+7e97,Jean Ruiz
+67bt,Yakou Méïté
+69xy,Aldo Kalulu
+688n,Thomas Robinet
+2dog,Florin Bérenguer
+688c,Sofiane Daham
+4d0w,Pierre-Yves Hamel
+524t,Denis Bouanga
+aiep,Ibrahima Niane
+1bk5,Emmanuel Rivière
+1o1y,Marc Fachan
+4d53,Cafú
+6r4g,Damien Fachan
+c22v,Martin Rouxel
+277n,Franck Dufrennes
+2ds2,Omar Konté
+bah1,Bafodé Dramé
+6nsi,Désiré Sègbè
+16r5,Younousse Sankharé
+7knw,Sullivan Martinet
+1thq,Ladislas Douniama
+c2xj,David Efondja
+q6f,Benjamin Nivet
+5x5r,Yacine Bammou
+74ux,Valentin Rongier
+437g,Emiliano Sala
+1b2l,Koro Koné
+2g6i,Cristian López
+6rib,Souleymane Diarra
+8dw9,Brahim Konaté
+2zgv,Nicolas Pallois
+7zl5,Florian Ayé
+4mnd,Adrien Thomasson
+52eo,Léo Dubois
+ihc,Christophe Mandanne
+5ikh,Lassana Doucouré
+1ap9,Yoann Court
+6gwh,Julien Begue
+1apo,Valère Germain
+3qby,Morgan Sanson
+27fy,Guillaume Jannez
+93su,Robin Théault
+8wpj,Jordan Blondel
+18dx,Romain Genevois
+5udb,Jason Pendant
+c2vx,Jacques Coffi
+3x4x,Adrien Rabiot
+189o,Lucas Deaux
+6ts0,Marcus Thuram
+16lr,Javier Pastore
+2dot,Yeni Ngbakoto
+3w93,Marquinhos
+2tuk,Bertrand Traoré
+3gwd,Djibril Sidibé
+4tmk,Mariano Díaz
+3qsm,Rony Lopes
+8f3e,Casimir Ninga
+76ln,Junior Sambia
+5l8m,Isaac Mbenza
+88r5,Alexis Claude-Maurice
+6at4,Habib Maïga
+_avk,Kael Montout
+c2xg,Guillaume Jacquat
+2ms2,Lakdar Boussaha
+c2xh,Saïd Dardouri
+2dox,Idriss Saadi
+8sop,Yves Bissouma
+61am,Kévin Rocheteau
+a1x2,Ambroise Gboho
+4d0p,Sébastien Flochon
+384g,Florian Martin
+1194,Edinson Cavani
+82v,Luiz Gustavo
+t1r,Dimitri Payet
+4269,Lucas Ocampos
+qyo,Konstantinos Mitroglou
+561r,
+6yj6,Jonathan Ikoné
+7sn9,Timo Stavitski
+1qus,Nolan Roux
+3njz,Ismaël Diomandé
+3nwp,Stéphane Bahoken
+9hqj,Martin Terrier
+1tp8,Julian Draxler
+1bp0,Yuri Berchiche
+2czu,Anthony Soubervie
+4gwu,Stef Peeters
+_avl,L. Bongongui
+5tem,Joachim Eickmayer
+7dq5,Christopher Nkunku
+cb3,Dani Alves
+7h4r,Giovani Lo Celso
+5v6,Thiago Motta
+
+20180106,13,6,0,51,,0
+20180106,20,49,0,35,,1
+20180106,21,0,1,25,,2;0,71,p,3;0,75,,4;1,87,,5;1,90+4,,6
+20180106,29,5,1,8,,7;1,12,,8;0,23,,9;0,29,p,a;1,34,,b;1,90+6,,c
+20180106,44,39,0,53,p,d;1,66,,e;1,83,,f
+20180106,1566,1577,0,60,p,g;1,89,,h;0,98,,i;1,105,,j
+20180106,1590,14,1,52,,k;1,60,,l;1,69,,m;1,77,,l;1,89,,n;0,90,c,o
+20180106,1657,45,1,78,,p;1,85,,q;0,87,,r
+20180106,1659,4,1,1,,s;0,27,p,t;1,38,,u;0,44,,v;1,50,,s;1,53,p,w;1,84,,s
+20180106,1714,1627,1,86,,x;0,90+6,,y;1,112,,z
+20180106,1763,12,1,39,,10;0,59,,11
+20180106,1795,70,1,13,,12;1,54,,13
+20180106,1796,57,1,93,,14;0,97,p,15;1,105,,16
+20180106,1797,59,1,9,,17;0,27,,18;1,42,,17
+20180106,1798,421,1,9,,19;1,12,,1a;1,84,,1a
+20180106,1799,1800,0,9,,1b;0,31,,1c;0,60,,1d;1,89,,1e
+20180106,1801,1802,0,64,p,1f;1,72,,1g
+20180106,1803,19,1,27,,1h;1,82,,1i
+20180107,1,26,0,103,,1j
+20180107,3,37,0,63,,1k;0,68,,1l
+20180107,8,2,1,9,,1m;1,17,,1n;1,24,,1o;1,43,,1n;0,66,p,1p;1,74,,1o;1,75,,1m
+20180107,11,30,0,59,,1q;1,65,,1r;0,92,,1s;0,93,,1t;1,103,,1u
+20180107,17,38,0,25,,1v;0,30,,1w;0,36,,1x;0,60,,1y;0,82,,1z;0,89,,20
+20180107,25,16,1,29,,21;1,40,,22
+20180107,52,15,1,44,,23;1,52,,24;0,71,,25;1,75,,26;1,80,,23;0,82,,27
+20180107,67,69,1,107,,28;0,113,p,29
+20180107,1698,62,1,14,,2a;0,80,p,2b;1,90+3,,2c
+20180107,1784,7,1,37,,2d;0,90+4,,2e;0,103,p,2f
+20180107,1794,1805,1,59,,2g
+20180107,1804,22,1,80,,2h
+20180107,1806,9,1,28,,2i;1,36,,2j;1,81,,2k;1,90,,2k
+20180108,10,42,1,22,,2l;0,60,p,2m;0,63,,2n;1,90,,2l;0,100,,2m
+20180123,9,14,1,6,,2o;1,32,c,2p;1,34,,2q;0,38,,2r;0,51,,2s;0,65,,2r;1,76,,n
+20180123,45,70,0,58,,2t;1,71,,2u
+20180123,57,13,0,63,,2v;0,89,,2w
+20180123,62,1,1,73,,2x;1,90+3,,2y
+20180123,69,10,1,14,p,2m
+20180123,1784,421,1,9,,2z;0,25,,30;1,98,,19;0,100,,31;0,116,,31
+20180123,1799,19,0,13,,1d;1,29,,32
+20180123,1801,17,1,11,,33;1,59,,1w;0,89,,34
+20180124,2,20,0,21,,35;0,25,c,36;1,33,p,37;0,64,,38;1,75,p,39;0,89,,3a
+20180124,4,0,0,13,,u;1,21,,3b;1,25,c,3c;1,55,,3d;0,71,,3e
+20180124,12,16,1,6,,22;0,11,,3f;1,32,,22;0,55,,3g;0,60,,3h;1,62,,3i;0,64,,3f
+20180124,22,3,0,24,p,2h;1,48,,3j
+20180124,1566,1627,1,54,,x;1,71,,x;0,72,,3k
+20180124,1805,39,0,45,,3l;1,53,,3m;0,92,,3n;1,117,,f
+20180125,11,5,0,31,,1t;0,48,,3o;1,54,,3p
+20180206,14,1627,1,45+1,p,3q;1,64,,3r;1,79,,3s
+20180206,17,2,1,1,,1o;0,13,,3t;1,27,,3u;1,58,,1o;1,62,,1o
+20180206,57,1,1,10,,3v;1,12,,3w;1,16,,3x;1,20,,3y;1,40,,3y;1,48,,3x;1,71,,3x;1,81,,3y;1,89,p,3z
+20180207,10,22,0,70,,2m
+20180207,12,0,1,13,,6;0,22,,40;1,27,p,2
+20180207,15,19,1,51,,41;0,85,,23;0,108,,42;1,114,,43
+20180207,70,1784,0,51,,2u
+20180208,39,11,1,32,,44;1,78,,45;1,90+4,,1q
+20180228,2,1,0,45+1,,1o,46;0,48,,1o,47;0,81,,3u,46
+20180228,70,11,0,83,,2u,48
+20180301,19,0,0,77,,43,49
+20180417,1627,70,0,28,,z,4a;0,80,,3r,4b
+20180418,19,2,1,25,,1m,3u;0,43,,43;1,81,,1m,3u;1,90+5,,4c,4d
+20180508,1627,2,1,26,,4e,4f;1,74,p,3u

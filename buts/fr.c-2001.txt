@@ -1,0 +1,174 @@
+_40s,Aliou Cissé
+485,Rod Fanni
+_1d9,Franck Silvestre
+pn4,Guillaume Boronad
+_33v,Jean-Christophe Rouvière
+9cb,Grégory Proment
+9a8,Jonathan Jäger
+_54m,Malher Moreno
+9c9,Grégory Leca
+4f9,Abdelnasser Ouadah
+lur,Laurent Dufresne
+44h,Youssouf Hadji
+1dym,Mathieu Bucher
+_3jo,André Luiz
+43m,Frank Leboeuf
+310,Didier Drogba
+4c9,Stéphane Roda
+_461,Danijel Ljuboja
+2be,Mamadou Bagayoko
+_5si,Damián Manso
+_2le,Tony Vairelles
+2px,Sylvain Armand
+38uk,David François
+466,Benoît Pedretti
+_3if,Mickaël Pagis
+_5s2,Marcello Trapasso
+_5sd,Francileudo Dos Santos
+_1ds,Cédric Bardon
+_4h5,Stéphane Lestin
+ih7,Serge Alain Liri
+ifw,Pierre-Emmanuel Bourdeau
+ysz,Johann Chapuis
+_2vl,Dominique André
+378d,Peter Sampil
+_5mk,Grégory Huberdeau
+zfx,Patrice Vareilles
+_5zu,Florent Vigo
+_5zv,Thomas Louis
+_5zw,Ludovic Lerouge
+4dp,Mickaël Citony
+l2h,Mathieu Bodmer
+_5zx,Jean-Marie Inquel
+_5zy,Romuald Jaffre
+_5zz,Huseyin Çakir
+_2r0,Oliver Bierhoff
+_4vh,Laurent Matrisciano
+_548,Pontus Farnerud
+_4lq,Marcelo Gallardo
+_600,François Bataillard
+_34i,Ludovic Asuar
+_40t,Cédric Mionnet
+_601,Bruno Duhayer
+37ad,Luis Satorra
+664,Javier Delgado
+snz,Yann Dobo
+_602,Fabien Charlot
+_603,Faouzi Tahar
+_604,Mohammed Fatmi
+_605,Romain Angeletti
+_606,Benoît Deloffre
+_607,Yohan Bouzin
+_5s6,David Bouard
+2pxg,Jean-Marie Eveno
+4dv,Frédéric Piquionne
+2sm,Agostinho
+5qz,Mikel Arteta
+_464,Philippe Violeau
+30s,Péguy Luyindula
+_3v,Sonny Anderson
+_34q,Frédéric Née
+_2g,Christophe Sanchez
+_3hj,Laurent Batlles
+_3iw,Pauleta
+_608,Mourad Merabti
+xxg,Orlando Silvestri
+_609,Amara Camara
+dfw,Lilian Compan
+_60a,Christophe Eggimann
+ci5,Wagneau Eloi
+_5se,Abdoulaye Cissé
+_4m8,Dado Pršo
+_1d5,Pascal Bedrossian
+45i,Jean-Claude Darcheville
+_26e,Rivera
+30d,Pierre-Alain Frau
+_5s3,Patrick Beneforti
+_60b,Nicolas Rabuel
+_60c,Christian Chabot
+_2mb,Frédéric Fouret
+au1m,Stéphane Beyrac
+_60d,Rodolphe Thomas
+_60e,David Lecleve
+_2md,Régis Castant
+_x,Patrick Moreau
+_60f,Laurent Strzelczak
+_60g,Jonathan Guillou
+_60h,Rodrigue Akpakoun
+_545,Aloísio
+_60i,Doudou Kamata
+_60j,José Pimenta
+cc4,Stéphane Noro
+_1z,Teddy Bertin
+_60k,Johny Souza
+_45w,Ousmane Soumah
+3fij,Ludovic Pallier
+ig1,Johann Charpenet
+_3he,Slađan Đukić
+2vj,Alex Nyarko
+3no,Daniel Van Buyten
+4ab,Gabriel Heinze
+_4vg,Eli Kroupi
+469,Basile de Carvalho
+_4w1,Cédric Chabert
+43b,Souleymane Camara
+_53c,Malick Diop
+
+20011214,12,35,0,14,,0;1,22,,1;0,30,,2;1,52,,3;0,90,,4
+20011214,15,39,0,26,,5;0,30,,6;0,63,,6;0,69,,7;0,78,,8
+20011214,21,49,1,64,,9;0,79,,a;0,104,,b;0,116,,a
+20011214,26,10,1,73,,c
+20011215,1,1563,0,31,,d;0,85,,e
+20011215,11,29,1,2,,f;0,59,,g;0,95,,h;0,114,,i
+20011215,18,9,0,32,,j;0,53,,k;0,69,,j;1,76,,l
+20011215,23,1625,0,72,,m
+20011215,42,17,0,14,c,n;1,37,,o;1,107,,p;1,109,,o;1,116,,o;1,117,,q
+20011215,59,20,1,3,,r;0,20,,s;0,101,,t;1,111,,u
+20011215,68,3,0,119,,v
+20011215,1554,45,1,56,,w
+20011215,1562,38,1,90,,x
+20011215,1582,36,0,91,,y
+20011215,1602,1654,0,40,,z;1,51,,10;1,113,,11;1,120,,12
+20011215,1611,48,1,43,,13
+20011215,1617,19,1,42,,14;0,52,,15;0,90,,16
+20011215,1623,4,0,39,,17;1,45,,18;0,69,,19;1,90,,1a;1,101,,1b
+20011215,1635,32,0,13,,1c;1,90,,1d;1,100,,1e;0,108,,1f;1,120,,1g
+20011215,1638,5,0,26,,1h;0,60,,1i
+20011215,1650,1651,1,36,,1j;0,47,,1k;0,113,,1l
+20011215,1652,27,1,28,,1m
+20011215,1653,16,0,8,,1n;1,45,,1o;1,109,,1p;1,110,,1q
+20011215,1655,8,1,119,,1r
+20011215,1656,2,1,27,,1s;1,49,,1t
+20011215,1657,0,1,11,,1u;1,13,,1v;1,16,,1w;1,61,,1x;1,69,,1v;1,88,,1x
+20011215,1658,7,1,9,,1y;1,45,,1z;1,54,,20;1,64,,20;1,68,,20;1,86,,20
+20011215,1659,31,0,40,,21;1,63,,22;0,65,,23
+20020119,0,45,1,4,,24;1,26,,25
+20020119,4,12,0,25,,26;1,79,,27;0,85,,28
+20020119,8,16,0,11,,1r;1,19,,29;1,83,,2a
+20020119,10,1,1,63,,2b
+20020119,18,17,1,20,,2c;0,60,,k;0,112,,2d
+20020119,68,20,0,25,,2e;0,60,,2e
+20020119,1573,21,1,81,,2f;1,90,,2g
+20020119,1617,1582,0,4,,16;1,5,,2h;0,7,,15;0,45,,15;0,67,,2i;1,79,,2j
+20020119,1638,15,1,41,,6;0,55,,2k;0,119,,2l
+20020119,1650,38,1,63,,2m
+20020119,1654,23,1,19,,2n;1,24,,2o;1,80,,m
+20020119,1659,2,1,62,,2p
+20020119,1660,7,0,19,,2q;0,90,,2r
+20020126,32,27,0,32,,2s
+20020130,11,22,0,111,,2t
+20020209,11,1660,0,40,,h;1,84,,2u;0,104,,2t
+20020209,18,21,0,20,,2d;0,90,,2v
+20020209,23,32,1,23,,1e;0,90,,2w
+20020209,38,37,1,2,,2x;1,24,,2y
+20020209,1617,4,1,26,,2z
+20020209,1638,45,0,33,,1h;0,77,,1h
+20020210,2,1,1,68,,30;0,87,,31
+20020210,68,16,0,33,,v;1,53,,32;1,56,,32;0,76,,33
+20020309,2,16,1,32,,34
+20020309,32,11,0,80,,1d
+20020309,1638,18,1,111,,k
+20020310,37,4,1,34,,35;0,79,,2x
+20020330,18,32,0,90,,k
+20020331,16,37,0,77,,36
+20020511,18,16,1,41,,2a

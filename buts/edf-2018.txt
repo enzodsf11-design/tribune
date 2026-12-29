@@ -1,0 +1,23 @@
+7c2d,Kylian Mbappé
+cg7,Ryan Babel
+1rm2,Olivier Giroud
+omd,Toni Kroos
+2p1x,Antoine Griezmann
+126z,Georginio Wijnaldum
+3lii,Memphis Depay
+3j4y,Raphaël Varane
+_b2r,Vladimir Ambros
+2pn0,Samuel Umtiti
+2juf,Kaan Ayhan
+7bm7,Cengiz Ünder
+35ba,Wissam Ben Yedder
+3ynw,Florian Thauvin
+3dj9,Kurt Zouma
+
+20180909,2817,2842,0,14,,0;1,67,,1;0,75,,2
+20181016,2817,2827,1,14,p,3;0,62,,4;0,80,p,4
+20181116,2842,2817,0,44,,5;0,90,p,6
+20190322,2899,2817,1,24,,4;1,27,,7;1,36,,2;1,87,,0;0,89,,8
+20190325,2817,2864,0,12,,9;0,68,,2;0,78,,0;0,84,,4
+20190608,2856,2817,0,30,,a;0,40,,b
+20190611,2865,2817,1,11,,0;1,30,,c;1,45,,d;1,60,,e

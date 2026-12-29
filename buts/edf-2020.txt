@@ -1,0 +1,25 @@
+7c2d,Kylian Mbappé
+t72,Dejan Lovren
+2p1x,Antoine Griezmann
+4ew7,Dominik Livakovic
+6a7l,Josip Brekalo
+7dyv,Dayot Upamecano
+1rm2,Olivier Giroud
+6a8g,Nikola Vlašić
+4tob,
+2hyu,Viktor Claesson
+7knq,Benjamin Pavard
+4fda,Robin Quaison
+581u,Kingsley Coman
+2nti,Sergiy Sydorchuk
+66ee,Ousmane Dembélé
+_bh7,Serhiy Malyi
+
+20200905,2819,2817,1,41,,0
+20200908,2817,2857,1,17,,1;0,43,,2;0,45,c,3;1,55,,4;0,65,,5;0,77,p,6
+20201014,2857,2817,1,8,,2;0,64,,7;1,79,,0
+20201114,2854,2817,1,54,,8
+20201117,2817,2819,1,4,,9;0,16,,6;0,36,,a;0,59,,6;1,88,,b;0,90,,c
+20210324,2817,2866,0,19,,2;1,57,,d
+20210328,2900,2817,1,19,,e;1,44,c,f
+20210331,2880,2817,1,60,,2

@@ -1,0 +1,222 @@
+q3x,Daniel Frahn
+qoj,Srdjan Lakic
+5y,Hasan Salihamidzic
+5be,Thomas Paulus
+_9eg,Marc Lerandy
+qew,Jan Hochscheidt
+1o31,Mike Könnecke
+2x6c,Gerrit Wegkamp
+12y,Benjamin Lauth
+cwh,Jan Mauersberger
+1ra1,Kevin Volland
+fs,Martin Stranzl
+r5z,Marco Reus
+_9eh,Tobias Schweinsteiger
+a1r,Igor de Camargo
+1599,Timo Brauer
+x5b,Benedikt Koep
+_838,Patrick Zoundi
+rzw,Simon Terodde
+13vg,Ermin Bicakcic
+kux,Zlatko Janjic
+jmp,Zdravko Kuzmanovic
+l81,Markus Rosenberg
+_9ei,Christian Sauter
+ef0,Marc Schnatterer
+_7y4,Fiete Sykora
+_9ej,Rafael Kazior
+p8n,Patrick Herrmann
+1my,Tim Jerat
+1j6,Markus Feulner
+1z4k,Robert Mak
+twa,Tomas Pekhart
+xt9,Tobias Jänicke
+106p,Mirkan Aydin
+ge9,Pavel Kostal
+1pcd,Daniel Ginczek
+10on,Eren Derdiyok
+u66,Sidney Sam
+18wt,André Schürrle
+qak,Sebastian Schuppan
+qs9,Robert Koch
+_9ek,Alexander Schnetzler
+1by,Heiko Westermann
+6fu,Sebastian Ferrulli
+27u,Mladen Petric
+f88,Dominik Stroh-Engel
+ivl,Valeri Domovchiyski
+til,Robert Lewandowski
+1r3t,Shinji Kagawa
+cnm,Theofanis Gekas
+_9el,Christopher Kullmann
+dwl,Paul Verhaegh
+a2j,Jonas De Roeck
+_7qw,Zafer Yelen
+4fqf,Vincent Janssen
+7c64,Babacar Gueye
+_9ay,Karim Benyamina
+_9em,Ahmet Kulabas
+1w5,Mahir Saglik
+_9en,Martin Hauswald
+ndw,Ivo Ilicevic
+h1,Christian Tiffert
+1rcu,Thanos Petsos
+d80,Enis Alushi
+1p2,Markus Krösche
+_6nd,Matthew Taylor
+obz,Nick Proschwitz
+106w,Mehmet Kara
+lss,Alban Meha
+x5q,Kevin Kratz
+_7ya,Patrick Milchraum
+o33,Dennis Kempe
+pph,Gaetan Krebs
+bhe,Cédric Makiadi
+_9eo,Roland Sternisko
+14j8,Mijo Tunjic
+17k,Stefan Reisinger
+x54,Moritz Hartmann
+ll,Stefan Leitl
+_9ep,Gökhan Aktas
+kv2,José-Alex Ikeng
+3d1,Klaas-Jan Huntelaar
+194p,Kyriakos Papadopoulos
+_9eq,Raúl
+_9er,Florian Kirstein
+16tw,Lewis Holtby
+1bd0,Mario Gavranovic
+_9es,Florian Buchholz
+77u,Sejad Salihovic
+ny9,Fabian Johnson
+cg7,Ryan Babel
+1kxi,Adrián Ramos
+bgo,Andreas Ottl
+p66,Patrick Ebert
+tiz,Mergim Mavraj
+z2w,Sercan Sararer
+oe2,Sebastian Tyrala
+o1t,Bernd Nehrig
+ol4,Christopher Nöthe
+kq,Christian Rahn
+1brh,Mohammed Abdellaoue
+119m,Lars Stindl
+pcd,Moritz Stoppelkamp
+ak6,Thomas Bröker
+_5es,Sascha Rösler
+8p0,Oliver Fink
+1rjz,Petar Sliskovic
+sk5,Sami Allagui
+_9et,Stefan Maul
+cgy,Milivoje Novakovic
+10nt,Mato Jajalo
+4uo,Mario Gómez
+1xu,Bastian Schweinsteiger
+1912,Thomas Müller
+1lqy,Mario Götze
+ee6,Daniel Brinkmann
+w5b,Chinedu Obasi
+2l75,Knowledge Musona
+_5sn,Collin Benjamin
+1as,Milorad Pekovic
+imz,Olivier Occéan
+u43,Tayfun Pektürk
+ek,Christoph Dabrowski
+y6i,Sascha Bigalke
+1aq,Giovanni Federico
+1gwu,Chong Tese
+ngy,Marcus Berg
+exm,Dennis Aogo
+19jc,David Alaba
+x4o,Nils Petersen
+d4x,Marvin Matip
+2ebt,Takashi Usami
+158v,Richard Sukuta-Pasu
+18ry,Christoph Hemlein
+13m,Cacau
+10hh,Ibrahima Traoré
+297,Andreas Ivanschitz
+1rcp,Joel Matip
+z8e,Alexander Esswein
+206v,Julian Wießmeier
+1of,Ronny König
+1kc5,Pierre-Michel Lasogga
+12on,Nikita Rukavytsya
+o9n,Torsten Oehrl
+gc7,Vedad Ibisevic
+omd,Toni Kroos
+3d4,Arjen Robben
+1abg,Edgar Prib
+k3z,Juan Arango
+1tp8,Julian Draxler
+sdv,William Kvist
+yjc,Itay Shechter
+31s9,Anthony Ujah
+91o,Steve Müller
+195g,Lucas Barrios
+wrg,Ivan Perišić
+h10,Franck Ribéry
+5f8,Filip Daems
+ew9,Oscar Wendt
+15di,İlkay Gündoğan
+unk,Mats Hummels
+
+20110729,222,235,0,6,,0;0,17,,0;1,25,,1;1,28,,2;0,45,,0
+20110729,602,620,1,35,p,3;0,78,,4;1,100,,5;1,119,,6
+20110729,614,251,0,1,,7;1,11,p,8;0,34,,9;1,47,,a;1,107,,8
+20110729,631,224,1,14,,b;1,23,,c;0,30,p,d;1,70,,e
+20110729,2264,230,0,22,,f;0,71,,g;1,82,,h;1,90,,i
+20110729,2394,225,1,5,,j;0,28,p,k;1,51,,l
+20110730,238,226,1,33,,m;0,57,,n;0,58,,o
+20110730,240,253,0,15,,p;0,32,,q;0,59,,r
+20110730,241,247,0,15,,s;1,26,,t;1,35,,t;1,39,,t;1,64,,u;1,71,,v
+20110730,255,237,0,36,,w;1,52,,x;0,55,,y;1,72,,z
+20110730,257,220,1,6,,10;1,12,,11;1,49,,12;0,68,,13;0,70,,14;0,86,,14;0,117,,15
+20110730,610,227,1,26,,16;0,34,,17;1,72,,18
+20110730,616,254,1,6,c,19;1,30,,1a
+20110730,628,218,1,10,,1b;1,56,,1c;1,90,,1b
+20110730,2268,221,1,85,p,1d;1,90,,1d
+20110730,2295,236,0,24,,1e;1,31,,1f;1,120,,1g
+20110730,2298,626,1,37,,1h;0,45,p,1i;1,94,,1j;1,111,,1k;1,112,,1j;1,118,,1k
+20110730,2313,228,0,16,,1l;1,88,,1m;0,89,,1n
+20110730,2331,246,1,18,,1o;1,23,,1p;1,50,,1q
+20110730,2391,248,1,12,,1r;1,23,p,1s;1,29,,1r;1,30,,1t;1,47,,1u;1,71,,1t;1,79,,1v;1,83,,1t;1,84,,1w;1,86,,1u
+20110731,252,256,1,7,p,1x;0,26,,1y;0,83,,1z;0,90+3,,20
+20110731,260,232,1,9,,21;0,17,,22;0,47,p,23;1,74,,24;0,87,p,23
+20110731,2242,245,1,9,,25;1,19,p,26;0,34,,27;1,71,,25;1,87,,28
+20110731,2342,219,1,3,,29;1,7,,2a;1,13,,2b;0,20,,2c;1,22,,29;1,32,,2b;1,40,,29;1,58,,2d;1,64,,29;1,70,,2e;1,75,,2d;1,79,,2e
+20110731,2409,234,0,36,,2f;1,51,p,2g;1,99,,2h;1,116,,2i
+20110731,2416,229,1,22,,2j;1,26,,2j;1,49,,2k;1,56,,2l
+20110731,2419,243,1,17,,2m;1,19,,2n;1,25,,2n;1,54,,2o;1,66,p,2p;1,70,,2o;1,76,,2n;1,80,,2q;1,85,,2n;1,88,,2r
+20110731,2420,244,1,13,,2s;1,25,,2s;1,34,,2t;1,36,,2t;1,71,,2u;1,76,,2u
+20110731,2421,242,1,25,,2v;1,80,,2w;1,86,,2x
+20110731,2422,233,1,95,,2y;1,115,,2z;0,116,,30
+20110731,2423,231,1,23,,31;1,45,,31;1,78,,32
+20110801,250,217,1,9,p,33;1,39,p,34;1,83,,35
+20111025,218,257,0,31,,1b;0,65,,36
+20111025,222,236,1,62,,37
+20111025,234,231,1,6,,32;0,41,,38;0,50,,39
+20111025,242,251,0,15,c,3a;0,39,,2w;0,90,p,2w
+20111025,243,248,0,4,,3b;0,28,,2q;0,35,,3c;0,78,,3d
+20111025,260,237,1,7,,3e;1,21,,z;0,66,p,3f;1,72,,3g;1,75,,3h
+20111025,2313,227,0,8,,1l;1,62,,3i;1,110,,3j
+20111026,217,245,0,33,,35;0,49,,3k;0,53,,3l;0,70,,3l;0,82,c,3m;0,90,,3n
+20111026,221,246,1,119,,3o
+20111026,225,626,0,4,,3p;0,38,,3q;0,89,,3r
+20111026,240,254,0,54,,q;0,59,,p
+20111026,244,233,1,93,,3s
+20111026,252,219,1,81,,29;1,83,,3t
+20111026,620,247,1,64,,3u;1,68,,3v;0,78,,3w
+20111026,2264,229,1,64,,2j;1,72,,3x;1,86,,3y
+20111220,234,236,0,23,,2g;1,36,,3z;0,49,,40
+20111220,237,217,0,26,,3g;1,52,,41;1,90+1,,42
+20111220,247,243,1,15,,43
+20111221,224,219,0,18,,44;0,56,,c;1,70,,45;0,88,,c
+20111221,225,227,0,23,,3q;1,54,c,46;0,63,,3q
+20111221,229,246,0,43,,2j;1,51,,47;0,59,,3x;0,90+1,,2l
+20111221,240,233,0,6,c,48;0,64,,49
+20120207,240,218,1,11,,1b;1,18,,1c;1,80,,4a;1,87,,4b
+20120208,225,217,1,30,,4c;1,46,,33
+20120208,229,224,1,101,p,4d;1,120+2,,4e
+20120208,234,243,1,44,,3c
+20120320,243,218,1,120,,4f
+20120512,218,217,0,3,,1c;1,25,p,42;0,41,p,4g;0,45+1,,1b;0,58,,1b;1,75,,4c;0,81,,1b

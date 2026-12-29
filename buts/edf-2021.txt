@@ -1,0 +1,27 @@
+lws,Edin Džeko
+2p1x,Antoine Griezmann
+7wf7,Mykola Shaparenko
+3x3x,Anthony Martial
+30mg,Yannick Carrasco
+22c5,Romelu Lukaku
+elm,Karim Benzema
+7c2d,Kylian Mbappé
+7a74,Theo Hernández
+7j7a,Mikel Oyarzabal
+3x4x,Adrien Rabiot
+4cyc,Andreas Cornelius
+zxw,Andrej Kramaric
+12cd,Andreas Weimann
+llk,Luka Modrić
+
+20210901,2817,2880,1,36,,0;0,40,,1
+20210904,2866,2817,0,44,,2;1,50,,3
+20210907,2817,2821,0,25,,1;0,53,,1
+20211007,2836,2817,0,37,,4;0,40,,5;1,62,,6;1,69,p,7;1,90,,8
+20211010,2829,2817,0,64,,9;1,66,,6;1,80,,7
+20211113,2817,2900,0,6,,7;0,12,,7;0,32,,7;0,55,,6;0,59,,6;0,75,,a;0,84,p,1;0,87,,7
+20211116,2821,2817,1,66,,6;1,76,,7
+20220603,2817,2853,0,51,,6;1,68,,b;1,88,,b
+20220606,2857,2817,1,52,,a;0,83,p,c
+20220610,2818,2817,0,37,,d;1,83,,7
+20220613,2817,2857,1,5,p,e

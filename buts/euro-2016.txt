@@ -1,0 +1,100 @@
+2p1x,Antoine Griezmann
+t1r,Dimitri Payet
+1zj1,Vladimír Weiss
+ts1,Marek Hamsik
+16p4,Denis Glushakov
+1002,Bogdan Stancu
+1eyy,Admir Mehmedi
+udx,Gareth Bale
+48ni,Jamie Vardy
+10bu,Daniel Sturridge
+vav,Gareth McAuley
+1gpt,Niall McGinn
+sve,Éder
+2qxr,Álvaro Morata
+1iqe,Nolito
+wrg,Ivan Perišić
+p1v,Ivan Rakitic
+1cnb,Milan Skoda
+ult,Tomas Necid
+22c5,Romelu Lukaku
+r1j,Axel Witsel
+1xsy,Gylfi Sigurdsson
+_ado,Birkir Már Sævarsson
+3036,Armando Sadiku
+12mh,Aaron Ramsey
+1g0o,Neil Taylor
+qzv,Burak Yılmaz
+52gn,Ozan Tufan
+s2b,Nikola Kalinić
+n0r,Jakub Blaszczykowski
+4uo,Mario Gómez
+we6,Radja Nainggolan
+2qxx,Robbie Brady
+2g16,Jón Dadi Bödvarsson
+2jct,Alessandro Schöpf
+3a8l,Arnór Ingvi Traustason
+e50,Zoltán Gera
+q0a,Nani
+r0c,Balázs Dzsudzsák
+6bq,Cristiano Ronaldo
+1uyw,Xherdan Shaqiri
+38c,Ricardo Quaresma
+kfp,Jérôme Boateng
+1tp8,Julian Draxler
+wye,Toby Alderweireld
+3u9c,Michy Batshuayi
+12qi,Eden Hazard
+30mg,Yannick Carrasco
+mks,Giorgio Chiellini
+mu2,Graziano Pellè
+2kk,Wayne Rooney
+zv2,Ragnar Sigurdsson
+14ba,Kolbeinn Sigthórsson
+til,Robert Lewandowski
+5j3f,Renato Sanches
+1fyz,Ashley Williams
+1ewo,Hal Robson-Kanu
+113i,Sam Vokes
+rio,Mesut Özil
+uun,Leonardo Bonucci
+1rm2,Olivier Giroud
+2m95,Paul Pogba
+ql1,Birkir Bjarnason
+1t6p,Éder
+
+20160615,2817,2894,0,90,,0;0,90,,1
+20160615,2820,2848,1,32,,2;1,45,,3;0,80,,4
+20160615,2832,2835,0,18,p,5;1,57,,6
+20160616,2852,2896,1,42,,7;0,56,,8;0,90,,9
+20160616,2866,2867,1,49,,a;1,90,,b
+20160617,2823,2819,0,88,,c
+20160617,2829,2856,0,34,,d;0,37,,e;0,48,,d
+20160617,2847,2857,1,37,,f;1,59,,g;0,76,,h;0,89,p,i
+20160618,2836,2833,0,48,,j;0,61,,k;0,70,,j
+20160618,2864,2882,0,40,p,l;1,88,c,m
+20160619,2832,2894,1,43,,n
+20160620,2820,2896,1,11,,o;1,20,,p;1,67,,7
+20160621,2847,2856,1,10,,q;1,65,,r
+20160621,2857,2829,1,7,,d;0,45,,s;0,87,,f
+20160621,2866,2849,1,54,,t
+20160621,2867,2827,1,30,,u
+20160622,2819,2836,1,84,,v
+20160622,2823,2833,1,85,,w
+20160622,2864,2818,0,18,,x;1,60,,y;0,90,,z
+20160622,2882,2854,0,19,,10;1,42,,11;0,47,,12;1,50,,13;0,55,,12;1,62,,13
+20160625,2835,2849,1,39,,t;0,82,,14
+20160625,2857,2854,1,117,,15
+20160625,2896,2867,0,75,c,a
+20160626,2817,2833,1,2,p,w;0,58,,0;0,61,,0
+20160626,2827,2848,0,8,,16;0,43,,u;0,63,,17
+20160626,2882,2836,1,10,,18;1,78,,19;1,80,,1a;1,90,,1b
+20160627,2823,2829,0,33,,1c;0,90,,1d
+20160627,2852,2864,0,4,p,1e;1,6,,1f;1,18,,1g
+20160630,2849,2854,0,2,,1h;1,33,,1i
+20160701,2896,2836,1,13,,v;0,31,,1j;0,55,,1k;0,86,,1l
+20160702,2827,2823,0,65,,1m;1,78,p,1n
+20160703,2817,2864,0,12,,1o;0,20,,1p;0,43,,1;0,45,,0;1,56,,1g;0,59,,1o;1,84,,1q
+20160706,2854,2896,0,50,,13;0,53,,11
+20160707,2817,2827,0,45,p,0;0,72,,0
+20160710,2817,2854,1,109,,1r

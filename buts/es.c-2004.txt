@@ -1,0 +1,199 @@
+_24v,Morientes
+12t,Michael Owen
+6op1,Dani Ruiz
+5sg,Diego Tristán
+_3f8,Farinós
+htq,Riki
+_720,Irurzun
+_4i7,Rubén Suárez
+_3f2,Moisés
+_5mz,Fredi
+mhe,Manolo Pérez
+_721,Enrique
+mhn,Jonathan Sesma
+b7c,Pablo Contreras
+_6bz,Keko
+_722,Gavilán
+lcp,Antonio Hidalgo
+_723,Juan Úbeda
+_za,Pinilla
+_2d5,Fernando
+_724,Zapater
+5zr,Fernando Torres
+_105,Salva
+_5km,Nano
+_5fe,Bravo
+_2qh,Darko Kovačević
+c3x,Xabi Prieto
+5rm,Mikel Alonso
+65w,Jesús Muñoz
+_4e5,Martín Posse
+_6bg,Aranda
+_725,Javi Rodríguez
+5vc,Dani García
+_6ch,Salcedo
+_726,Vázquez
+_727,Sebastián Trigo
+_4e8,Robert
+1cmg,Txitxo
+_728,Solaun
+30v,Pape Thiaw
+45y2,Roberto
+ctk,Iván Díaz
+_729,Ollés
+_72a,Crusat
+_6g9,Cristian Álvarez
+62e,Mehdi Nafti
+1je1,Kali Garrido
+4oj,Alessandro Pierini
+_5ex,Morán
+_72b,Calvillo
+_72c,Gustavo García
+_5pk,Maciot
+13rt,Mario Bermejo
+_6zh,Moreno
+64vq,Jorge Sánchez
+_72d,Alexandre
+_72e,Huegún
+ctj,Cătălin Munteanu
+5w4,Fran Yeste
+_5k7,Aldo Osorio
+_5fh,Pablo Sanz
+_24x,Pineda
+13po,Paco Esteban
+_6zm,Juan Rodríguez
+2y8k,Juanfri
+_72f,Caballero
+1khy,Eloi Amagat
+suv,Manu del Moral
+_6bc,Muñoz
+_72g,Oriol
+_3km,Sousa
+mh0,Aritz Aduriz
+_6g0,Ricardo Oliveira
+_267,Cañas
+_5kh,Peragón
+_5pe,Txiki
+5vx,Carlos Merino
+_72h,Cristo Marrero
+5t3,Santiago Solari
+_72i,Arnal
+1mir,Abraham
+_6ck,Monty
+_5pg,Nakor
+_2cx,Carlitos
+1by8,Antoñito
+_6zd,Nano Rivas
+3avf,Charles
+_5n3,Orbaiz
+_72j,Paulino
+_3jj,Ezquerro
+_3jy,Jofre
+_3f4,Alexis Suárez
+_72k,Miki Albert
+_6zi,Guillermo Pereyra
+_52u,Geijo
+1don,Sergio Francisco
+_72l,Perona
+7py,García Calvo
+cb4,Júlio Baptista
+1iqr,Mario Carrizosa
+156b,Dimas Delgado
+5yv,Moha
+_5pl,Rodri
+_5f6,Edu
+5iiw,Israel
+_11x,Alejandro
+cxtm,Antonio López
+69g,Pablo Ibáñez
+_3by,Bráulio
+1698,Xavi Jiménez
+_72m,Pablo Ruiz
+_72n,Santos
+clc,Xavi Moré
+rfw,Fernando Llorente
+_26d,Etxeberria
+_2df,Gică Craioveanu
+hsm,Daniel Komé
+_2e2,Mario Cotelo
+_3jw,Miguel
+65s,Iñaki Hurtado
+5vl,Asier del Horno
+c70,Andoni Iraola
+5z1,John Aloisi
+cb8,Jesús Navas
+60j,Juanito
+_4tw,Marcos Assunção
+_4if,Rivas
+_72o,Rubén Blaya
+1fgr,Aarón Bueno
+_6bq,Valdo
+csg,Carlos Cuéllar
+49a,Ariza Makukula
+_2dj,Dani
+
+20041026,141,122,1,19,,0;1,48,,1;0,56,,2
+20041026,2528,132,1,22,,3;1,83,,3
+20041027,138,136,1,112,,4
+20041027,140,134,1,40,,5
+20041027,147,153,0,59,,6;1,71,,7;1,73,,8
+20041027,151,2503,0,2,,9;0,30,,a;0,54,,b;0,69,,c
+20041027,156,131,1,12,,d;0,18,,e;0,101,,f;0,117,,g
+20041027,161,521,1,35,,h
+20041027,163,144,0,1,,i;0,52,,j;1,90,,k
+20041027,514,124,1,4,,l;1,42,,m;1,55,,n
+20041027,518,130,0,46,,o;1,54,,p;1,63,,q;1,83,,r
+20041027,519,133,0,8,,s;1,80,,t
+20041027,522,126,1,46,,u
+20041027,527,523,1,6,,v;0,89,,w;1,97,,x;1,113,,y;0,120,,z
+20041027,538,164,1,2,,10;1,37,,10;0,48,,11;0,90,,11;0,104,,12
+20041027,553,139,1,75,,13;0,82,,14
+20041027,554,157,1,118,,15
+20041027,2492,123,0,103,,16
+20041027,2499,128,0,74,,17
+20041027,2508,146,1,45,,18;1,47,,19;0,55,,1a;0,69,,1b;1,119,,1c
+20041027,2514,552,0,22,,1d;0,73,,1e;0,75,,1f;1,83,,1g;1,85,,1h
+20041027,2525,159,0,12,,1i;0,14,,1j;0,42,,1k;1,75,,1l;0,84,,1k
+20041027,2529,125,1,77,,1m
+20041027,2530,158,1,11,,1n;1,21,,1o;1,33,,1p
+20041027,2531,148,1,18,,1q;1,58,,1r
+20041028,135,129,1,51,,1s;0,75,,1t;0,88,,1u
+20041104,2524,160,1,102,,1v;1,114,,1h
+20041110,135,137,1,98,,1w
+20041110,143,146,1,11,,1x;0,49,,1y;0,52,,1z
+20041110,151,127,1,31,,20;1,90,,21
+20041110,153,132,0,9,,22
+20041110,155,158,0,58,,23;1,86,,24
+20041110,156,122,0,42,,25;1,44,,26;1,120,,26
+20041110,160,157,0,111,,1h
+20041110,519,2499,1,20,,27;0,90,,28;0,99,,29;1,115,,2a
+20041110,521,126,1,1,,2b;1,82,,2c;0,87,,h
+20041110,523,134,1,100,,2d;1,109,,5;0,118,,2e
+20041110,553,125,1,41,,2f;0,55,,2g;1,108,,2h
+20041110,2492,142,1,6,,2i;0,54,,2j;0,77,,2k
+20041110,2514,136,0,25,,1f;0,70,,1f;1,78,,2l
+20041110,2525,148,1,7,,1r;1,60,,2m;0,66,,2n;0,90,,2n;0,96,,2o;0,106,,2o;0,120,,1k
+20041111,163,124,1,105,,2p
+20050111,160,126,1,69,,2q;1,76,,2q
+20050111,2492,2499,0,53,,2r;0,60,,2s
+20050112,137,134,0,72,,1w;0,84,,2t
+20050112,153,158,0,45,,7
+20050112,538,127,0,46,,2u;1,74,,2v;1,76,,20;1,90,,2w
+20050112,2514,125,0,22,,2x;1,35,c,1d;0,45,,2x
+20050112,2525,124,1,44,,2y;0,64,,1j;1,80,,2z;1,85,,30
+20050118,126,160,1,31,,31;0,59,,32;0,73,,u
+20050118,2499,2492,0,37,,33
+20050119,122,143,0,65,,1;1,77,,34
+20050119,125,2514,0,24,,35;0,38,,36;0,58,,35;0,65,,35;0,75,,2h;0,78,,2f
+20050119,134,137,0,9,,37;1,30,,1w;0,37,,38;0,54,,39;1,75,,1w
+20050119,158,153,0,69,,3a
+20050120,124,2525,0,63,,30;0,85,,30
+20050125,125,143,1,8,,3b;0,18,,3c;0,73,,2h;0,79,,3d;1,87,,1z
+20050126,126,137,0,20,,2c;1,37,,3e;0,78,,3f
+20050127,2492,127,1,15,,j;0,22,c,3g;0,52,,16;1,74,,3h
+20050202,127,2492,0,23,,j;0,26,,3i;1,46,,2k;0,58,,20;1,67,,3j;0,85,,3h;1,87,,3k
+20050202,137,126,0,24,,3l;0,71,,3m;0,89,,1w;1,90,,3n
+20050203,143,125,1,73,,1m
+20050216,124,158,0,66,,l
+20050420,137,124,0,27,,3l
+20050611,127,137,0,75,,20;1,84,,3e;0,115,,3o

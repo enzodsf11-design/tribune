@@ -1,0 +1,175 @@
+5v4,Andrés Iniesta
+22mm,Óscar de Marcos
+xyw,Antonio Calle
+_9lo,Zurdo
+z0n,Adrián López
+2p1x,Antoine Griezmann
+c3x,Xabi Prieto
+_52u,Geijo
+1n6l,Diego Ifrán
+xy8,Pablo Álvarez
+17b6,Saúl
+_6bg,Aranda
+2psh,Juanmi
+1tv1,Juan Muñiz
+19rv,Cristhian Stuani
+_4hj,Míchel
+1imd,Michu
+1gwi,Ariel Nahuelpán
+12f7,Dejan Lekic
+izv,Javad Nekounam
+_9lp,Annunziata
+1n7r,Marcelo Silva
+1iqx,Pepe Díaz
+1b9h,José Callejón
+6bq,Cristiano Ronaldo
+_9lq,Alain
+v5g,Borja Valero
+2rx3,Jorge Ortí
+1jav,Oriol Riera
+2us,Frédéric Kanouté
+nzr,Nuri Şahin
+3j4y,Raphaël Varane
+_9lr,Acorán
+1r9r,Joselu
+_9ls,Adrián Pavón
+1zj1,Vladimír Weiss
+31fv,Álvaro Vázquez
+18pq,David Rodríguez
+642,Sergio García
+3rqp,Álex Menéndez
+19ye,Emilio Nsue
+69x,Víctor Curto
+24nj,Ander Herrera
+1gbk,Borja García
+18m9,Jorge Molina
+_yu,Pablo
+r17,Roland Lamah
+59y,Henok Goitom
+9xv,Alexandros Tziolis
+18t8,Piti
+7xt,Andrija Delibasic
+63f,Raúl Tamudo
+t99,Nabil El Zhar
+61g,Sergio Ballesteros
+mix,Rubén Suárez
+6lk,Arouna Koné
+4s3x,Quini
+2mn,Ruud van Nistelrooy
+fe4,Willy Caballero
+13rv,Mané
+z7y,Diego Buonanotte
+y8l,Guilherme Siqueira
+sxp,Imanol Agirretxe
+1eda,Pedro
+1an0,Thiago Alcántara
+5vb,Xavi
+31fu,Cristian Tello
+3s0t,Isaac Cuenca
+1cjs,Víctor Ruiz
+12ov,Jonas
+qwm,Roberto Soldado
+9g9,Éver Banega
+tj2,Sergio Sánchez
+2ab,Martín Demichelis
+mop,Sami Khedira
+u7l,Gonzalo Higuaín
+elm,Karim Benzema
+1ixc,Mikel Martins
+_5pp,Borja
+sd0,Miguel Pallardó
+1kix,Nagore
+6sm,Cesc Fàbregas
+llv,Lionel Messi
+_4e9,Aranburu
+1isa,Carlos Caballero
+mc3,Gonzalo Castro
+2exo,Tomer Hemed
+b2e,José Nunes
+up3,Alejandro Alfaro
+_4dn,Munitis
+p1v,Ivan Rakitic
+1frm,Dídac Vilà
+mf8,Alberto Aguilar
+5rg,José Javier Barkero
+4jvr,Roger Martí
+1eij,Vicente Iborra
+15ut,Markel Susaeta
+1jfk,Gaizka Toquero
+14hh,Mikel San José
+v75,Alexis Sánchez
+1tve,Sergi Roberto
+77b,Rui Fonte
+llx,Joan Verdú
+5uy,Carles Puyol
+42r,Éric Abidal
+rfw,Fernando Llorente
+15uj,Iker Muniain
+179f,Pablo Piatti
+1nez,Tino Costa
+13vm,César Caneda
+cb3,Dani Alves
+k42,Iván Ramis
+mh0,Aritz Aduriz
+_9lt,Lambarri
+1x8e,Jon Aurtenetxe
+1cae,Aitor Blanco
+
+20111109,2511,123,1,42,,0
+20111208,145,125,1,11,,1
+20111208,157,124,0,31,,2;0,62,,3;1,70,,4
+20111213,130,149,0,4,,5;0,7,,6;0,64,,6;1,72,,7;0,90,,8
+20111213,132,142,0,13,,9;0,36,,a;1,78,,b;0,80,,a
+20111213,134,148,1,84,,c
+20111213,136,147,1,84,,d
+20111213,146,138,0,6,,e;1,44,,f;1,64,,g;0,83,,e;0,90,,h
+20111213,150,137,1,16,,i;1,31,,j;1,40,,k;0,74,,l
+20111213,155,127,0,90,,m
+20111213,526,122,1,29,,n;1,74,,o
+20111213,538,129,0,26,,p;1,84,,q
+20111213,2544,144,1,7,,r;0,22,,s
+20111213,2546,126,1,11,,t
+20111220,122,526,0,25,,n;0,44,,u;0,49,,v;1,54,,w;0,79,,x;0,88,,n
+20111220,126,2546,0,53,,t;0,60,,t;1,79,,y
+20111220,133,131,0,31,,z;0,49,,10;0,59,,10;1,63,,11;0,68,,12;1,90,,11
+20111220,147,136,1,19,,13;1,70,,14
+20111221,124,157,1,1,,15
+20111221,125,145,0,74,,16
+20111221,127,155,1,17,,17;0,34,,18;0,54,,18
+20111221,129,538,1,60,,19;1,88,,19
+20111221,137,150,0,79,,1a;1,85,,1b
+20111221,138,146,1,7,,1c;0,33,,1d;0,36,,g;0,41,,1e;1,53,,e;0,62,,1f;1,74,,e
+20111221,142,132,0,14,,1g;1,23,,9;0,38,,1h;0,79,,1i;0,100,,1j
+20111221,144,2544,1,86,,s;1,89,,1k
+20111221,148,134,0,45,,1l;1,51,c,1m;1,79,,1n;0,86,,1o
+20111221,149,130,0,19,,1p;0,66,,7;1,83,,1q
+20111222,123,2511,0,11,,1r;0,19,,0;0,23,,1s;0,36,,1t;0,43,,1u;0,49,,1v;0,55,,1s;0,65,,1u;0,81,,1v
+20111222,128,151,0,5,,1w;0,28,,1x;0,41,,1y;0,68,,1z
+20120103,122,148,1,10,,20;1,29,,21;0,68,,22;0,70,,23;0,78,,24
+20120103,538,146,0,32,,19;0,47,,25
+20120103,2544,142,0,13,,26;1,24,,27;0,53,c,28
+20120104,123,137,0,14,,29;0,19,,29;0,73,,2a;0,90,,2a
+20120104,130,136,0,17,,2b;0,54,,1q
+20120105,128,126,0,33,,1x
+20120105,155,133,1,39,,12;0,81,,17;0,85,,2c
+20120110,136,130,1,16,,8;0,34,,2d;0,35,,2e;0,37,,2f;0,40,,2d;0,53,,2g;0,60,,2e
+20120110,146,538,0,36,,2h;1,73,,19
+20120110,148,122,1,72,,24
+20120111,126,128,1,66,,1y;0,70,,2i;0,90,c,1w
+20120111,133,155,0,10,,10;0,21,,10;0,36,,2j;1,40,,2k;1,50,,m;0,89,,10
+20120111,142,2544,0,23,,2l;0,45,,2m;0,52,,2n;0,66,,1i
+20120112,125,157,0,24,,2o;0,65,,16;0,78,,2p;0,86,,2q
+20120112,137,123,0,41,,i;1,49,,2r;1,72,,2s
+20120117,133,538,1,28,,p;1,78,,19;0,85,,z;0,87,,2t;0,89,,2u
+20120118,122,123,0,11,,o;1,49,,2v;1,77,,2w
+20120118,125,136,0,35,,2x;0,59,,2y
+20120119,128,142,0,24,,1x;0,31,,1y;1,37,,1j;0,45,,2z;0,90,,30
+20120124,538,133,1,47,,2t;0,58,,19;0,90,,31
+20120125,123,122,0,43,,1r;0,45,,32;1,68,,o;1,72,,24
+20120125,136,125,1,76,c,33
+20120126,142,128,1,25,,34;1,30,,2z;1,85,,2z
+20120131,538,125,1,18,,2x;1,27,,2x;0,90,,35
+20120201,128,123,0,27,,1x;1,36,,2v
+20120207,125,538,0,11,,2y;0,14,,2o;0,22,,36;1,57,,37;0,71,,2x;0,75,,2x;1,86,,37;0,88,c,31
+20120208,123,128,0,16,,29;0,81,,1t
+20120525,125,123,1,3,,1r;1,20,,2a;1,25,,1r

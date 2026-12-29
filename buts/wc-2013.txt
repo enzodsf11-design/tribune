@@ -1,0 +1,48 @@
+_9zk,Marcelo
+1goy,Neymar
+1ttu,Oscar
+15sq,Ramires
+v75,Alexis Sánchez
+1x86,Eduardo Vargas
+g0m,Jorge Valdivia
+agk,Tim Cahill
+11d4,Ivan Franjic
+ek7,Jean Beausejour
+5ro,Xabi Alonso
+3do,Robin van Persie
+9h6,Daley Blind
+3d4,Arjen Robben
+2dss,Stefan de Vrij
+3lt,Wesley Sneijder
+15bv,Oribe Peralta
+1kxm,Pablo Armero
+1yyq,Juan Cuadrado
+1ngq,Teófilo Gutiérrez
+suk,Abel Aguilar
+1vzb,James Rodríguez
+yi4,Claudio Marchisio
+274u,Marco Verratti
+10bu,Daniel Sturridge
+2kk,Wayne Rooney
+yu2,Mario Balotelli
+jo0,Antonio Candreva
+1194,Edinson Cavani
+2t9s,Joel Campbell
+2lw6,Cristian Gamboa
+3ra3,Óscar Duarte
+tg3,Christian Bolaños
+2j3u,Marcos Ureña
+1fbt,Keisuke Honda
+1pcy,Yuto Nagatomo
+1r4g,Wilfried Bony
+2q0o,Serge Aurier
+pu1,Gervinho
+
+20140612,2841,2857,1,12,c,0;0,29,,1,2;0,71,p,1;0,90,,2,3
+20140613,2824,2825,0,12,,4,5;0,14,,6,4;1,35,,7,8;0,90,,9
+20140613,2829,2842,0,27,p,a;1,44,,b,c;1,53,,d,c;1,64,,e,f;1,72,,b;1,80,,d,f
+20140613,2840,2838,0,61,,g
+20140614,2831,2845,0,5,,h,i;0,58,,j,k;0,90,,l,i
+20140614,2852,2823,1,35,,m,n;0,37,,o,p;1,50,,q,r
+20140614,2871,2874,0,24,p,s;1,54,,t,u;1,57,,v,w;1,84,,x,t
+20140614,2883,2826,1,16,,y,z;0,64,,10,11;0,66,,12,11

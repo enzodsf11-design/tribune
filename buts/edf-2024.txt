@@ -1,0 +1,45 @@
+f6i1,Bradley Barcola
+48v8,Federico Dimarco
+8icp,Sandro Tonali
+8g8s,Davide Frattesi
+bw5z,Mateo Retegui
+8p6l,Giacomo Raspadori
+bxb5,Destiny Udogie
+agip,Randal Kolo Muani
+66ee,Ousmane Dembélé
+4tob,
+dq5o,Eduardo Camavinga
+gq9w,Omri Gandelman
+jy17,Oscar Gloukh
+7dq5,Christopher Nkunku
+9zfq,Mattéo Guendouzi
+7a74,Theo Hernández
+7wmv,Loïs Openda
+5mc2,Timothy Castagne
+2pqg,Lucas Digne
+3x4x,Adrien Rabiot
+64pr,Guglielmo Vicario
+9uoa,Andrea Cambiaso
+zt9,Ante Budimir
+wrg,Ivan Perišić
+c5ab,Michael Olise
+f77n,Nico Williams
+7j7a,Mikel Oyarzabal
+794o,Mikel Merino
+k3qe,Lamine Yamal
+ennk,Pedri
+7c2d,Kylian Mbappé
+bvdf,Pedro Porro
+d0jb,Rayan Cherki
+b8bk,Dani Vivian
+8urc,Aurélien Tchouaméni
+
+20240906,2817,2823,0,1,,0;1,30,,1,2;1,51,,3,4;1,74,,5,6
+20240909,2817,2836,0,29,,7;0,57,,8,9
+20241010,2816,2817,1,7,,a,7;0,24,,b,c;1,28,,d;1,87,,e,f;1,89,,0,e
+20241014,2836,2817,1,35,p,7;0,45+3,,g,h;1,62,,7,i
+20241117,2823,2817,1,2,,j,i;1,33,c,k;0,35,,l,1;1,65,,j,i
+20250320,2857,2817,0,26,,m,n;0,45+1,,n
+20250323,2817,2857,0,52,,o;0,80,,8,o
+20250605,2829,2817,0,22,,p,q;0,25,,r,q;0,54,p,s;0,55,,t,p;1,59,p,u;0,67,,s,v;1,79,,w,u;1,84,c,x;1,90,,7,w
+20250608,2827,2817,1,45,,u,y;1,84,,o,u

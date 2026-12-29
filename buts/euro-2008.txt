@@ -1,0 +1,43 @@
+ta,Hakan Yakin
+w5,Jan Koller
+6ut,Jaroslav Plasil
+4l0f,Aykut Turan
+52h,Nihat Kahveci
+1r,Michael Ballack
+j6,Ivan Klasnic
+4hl,Andrea Pirlo
+4l7,Daniele De Rossi
+3d1,Klaas-Jan Huntelaar
+3do,Robin van Persie
+bmo,Roman Pavlyuchenko
+bv6,Andrey Arshavin
+167,Angelos Charisteas
+req,Rubén de la Red
+6be,Dani Güiza
+1xu,Bastian Schweinsteiger
+a,Miroslav Klose
+2sq,Nuno Gomes
+3zl,Hélder Postiga
+5fn,Semih Şentürk
+2mn,Ruud van Nistelrooy
+bmz,Dmitriy Torbinski
+5o2,Ugur Boral
+1pn,Philipp Lahm
+5vb,Xavi
+rem,David Silva
+5zr,Fernando Torres
+
+20080615,2835,2854,0,71,,0;0,83,p,0
+20080615,2856,2847,1,34,,1;1,62,,2;0,75,,3;0,87,,4;0,89,,4
+20080616,2818,2827,1,49,,5
+20080616,2849,2857,1,53,,6
+20080617,2817,2823,1,25,p,7;1,62,,8
+20080617,2842,2832,0,54,,9;0,87,,a
+20080618,2820,2819,0,24,,b;0,50,,c
+20080618,2845,2829,0,42,,d;1,61,,e;1,88,,f
+20080619,2854,2827,1,22,,g;1,26,,h;0,40,,i;1,61,,5;0,87,,j
+20080620,2857,2856,0,119,,6;1,120,,k
+20080621,2842,2820,1,56,,b;0,86,,l;1,112,,m;1,116,,c
+20080625,2827,2856,1,22,,n;0,26,,g;0,79,,h;1,86,,k;0,90,,o
+20080626,2820,2829,1,50,,p;1,73,,f;1,82,,q
+20080629,2827,2829,1,33,,r

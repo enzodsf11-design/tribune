@@ -1,0 +1,206 @@
+elm,Karim Benzema
+_9zl,Noel Valladares
+2zn3,Enner Valencia
+hfh,Wálter Ayoví
+1eyy,Admir Mehmedi
+1uyo,Ricardo Rodríguez
+2caw,Haris Seferovic
+20j9,Sead Kolasinac
+llv,Lionel Messi
+u7l,Gonzalo Higuaín
+gc7,Vedad Ibisevic
+1bex,Senad Lulic
+1912,Thomas Müller
+unk,Mats Hummels
+omd,Toni Kroos
+la1,Clint Dempsey
+10p,Jermaine Jones
+z17,André Ayew
+koi,Asamoah Gyan
+2o8s,John Brooks
+2blt,Graham Zusi
+_9zm,Lee Keun-ho
+_9zn,Han Kook-young
+bv9,Aleksandr Kerzhakov
+_9zo,Andrey Yeshchenko
+183u,Sofiane Feghouli
+um7,Marouane Fellaini
+1whf,Kevin De Bruyne
+17j4,Dries Mertens
+12qi,Eden Hazard
+3d4,Arjen Robben
+9h6,Daley Blind
+agk,Tim Cahill
+15vd,Ryan McGowan
+lv4,Mile Jedinak
+3do,Robin van Persie
+3lii,Memphis Depay
+nyz,Jonathan de Guzmán
+1x86,Eduardo Vargas
+1x7p,Charles Aránguiz
+5qb,Ivica Olic
+wrg,Ivan Perišić
+qoc,Mario Mandžukić
+jrl,Danijel Pranjic
+1vzb,James Rodríguez
+1yyq,Juan Cuadrado
+2ml2,Juan Fernando Quintero
+1ngq,Teófilo Gutiérrez
+pu1,Gervinho
+a26,Arthur Boka
+y80,Luis Suárez
+1194,Edinson Cavani
+2kk,Wayne Rooney
+2zt,Glen Johnson
+ul6,Bryan Ruiz
+rav,Júnior Díaz
+1rm2,Olivier Giroud
+ve7,Mathieu Valbuena
+q6b,Blaise Matuidi
+2m95,Paul Pogba
+zht,Moussa Sissoko
+7ov,Blerim Dzemaili
+2dzz,Granit Xhaka
+eox,Gökhan Inler
+1059,Carlo Costly
+3nz7,Brayan Beckeles
+25jv,Juan Carlos Paredes
+1lqy,Mario Götze
+1esm,Harrison Afful
+d7t,Sulley Muntari
+a,Miroslav Klose
+u3w,Benedikt Höwedes
+130q,Ezequiel Lavezzi
+9no,Peter Odemwingie
+2l2u,Emmanuel Emenike
+3qyr,Islam Slimani
+67w,Carl Medjani
+1gbr,Rafik Halliche
+_9zp,Abdelmoumene Djabou
+1yv9,Heung-min Son
+1r44,Sung-yueng Ki
+1ap1,Yacine Brahimi
+1yv5,Ja-cheol Koo
+q0a,Nani
+1sei,André Almeida
+o5w,Varela
+6bq,Cristiano Ronaldo
+36hc,Divock Origi
+65o,David Villa
+5ti,Juanfran
+5zr,Fernando Torres
+5v4,Andrés Iniesta
+y04,Juan Mata
+6sm,Cesc Fàbregas
+1goy,Neymar
+82v,Luiz Gustavo
+1rcp,Joel Matip
+2e1g,Allan Nyom
+_9zk,Marcelo
+43um,Fred
+102d,David Luiz
+k9n,Fernandinho
+1ttu,Oscar
+1cvi,Leroy Fer
+1avc,Daryl Janmaat
+28o,Rafa Márquez
+2m63,Héctor Herrera
+ftm,Andrés Guardado
+15bv,Oribe Peralta
+p1v,Ivan Rakitic
+16ds,Diego Godín
+2nha,Gastón Ramírez
+1pga,Shinji Okazaki
+1fbt,Keisuke Honda
+1lf6,Jackson Martínez
+1kxi,Adrián Ramos
+301s,Andreas Samaris
+5af,Georgios Samaras
+1r4g,Wilfried Bony
+3lw1,Ahmed Musa
+3t3s,Michel Babatunde
+1zw8,Marcos Rojo
+lws,Edin Džeko
+y2q,Miralem Pjanić
+30mu,Tino-Sven Susic
+uhu,Reza Ghoochannejhad
+4kk4,Alireza Jahanbakhsh
+lz5,Avdija Vrsajevic
+77u,Sejad Salihovic
+1uyw,Xherdan Shaqiri
+27l,Stephan Lichtsteiner
+30gz,Josip Drmic
+xde,Jan Vertonghen
+1u1d,John Boye
+1d0r,Kwadwo Asamoah
+1wqm,Aleksandr Kokorin
+txa,Dmitriy Kombarov
+suk,Abel Aguilar
+mk9,Thiago Silva
+v75,Alexis Sánchez
+ygy,Giovani dos Santos
+3lt,Wesley Sneijder
+3d1,Klaas-Jan Huntelaar
+tg3,Christian Bolaños
+qhe,Sokratis Papastathopoulos
+2iu,Joseph Yobo
+18wt,André Schürrle
+rio,Mesut Özil
+22c5,Romelu Lukaku
+3gdw,Julian Green
+nlt,Michael Bradley
+yyw,Ángel Di María
+1pn,Philipp Lahm
+mop,Sami Khedira
+14pt,Willian
+126z,Georginio Wijnaldum
+
+20140615,2817,2891,0,45,p,0;0,48,c,1;0,72,,0
+20140615,2835,2872,1,22,,2,3;0,48,,4,5;0,90,,6,5
+20140615,2844,2880,0,3,c,7;0,65,,8,9;1,85,,a,b
+20140616,2827,2854,0,12,p,c;0,32,,d,e;0,45,,c,e;0,78,,c
+20140616,2886,2834,1,1,,f,g;0,82,,h,i;1,86,,j,k
+20140617,2820,2830,1,68,,l,m;0,74,,n,o
+20140617,2836,2869,1,25,p,p;0,70,,q,r;0,80,,s,t
+20140618,2825,2842,1,20,,u,v;0,21,,w,x;0,54,p,y;1,58,,z,10;1,68,,10,11
+20140618,2829,2824,1,20,,12,13;1,43,,13
+20140618,2838,2857,1,11,,14,15;1,48,,15;1,61,,16,17;1,73,,16
+20140619,2831,2883,0,64,,18,19;0,70,,1a,1b;1,73,,1c,1d
+20140619,2871,2852,0,39,,1e,1f;1,75,,1g,1h;0,85,,1e
+20140620,2823,2874,1,44,,1i,1j
+20140620,2835,2817,1,17,,1k,1l;1,18,,1m,0;1,40,,1l,1k;1,67,,0,1n;1,73,,1o,0;0,81,,1p;0,87,,1q,1r
+20140620,2891,2872,0,31,,1s,1t;1,34,,2,1u;1,65,,2,3
+20140621,2827,2886,0,51,,1v,c;1,54,,h,1w;1,63,,i,1x;0,71,,1y,1z
+20140621,2844,2862,0,90,,8,20
+20140621,2846,2880,0,29,,21,22
+20140622,2830,2869,1,26,,23,24;1,28,,25,26;1,38,,26,23;0,50,,27,28;1,62,,29,p;0,72,,2a,l
+20140622,2834,2854,1,5,,2b,2c;0,64,,g;0,81,,f,k;1,90,,2d,2e
+20140622,2836,2820,0,88,,2f,t
+20140623,2825,2829,1,36,,2g,2h;1,69,,2i,2j;1,82,,2k,2l
+20140623,2841,2838,0,17,,2m,2n;1,26,,2o,2p;0,35,,2m,2q;0,49,,2r,2s;0,84,,2t,2u
+20140623,2842,2824,0,77,,2v,2w;0,90,,10,u
+20140623,2857,2840,1,72,,2x,2y;1,75,,2z,30;1,82,,2z,2x;0,87,,15,31
+20140624,2823,2871,1,81,,32,33
+20140624,2826,2831,1,17,p,19;0,45,,34,35;1,55,,36,18;1,82,,36,18;1,90,,18,37
+20140624,2845,2883,0,42,,38,39;1,74,,3a,1c;0,90,p,39
+20140625,2846,2844,1,3,,8;0,4,,3b,3c;1,45,,8;0,47,,3b,22;1,50,,3d,20
+20140625,2880,2862,0,23,,3e,3f;0,59,,3f,3g;1,82,,3h,3i;0,83,,3j,3k
+20140625,2891,2835,1,6,,3l,3m;1,31,,3l,3n;1,71,,3l,3n
+20140626,2830,2836,1,78,,3o
+20140626,2834,2827,1,55,,c
+20140626,2854,2886,0,31,c,3p;1,57,,i,3q;0,80,,2e
+20140626,2869,2820,1,6,,3r,3s;0,60,,23,29
+20140628,2831,2871,0,28,,18,3t;0,50,,18,19
+20140628,2841,2824,0,18,,2s,3u;1,32,,3v,12
+20140629,2842,2840,1,48,,3w;0,88,,3x,3y;0,90,p,3y
+20140629,2874,2845,0,52,,1i,3z;1,90,,40
+20140630,2817,2846,0,79,,1n,1l;0,90,c,41
+20140630,2827,2869,0,92,,42;0,120,,43;1,120,,26,p
+20140701,2836,2834,0,93,,r,44;0,105,,44,r;1,107,,45,46
+20140701,2844,2835,0,118,,47,8
+20140704,2817,2827,1,13,,d,e
+20140704,2841,2831,0,7,,3u,2m;0,69,,2s;1,80,p,18
+20140705,2844,2836,0,8,,9
+20140708,2841,2827,1,11,,c,e;1,23,,1y;1,24,,e,48;1,26,,e,49;1,29,,49,43;1,69,,42,48;1,79,,42,c;0,90,,2u,4a
+20140712,2841,2842,1,3,p,z;1,17,,v;1,90,,4b,2w
+20140713,2827,2844,0,113,,1v,42

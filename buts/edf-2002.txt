@@ -1,0 +1,17 @@
+_6br,Ioannis Okkas
+326,Djibril Cissé
+_1dr,Sylvain Wiltord
+2gf,Patrick Vieira
+_34d,Steve Marlet
+44t,Sidney Govou
+2h3,Thierry Henry
+_3qk,Eric Carrière
+2ef,Zinédine Zidane
+376,David Trezeguet
+_6bs,Omri Afek
+
+20020907,2875,2817,0,14,,0;1,39,,1;1,51,,2
+20021012,2817,2868,0,10,,3;0,35,,4;0,64,,4;0,79,,2;0,86,,5
+20021016,2876,2817,1,25,,6;1,35,,6;1,59,,2;1,84,,7
+20030329,2817,2876,0,36,,2;0,38,,6;0,54,,6;0,57,p,8;0,70,,9;0,80,,8
+20030402,2816,2817,0,2,,a;1,23,,9;1,45,,8

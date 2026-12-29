@@ -1,0 +1,7 @@
+cky,Casemiro
+2z73,Daniel Carvajal
+1tt4,Isco
+udx,Gareth Bale
+22c5,Romelu Lukaku
+
+20170808,122,99,0,24,,0,1;0,52,,2,3;1,62,,4

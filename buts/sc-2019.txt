@@ -1,0 +1,7 @@
+1rm2,Olivier Giroud
+6rnn,Christian Pulisic
+4aps,Sadio Mané
+2tot,Roberto Firmino
+26pt,Jorginho
+
+20190814,96,85,1,36,,0,1;0,48,,2;0,95,,2,3;1,101,p,4

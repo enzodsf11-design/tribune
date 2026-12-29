@@ -1,0 +1,69 @@
+_be0,Ladislav Krejčí
+3dns,Vladimír Coufal
+7txu,In-beom Hwang
+bxwd,Kang-in Lee
+dp8u,Hyeon-gyu Oh
+8x22,Julián Quiñones
+cwr8,Érik Lira
+4ezc,Raúl Jiménez
+_clf,R. Alvarado
+ih0c,Damián Bobadilla
+aspm,Folarin Balogun
+6rnn,Christian Pulisic
+a0od,Malik Tillman
+_clg,Maurício
+e5xf,Julio Enciso
+at1z,Giovanni Reyna
+l4ni,Alex Freeman
+9t6y,Jovo Lukić
+_clh,S. Kolasinac
+7d0n,Cyle Larin
+j1sh,Promise David
+kid4,Nestory Irankunda
+mta1,Paul Okon
+b6y7,Connor Metcalfe
+f2c5,Ismael Saibari
+6qt2,Brahim Díaz
+7z1a,Vinicius Junior
+b5ps,Bruno Guimarães
+53dq,Breel Embolo
+6eej,Miro Muheim
+450c,John McGinn
+eavr,Yasin Ayari
+7hca,Alexander Isak
+6z43,Viktor Gyökeres
+ce7o,Omar Rekik
+d0jc,Hannibal
+7c79,Mattias Svanberg
+ikee,Lucas Bergvall
+8prk,Felix Nmecha
+ctv5,Florian Wirtz
+dfm4,Livano Comenencia
+8bja,Nico Schlotterbeck
+etv8,Nathaniel Brown
+6mqg,Kai Havertz
+cfoj,Jamal Musiala
+3g9s,Joshua Kimmich
+79te,Deniz Undav
+2zew,Virgil van Dijk
+a99p,Ryan Gravenberch
+8ot1,Keito Nakamura
+8ot2,Takefusa Kubo
+a6a5,Crysencio Summerville
+7mst,Daichi Kamada
+7j9r,Koki Ogawa
+bi83,Amad Diallo
+_cli,W. Singo
+
+20260611,2830,2847,1,59,,0,1;0,67,,2,3;0,80,,4,2
+20260611,2840,2858,0,9,,5,6;0,67,,7,8
+20260612,2834,2859,0,7,c,9;0,31,,a,b;0,45,,a,c;1,73,,d,e;0,90,,f,g
+20260612,2903,2880,1,21,,h,i;0,78,,j,k
+20260613,2825,2856,0,27,,l,m;0,75,,n
+20260613,2841,2837,1,21,,o,p;0,32,,q,r
+20260613,2902,2835,1,17,p,s;0,90,c,t
+20260613,2905,2855,1,28,,u
+20260614,2819,2863,0,7,,v;0,30,,w,x;1,43,,y,z;0,59,,x,w;0,84,,10,w;0,90,,v,11
+20260614,2827,2906,0,6,,12,13;1,21,,14;0,38,,15,16;0,45,p,17;0,47,,18,19;0,68,,16,1a;0,78,,1a,19;0,88,,17,1a
+20260614,2842,2826,0,51,,1b,1c;1,57,,1d,1e;0,64,,1f,1c;1,88,,1g,1h
+20260614,2883,2872,0,90,,1i,1j

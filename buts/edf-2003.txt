@@ -1,0 +1,22 @@
+2h3,Thierry Henry
+2gh,Robert Pirès
+4ol,Shunsuke Nakamura
+44t,Sidney Govou
+472,Olivier Kapo
+326,Djibril Cissé
+437,Ludovic Giuly
+5av,Gökdeniz Karadeniz
+_1dr,Sylvain Wiltord
+5cm,Tuncay Şanlı
+376,David Trezeguet
+2r8,Olivier Dacourt
+46i,Jean-Alain Boumsong
+
+20030618,2817,2831,0,39,p,0
+20030620,2817,2826,0,43,p,1;1,59,,2;0,65,,3
+20030622,2817,2878,0,17,,4;0,20,,0;0,71,,5;0,90,,6;0,90,,1
+20030626,2817,2856,0,11,,0;0,26,,1;1,42,,7;0,43,,8;1,48,,9
+20030629,2817,2838,0,97,,0
+20030906,2817,2875,0,7,,a;0,20,,8;0,41,,8;0,60,,0;0,81,,a
+20030910,2868,2817,1,9,,a;1,71,,b
+20031011,2817,2816,0,9,,0;0,24,,a;0,42,,c

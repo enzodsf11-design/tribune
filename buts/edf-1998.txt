@@ -1,0 +1,21 @@
+_4ef,Ríkharður Daðason
+_18,Christophe Dugarry
+2hm,Nicolas Anelka
+2gh,Robert Pirès
+_4eg,Igor Yanovsky
+_2wr,Aleksandr Mostovoi
+_46,Alain Boghossian
+4kz,Vincent Candela
+4,Youri Djorkaeff
+_1dr,Sylvain Wiltord
+_4eh,Aleksandr Panov
+_1er,Emmanuel Petit
+5rk,Valeriy Karpin
+43m,Frank Leboeuf
+
+19980905,2864,2817,0,32,,0;1,35,,1
+19981010,2820,2817,1,13,,2;1,28,,3;0,45,,4;0,55,,5;1,81,,6
+19981014,2817,2865,0,54,,7;0,59,,8
+19990331,2817,2851,0,3,,9;0,45,,1
+19990605,2817,2820,1,40,,a;0,48,,b;0,54,,9;1,75,,a;1,87,,c
+19990609,2865,2817,1,86,p,d

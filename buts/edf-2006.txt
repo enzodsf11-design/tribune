@@ -1,0 +1,19 @@
+47p,Florent Malouda
+33j,Louis Saha
+_7qk,Malkhaz Asatiani
+44t,Sidney Govou
+2h3,Thierry Henry
+4ja,Alberto Gilardino
+2xb,Gary Caldwell
+2hm,Nicolas Anelka
+376,David Trezeguet
+h10,Franck Ribéry
+elz,Samir Nasri
+
+20060902,2888,2817,1,7,,0;1,15,,1;1,47,c,2
+20060906,2817,2823,0,2,,3;0,18,,4;1,20,,5;0,55,,3
+20061007,2855,2817,0,67,,6
+20061011,2817,2881,0,1,,1;0,22,,4;0,77,,7;0,78,,8;0,84,,8
+20070324,2889,2817,1,73,,7
+20070602,2817,2866,0,57,,9;0,71,,7
+20070606,2817,2888,0,33,,a

@@ -1,0 +1,216 @@
+an80,Reo Hatate
+7rr6,Greg Taylor
+9f49,Liam Scales
+8pre,
+779o,Nicolas Kühn
+aho7,Kyogo Furuhashi
+8bij,Anthony Ralston
+dfa6,Roland Idowu
+7fc5,Jaden Brown
+cyy7,Oisin Smyth
+9idq,James Scott
+8o06,Kristijan Trapanovski
+73bx,Jort van der Sande
+ibx6,Seb Palmer-Houlden
+j1sm,Miller Thomson
+cbu1,Vicko Sevelj
+a1bc,Luke McCowan
+36d3,Nicky Devlin
+7dij,Jamie McGrath
+3v0n,Sivert Heltne Nilsen
+fm3i,Gavin Molloy
+6t7y,Cyriel Dessers
+e44j,Mohamed Diomandé
+4ch0,Robin Pröpper
+56rz,Vaclav Cerny
+1bwu,James Tavernier
+8b23,Scott Tiffoney
+kx6p,Gerald Taylor
+6kye,Frankie Kent
+f2sz,Malachi Boateng
+2v3w,David Babunski
+atjs,Will Ferry
+9cg2,Ronan Hale
+4db1,Alex Samuel
+1tkw,James Forrest
+2lch,Callum McGregor
+cjnf,Pape Habib Guèye
+9bmt,Toyosi Olusanya
+fkz3,Shayden Morris
+8umy,Vicente Besuijen
+221a,Graeme Shinnie
+qd0k,Adama Sidibeh
+ixgg,Aaron Essel
+jck8,André Raymond
+9alw,Benjamin Kimpioka
+4xg2,Tom Lawrence
+8o0w,Rabbi Matondo
+b50z,Danilo
+de27,Lyall Cameron
+30ga,Martin Boyle
+dvg0,Kieron Bowie
+3soa,Simon Murray
+763n,Antonio Portales
+fqoo,Luca Stephenson
+i9ee,Jack Sanders
+2kna,Paul McGinn
+jtmh,Lennon Miller
+3zs1,
+99n5,Yutaro Oda
+4u6o,Lawrence Shankland
+dbg5,Tom Sparrow
+90sj,Daizen Maeda
+dnuu,Alistair Johnston
+2u0b,Marcus Fraser
+1nyr,Curtis Main
+8ne4,Jon McCracken
+4obk,Mikael Mandron
+9e12,Caolan Boyd-Munce
+d95u,Ziyad Larkeche
+5si5,Dan Casey
+19xz,Andy Halliday
+f08g,Makenzie Kirk
+ba55,Moses Ebiye
+7qad,Kevin Nisbet
+3z0e,Joe Newell
+86ts,Bruce Anderson
+8hzn,Ross Graham
+c4aj,Arne Engels
+fnda,Mykola Kukharevych
+5yc6,Chris Cadden
+aztu,Jack MacKenzie
+1ygj,Marley Watkins
+4tsk,Danny Armstrong
+51xg,
+90o9,Jonah Ayunga
+7rl7,Akil Wright
+cbcr,Noah Chilvers
+2o4h,Jordan White
+5fuh,Craig Halkett
+5e4j,Blair Spittal
+h6do,Killian Phillips
+cxxz,Joshua Nisbet
+5404,Drey Wright
+1byr,Nicky Clark
+g0dx,Aidan Denholm
+kvsn,Jack Grieves
+dulp,Topi Keskinen
+bedc,Elvis Bwomono
+asyi,Paulo Bernardo
+9b1r,Adam Idah
+f7t1,Álex Valle
+2ovt,Louis Moult
+jyfy,David Watson
+2u0f,Matty Kennedy
+3jkx,Craig Sibbald
+74fo,Yan Dhanda
+ddoq,Ross McCausland
+l1s1,Oluwaseun Adewumi
+1oxd,Gary Mackay-Steven
+jtma,Bobby Wales
+bqs4,Apostolos Stamatelopoulos
+19ip,Junior Hoilett
+atae,Kofi Balmer
+mx6x,Emmanuel Adegboyega
+61ng,Ianis Hagi
+7y9n,Ante Palaversa
+abbw,Ester Sokler
+7ub9,Matt Smith
+1pzn,Graham Carey
+a2r4,Sam Dalby
+7dvw,Glenn Middleton
+9mgs,
+cxy0,Lewis Miller
+47my,Dwight Gayle
+3ejk,Jordan Obita
+fpv6,Meshack Ubochioma
+i227,Kenneth Vargas
+ckx4,Daniel Oyegoke
+mbpc,James Wilson
+8jzu,Cammy Devlin
+vqj,Trevor Carson
+ktc1,Peter Ambrose
+9acx,Corrie Ndaba
+7mzw,Joe Wright
+4twx,Alex Gogic
+8d29,Nedim Bajrami
+5qvr,Scott Tanser
+edqj,Tawanda Maswanhise
+5xjw,Alan Forrest
+6a2y,Kyle Vassell
+8k5l,Beni Baningime
+45ll,Jordan McGhee
+egop,Josh Mulligan
+5kp0,Conor McMenamin
+68o9,Nicky Cadden
+ixnt,Marvin Kaleta
+p7qa,Owen Stirton
+
+20240804,329,411,0,17,,0,1;0,40,,2,3;0,59,,4,5;0,90+4,,6
+20240804,412,404,0,48,,7,8;0,78,,9,a;0,80,,9,a
+20240804,413,402,0,13,,b,c;1,18,,d;0,23,,e,f;1,79,p,g
+20240805,408,410,1,22,,h,i;1,62,,i,j;0,88,c,k
+20240810,330,406,0,13,,l,m;1,17,c,n;0,24,,o,p
+20240810,402,414,0,23,,q,g;0,45+2,c,r;0,45+5,p,g;1,61,,s,t
+20240810,415,413,1,48,,u,v;0,90+5,,w,x
+20240811,404,329,1,3,,4,y;1,19,,z,4
+20240811,410,412,0,39,,10,i;1,45+3,,11;0,54,,i,12;0,81,,13,14
+20240811,411,408,1,3,,15,16;1,33,,15,17;1,81,p,18
+20240824,330,415,0,18,,l,19;0,45,,1a,p;0,58,,l,1a;0,65,,19,1a;0,69,,1a,o;0,90,,1b
+20240824,404,402,1,9,,q,1c;0,45,,1d;0,72,,1e;1,88,,1f,1g
+20240824,413,408,0,54,,1h;0,88,c,1i
+20240825,406,414,0,24,,1j,1k;0,59,,1l,1k;1,65,,1m,1n;0,81,,1o
+20240825,410,411,0,23,,10,14;0,65,,10,i
+20240825,412,329,1,3,,z,y;1,33,,0,1p;1,71,,1q,4
+20240831,402,412,1,26,,11,1r;0,30,,1s,1t;1,36,,1u,1v;0,54,,1w,1c
+20240831,408,406,1,11,,1x,1y;0,64,,18,1z;1,90+4,,20,1x
+20240831,415,410,1,90+8,,21,12
+20240901,329,330,0,17,,1p,1q;0,40,,5,1;0,75,,z,1p
+20240901,411,404,1,50,,22,1d;0,90+2,p,23
+20240901,414,413,1,76,,24,v
+20240914,329,414,0,52,p,25;0,89,,g,y
+20240914,404,408,0,45+1,,26;0,72,,1d,27
+20240914,410,406,0,27,,10,28;0,80,,10;1,88,,20
+20240914,412,411,0,7,,11,8;1,11,,29,2a;0,41,p,2b;1,71,c,2c
+20240914,415,402,0,6,,2d,2e;0,45+4,p,2f
+20240915,413,330,1,7,,19,l
+20240921,412,414,0,8,c,r;1,18,,2g,2h;0,34,,11,2i
+20240921,415,408,0,19,,w,2j;1,44,,2k;1,60,,2l;1,84,,2l;0,87,,x,2m;0,90+7,,2d,2n
+20240928,402,410,1,15,,21,2o;1,32,,2o,14;0,45,p,1f
+20240928,406,412,1,9,,2i,2p;0,19,p,1k;0,44,,1k
+20240928,408,329,1,35,,5,4;1,43,,2q,5;1,45,,5,1;1,54,,z,4;1,72,,1p,2q;1,83,,2r,2s
+20240928,411,413,1,21,,2t,1h;0,47,,2u,2a;0,58,,2u,2v;0,64,,29;1,79,,2w,1h;1,90+9,p,24
+20240928,414,415,1,35,,w;0,90+6,,1n,2x
+20240929,330,404,0,34,,19,2y
+20241005,402,411,0,24,,1w,1c;0,81,,2z,d;1,86,,2v;1,88,,23,30;1,90+4,,2v,31
+20241005,404,406,1,56,,32,1k;0,59,,33;1,80,,1y,34
+20241005,412,413,1,75,,35
+20241006,330,408,0,34,,o,m;0,58,,o,36
+20241006,410,414,0,2,,2o,i;1,36,,s,1n;1,63,,2h;0,65,,h;0,88,,37,38
+20241006,415,329,0,43,p,w;1,76,,1q,z;1,88,,4,1q
+20241019,329,410,0,24,,0,5;0,27,,5;1,50,,38,i;1,60,,14,i
+20241019,406,402,1,38,,1c
+20241019,408,415,0,16,,18,15;0,45,,18,39;0,90+4,,1z,3a
+20241019,413,404,0,20,,3b,3c;1,43,,3d,3e;1,72,,3f,3g;0,90+3,,1h;0,90+9,,3h
+20241019,414,412,0,15,,3i,1n;0,47,,3j,t;0,86,,3k;0,90+3,,2h,3l
+20241020,411,330,0,87,,29,2u
+20241026,402,408,0,12,,1f,3m;1,64,,3a;1,90,,2l,18
+20241026,410,413,0,84,,3n
+20241026,415,411,1,39,,3o;0,61,,2f;0,82,c,3p
+20241027,330,412,0,13,,m;1,26,,3q,2b;0,69,,o
+20241027,404,414,0,65,,26;1,87,,3k
+20241027,406,329,1,27,,g;1,56,,1q,2s;1,88,,2r,4
+20241030,329,402,0,60,,1q;0,67,p,25
+20241030,410,330,0,31,,h,2o;1,63,,3r,19;0,74,,12
+20241030,412,408,1,8,,18,1i;0,30,,3s,1r;0,57,,2b,1r;0,90+3,,2c,1u
+20241030,413,406,1,23,,3t,1x;0,36,,3b,b;1,74,,3t
+20241030,414,411,0,44,,3u,2h;1,58,,2v;1,63,,3v,3p
+20241102,408,414,1,23,c,2l;0,68,p,2l;1,76,,3i,3w
+20241103,402,411,1,24,,23;1,40,,2v,2a;0,41,,d,2z;0,56,,3x;0,90+4,,1w,3y
+20241103,404,413,0,28,,3e,3g;1,90,p,3b
+20241109,404,412,1,16,,3z,3s;1,31,,3z;0,90,p,40
+20241109,406,408,0,20,,3t,41;0,34,,1o,3t;1,58,p,2l
+20241109,410,402,0,53,,37;0,57,,2o;1,70,,1f,q;0,72,,13,21;0,90,,21,12
+20241109,413,415,0,57,,1h,v;0,68,,3b,u;0,90,,42
+20241110,330,414,0,6,,l,p
+20241110,411,329,1,45,,z,4;1,71,,4,1q

@@ -1,0 +1,17 @@
+689,Marc Janko
+_2zq,René Aufhauser
+44t,Sidney Govou
+297,Andreas Ivanschitz
+2h3,Thierry Henry
+2hm,Nicolas Anelka
+sez,Branislav Ivanovic
+_8da,Florentin Petre
+qtg,Dorin Goian
+h10,Franck Ribéry
+elc,Yoann Gourcuff
+
+20080906,2818,2817,0,8,,0;0,41,,1;1,61,,2;0,72,p,3
+20080910,2817,2861,0,53,,4;0,63,,5;1,75,,6
+20081011,2832,2817,0,6,,7;0,17,,8;1,36,,9;1,69,,a
+20090328,2889,2817,1,67,,9
+20090401,2817,2889,0,75,,9

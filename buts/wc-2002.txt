@@ -1,0 +1,54 @@
+_6p,Oliver Neuville
+_2kl,Bernd Schneider
+2hv,Rio Ferdinand
+2f7,David Beckham
+12t,Michael Owen
+2qf,Nicky Butt
+_378,Emile Heskey
+2pm,Henrik Larsson
+_5wq,Anders Svensson
+30c,Henri Camara
+2s4,El-Hadji Diouf
+30v,Pape Thiaw
+5t7,Fernando Morientes
+5uy,Carles Puyol
+2fc,Robbie Keane
+_1ph,Brian McBride
+kq4,Josh Wolff
+1w,Landon Donovan
+2os,Eddie Lewis
+2lo,Rivaldo
+2lp,Ronaldinho
+_425,Ronaldo
+2lh,Kléberson
+_2nx,Ümit Davala
+_35r,Ergün Penbe
+4h1,Christian Vieri
+4li,Francesco Totti
+_61i,Seol Ki-hyeon
+_617,Ahn Jung-hwan
+_61h,Lee Young-pyo
+1r,Michael Ballack
+_dr,Christian Ziege
+5az,İlhan Mansız
+2gq,Gilberto Silva
+2lf,Hakan Şükür
+_60z,Lee Eul-yong
+_61j,Song Chong-gug
+_42i,Yoo Sang-chul
+
+20020615,2827,2859,0,88,,0,1
+20020615,2853,2852,1,5,,2,3;1,22,,4,5;1,44,,6,3
+20020616,2819,2870,0,11,,7,8;1,37,,9,a;1,104,,9,b
+20020616,2829,2833,0,8,,c,d;1,90,p,e
+20020617,2840,2834,1,8,,f,g;1,65,,h,i
+20020617,2841,2836,0,67,,j,k;0,87,,l,m
+20020618,2826,2856,1,12,,n,o
+20020618,2830,2823,1,18,,p,q;0,88,,r;0,117,,s,t
+20020621,2827,2834,0,39,,u,v
+20020621,2852,2841,0,23,,4,6;1,45,,j,k;1,50,,k
+20020622,2870,2856,1,94,,w,n
+20020625,2830,2827,1,75,,u
+20020626,2841,2856,0,49,,l,x
+20020629,2830,2856,1,1,,y,w;0,9,,z;1,13,,w,y;1,32,,w,y;0,90,,10,11
+20020630,2827,2841,1,67,,l;1,79,,l,m

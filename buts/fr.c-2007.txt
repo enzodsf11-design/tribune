@@ -1,0 +1,168 @@
+lvd,Jean-François Rivière
+44k,Florent Balmont
+1fay,Loïc Nestor
+2te,Joseph-Désiré Job
+_2m2,Philippe Delaye
+lzz,David Gigliotti
+qmo,Daniel Niculae
+bm4,Thomas Kahlenberg
+bsb,Geoffrey Dernis
+_6kx,Frédéric Thomas
+ve8,Fabrice Abriel
+49d,Grégory Pujol
+17tp,Chris Malonga
+_76f,Moncef Zerka
+18aq,Yann Kermorgant
+188u,
+1897,Fahid Ben Khalfallah
+q5u,Alexandre Bonnet
+h9q,Moussa Sow
+dfw,Lilian Compan
+qeq,Djamel Abdoun
+idt,Yoan Gouffran
+16mq,Titi
+eix,David Suarez
+4as,Fabrice Fiorèse
+52uc,Mamadou Diawara
+_1b,Johan Micoud
+_84d,Grégory Beaugrard
+2z0,Fernando Cavenaghi
+9dh,Lorik Cana
+326,Djibril Cissé
+xj6,Clément Chantôme
+2px,Sylvain Armand
+3782,Pierre Mauget
+_4w8,Anthony Vosahlo
+46z,Hélder Esteves
+_84e,Brahim Mecheri
+_789,Zéphirin Zoko
+r8dd,Koman Camara
+_84f,Tenema N'Diaye
+ysa,Diego Gómez
+_7uo,Serisay Barthélémy
+t6a,Alexandre Licata
+1d99,André André
+q5v,Xavier Pentecôte
+4bh,Chaouki Ben Saada
+_53p,Enkelejd Dobi
+4th,Nicolas Goussé
+uyj,Kévin Das Neves
+8i,Marek Heinz
+_52m,Samuel Ojong
+2yfc,Romain Wingerter
+9a6,Babacar Guèye
+9ac,Sébastien Renouard
+_84g,Mickaël Maire
+18eq,Grégory Thil
+_65f,Lionel Bah
+_7vb,Mickaël Villatte
+d97,Marko Basa
+_84h,Omar Larhrissi
+pu1,Gervinho
+_84i,David Singer
+_84j,Teddy Drapeau
+3fij,Ludovic Pallier
+3uyj,Charly Charrier
+_84k,N.
+_3pt,Dominique Arribagé
+zht,Moussa Sissoko
+30i,Pape Sarr
+_6vk,Richard Socrier
+12hc,Djamel Bakar
+_1dr,Sylvain Wiltord
+el9,Jimmy Briand
+17tm,Fabien Lemoine
+elm,Karim Benzema
+_5s5,Juninho Pernambucano
+27l,Stephan Lichtsteiner
+bsa,Stéphane Dumont
+pyf,Kevin Mirallas
+59z,Moumouni Dagano
+_7u7,Wilmer Aguirre
+y2q,Miralem Pjanić
+_84l,Amadou Diagouraga
+ih7,Serge Alain Liri
+1mxc,Antony Lopez Peralta
+_4v7,Mickaël Isabey
+_84m,Ludovic Clément
+1fj8,Kafoumba Coulibaly
+30o,Habib Bamogo
+nz8,Sébastien Heitzmann
+l2j,Nicolas Fauvergue
+2uz,Bernard Mendy
+mlj,Amara Diané
+ve7,Mathieu Valbuena
+17td,Elliot Grandin
+_84n,Laurent Delanoë
+4d0,Marc-Antoine Fortuné
+_2vp,Sébastien Le Paih
+43um,Fred
+_84o,Kandia Traoré
+_7zb,Loris Arnaud
+1fj5,Charles Boateng
+ygm,Schumacher
+ifk,Fatih Atik
+_6ra,Fernando Menegazzo
+2ej,David Bellion
+12ou,Vincent Bessat
+_84p,Idrissa N'Doye
+md7,Roy Contout
+_3iw,Pauleta
+1b1v,Yannick Boli
+44t,Sidney Govou
+
+20080104,10,49,1,30,,0
+20080105,6,24,0,26,,1;1,71,,2;0,100,,3
+20080105,12,22,0,18,,4
+20080105,14,3,1,27,,5;0,37,,6;0,42,,7;1,83,,8;0,96,,9
+20080105,16,26,0,47,,a;0,63,,a;1,68,,b
+20080105,21,23,0,12,,c;0,45,,d;1,63,,e
+20080105,25,67,0,18,,f;0,28,,g
+20080105,32,19,0,22,,h;0,33,,i;1,48,,j;0,62,,k;1,88,,l
+20080105,38,20,0,5,,m;1,14,,n;0,51,,o
+20080105,44,1658,0,40,,p
+20080105,55,7,1,56,,q;0,75,,r;1,80,,s;1,90,,q
+20080105,60,1,1,23,,t;1,32,,u
+20080105,62,2,1,23,,v;1,30,,w
+20080105,1585,41,0,25,,x
+20080105,1587,30,1,3,,y;1,72,,z
+20080105,1626,1723,0,31,,10;1,43,,11;1,45,,11;0,56,,10;0,84,,12
+20080105,1642,59,1,30,,13;1,66,,14;1,71,,13
+20080105,1663,18,1,16,,15;1,20,,16;1,50,,17;1,71,,18;1,80,,19;0,81,,1a;0,86,,1a
+20080105,1677,9,1,27,,1b;1,68,,1c;1,74,,1d
+20080105,1681,1569,0,100,,1e;1,108,,1f
+20080105,1682,15,1,17,,1g;1,26,,1h;1,32,,1g;1,34,,1h;1,68,,1h;0,88,,1i;1,90,,1g
+20080105,1691,42,1,6,,1j;1,62,,1k;0,64,,1l
+20080105,1721,29,1,48,,1m;0,60,,1n;1,95,,1o;0,98,,1p;1,102,,1m
+20080105,1722,1606,0,1,,1q;0,19,,1r;0,29,,1q;0,36,,1s;1,90,,1t
+20080106,13,47,1,6,c,1u;0,7,,1v;1,66,,1w
+20080106,28,4,0,20,,1x;1,90,,1y;1,101,,1y;1,110,,1y
+20080106,35,8,1,29,,1z;1,49,,20;1,67,,21
+20080106,50,0,1,15,,22;1,38,,22;1,44,,23;1,80,,22
+20080106,1651,5,1,35,,24;1,90,,25;1,90,,26
+20080106,1670,17,1,10,,27;1,90,,27
+20080201,11,15,1,47,,28;1,63,,28;1,90,,29
+20080201,42,59,1,76,,2a;0,90,,2b;1,120,,2c
+20080202,7,29,0,15,,s
+20080202,17,12,0,31,,2d;1,60,,2e
+20080202,18,14,0,6,,17;0,12,,2f;0,16,,17
+20080202,25,6,0,25,,f;0,79,,g;0,89,,g;1,90,,2g
+20080202,38,44,0,25,,2h
+20080202,1626,5,1,68,,2i
+20080202,1722,2,1,52,,2j;0,54,,1r;1,74,,2k;1,77,,2k
+20080203,1,4,0,6,,2l;0,9,,2m;0,62,,u;1,71,,1y
+20080203,1585,21,0,101,,2n;1,104,,2o;0,117,,2p
+20080203,1681,0,1,82,,2q
+20080318,0,17,0,55,,22;1,89,,2r;0,90,,22
+20080318,2,18,0,18,,2s;1,22,,17;0,67,,2s
+20080318,30,59,0,52,,2t;0,62,,2u;1,84,,2v;0,90,,2u
+20080318,32,25,0,32,,k;0,90,,i
+20080319,7,5,0,95,,2w;0,115,,2x
+20080319,16,15,1,65,,2y
+20080319,1585,1,0,7,,2z
+20080415,0,15,0,39,,22
+20080415,38,30,0,87,,30
+20080416,1585,2,1,76,,31
+20080506,38,2,1,78,,32
+20080507,0,32,0,88,,23
+20080524,2,0,1,102,,33

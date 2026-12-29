@@ -1,0 +1,13 @@
+326,Djibril Cissé
+_7ez,Súni Olsen
+2h3,Thierry Henry
+13n,Ludovic Magnin
+2ef,Zinédine Zidane
+_1dr,Sylvain Wiltord
+_1eo,Vikash Dhorasoo
+437,Ludovic Giuly
+
+20050903,2817,2881,0,14,,0;0,18,c,1;0,76,,0
+20050907,2833,2817,1,68,,2
+20051008,2835,2817,1,53,,0;0,80,,3
+20051012,2817,2875,0,29,,4;0,32,,5;0,44,,6;0,84,,7

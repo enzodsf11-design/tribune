@@ -1,0 +1,18 @@
+581u,Kingsley Coman
+1rm2,Olivier Giroud
+6yj6,Jonathan Ikoné
+24fb,Sokol Cikalleshi
+3x4o,Clément Lenglet
+35ba,Wissam Ben Yedder
+2juf,Kaan Ayhan
+2x1c,Vadim Rață
+3j4y,Raphaël Varane
+42wp,Corentin Tolisso
+2p1x,Antoine Griezmann
+
+20190907,2817,2894,0,8,,0;0,27,,1;0,68,,0;0,85,,2;1,90,p,3
+20190910,2817,2865,0,18,,0;0,52,,4;0,90,,5
+20191011,2864,2817,1,66,p,1
+20191014,2817,2856,0,76,,1;1,82,,6
+20191114,2817,2899,1,9,,7;0,35,,8;0,79,p,1
+20191117,2894,2817,1,9,,9;1,30,,a

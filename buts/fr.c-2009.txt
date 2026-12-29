@@ -1,0 +1,182 @@
+23vz,Kévin Bérigaud
+_7mo,Wendel
+el9,Jimmy Briand
+qn5,Ismaël Bangoura
+h9w,Bafétimbi Gomis
+9da,Michel Bastos
+l2j,Nicolas Fauvergue
+_8ex,Ludovic Guerriero
+_6kq,Julien Viale
+yh3,Jean-Baptiste Pierazzi
+395,Anthony Le Tallec
+a7w,Ulrich Le Pen
+_8vy,Alain Etame
+19du,Claudio Beauvue
+_8vz,Laurent Macquet
+men,Paulo Machado
+1kol,Maxime Ras
+2yfa,Doré Tshimpi
+_8w0,Romain Chouleur
+_4vx,Basila Mokili Yenga
+_8w1,Anhtony Lecointe
+q72,Laurent Agouazi
+_8w2,Samuel Barril
+18eh,Johann Ramaré
+193u,Alexandre Cuvillier
+30s,Péguy Luyindula
+tlk,Mevlüt Erdinç
+xj6,Clément Chantôme
+_8lv,Jean-Eudes Maurice
+el0,Hatem Ben Arfa
+4ct,Benoît Cheyrou
+ytd,Loïc Rémy
+_8w3,Steven Abiven
+_6vv,Gérald Cid
+2c1c,Julien Valero
+_8w4,Thomas Vauvy
+1aqq,Prince Oniangué
+_8w5,Mathieu Scarpelli
+von,Mustapha Diallo
+hgo,Cédric Hengbart
+_8w6,Anthony Laup
+_8w7,Yannick Passape
+_8w8,Frédéric Weis
+_7u6,Joris Colinet
+_8w9,Clément Janin
+_8wa,Bruno Marques Barreto
+27i4,Jean-Christophe Durand
+27de,Hassan Benkajjane
+_8wb,Rayan Zaien
+_8wc,Julien Vanderhaeghe
+usl,Sylvain Marveaux
+h9q,Moussa Sow
+6ut,Jaroslav Plasil
+2z0,Fernando Cavenaghi
+eb3,Víctor Montaño
+jzl,Daisuke Matsui
+_461,Danijel Ljuboja
+188p,Karim Aït-Fana
+ifh,Nassim Akrour
+_8wd,Abdel Ouahbi
+2dx5,Romain Canalès
+2cns,Joffrey Cuffaut
+469,Basile de Carvalho
+_8we,Florent Nicot
+1f8n,Sloan Privat
+4ds,Toifilou Maoulida
+ihj,Marcus Mokaké
+1010,Samir Henaini
+1arj,Pierrick Valdivia
+igu,Guillaume Hoarau
+1bk5,Emmanuel Rivière
+t1r,Dimitri Payet
+103r,Bakary Sako
+nv5,Gabriel Peñalba
+46i,Jean-Alain Boumsong
+z9x,Nenê
+nwm,Chu-young Park
+5e2,Thibault Giresse
+_8wf,Daniel Abessolo
+_76k,Gaston Curbelo
+_65m,Ireneusz Jeleń
+13m6,Alexis Allart
+ejw,Franck Dja Djédjé
+_8lu,Jimmy Juan
+_54a,Nicolas Dieuze
+184b,Biagui Kamissoko
+1ar0,Abdoul Camara
+_88y,Sandy Paillot
+_6ks,Pascal Delhommeau
+2e0t,Vincent Créhin
+_8wg,Jean-Michel Abiven
+_82m,Juan Lorca
+dgb,Sylvain Meslien
+17fq,Jérémy Grimm
+1o1u,Ryad Boudebouz
+1dmc,Brown Ideye
+14dk,Gonzalo Bergessio
+l5z,Bernard Lopez
+_84d,Grégory Beaugrard
+1o22,Marvin Martin
+27y,Yassin Mikari
+437,Ludovic Giuly
+2ry,Djimi Traoré
+1gmj,Moussa Maazou
+o92,Issam Jemâa
+474,Romain Poyet
+_6vk,Richard Socrier
+466,Benoît Pedretti
+ha3,Adil Hermach
+1qus,Nolan Roux
+cpp,Marco Ramos
+_72t,Florian Coquio
+18e6,Damien Marcq
+4df,Sébastien Puygrenier
+28i3,Lukman Haruna
+5ln,Stéphane Dalmat
+1049,Juan Pablo Pino
+pyf,Kevin Mirallas
+_6km,Eduardo
+47f,Alaeddine Yahia
+dnh,Sébastien Roudet
+
+20100108,54,33,1,45,,0;1,90,,0
+20100109,7,53,0,77,,1
+20100109,8,19,0,66,,2;0,77,,3
+20100109,11,0,1,11,,4;1,14,,5;0,36,,6;1,72,,5
+20100109,27,31,0,28,,7;0,81,,8;0,90,,9
+20100109,29,26,0,24,,a
+20100109,48,1682,0,37,,b;1,61,,c;1,112,,c
+20100109,67,22,1,112,,d;0,117,,e
+20100109,1627,13,1,9,,f
+20100109,1687,1569,1,16,,g;1,47,,h;1,52,,i;1,83,,h
+20100109,1734,1735,1,17,,j
+20100109,1736,42,1,7,,k;1,14,,l;0,45,,m;1,66,,n;1,87,,o
+20100110,2,1577,0,10,,p;0,23,,q;0,38,,p;0,65,,r;0,81,,s
+20100110,1562,1,1,15,,t;1,74,,u
+20100110,1672,6,1,13,,v;0,45,,w;0,45,,x
+20100110,1737,60,1,10,,y;1,14,,y;1,54,,z
+20100110,1738,25,1,19,,10
+20100110,1739,20,1,59,,11;1,79,,12
+20100111,38,14,1,47,,13
+20100116,55,1559,0,34,,14;0,37,,15;0,40,,16;0,43,,15;0,79,,17;0,83,,17
+20100116,1587,1689,1,120,,18
+20100116,1740,1594,1,8,,19;1,68,,19;1,88,,1a
+20100117,1741,63,1,19,,1b;1,56,,1c;0,78,,1d
+20100122,1689,8,1,38,,1e;1,84,,1f;1,87,,1e;1,90,,1f
+20100123,7,27,0,2,,1g;0,38,,1;0,42,,1h;1,56,,7;0,58,,1h;0,84,,1h
+20100123,39,12,1,38,,1i;0,45,,1j;0,81,,1k;1,83,,1l;0,104,,1m
+20100123,55,25,0,71,,1n
+20100123,60,1735,0,57,,1o;0,69,,1p;0,90,,1o
+20100123,1561,28,1,107,,1q
+20100123,1569,1682,1,71,,1r
+20100123,1576,17,1,31,,1s
+20100123,1628,10,1,43,,1t
+20100123,1742,32,1,48,,1u;1,81,,1v;1,90,,1w
+20100124,2,33,0,15,,q;0,60,,q;1,66,,0;0,90,,1x
+20100124,3,16,0,9,,1y;0,21,,1z;0,40,,20;0,74,,1z;1,84,,21
+20100124,4,0,1,45,,22;0,51,,23;0,78,,24
+20100124,63,20,1,38,,25
+20100124,1743,21,0,23,,26;1,65,,27
+20100126,14,32,0,28,,28;1,42,,29
+20100126,67,39,0,15,c,2a;1,77,,2b;1,82,,2c;0,87,,2d;0,89,,2e;1,90,,2f;0,120,,2g
+20100127,21,1672,1,60,,2h;1,61,,2i
+20100127,1705,42,1,9,,2j;1,45,,2k;0,51,,2l
+20100203,17,29,0,36,,2m;0,56,,2n;0,71,,2n
+20100203,1594,3,1,10,,2o;0,26,,19;1,86,,20;0,90,,2p
+20100209,42,20,0,61,,o
+20100209,55,8,0,44,,2q
+20100209,60,17,1,14,,2r;1,29,,2r;0,44,,1o;1,56,,2m;1,84,,2s
+20100209,1682,2,1,15,,2t
+20100210,3,67,0,79,,1z;0,90,,1y
+20100210,7,4,1,27,c,2u;1,55,,2v
+20100210,10,1,0,20,,2w;0,45,,2w;0,57,,1t;1,61,,u
+20100210,13,28,1,73,,2x;1,86,,2y
+20100210,14,1672,0,9,,28;0,57,,28;0,64,,2z;0,72,,28
+20100217,10,28,0,31,,30;1,58,,31;0,100,,32
+20100323,55,42,0,10,,33;0,29,,14;1,45,,34;0,67,,1n
+20100324,4,17,1,28,,2m;0,33,,35;0,37,,36;1,48,,37;1,70,,2n;0,90,,38;0,95,,2v
+20100324,10,3,1,1,,39;0,35,,3a;0,75,,3b;0,90,,3c
+20100413,4,10,0,110,,2v
+20100414,55,2,1,51,,q
+20100501,4,2,1,105,,1x

@@ -1,0 +1,15 @@
+155y,Egor Filipenko
+h10,Franck Ribéry
+y72,Timofey Kalachev
+elz,Samir Nasri
+2m95,Paul Pogba
+_9o2,Joona Toivio
+elm,Karim Benzema
+1ilr,Roman Zozulya
+1h93,Andriy Yarmolenko
+10td,Mamadou Sakho
+
+20130910,2892,2817,0,32,,0;1,47,p,1;0,57,,2;1,64,,1;1,71,,3;1,73,,4
+20131015,2817,2821,0,8,,1;0,75,c,5;0,87,,6
+20131115,2866,2817,0,62,,7;0,82,p,8
+20131119,2817,2866,0,22,,9;0,34,,6;0,72,,9

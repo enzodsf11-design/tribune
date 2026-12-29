@@ -1,0 +1,12 @@
+elm,Karim Benzema
+1aql,
+4or,Erjon Bogdani
+47p,Florent Malouda
+ytd,Loïc Rémy
+4dg,Anthony Réveillère
+lws,Edin Džeko
+elz,Samir Nasri
+
+20110902,2894,2817,1,11,,0;1,18,,1;0,46,,2
+20111007,2817,2894,0,11,,3;0,37,,4;0,66,,5
+20111011,2817,2880,1,40,,6;0,78,p,7

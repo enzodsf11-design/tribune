@@ -1,0 +1,15 @@
+260v,Franck Sauzée
+_3,Martin Dahlin
+2eh,Laurent Blanc
+_2,Jean-Pierre Papin
+_tl,Ronen Harazi
+28xt,David Ginola
+2hr,Eyal Berkovic
+_tm,Reuven Atar
+_0,Éric Cantona
+_tn,Emil Kostadinov
+
+19930822,2819,2817,1,77,,0;0,89,,1
+19930908,2821,2817,1,47,,2;1,55,p,3
+19931013,2817,2816,1,21,,4;0,32,,0;0,43,,5;1,83,,6;1,90,,7
+19931117,2817,2822,0,31,,8;1,37,,9;1,90,,9

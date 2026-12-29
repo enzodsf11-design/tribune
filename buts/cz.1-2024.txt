@@ -1,0 +1,235 @@
+1ijv,Jan Kalabiska
+bk1p,Matej Rynes
+c3zp,Victor Olatunji
+h7h0,Dominik Hollý
+40dn,Vakhtang Chanturishvili
+a6cb,Vojtech Smrz
+35uk,Robert Hruby
+bnar,Abdullahi Tanko
+4ofv,Jan Kliment
+epxy,Sampson Dweh
+apud,Pavel Sulc
+2s1p,Jan Peterka
+l71x,Filip Spatenka
+ns87,Karel Spacil
+86wz,Martin Regali
+dz4s,Denis Visinsky
+jxi7,Adam Sevinsky
+7e1y,Lubomir Tupta
+akzi,David Doudera
+ea3g,Daniel Fila
+fm7v,Filip Prebsl
+at19,Conrad Wallem
+dz4m,Martin Vitík
+fi98,Jaroslav Harustak
+5551,Lukas Haraslin
+d0a5,Ermal Krasniqi
+a23b,Dominik Hasek
+dp1q,Amar Memić
+lsm7,Benjamin Nyarko
+6dow,Filip Zorvan
+6acv,Daniel Marecek
+9sjh,Ewerton
+8zsw,Veljko Birmancevic
+ntph,El Hadji Malick Diouf
+dc3o,Jiri Spacil
+5oio,Daniel Trubac
+9ryn,Filip Cihak
+61iq,Adam Vlkanova
+9gm0,Nicolas Keckeisen
+9y8f,Vojtech Patrak
+7u39,Vincent Trummer
+5bmr,Vaclav Jurecka
+hl6r,Filip Horsky
+ack5,Lukas Letenay
+kr99,Abdallah Gning
+_axe,Abdulla Yusuf
+ehht,Indrit Tuci
+dwzc,Bienvenue Kanakimana
+byx5,Daniel Vasulin
+jw2u,Tom Sloncik
+d3hl,Lukas Cerv
+7a3x,Erik Jirka
+3ly9,Martin Kralik
+8hqj,Vasil Kusej
+ee5b,Lukas Masek
+f9g8,Solomon John
+_c55,Uchenna Aririerisim
+4s3f,Gigli Ndefe
+_art,Oscar Dorley
+cgaa,Christos Zafeiris
+6acw,Jakub Martinec
+5oij,Ondrej Mihalik
+8l59,Jan Matousek
+dz4j,Filip Vecheta
+79ml,Christian Frydek
+6acr,Michal Hlavaty
+6vtm,Matej Chalus
+g401,Matej Mikulenka
+7trr,Benson Sakala
+g1v0,Cadu
+62ud,Lukas Kalvach
+5lea,Vlasiy Sinyavskiy
+5l9q,Asger Sörensen
+3tph,Michael Krmencik
+apuf,Denny Samko
+ri5,Kamil Vacek
+9kkt,Erik Prekop
+ft0w,Stepan Sebrle
+1i5c,Muris Mesanovic
+apub,Martin Ambler
+jday,Albion Rrahmani
+4992,Tomas Chory
+g5we,Marek Icha
+26bg,Matej Vydra
+fint,Matej Sin
+fjf4,Jakub Emmer
+76c3,Tomas Ladra
+75bq,Jakub Pokorny
+8p5r,Mojmír Chytil
+2s1j,Jan Boril
+69wr,Lukas Provod
+8p5s,David Buchta
+f1wt,Karel Pojezny
+mc49,Yegor Tsykalo
+dr4c,Adam Griger
+3zt7,Lukas Cmelik
+1r48,Jan Kovarik
+f6j0,Vladimir Zeman
+93cd,Tomas Zlatohlavek
+auxu,Ladislav Krobot
+1a4c,Jakub Reznicek
+ddjr,Yunusa Muritala
+fia0,Jan Fiala
+e8p4,Michal Beran
+dprs,Matej Polidar
+1r9j,Stanislav Hofmann
+50ag,Marek Havlík
+md7f,Kahuan Vinícius
+auxv,Jakub Zeronik
+bpz3,Roman Cerepkai
+fqz3,Prince Kwabena Adu
+hd5x,Quadri Adediran
+3jkj,Ondrej Petrak
+bpxl,Sebastian Nebyla
+4wp3,Alexis Alégué
+kwk9,Mohamed Yasser
+8o70,Patrik Blahut
+5m3d,Milan Havel
+91ls,Vaclav Drchal
+76c7,Tomas Wiesner
+ctj8,Marios Pourzitidis
+l6ho,Dominique Simon
+af1i,Simion Michez
+6vu3,Ondrej Lingr
+e1ms,Patrik Vydra
+_by5,Jakub Matoušek
+d70i,Santiago Eneme
+gp9o,Ivan Varfolomeev
+i3o6,Aziz Kayondo
+7d3b,Jakub Kucera
+dmnk,Matej Koubek
+79mt,Filip Kubala
+fkqi,Matej Jurasek
+hx7o,Matyas Vojta
+b7xv,Robert Jukl
+21ww,Jan Chramosta
+6p9m,Dudu Nardini
+ee4r,David Krcik
+qni,Marek Suchy
+finr,Ondrej Kukucka
+7559,Tomas Petrasek
+
+20240719,345,3109,1,25,,0;0,45+4,,1;0,59,,2
+20240720,778,824,0,31,,3;0,80,,4
+20240720,1465,891,0,53,,5;0,82,,6;1,90+3,,7
+20240720,3095,953,1,56,,8;1,71,,8
+20240720,3101,347,1,19,,9;1,30,,a;1,68,c,b;0,81,,c
+20240721,1501,1001,0,90+5,,d
+20240721,3100,772,0,4,,e;1,27,,f;1,34,,g;1,87,,h
+20240727,346,3095,0,2,,i;0,9,,j;0,66,,k;0,83,,l
+20240727,1001,345,1,47,,m;0,60,,n;1,61,,o;1,90+1,,2;1,90+5,,p
+20240727,3101,1465,0,66,,q
+20240727,3109,3100,1,15,,r
+20240728,347,1501,0,56,,a
+20240728,772,953,0,37,,s;1,63,,t
+20240728,824,785,0,10,,u;0,45+1,,u;0,46,,u
+20240728,891,778,0,53,,v
+20240802,345,3101,0,38,,m;0,81,,w
+20240802,772,346,1,40,,x
+20240803,953,1001,0,11,,y;1,14,,z;0,54,,8
+20240804,1501,824,1,2,c,10;0,7,,11;0,51,,10
+20240804,3095,3109,1,10,,12;1,18,,0;1,23,,13;0,58,,14
+20240810,346,953,0,7,,15;0,88,,x
+20240810,1001,772,0,17,,16;1,46,,17;0,90+4,,18
+20240810,1465,345,0,40,,19;1,45+4,,1a;1,62,,w
+20240810,3101,778,1,45,,3;1,89,,1b
+20240811,347,3100,0,23,,1c;0,30,,1d;0,58,,1e;0,63,,a;0,87,,1f
+20240811,824,3095,0,17,,1g;0,48,,1h;0,64,,1i;0,79,,1j
+20240811,891,1501,0,90,,1k
+20240811,3109,785,1,60,,1l
+20240817,346,1001,1,57,,18;0,81,,1m;0,86,,1n
+20240817,778,345,1,38,,o;1,68,,1a;0,88,,1o
+20240817,1501,3101,0,45+1,,1p
+20240817,3100,1465,1,1,,1q;0,9,,1r;1,38,,19
+20240818,772,3109,0,15,,1s;0,37,,1t;0,64,,1t
+20240818,785,891,0,44,c,1u
+20240818,953,824,0,21,,1v;1,34,,1h;0,45+4,,8;1,48,,1w;0,90+3,,8
+20240818,3095,347,1,31,,1f;1,50,,1x;1,81,,1y
+20240824,345,785,1,17,,1z;0,20,,20;1,24,,21;0,79,,w
+20240824,1001,3100,1,4,,r;1,53,,1r;1,74,,22;0,90,,18
+20240824,1465,778,0,14,,19;1,35,,3;1,58,,1b
+20240824,3109,1501,0,47,,13;1,56,,10;0,80,,23
+20240825,891,772,0,48,,24;0,54,,v
+20240825,3101,3095,0,58,,25;0,63,,26;0,90+2,,27
+20240831,1501,345,1,8,,o;1,45,,28
+20240901,346,3109,0,45+5,,x;0,49,,29
+20240901,772,347,0,66,,2a;1,76,,2b
+20240901,953,891,0,34,,8;1,42,,2c;1,50,,2c;0,85,,8
+20240901,1001,824,0,20,,2d;1,26,,2e;1,85,,1i
+20240917,347,953,0,42,,a;0,55,,a;1,89,,2f
+20240917,824,346,1,23,,2g;1,42,,x
+20240921,346,347,0,10,,2h;0,45+1,,29;0,45+6,,2i
+20240921,1001,891,0,34,,18;1,37,,2j;1,52,,2k;1,65,,v;0,90+4,,2l
+20240921,1501,785,0,34,,10;0,67,,2m;0,89,,2n
+20240921,3100,778,0,21,,1r
+20240922,772,1465,1,3,,2o;0,14,,h;0,35,,2a;1,71,,2p
+20240922,824,3109,1,8,,2q;0,35,,2e;0,48,,1h;1,65,,2r
+20240922,953,3101,0,1,,8;0,59,,8;1,73,,2s
+20240922,3095,345,1,11,,m;1,52,,p
+20240927,345,953,0,12,,2;1,68,,2t;1,78,,2u;1,87,,t;0,90+1,,p
+20240928,778,1501,0,64,,2v;0,78,,2w
+20240928,785,3100,0,8,,2x;0,75,,2y;1,87,,2z
+20240928,3101,772,0,2,,30;1,48,,17;1,53,,17;1,56,,1t;1,90+1,,f
+20240928,3109,1001,1,86,,31
+20240929,347,824,0,20,,32;1,43,,2e
+20240929,891,3095,0,32,,2j;0,72,,v;1,87,,33
+20240929,1465,346,1,14,,x;1,16,,29;1,34,c,34;1,50,,1n
+20241005,772,778,1,17,c,g;1,49,,1b;1,58,,35;1,61,,1o;1,90+3,,36
+20241005,1001,3101,0,42,,37;1,68,,26
+20241005,3095,785,1,45+6,,2y;1,80,,38
+20241006,346,345,0,2,,2g;0,22,,1n;1,65,,28
+20241006,347,3109,0,56,,1d;0,90+3,,39
+20241006,953,1465,1,37,,1q;1,42,,19;0,69,,1v;1,89,,3a
+20241019,345,772,0,8,,3b;1,63,,3c;0,79,,o
+20241019,891,347,1,5,,32;1,43,,32;0,87,,2c;1,89,,1f
+20241019,1501,953,1,13,,1v;0,90+3,,2m
+20241019,3101,3109,1,40,,3d;0,64,,26;0,67,,2s
+20241020,778,346,1,18,,3e;1,61,,3f;0,66,,4
+20241020,785,1001,1,42,,18;1,82,,16
+20241020,1465,824,1,39,,1i;0,65,,2p;1,83,,3g;0,90+5,,19
+20241020,3100,3095,0,7,,1r;0,29,,r;0,46,,1r;0,63,,2z;1,81,,3h
+20241026,772,785,0,16,,3i;0,37,,3j;0,44,,h;0,57,,3k
+20241026,3095,1501,1,45+1,,3l;1,90+3,,3m
+20241026,3109,891,0,15,,2q;1,62,,3n;1,72,,v;0,75,,13;1,90+9,,2c
+20241027,346,3101,0,33,,29;0,57,,3o;0,89,,29
+20241027,347,345,0,30,,32
+20241027,824,3100,0,45+2,,3p;1,56,,r
+20241027,1001,1465,1,6,,1q;1,40,,1q;0,67,,3q
+20241102,345,891,0,12,,20;1,22,,v;1,45+1,,24;1,86,,v
+20241102,778,1001,0,10,,3r;0,37,,2w;0,48,,3s
+20241102,3100,953,1,37,,8;0,52,,3t;0,67,,2z
+20241102,3101,824,1,52,,3u
+20241103,785,347,0,64,,3v
+20241103,1501,346,1,74,,2i;0,79,,3w
+20241109,891,3101,0,13,,v;0,16,,2j;0,41,,24;0,51,,24;0,57,c,q;0,63,,v

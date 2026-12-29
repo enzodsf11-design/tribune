@@ -1,0 +1,9 @@
+6cvi,Marco Asensio
+1mrn,Franco Vázquez
+1fre,Vitolo
+19hh,Yevgen Konoplyanka
+jpx,Sergio Ramos
+4qro,Lucas Vázquez
+2z73,Daniel Carvajal
+
+20160809,122,126,0,21,,0;1,41,,1,2;1,72,p,3;0,90,,4,5;0,119,,6
