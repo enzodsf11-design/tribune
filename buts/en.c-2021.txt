@@ -3,7 +3,7 @@ d19w,Brendan Wiredu
 arei,Sylvester Jasper
 e8sl,Armando Dobra
 a2xv,Shawn McCoulsky
-9wj8,L. Hannant
+9wj8,Luke Hannant
 uhm,Theo Robinson
 76ml,Charles Vernam
 9p24,Sam Nombe
@@ -58,7 +58,7 @@ e0rh,Brad Young
 5a33,Zach Clough
 1ttc,Ashley Hemmings
 5fa3,Diego De Girolamo
-5dm3,C. Dawson
+5dm3,Chris Dawson
 ywe,Rhys Murphy
 a2r4,Sam Dalby
 fjbl,Saidou Khan
@@ -88,7 +88,7 @@ b83k,Jordan Ponticelli
 adr5,Jack Diamond
 dqp0,Danilo Orsi
 8hoj,Tyrell Warren
-dnh1,Matthew Warburton
+dnh1,Matt Warburton
 bais,Josh Kelly
 59yf,Billy Waters
 e77u,Emile Acquah
@@ -110,15 +110,15 @@ bxrq,Marcus Dinanga
 35sc,Matty Kosylo
 1cdg,Jake Moult
 6tf9,Will Randall
-733j,D. Wilson
+733j,Donovan Wilson
 1bm7,Callum McManaman
 1lp5,Scott Boden
-b9qy,K. Smith
+b9qy,Kane Smith
 3zjh,Tyrone Marsh
 akvb,Matt Worthington
-5bsy,D. Gorman
+5bsy,Dale Gorman
 6qkz,Charlie Wakefield
-csme,J. Barnett
+csme,Jordan Barnett
 3pv0,Adi Yussuf
 bsvl,Reece Staunton
 dv7i,Sonny Blu Lo-Everton
@@ -142,16 +142,16 @@ a3av,Josh Kay
 6yxq,Corey James John Okeeffe
 769t,Kyle Wootton
 52rq,Matt Palmer
-79lb,Mathew Stevens
+79lb,Matty Stevens
 frnh,Josh March
 jpa3,Mitchell Weiss
-44fd,J. Goddard
+44fd,Johnny Goddard
 68y0,Zane Banton
 7dvx,Jack Aitchison
 6xqc,Ebou Adams
 2n2e,Shaun Jeffers
-fjnf,Will Grocott
-24kz,A. Sammons
+fjnf,Will Grocutt
+24kz,Ashley Sammons
 2xco,Ryan Bowman
 9a8g,Nathanael Ogbeta
 4veb,Luke Leahy
@@ -216,7 +216,7 @@ ez2l,Arjan Raikhy
 5crb,Conor Washington
 5t3g,Ben Purrington
 87k6,Luke Armstrong
-114c,L. Kerry
+114c,Lloyd Kerry
 3ytx,Ellis Harrison
 8k7y,Alex Pattison
 aacz,Alfie May
@@ -252,7 +252,7 @@ iz1,Wes Hoolahan
 e685,Hector Kyprianou
 2xdw,Omar Beckles
 4knq,Cole Stockton
-2lo1,Anthony Dean Oconnor
+2lo1,Anthony Oconnor
 36ea,Gavin Massey
 2pe9,Tom Naylor
 1pio,Amari Morgan-Smith
@@ -376,7 +376,7 @@ xdu,Stephen Quinn
 4l53,David Ferguson
 z6v,Nicky Featherstone
 fni9,Joe Grey
-b7yo,T. Crawford
+b7yo,Tom Crawford
 bq3j,Isaak Davies
 2jnf,Marlon Pack
 3mh0,Daniel Johnson

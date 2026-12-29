@@ -5,37 +5,37 @@
 44h,Youssouf Hadji
 dfw,Lilian Compan
 4a0,Johan Audel
-_54a,Nicolas Dieuze
+_50m,Nicolas Dieuze
 2hc,Milan Baros
 elm,Karim Benzema
 d97,Marko Basa
 h9w,Bafétimbi Gomis
-_6vu,Vincent Hognon
+_6ot,Vincent Hognon
 3dr,Johan Elmander
-_7mo,Wendel
+_7d1,Wendel
 ilu,Rafik Saïfi
 s05,Serge Gakpé
 k55,Valter Birsa
 hlw,Túlio de Melo
 1keg,Kim
 9da,Michel Bastos
-_76i,Momar N'Diaye
+_6yr,Momar N'Diaye
 lit,Marko Maric
-_3iw,Pauleta
+_3gw,Pauleta
 312,Marama Vahirua
 eb2,François Modesto
 bsa,Stéphane Dumont
 5ln,Stéphane Dalmat
-_76r,Grafite
-spt,Pär Hansson
+_6z0,Grafite
+5ae,Petter Hansson
 z6g,Wason Rentería
 l4t,Kévin Gameiro
 k1k,Karim Ziani
 xxe,Steve Savidan
 4df,Sébastien Puygrenier
 30o,Habib Bamogo
-_7sd,Pascal Berenguer
-_6kf,Eric Mouloungui
+_7hu,Pascal Berenguer
+_6ej,Eric Mouloungui
 xvn,André-Pierre Gignac
 igk,James Fanchone
 4ds,Toifilou Maoulida
@@ -44,20 +44,20 @@ d41,Jérémy Ménez
 l2j,Nicolas Fauvergue
 4py,Mamadou Niang
 326,Djibril Cissé
-_7mn,Benjamin Gavanon
-_76e,Bakari Koné
+_7d0,Benjamin Gavanon
+ih1,Bakari Koné
 el9,Jimmy Briand
 jzl,Daisuke Matsui
 4l5,Leandro Cufré
-_6vz,Ederson
+_6oy,Ederson
 8v8,Hamed Namouchi
-_6ea,Olivier Thomert
+_68q,Olivier Thomert
 emj,Renaud Cohade
 l4v,Sidi Keita
 430,Julien Rodriguez
 ihz,Stéphane Samson
 17tp,Chris Malonga
-_46d,Frédéric Biancalani
+_43q,Frédéric Biancalani
 q47,Kevin Lejeune
 s06,Julien Quercia
 amb,Yacine Bezzaz
@@ -67,7 +67,7 @@ xwh,Éric Chelle
 49d,Grégory Pujol
 9bx,Sylvain Marchal
 dnh,Sébastien Roudet
-_535,David Hellebuyck
+_4zk,David Hellebuyck
 db0,Ilan
 4c2,Yacine Abdessadki
 l72,Stéphane Mbia
@@ -87,66 +87,66 @@ zht,Moussa Sissoko
 9nn,Guirane Ndaw
 9cb,Grégory Proment
 30s,Péguy Luyindula
-_6kj,Achille Emaná
+5f0,Achille Emaná
 hh1,Ronald Zubar
 mpm,Yohan Cabaye
 7el,Aruna Dindane
 qmo,Daniel Niculae
 9a6,Babacar Guèye
 el0,Hatem Ben Arfa
-_5s5,Juninho Pernambucano
+44q,Juninho Pernambucano
 c74,Romaric
-_6rs,Bryan Bergougnoux
+_6l4,Bryan Bergougnoux
 4dt,Olivier Monterrubio
 idt,Yoan Gouffran
 3tj,Daniel Gygax
 _1b,Johan Micoud
-_4v7,Mickaël Isabey
-_7z9,Fábio Santos
+_4rw,Mickaël Isabey
+_7nf,Fábio Santos
 2vm,Kim Källström
 q6f,Benjamin Nivet
 xwm,Issiar Dia
 u0d,Ceará
-_1dr,Sylvain Wiltord
+2gk,Sylvain Wiltord
 bsb,Geoffrey Dernis
-_222,Patrick Kluivert
+_214,Patrick Kluivert
 27l,Stephan Lichtsteiner
 bsc,Nicolas Plestan
-_6vq,Luigi Pieroni
+_6op,Luigi Pieroni
 3p8,Kader Mangane
 yf1,Julien François
-_7za,Anderson
+_7ng,Anderson
 fqy,Jussiê
 4dg,Anthony Réveillère
 45t,Sylvain Monsoreau
 4by,Cédric Kanté
 4ea,Cédric Barbosa
-_3if,Mickaël Pagis
+_3ge,Mickaël Pagis
 rfb,Julian Esteban
-_65m,Ireneusz Jeleń
+_60g,Ireneusz Jeleń
 47t,Kemal Bourhani
 4cp,Grégory Tafforeau
-_23a,Boudewijn Zenden
+_22b,Boudewijn Zenden
 tlk,Mevlüt Erdinç
 3bvb,Ferrugem
 4c5,Pascal Johansen
 9nb,Souleymane Diawara
 ifu,Laurent Bonnart
-_7zb,Loris Arnaud
+_7nh,Loris Arnaud
 46j,Stéphane Grichting
 lzz,David Gigliotti
-_54c,Christophe Landrin
+_50o,Christophe Landrin
 dvff,Adama Coulibaly
 4ex,Yohan Démont
-_7u7,Wilmer Aguirre
+_7j1,Wilmer Aguirre
 ku6,Seïd Khiter
 bm4,Thomas Kahlenberg
 49v,Romain Pitau
-_74u,Filip Šebo
+_6x7,Filip Šebo
 49z,Cédric Varrault
 xdp,Gabriel Obertan
 ve8,Fabrice Abriel
-_7zc,Cheikh Gueye
+_7ni,Cheikh Gueye
 17uc,Jérémy Sorbon
 17td,Elliot Grandin
 13kj,Rémi Gomis
@@ -158,7 +158,7 @@ q66,Nicolas Florentin
 9j3,Hassan Yebda
 pu1,Gervinho
 9d2,François Clerc
-_76d,Pierre Ducasse
+_6yn,Pierre Ducasse
 9dh,Lorik Cana
 q73,Sébastien Bassong
 395,Anthony Le Tallec
@@ -177,7 +177,7 @@ usn,Massamba Sambou
 4eb,Geoffrey Doumeng
 9k2,Grégory Bourillon
 9ca,Ludovic Obraniak
-_6ra,Fernando Menegazzo
+_6km,Fernando Menegazzo
 r0b,Martin Douillard
 j11,Milan Bisevac
 438,Jérôme Rothen
@@ -188,7 +188,7 @@ elz,Samir Nasri
 xzh,Kévin Monnet-Paquet
 13rq,Julien Toudic
 ve7,Mathieu Valbuena
-_3pt,Dominique Arribagé
+_3np,Dominique Arribagé
 44b,Jérémie Bréchet
 lv3,Christophe Jallet
 4u3,Fabrice Pancrate
@@ -198,31 +198,30 @@ ytd,Loïc Rémy
 hgr,Reynald Lemaître
 hgy,Nicolas Seube
 h9y,Loïc Perrin
-_4lj,Djamel Belmadi
+_4ih,Djamel Belmadi
 tdd,Williams Martínez
 csv,Nicolas Maurice-Belay
 mbe,Taye Taiwo
 43um,Fred
 4jm,Sergio Almirón
 466,Benoît Pedretti
-_53c,Malick Diop
+_4zr,Malick Diop
 o92,Issam Jemâa
 10td,Mamadou Sakho
-_76p,Abdulkader Keïta
+_6yy,Abdulkader Keïta
 9c0,Franck Béria
-_65b,Jean-Sébastien Jaurés
-_76f,Moncef Zerka
+_605,Jean-Sébastien Jaurés
+_6yo,Moncef Zerka
 pwk,Henrique
 bj9,Rio Mavuba
-_7zd,Géder
+_7nj,Géder
 12y5,Yohan Benalouane
 12ou,Vincent Bessat
 482,Zoumana Camara
 9b0,Kanga Akalé
-_67q,Petter Hansson
 nyi,Damien Perquis
-_6w0,Cris
-_3hj,Laurent Batlles
+_6oz,Cris
+_3fi,Laurent Batlles
 qih,André Luiz
 74n,Sébastien Grax
 ust,Mamadou Samassa
@@ -233,10 +232,10 @@ ust,Mamadou Samassa
 17tm,Fabien Lemoine
 9ng,Yann Jouffre
 1g74,Ignacio González
-_7mq,Jerko Leko
+7k7,Jerko Leko
 2uz,Bernard Mendy
 q5t,Mohamed Fofana
-_7mr,Damián Macaluso
+_7d3,Damián Macaluso
 el1,Jérémy Clément
 12hc,Djamel Bakar
 46v,Pantxi Sirieix
@@ -244,7 +243,7 @@ el1,Jérémy Clément
 43j,Manuel dos Santos
 13kl,Simon Zenke
 464,Jérémy Mathieu
-_6kx,Frédéric Thomas
+_6ez,Frédéric Thomas
 usq,Mathieu Coutadeur
 usp,Ludovic Baal
 
@@ -509,66 +508,66 @@ usp,Ludovic Baal
 20080330,17,6,0,88,,3z
 20080330,26,0,1,8,,5u;0,27,,1r;1,64,,26
 20080330,29,19,1,13,,2s;0,32,,a
-20080331,4,8,1,20,,65;0,35,,4t;1,90,,3f
+20080331,4,8,1,20,,t;0,35,,4t;1,90,,3f
 20080402,2,11,0,73,,24
 20080405,3,29,1,32,,4j;0,44,,32;0,59,,b;0,64,,32;0,87,,1
 20080405,8,7,1,18,,21;1,84,,4z
 20080405,10,15,0,33,p,2r;1,89,,4n
 20080405,11,4,1,67,,28;1,83,,2w
-20080405,14,17,1,44,,66
+20080405,14,17,1,44,,65
 20080405,19,26,0,20,,5s
 20080406,1,0,0,26,,19;0,28,,18;1,45,c,4h;0,54,,18
 20080406,21,2,0,68,,3
 20080409,3,10,0,13,,b;0,15,,b
-20080412,0,8,0,15,,67;1,90,,20
-20080412,4,13,1,4,,68;1,47,,d
-20080412,5,21,0,16,p,k;0,39,,53;1,45,,69
+20080412,0,8,0,15,,66;1,90,,20
+20080412,4,13,1,4,,67;1,47,,d
+20080412,5,21,0,16,p,k;0,39,,53;1,45,,68
 20080412,15,1,0,3,,3e;1,13,,19;1,57,,55
 20080412,16,10,0,85,,f
-20080412,17,3,1,12,,1y;0,69,,6a
+20080412,17,3,1,12,,1y;0,69,,69
 20080412,26,11,0,26,,x;0,42,,x
-20080412,29,14,0,27,,6b;0,59,,4j;0,73,,25
+20080412,29,14,0,27,,6a;0,59,,4j;0,73,,25
 20080413,2,6,1,36,,1b;0,50,,2g;0,77,,n;1,83,,1b;1,86,,1f
 20080413,7,19,0,52,,4u;0,77,p,4u;1,89,,45
 20080419,3,16,0,50,c,5c
-20080419,6,4,1,36,,6c;1,90,,5p
+20080419,6,4,1,36,,6b;1,90,,5p
 20080419,8,26,0,77,,31
 20080419,10,17,0,6,,3u;1,49,,3l;0,50,,2k;0,71,,2k;1,78,,5b
-20080419,11,0,0,21,,u;1,61,,22;1,67,,6d
+20080419,11,0,0,21,,u;1,61,,22;1,67,,6c
 20080419,19,2,0,52,,4m;0,75,,5h;0,89,,2s
 20080419,21,29,1,51,,4j;0,68,,3
 20080420,1,5,0,13,,18;1,37,,53;1,40,,53;1,67,,1s
 20080420,13,7,1,90,,2u
 20080426,0,19,0,34,,9;1,38,,2d;1,45,,5;0,54,,9
-20080426,2,14,0,3,,n;0,13,,24;1,77,,6e;0,86,,24
-20080426,5,13,1,25,,7;0,30,,53;0,40,p,k;0,42,,53;1,62,,6f
-20080426,8,11,0,33,,3f;0,35,,6g;0,45,,3f
+20080426,2,14,0,3,,n;0,13,,24;1,77,,6d;0,86,,24
+20080426,5,13,1,25,,7;0,30,,53;0,40,p,k;0,42,,53;1,62,,6e
+20080426,8,11,0,33,,3f;0,35,,6f;0,45,,3f
 20080426,15,3,1,47,,b
-20080426,17,16,1,44,,6h;0,81,,3l
+20080426,17,16,1,44,,6g;0,81,,3l
 20080426,29,10,0,21,,1d;0,25,,1d;1,34,,2k;0,49,,a;1,84,,57
-20080427,4,1,1,28,,55;0,57,,6i;1,61,,5n;0,64,,6j;1,83,,19
+20080427,4,1,1,28,,55;0,57,,6h;1,61,,5n;0,64,,6i;1,83,,19
 20080427,26,21,1,10,,10;0,49,,6
-20080503,13,2,1,63,,6k;0,90,,6l
+20080503,13,2,1,63,,6j;0,90,,6k
 20080503,14,26,0,17,,1o;0,90,,3h
 20080503,19,8,1,31,,2a;0,55,,5;0,87,,2y;1,90,,1c
 20080503,21,11,0,38,,10;0,45,,3;0,58,,5x
 20080504,1,7,0,45,,18;1,80,,e;1,90,,4g
-20080510,0,21,0,63,c,6m
-20080510,2,3,1,45,,5j;0,59,,6n
-20080510,4,14,0,49,,6o;0,75,,28;0,81,,6c
+20080510,0,21,0,63,c,6l
+20080510,2,3,1,45,,5j;0,59,,6m
+20080510,4,14,0,49,,6n;0,75,,28;0,81,,6b
 20080510,5,10,0,43,,2j;0,67,,1t;1,69,p,2r
 20080510,7,17,0,45,,4z;0,58,,27
-20080510,8,13,1,11,,6p;0,54,,3f;0,72,,6q
-20080510,11,19,1,6,,58;1,10,c,6r;0,22,,v;1,30,,2s;1,84,,58
+20080510,8,13,1,11,,6o;0,54,,3f;0,72,,6p
+20080510,11,19,1,6,,58;1,10,c,6q;0,22,,v;1,30,,2s;1,84,,58
 20080510,15,16,0,33,,2m;1,45,,f;1,65,,43
 20080510,26,6,1,50,,1f;1,57,,1b;0,89,p,x
-20080517,1,11,0,6,,18;1,10,,13;1,19,,v;0,45+2,,19;0,45+5,,55;1,72,,6s;0,78,,19
+20080517,1,11,0,6,,18;1,10,,13;1,19,,v;0,45+2,,19;0,45+5,,55;1,72,,6r;0,78,,19
 20080517,3,4,0,4,,b;0,7,,b;0,33,,32;0,81,,1
 20080517,6,19,0,25,,1x;1,44,,58;0,56,p,1f;0,84,,1b
 20080517,10,7,1,65,,4u;0,68,p,2r;1,81,,2;0,84,,14
-20080517,13,26,0,5,,6t;1,38,,6;0,75,,6p
-20080517,14,0,1,1,,9;1,10,,5o;1,53,,2x;0,78,,6u
-20080517,15,29,0,3,,3e;0,13,,4n;0,34,,2m;1,51,,i;1,55,,6v;0,83,,62;1,86,,6w
+20080517,13,26,0,5,,6s;1,38,,6;0,75,,6o
+20080517,14,0,1,1,,9;1,10,,5o;1,53,,2x;0,78,,6t
+20080517,15,29,0,3,,3e;0,13,,4n;0,34,,2m;1,51,,i;1,55,,6u;0,83,,62;1,86,,6v
 20080517,16,5,0,43,,f;1,57,,k
 20080517,17,2,1,22,,24;0,74,,2e;1,83,,24
-20080517,21,8,0,7,,1m;1,32,,20;1,48,,3f;0,56,,69;1,58,,3f
+20080517,21,8,0,7,,1m;1,32,,20;1,48,,3f;0,56,,68;1,58,,3f

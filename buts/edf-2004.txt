@@ -1,9 +1,9 @@
 437,Ludovic Giuly
 326,Djibril Cissé
-_1dr,Sylvain Wiltord
+2gk,Sylvain Wiltord
 2h3,Thierry Henry
 376,David Trezeguet
-_4pa,Walid Badir
+_4m5,Walid Badir
 
 20040908,2881,2817,1,32,,0;1,73,,1
 20041013,2875,2817,1,38,,2;1,72,,3

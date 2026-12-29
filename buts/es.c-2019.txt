@@ -2,7 +2,7 @@
 3r0c,Iñaki Sáenz
 1ecu,Rubén Martínez
 557j,Mika
-gsul,Iván Fernández
+9hyl,Iván Fernández
 a75l,Juanma Bravo
 1g43,Diego Jiménez
 brmj,Víctor Barroso
@@ -35,14 +35,14 @@ fk7i,Jorge Padilla
 77e0,Shaq Moore
 b8bf,Elliot Gómez
 cn2g,Ton Ripoll
-_b8m,Moha El Ouriachi
+_ajb,Moha El Ouriachi
 71yj,Diego Martínez
 2rxm,Canario
 1kxi,Adrián Ramos
 qwm,Roberto Soldado
 4j03,Darwin Machís
 83tp,Gustavo Berraco
-70ex,Teto Carrasco
+_ajc,Teto Carrasco
 17ml,Sergio García
 5qzd,Isma Cerro
 bbdw,Mourad El Ghezouani
@@ -54,7 +54,7 @@ bbdw,Mourad El Ghezouani
 2vgu,Jesús Muñoz
 4y1l,Dani Pérez
 4voo,Elías Pérez
-5g0w,Querol
+5g0w,David Querol
 61ej,Iván Alejo
 4lbn,Giorgi Papunashvili
 b3i1,Óscar Valentín
@@ -69,20 +69,20 @@ baij,Diego Silva
 6mf1,Sergio González
 3d1z,Álvaro Peña
 2ylc,David Añón
-5a0b,Barril
+5a0b,José María Barril
 3mag,Álvaro Rey
 677c,Martín Merquelanz
 2o40,Samuele Longo
 3o2l,Mamadou Koné
 1jtd,Jesús Rubio
-1zmn,Cristian
+1zmn,Cristian Ferreiro
 ab6p,Dani Palomares
 az4k,Fran García
 5k0n,Stéphane Emaná
 fo6t,Pablo Quintanilla
-_b8n,Carlos Liaño
+f2pk,Carlos Liaño
 dtlw,Dalisson de Almeida
-doou,José Carlos
+doou,José Carlos Arjona
 2qn1,Ibai Gómez
 5ed5,Asier Villalibre
 vjs,Beñat Etxebarria
@@ -125,10 +125,10 @@ cryy,Pep Chavarría
 1khy,Eloi Amagat
 914c,Thomas Amang
 85s1,Pol Valentín
-6cw7,Tamayo
+6cw7,Jesús Tamayo
 7ozp,Kingsley Fobi
 becx,Sergio Benito
-aif4,Augusto
+aif4,Augusto Galvan
 3ekc,Julen Castañeda
 4m53,Antonio Martínez
 5e74,Brandon Thomas
@@ -165,7 +165,7 @@ dvym,Valentine Ozornwafor
 5a04,Sergio Aguza
 f91k,Dani Zizu
 f91o,Eros Delgado
-_y6,Romário
+_xt,Romário
 5jfv,Nikola Maras
 9bdw,Chema Núñez
 5w0j,Asdrúbal Padrón
@@ -182,7 +182,7 @@ d7ld,Ander Barrenetxea
 ad2j,Raí Nascimento
 2re9,Fofo
 5bv7,Titi
-9oa6,Juanjo
+9oa6,Juanjo Gracia
 7z2s,Jesús Mena
 48gi,Antonio Pino
 7bo0,Salomón Obama
@@ -193,7 +193,7 @@ ad2j,Raí Nascimento
 5w7o,Juan Rodríguez
 5ys5,David Goldar
 azck,Pol Ballesteros
-3t18,Javier Bonilla
+3t18,Javi Bonilla
 agaw,Alberto Soro
 emmc,Javi Navarro
 3d1c,Ander Vitoria
@@ -362,7 +362,7 @@ yc5,Marcelo
 20191217,512,139,0,13,,c,d;0,83,,e;1,85,,f,g;0,89,,d,h
 20191217,525,140,1,72,,i;1,75,,j
 20191217,531,2572,0,14,,k,l;0,28,,k,m;0,34,,m,n;0,56,,l;1,89,,o
-20191217,550,141,0,25,,p,q;1,63,,r,s
+20191217,550,141,0,24,,p,q;1,62,,r,s
 20191217,554,158,1,47,,t,u;0,76,,v
 20191217,2501,156,1,6,,w,x;1,37,,x,y;1,83,,x,z
 20191217,2511,149,0,11,,10,11;0,43,,12,13;1,51,p,14;1,78,,15,16;1,90,,14

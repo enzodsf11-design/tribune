@@ -1,21 +1,21 @@
-_k6,Alan Shearer
-_13x,Kubilay Türkyilmaz
-_dr,Christian Ziege
-_to,Andreas Möller
+_k2,Alan Shearer
+_13e,Kubilay Türkyilmaz
+_dn,Christian Ziege
+_tc,Andreas Möller
 64i,Hristo Stoichkov
-_2wk,Alfonso Pérez
-_vq,Brian Laudrup
-_2wl,Ricardo Sá Pinto
+_2v8,Alfonso Pérez
+_ve,Brian Laudrup
+3xed,Ricardo Pinto
 _18,Christophe Dugarry
 272t,Pierluigi Casiraghi
-_1b8,Ilya Tsymbalar
-_14q,Goran Vlaović
-_244,Jordi Cruyff
-_ud,Dennis Bergkamp
+_1ae,Ilya Tsymbalar
+_146,Goran Vlaović
+_234,Jordi Cruyff
+_u1,Dennis Bergkamp
 2s3,Pavel Nedved
-_27a,Enrico Chiesa
-_2wm,Radek Bejbl
-_26g,Fernando Couto
+_26b,Enrico Chiesa
+_2v9,Radek Bejbl
+_25g,Fernando Couto
 
 19960608,2852,2835,0,23,,0;1,83,p,1
 19960609,2827,2847,0,26,,2;0,32,,3

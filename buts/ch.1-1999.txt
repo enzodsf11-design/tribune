@@ -1,197 +1,197 @@
-_439,Jairo
-_4j1,Charles Amoah
-_dp,Oliver Kreuzer
+_40s,Jairo
+_4g2,Charles Amoah
+_dl,Oliver Kreuzer
 3qx,Joël Magnin
-_42y,Armen Shahgeldyan
-_4j2,Ricardo Cabanas
+_40h,Armen Shahgeldyan
+_4g3,Ricardo Cabanas
 jdb,Seyni Ndiaye
 _5j,Petar Aleksandrov
 fqz,Lima
 3ri,Pascal Renfer
 im,Martin Petrov
-_4j3,Erickson Nahimana
+_4g4,Erickson Nahimana
 3q2,Léonard Thurre
-_4j4,Mickaël Hoy
+_4g5,Mickaël Hoy
 tw,Blaise Nkufo
 3u9,Alexander Frei
-_4j5,Marcelo Sander
-_2mp,Leandro
-_2xa,Roumen Ivanov
+_4g6,Marcelo Sander
+_2lj,Leandro
+_2vx,Roumen Ivanov
 2eu7,Didier Tholot
 3sc,Rainer Bieli
-_7v,Stefan Wolf
+7ew5,Stefan Wolf
 ta,Hakan Yakin
-_2x1,Marc Hodel
-_4j6,Augustine Simo
-_4j7,Richard Perret
-_1cm,Didier Gigon
-_281,Stefan Rehn
-_2mq,Samuel Drakopoulos
-_2x5,Sascha Müller
-_t9,Wilco Hellinga
+_2vo,Marc Hodel
+_4g7,Augustine Simo
+_4g8,Richard Perret
+_1bs,Didier Gigon
+_271,Stefan Rehn
+_2lk,Samuel Drakopoulos
+_2vs,Sascha Müller
+_sx,Wilco Hellinga
 3pm,Philippe Cravero
 3se,Patrick De Napoli
-_3te,Gocha Jamarauli
-_8w,Adam Ndlovu
+_3r7,Gocha Jamarauli
+_8t,Adam Ndlovu
 gsb,Mario Frick
-_426,Shaun Bartlett
-_om,Edwin Vurens
-_4j8,Gian
-_3ot,David Sène
-_4j9,Adãozinho
+_3zp,Shaun Bartlett
+_ob,Edwin Vurens
+_4g9,Gian
+_3mp,David Sène
+_4ga,Adãozinho
 _26,Franck Durix
-_em,Stéphane Chapuisat
-_4ja,Kjetil Løvvik
-_4jb,Fabinho
+_ei,Stéphane Chapuisat
+_4gb,Kjetil Løvvik
+_4gc,Fabinho
 34s,Frédéric Page
-_33y,Javier Mazzoni
-_4jc,Abdel El Bouzidi
-_3ou,Dorjee Tsawa
+_32a,Javier Mazzoni
+_4gd,Abdel El Bouzidi
+_3mq,Dorjee Tsawa
 4ie4,Roberto Baldassari
-_3of,Carlos Varela
-_42s,George Koumantarakis
-_2h8,Marcin Kuźba
-_1jy,Sławomir Wojciechowski
-_13x,Kubilay Türkyilmaz
-_4jd,Ionel Gane
+_3mb,Carlos Varela
+_40b,George Koumantarakis
+_2g2,Marcin Kuźba
+_1j3,Sławomir Wojciechowski
+_13e,Kubilay Türkyilmaz
+_4ge,Ionel Gane
 3sj,Olivier Biaggi
 anr,Itamar
-_4je,Jero Shakpoke
-_4jf,Stephan Keller
-_2mz,Sébastien Zambaz
-_3o5,Johann Lonfat
-_8p,Patrick Koch
-_42z,Hoang-Doc Bui
+_4gf,Jero Shakpoke
+_4gg,Stephan Keller
+_2lt,Sébastien Zambaz
+_3m1,Johann Lonfat
+_8m,Patrick Koch
+_40i,Hoang-Doc Bui
 289,Benjamin Huggel
 27k,Pascal Castillo
 7ow,Ivan Dal Santo
 4k1,Feliciano Magro
 15mf,Enílton
-_3ov,Elvir Melunovic
+_3mr,Elvir Melunovic
 _6j,Alexandre Rey
 3pe,André Wiederkehr
 3qy,Avi Tikva
-_3op,Ivan Knez
-_7r,Pascal Thüler
+_3ml,Ivan Knez
+_7q,Pascal Thüler
 gq9,Ghislain Akassou
 3ta,Sergio Bastida
-_2xc,Fabio Celestini
+_2vz,Fabio Celestini
 26y3,Efan Ekoku
-_4jg,Lionel Moret
+_4gh,Lionel Moret
 fl0,Victor Diogo
-_4jh,Pascal Jenny
-_3o0,Daniel Puce
+_4gi,Pascal Jenny
+_3lw,Daniel Puce
 25z,Mario Cantaluppi
-_4ji,Nenad Savić
+_4gj,Nenad Savić
 _5i,Thomas Wyss
-_43b,Daniel Joller
+_40u,Daniel Joller
 28b,Sébastien Barberis
 _6o,Marcel Heldmann
-_4jj,Olivier Thommen
-_2mg,Marc Zellweger
+_4gk,Olivier Thommen
+_2la,Marc Zellweger
 _66,Frédéric Chassot
-_2ml,Andres Gerber
-_430,Marco Tschopp
+_2lf,Andres Gerber
+_40j,Marco Tschopp
 3pp,Oscar Londono
 28k,Julio Hernán Rossi
-_2x8,Erol Bekir
+_2vv,Erol Bekir
 27h,Boris Smiljanic
-_7u,Mats Gren
+_7t,Mats Gren
 fik,Markus Brunner
-_90,Walter Fernandez
-_4jk,Tarek Mostafa
+_8x,Walter Fernandez
+_4gl,Tarek Mostafa
 e5o,Jean-Michel Tchouga
-_2x9,Giorgio Contini
-_4jl,Max
-_3od,Dan Potocianu
+_2vw,Giorgio Contini
+_4gm,Max
+_3m9,Dan Potocianu
 3th,Daniel Tarone
-_437,Jean-Philippe Karlen
+_40q,Jean-Philippe Karlen
 h2i,Lionel Pizzinat
-_4jm,Remo Meyer
+_4gn,Remo Meyer
 _5z,Philippe Douglas
-_4jn,Ludovic Moresi
-_4jo,Arjan Peço
+_4go,Ludovic Moresi
+_4gp,Arjan Peço
 306,Umberto Romano
 40gq,Mirko Pavlicevic
-_7l,Mauro Giannini
-_4jp,Dino Pinelli
-_34k,Aleksandr Rychkov
+_7k,Mauro Giannini
+_4gq,Dino Pinelli
+_32w,Aleksandr Rychkov
 30c,Henri Camara
-_3oc,Vladimir Martinović
+_3m8,Vladimir Martinović
 3pv,Alain Gaspoz
-_4jq,Saidou Kebe
+_4gr,Saidou Kebe
 3pu,Paulo Diogo
-_73,Charles Wittl
+_72,Charles Wittl
 28i,Christian Giménez
-_2qw,Mikhail Kavelashvili
-_4jr,Nenzão
+_2pq,Mikhail Kavelashvili
+_4gs,Nenzão
 3qt,Gürkan Sermeter
 3sb,Dariusz Skrzypczak
-_4js,Lulzim Hushi
-_2np,Marián Zeman
+_4gt,Lulzim Hushi
+_2mj,Marián Zeman
 288,Bernt Haas
-_2x4,Alain Baumann
-_2w8,Ludovic Gros
-_4jt,Bahram Hatef
+_2vr,Alain Baumann
+_2ux,Ludovic Gros
+_4gu,Bahram Hatef
 2pj,Giuseppe Mazzarelli
 3ps,Thierno Bah
-_1ej,Franck Renou
+_1do,Franck Renou
 3qu,Johan Berisha
-_4ju,Frédéric Klötzli
-_433,Aimé Koudou
-_82,Patrick Bühlmann
-_u8,Marco Branca
+_4gv,Frédéric Klötzli
+_40m,Aimé Koudou
+_80,Patrick Bühlmann
+_tw,Marco Branca
 27n,Mihai Tararache
 13n,Ludovic Magnin
 3t2,André Muff
 9zv,Jean-Pierre La Placa
-_4jv,Aleksandar Aleksandrov
-_4jw,Fabrice Bridy
-_4jx,David Vernaz
-_4jy,Eric Baubonne
-_4jz,Guido Alves
+_4gw,Aleksandar Aleksandrov
+_4gx,Fabrice Bridy
+_4gy,David Vernaz
+_4gz,Eric Baubonne
+_4h0,Guido Alves
 157,Marco Zwyssig
 3pq,Fabrizio Bullo
 ckt,Ivan Previtali
-_4k0,Aleksandr Maslov
+b8xp,Aleksandr Maslov
 1e4x,Daniel Rufener
 5dpz,Remo Senn
 fku,Vincent Cavin
-_4k1,João Cavalo
-_4k2,Dusan Pavlovic
-_4k3,Christof Oldani
-_4k4,Romano Thoma
+_4h1,João Cavalo
+_4h2,Dusan Pavlovic
+_4h3,Christof Oldani
+_4h4,Romano Thoma
 3qe,Adrian Eugster
 fkt,Yane Bugnard
-_4k5,Simon Zmoos
+_4h5,Simon Zmoos
 6lx,Ermin Siljak
-_4k6,Iwan Imhof
+_4h6,Iwan Imhof
 4t6,Amauri
 r,Murat Yakin
 _67,Heinz Moser
-_4k7,Milaim Rama
-_4k8,Roger Stilz
+_4h7,Milaim Rama
+_4h8,Roger Stilz
 28j,Hervé Tum
-_6s,Christophe Ohrel
+_6r,Christophe Ohrel
 7ri,Stéphane Sarni
-_4k9,Daniel Stettler
-_4ka,Dilaver Satilmis
-_4kb,Mauro Lustrinelli
-_4kc,Albino Bencivenga
-_2mt,Marzio Morocutti
+_4h9,Daniel Stettler
+_4ha,Dilaver Satilmis
+304,Mauro Lustrinelli
+_4hb,Albino Bencivenga
+_2ln,Marzio Morocutti
 3sx,Dario Rota
-_2mr,Jerren Nixon
+_2ll,Jerren Nixon
 44j,Patrick Müller
-_4kd,Édson
+_4hc,Édson
 28g,Antonio Esposito
 185,Bruno Berner
 z3w,Andrey
-_4ke,Christian Okpala
+_4hd,Christian Okpala
 46j,Stéphane Grichting
-_4kf,Mahir Halili
-_3ol,Muri Ibrahim
-_4kg,Giorgio del Signore
-_4kh,Guido Schnarwiler
+_4he,Mahir Halili
+_3mh,Muri Ibrahim
+_4hf,Giorgio del Signore
+_4hg,Guido Schnarwiler
 
 19990707,358,357,0,76,,0;0,90,,1
 19990707,359,338,1,12,,2;0,90,,3

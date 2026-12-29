@@ -188,7 +188,7 @@ ayzp,Artem Chelyadin
 4blz,Igor Perduta
 gx8v,Yaroslav Karabin
 56xs,Yevgen Banada
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 6dqw,Nikolay Zolotov
 bsco,Tymur Stetskov
 57dy,Dmytro Yusov

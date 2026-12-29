@@ -2,7 +2,7 @@ apm6,Hugo Vetlesen
 fwvn,Carlos Forbs
 fdht,Nicolò Tresoldi
 e1ej,Lukas Mondele
-_cp7,Dennis Dargahi
+_bnq,Dennis Dargahi
 cett,Christiaan Ravych
 h7lh,Norman Bassette
 j1sh,Promise David
@@ -13,15 +13,15 @@ kcih,Guilherme Smith
 22fs,Ralf Seuntjens
 ia55,Ilias Sebaoui
 mpgw,Mustapha Isah
-_cp8,Joshua-Williame Nga Kana
+qep3,Joshua Nga Kana
 7tk0,Adriano Bertaccini
 abmk,Tiago Araújo
-_cp9,Josué Yamir Vergara Ortega
+_bnr,Josué Yamir Vergara Ortega
 ee9n,Chris Lokesa
 35gj,Michael Frey
 de6p,Parfait Guiagon
 bnu2,Óscar Gil
-_cpa,Kevin Guiton
+_bns,Kevin Guiton
 l2ro,Freddy Mbemba
 k21c,Rafiu Durosinmi
 em9c,Marley Aké
@@ -44,7 +44,7 @@ cijf,Adnane Abid
 jiao,Thérence Koudou
 dy3c,Myron van Brederode
 jxhw,Momodou Lamin Sonko
-3fr0,Ibrahima Cissé
+vl8q,Ibrahima Cissé
 l6k0,Yoni Gomis
 kljv,Amine Boukamir
 e2a5,Salieu Drammeh
@@ -53,7 +53,7 @@ hwvz,Ayumu Yokoyama
 o8nl,Eran Tuypens
 cjfw,Aiham Ousou
 ee9u,Thomas Claes
-_cpb,István Átrok
+_bnt,István Átrok
 bn7z,Anosike Ementa
 7o9m,Tom Reyners
 6xoy,Lucas Schoofs
@@ -67,10 +67,10 @@ ouwa,Shandre Campbell
 hktu,Check Keita
 9g8p,Antoine Colassin
 k3re,Elias Filet
-_cpc,Adeshina Ibrahim Ayodele
+_bnu,Adeshina Ibrahim Ayodele
 2y5k,Hans Vanaken
 c4qj,Ryotaro Araki
-_cpd,Snayder Porozo
+_bnv,Snayder Porozo
 f8l5,Samed Bazdar
 o3sl,Kaito Matsuzawa
 fc79,Besfort Zeneli
@@ -90,12 +90,12 @@ hggr,Isa Sakamoto
 fld4,Robert-Jan Vanwesemael
 qfww,Emmanuel Kakou
 lued,Tibe De Vlieger
-20ck,Malick Seck
+t9w2,El Hadji Seck
 oqc4,Hemsley Akpa-Chukwu
 bjv2,Jearl Margaritha
 mzax,Elohim Kaboré
 ebff,Tawfik Bentayeb
-_cpe,Ilan Henri Hurtevent
+_bnw,Ilan Henri Hurtevent
 m2gj,Amando Lapage
 9p7s,Bruny Nsimba
 pd93,Pape Diong
@@ -146,7 +146,7 @@ ee64,Lukas Ambros
 b978,Goduine Koyalipou
 5dcv,Arno Verschueren
 jtb3,Tunde Akinsola
-_cpf,Modibo Fofana
+wd4l,Modibo Fofana
 9xct,Wagane Faye
 by9a,Nathanaël Mbuku
 fw7n,Juho Talvitie
@@ -170,7 +170,7 @@ eypg,Freddie Potts
 gvyb,Benjamin Tahirović
 eqku,Kyan Vaesen
 rjcg,Abdoul Karim Traoré
-_cpg,Anthony Philips
+_bnx,Anthony Philips
 fz02,Yllan Okou
 ax3r,Ousseynou Niang
 fe1c,Stephane Keller
@@ -178,18 +178,18 @@ jqbt,Ali Maamar
 fi8v,Mathias Delorge
 c6k5,Aimé Omgba
 hzsv,Ondrej Kricfalusi
-_cph,Luis Narh
+_bny,Luis Narh
 p7qp,Abdoul Kader Ouattara
 m93k,Kevin Amaro
 dwov,Zsombor Gruber
-_c1h,Axel Drouhin
+_b9c,Axel Drouhin
 ee9r,Lenn De Smet
 d0c7,Arbnor Muja
 l13g,Joaquin Seys
 oni6,Dylan Aquino
 3b3j,Colin Coosemans
 4g7b,Visar Musliu
-_cpi,Malcolm Bendele Lohunanu-Mbasi
+_bnz,Malcolm Bendele Lohunanu-Mbasi
 
 20260807,311,323,0,30,,0;0,68,,1;0,74,p,2
 20260808,313,312,1,41,,3;0,48,,4;0,50,,4;1,88,,5

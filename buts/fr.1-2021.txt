@@ -135,7 +135,7 @@ b5ps,Bruno Guimarães
 a6cw,Facundo Medina
 e2ih,Jean Onana
 7lpi,Florian Sotoca
-h4gf,Ndri Koffi
+h4gf,Ndri Philippe Koffi
 bf3b,Melvin Bard
 1apo,Valère Germain
 625q,Gerson Rodrigues

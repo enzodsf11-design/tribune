@@ -1,18 +1,18 @@
 7bj,Shota Arveladze
-_4rv,Tarik Sektioui
-_7ak,Etiënne Esajas
+_4ol,Tarik Sektioui
+nj6,Etiënne Esajas
 3d1,Klaas-Jan Huntelaar
 3ex,Theo Janssen
-_67q,Petter Hansson
-_4aq,Rick Hoogendorp
-_2oz,Martijn Reuser
-_pc,Phillip Cocu
+5ae,Petter Hansson
+_47z,Rick Hoogendorp
+_2nt,Martijn Reuser
+_p1,Phillip Cocu
 evn,Thijs Sluijter
-_5au,Eddy Sonko
+_570,Eddy Sonko
 6lk,Arouna Koné
-_67g,Sebastian Pardo
+_629,Sebastian Pardo
 33e,Dirk Kuyt
-_4qz,Yuri Cornelisse
+_4nr,Yuri Cornelisse
 3mc,Johan Vonlanthen
 j77,Tininho
 3dz,Boy Waterman
@@ -20,58 +20,58 @@ dd7,Uğur Yıldırım
 5af,Georgios Samaras
 jrl,Danijel Pranjic
 3k7,Gregoor van Dijk
-_5a9,Sergio
-_67i,Geert den Ouden
-_7al,Sota Hirayama
+_56g,Sergio
+_62b,Geert den Ouden
+_72j,Sota Hirayama
 3c1,Steven Pienaar
 l81,Markus Rosenberg
-_6xu,Alex
+_6qq,Alex
 cuh,Jefferson Farfán
 dvx,David di Tommaso
-_pu,Barry van Galen
-_7am,Ricky van den Bergh
+_pj,Barry van Galen
+_72k,Ricky van den Bergh
 5qw,Hossam Ghaly
 mq8,Rasmus Lindgren
 a98,Benjamin De Ceulaer
 7eq,Maarten Martens
 57y,Jan-Paul Saeijs
-_3y3,Kenneth Pérez
-_43q,Andrzej Niedzielan
-_52c,Jochen Janssen
+_3vt,Kenneth Pérez
+_419,Andrzej Niedzielan
+_4ys,Jochen Janssen
 65f,Salomon Kalou
 167,Angelos Charisteas
 ep7,Jason Culina
 tw,Blaise Nkufo
 5bk,Hans Somers
 jvz,Sharbel Touma
-_6xs,Koen van de Laak
+_6qp,Koen van de Laak
 gm3,Gertjan Tamerus
 5ni,Kwame Quansah
 fvs,DaMarcus Beasley
-_6nu,Sidney Lammens
-_4ry,Tom Caluwé
+_6ho,Sidney Lammens
+_4oo,Tom Caluwé
 3h4,Rogier Molhoek
 3iy,Denny Landzaat
 bkv,Stein Huysegems
-_3xz,Tomáš Galásek
+_3vp,Tomáš Galásek
 57w,Romeo Castelen
 3f1,Matthew Amoah
-_67d,Jason Oost
+3ha,Jason Oost
 3hl,Mike Zonneveld
 3fs,Arne Slot
-_6xw,David Mendes da Silva
+_6qs,David Mendes da Silva
 ldh,Maceo Rigters
 j6s,Julian Jenner
 3jl,Björn van der Doelen
-_4jf,Stephan Keller
-_7an,Nyron Wau
-_6y0,André Bahia
+_4gg,Stephan Keller
+_72l,Nyron Wau
+_6qw,André Bahia
 3dg,Patrick Paauwe
 3lt,Wesley Sneijder
-_7ao,Zsombor Kerekes
+_72m,Zsombor Kerekes
 epd,Hedwiges Maduro
 lgd,Eljero Elia
-_6np,Jasar Takak
+_6hk,Jasar Takak
 2nl,Timmy Simons
 65e,Gill Swerts
 nih,Fred Benson
@@ -82,62 +82,62 @@ awc,Ramon Zomer
 az2,Arno van Zwam
 2ps,Pierre van Hooijdonk
 e8,Hans van de Haar
-_6nl,Roy Stroeve
+_6hh,Roy Stroeve
 3k3,Ger Senden
 bik,Andres Oper
-_7ap,Guillano Grot
-_3y9,Robin Nelisse
+7i9,Guillano Grot
+_3vz,Robin Nelisse
 3lc,Sander Keller
 650,Gijs Luirink
-_4b0,Evgeniy Levchenko
-_pe,Paul Bosvelt
+_489,Evgeniy Levchenko
+_p3,Paul Bosvelt
 ddo,Niklas Tarvajärvi
 3jg,Sjaak Polak
 3ls,Nigel de Jong
 eht,Daniel Majstorović
 dad,Kennedy
 3d6,Jan Vennegoor of Hesselink
-_7aq,Bruno Silva
-_5wf,Ali Boussaboun
+_72n,Bruno Silva
+_5rt,Ali Boussaboun
 57o,Ferrie Bodde
 37e,Youssouf Hersi
 37q,Romano Denneboom
-_2pv,Ali El-Khattabi
+_2op,Ali El-Khattabi
 cwr,Edson Braafheid
 cfs,Édgar Barreto
 ewg,Davy De fauw
-_7ar,Tom Zoontjes
+4y4,Tom Zoontjes
 h8j,Sekou Cissé
 5mu,Ivan Tsvetkov
 3mb,Peter Niemeyer
 j6m,Kemy Agustien
-_4r6,Martijn Meerdink
+_4ny,Martijn Meerdink
 nds,Grétar Steinsson
 ep6,Danny Buijs
 3li,Edwin de Graaf
-_6nn,Virgilio Teixeira
+_6hi,Virgilio Teixeira
 c5s,Ibrahim Afellay
 c9h,Tom De Mul
 rnh,Nassir Maachi
 aa2,Paul Kpaka
 3ku,Joost Broerse
 nyz,Jonathan de Guzmán
-_6o6,Hans Denissen
-_7as,Denis Calincov
+_6hw,Hans Denissen
+7eb,Denis Calincov
 6u,Martin Pieckenhagen
 jox,Guilherme Afonso
-_5wh,Kevin Bobson
+_5rv,Kevin Bobson
 3fh,Rob Penders
 7jr,László Bodnár
-_5wm,Arvid Smit
-_5ae,Csaba Fehér
+_5s0,Arvid Smit
+_56l,Csaba Fehér
 dd4,Rick Kruys
-_6y2,Robert
+_6qx,Robert
 dfq,Fernando Derveld
 dwe,Yuri Rose
 7ej,Sergio Hellings
 ros,Diego Biseswar
-_6nm,Serginho Greene
+3gr,Serginho Greene
 gl7,Rudy Jansen
 ewn,Danny Koevermans
 mng,Dwight Tiendalli
@@ -147,79 +147,79 @@ qy2,Patrick Gerritsen
 3l6,Glen Salmon
 80b,Tyrone Loran
 cg7,Ryan Babel
-_7at,Rutger Worm
-_3ai,Joonas Kolkka
+j5j,Rutger Worm
+_38m,Joonas Kolkka
 qc1,Wesley Verhoek
-_67e,Saïd Boutahar
+_627,Saïd Boutahar
 3hx,Anouar Hadouir
-_2po,Tommie van der Leegte
+_2oi,Tommie van der Leegte
 2t0,Patrick Zwaanswijk
-_2px,Jatto Ceesay
-_67p,Mika Väyrynen
+_2or,Jatto Ceesay
+3ed,Mika Väyrynen
 itj,Lasse Nilsson
 eq7,Demy de Zeeuw
 5ad,Mark-Jan Fledderus
-_7au,Saavedra
-_67f,Ebou Sillah
+_72o,Saavedra
+_628,Ebou Sillah
 3kw,Sander van Gessel
 l2g,Gianni Zuiverloon
 3ka,Ivan Vicelich
 a24,Boldizsár Bodor
 3gc,Stefaan Tanghe
-_4xc,André Hanssen
+_4u0,André Hanssen
 c9s,Thomas Vermaelen
-_491,Erik Nevland
+_46c,Erik Nevland
 ey0,Mousa Dembélé
-_67l,Björn Daelemans
+_62e,Björn Daelemans
 3hj,Rob Wielaert
-_25q,Nebojša Gudelj
+_24q,Nebojša Gudelj
 2pk,Michael Mols
-_5ba,Pius Ikedia
+_57e,Pius Ikedia
 cex,Dieter Van Tornhout
-_4qy,Mika Nurmela
+_4nq,Mika Nurmela
 3fm,Anouar Diba
 fvu,Urby Emanuelson
 j0a,David Jones
 1g,Alexander Voigt
 epi,Frank van Mosselveld
 3d3,Adil Ramzi
-_5ao,Leonardo
+_56v,Leonardo
 3eo,Michael Dingsdag
 _f,Henk Vos
 2g2,Simon Cziommer
 np2,Ismail Aissati
 3ew,Nicky Hofs
-_2p4,Robert Fuchs
+_2ny,Robert Fuchs
 3hk,Peter Wisgerhof
-_5a8,Cristiano
+_56f,Cristiano
 hnh,Mads Junker
 59t,Zdenek Grygera
 3co,Michael Lamey
 noo,Leen van Steensel
 qj2,Evander Sno
 3vc,Anthony Obodai
-_5b1,Iwan Redan
-_7av,Rachid Bouaouzan
+_576,Iwan Redan
+_72p,Rachid Bouaouzan
 3mi,Stijn Schaars
 nk4,Michael Timisela
 nnu,Haris Medunjanin
 9pn,Mark de Vries
 2jyn,José Valencia
-_7aw,Nuelson Wau
-_7ax,Akram Roumani
+_72q,Nuelson Wau
+_72r,Akram Roumani
 3c7,Nourdin Boukhari
 gmz,Dominique van Dijk
-_7ay,Wouter Gudde
-_230,Patrick van Diemen
-_7az,Ruud Berger
+_72s,Wouter Gudde
+_221,Patrick van Diemen
+_72t,Ruud Berger
 3er,Ruud Knol
-_4qt,Richard Knopper
+_4nl,Richard Knopper
 3cv,Remco van der Schaaf
-_67j,Aleksandar Ranković
+_62c,Aleksandar Ranković
 3o6,Antoine van der Linden
-_7b0,Eric Addo
-_67s,Melvin Fleur
-_4rw,Humphrey Rudge
+_72u,Eric Addo
+_62j,Melvin Fleur
+_4om,Humphrey Rudge
 3jh,Patrick Pothuizen
 3i6,Olaf Lindenbergh
 t5n,Marvin Emnes
@@ -229,7 +229,7 @@ n3k,Marc Höcher
 o0r,Timothy Derijck
 37i,Anthony Lurling
 3bv,John Heitinga
-_7b1,Tim Peters
+dwn,Tim Peters
 
 20050812,291,298,0,3,,0;0,49,,0;0,74,,1
 20050813,296,295,0,33,,2;1,66,,3;0,80,,4;1,82,,5

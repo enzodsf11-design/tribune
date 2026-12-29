@@ -22,7 +22,7 @@ ljbx,Mathis Touho
 6875,Alexandre Mendy
 7l4t,Valentin Henry
 4j6a,Ali Abdi
-_8zu,Y. Court
+_8j8,Y. Court
 evx1,Sam Sanna
 97mm,Luka Ilic
 efoq,Abdoulaye Ndiaye
@@ -32,7 +32,7 @@ ascb,Rayan Ghrieb
 6r43,Benjaloud Youssouf
 13ro,Henri Saivet
 a1au,Steeve Beusnard
-_bgk,M. George
+_aqq,M. George
 7e97,Jean Ruiz
 4yyt,Khalid Boutaïb
 4wpg,Kenji-Van Boto
@@ -51,7 +51,7 @@ gpyr,Rafiki Saïd
 8tyt,Malik Tchokounté
 dg5j,Thibaut Vargas
 bhyy,Mathys Tourraine
-_bs7,S. Touray
+_b1d,S. Touray
 i8t0,Amine Sbaï
 f5rp,Antoine Valério
 6ym6,Bradley Danger
@@ -78,7 +78,7 @@ d4bz,Kylian Kaïboue
 9w5q,Issiar Dramé
 66el,Jérémy Gélin
 ajgo,Yasser Baldé
-_bsh,M. Sylla
+_b1m,M. Sylla
 av5q,Zan Vipotnik
 7ghi,Gaétan Weissbeck
 2m84,Nicolas de Préville
@@ -110,7 +110,7 @@ ha1k,Paul Joly
 c6ta,Papa Ndiaga Yade
 dqps,Gustavo Sangaré
 dwom,Samuel Loric
-_aym,A. Kanté
+_a9u,A. Kanté
 aiep,Ibrahima Niane
 k5a4,Jean-Mattéo Bahoya
 948o,Farid El Melali
@@ -123,9 +123,9 @@ dqe7,Abdoul Tapsoba
 je1i,Louis Mouton
 dm1r,Giovanni Haag
 aapy,Yanis Merdji
-_bz0,R. Sans
+_b77,R. Sans
 6lr9,Ado Onaiwu
-_9pd,J. Roye
+_95l,J. Roye
 492y,Marvin Baudry
 4k78,Florian Tardieu
 2doe,Dennis Appiah
@@ -143,16 +143,16 @@ f3bv,Andréas Hountondji
 h93a,Wilitty Younoussa
 fgwi,Nassim Chadli
 ck4f,Alexandre Phliponeau
-_b4y,P. Bâ
+_afw,P. Bâ
 f3f2,Sambou Soumano
-_bs8,M. Camara
+_b1e,M. Camara
 6ym8,Alec Georgen
 h2vz,Baptiste Roux
 4zpb,Zinedine Ferhat
 eg8x,Tim Jabol-Folcarelli
 5x5r,Yacine Bammou
 747j,Jessy Benet
-_934,M. Diarra
+_8mc,M. Diarra
 8sji,Djibril Diaw
 2ygi,Demba Thiam
 b7fm,Yohan Bilingi
@@ -162,8 +162,8 @@ j3sj,Nordine Kandil
 8igj,Gideon Mensah
 8dzl,Mons Bassouamina
 mkeb,Yonis Njoh
-_bz1,P. Meïssa Ba
-_bz2,N. Thio
+_b78,P. Meïssa Ba
+_b79,N. Thio
 66ek,Maxime Etuin
 bpz8,Titouan Thomas
 ae80,Aïmen Moueffek
@@ -182,8 +182,8 @@ fcer,Florian Bianchini
 c75g,Lassine Sinayoko
 enoz,Serge-Philippe Raux-Yao
 ibrk,Taïryk Arconte
-_bs3,R. Thomas
-_9ph,M. Le Bihan
+_b19,R. Thomas
+_95p,M. Le Bihan
 fi6w,Ahmad Ngouyamsa
 cpxj,Abdelwahed Wahib
 b5v7,Julien Anziani
@@ -193,7 +193,7 @@ etx2,Noah Cadiou
 5xnj,Steven Fortes
 ely,Thomas Mangani
 iaa4,Makabi Lilepo
-_bz3,L. Joseph
+_b7a,L. Joseph
 61aj,Adrien Monfray
 4r46,Lucas Woudenberg
 b96i,Ugo Bonnet
@@ -214,8 +214,8 @@ fxp9,Brahim Traoré
 7dvj,Antonin Bobichon
 80m0,Vincent Marchetti
 18cq,Mohamed Youssouf
-_ayl,V. Jacob
-_bz4,K. Coulibaly
+_a9t,V. Jacob
+_b7b,K. Coulibaly
 5470,Théo Pellenard
 i0uw,Mahmoud Bentayg
 7jfg,Garland Gbellé
@@ -233,7 +233,7 @@ gs47,Amin Cherni
 27fy,Guillaume Jannez
 iddu,Alexis Lefebvre
 k00r,Mouhamed Diop
-_b4q,A. Gonçalves
+_afo,A. Gonçalves
 ayn2,Samy Baghdadi
 67bs,Dylan Batubinsika
 3o9c,Gaëtan Courtet
@@ -248,15 +248,15 @@ jut1,Noé Lebreton
 2e9v,Florent Hanin
 hktu,Check Keita
 j5pq,Yassine Haouari
-_bsf,Y. Koré
-_bz5,Mamadou Camara
+jlnv,Yoan Koré
+_b7c,Mamadou Camara
 4d81,Vital Nsimba
 gitr,Ismaël Boura
 8tyw,Junior Senneville
 ifmg,Aïman Maurer
 ad1g,Akim Abdallah
-_b4p,A. Ben Mohamed
-_bz6,D. Ihnatenko
+_afn,A. Ben Mohamed
+_b7d,D. Ihnatenko
 mz4k,Emmanuel Biumla
 8kap,Andrew Jung
 m8z7,Julien Vetro
@@ -265,17 +265,17 @@ dxmg,Zinédine Ould Khaled
 akx6,Jack Lahne
 hdbf,Pablo Pagis
 jo5u,Rémy Labeau Lascary
-_bz7,E. Bah
+_b7e,E. Bah
 gu5n,Axel Urie
-_bz8,I. Matondo
-_bjl,M. Do Couto
+_b7f,I. Matondo
+_atg,M. Do Couto
 9zgi,Flamarion
 375h,Anthony Knockaert
 6i42,Christopher Ibayi
 8tyu,Cyril Mandouki
 5udg,Jordan Tell
-_bz9,Ousmane Camara
-_bza,M. Mahop
+_b7g,Ousmane Camara
+_b7h,M. Mahop
 cex1,Clément Billemaz
 h8vp,Simon Elisor
 516a,Renaud Ripart
@@ -283,7 +283,7 @@ h8vp,Simon Elisor
 kvi5,Adama Camara
 1fay,Loïc Nestor
 8gyk,Till Cissokho
-_bzb,D. Poha
+_b7i,D. Poha
 7jy8,Opa Sangante
 c7c0,Yanis Begraoui
 2cns,Joffrey Cuffaut
@@ -301,7 +301,7 @@ a54h,Frank Boya
 3x4e,Jean-Philippe Gbamin
 cbx3,Kandet Diawara
 jkq3,Raphaël Lipinski
-_bg4,J. Gaspar
+_aqa,J. Gaspar
 l0m8,Amine Salama
 l0m7,Oumar Ngom
 9asf,Tuomas Ollila
@@ -316,14 +316,14 @@ cr3k,Alpha Sissoko
 h0qs,Ayoub Jabbari
 dvu3,Malcom Bokele
 hijg,Mamady Bangré
-_bzc,M. Siby
+_b7j,M. Siby
 1kf4,Ahmed Kashi
 67bv,Yohan Demoncy
 nm15,Justin Kalumba
 fxon,Nehemiah Fernandez
 80lz,François Lajugie
 5xk0,Nolan Mbemba
-_ayj,A. Mendy
+_a9r,A. Mendy
 f7mn,Kévin Boma
 i5qx,Ange Ahoussou
 h96x,Iyad Mohamed
@@ -348,10 +348,10 @@ lizg,Anthony Fosse
 okl2,Ibrahim Traoré
 3l80,Youssouf M'Changama
 imd5,Dieudonné Gaucho Debohi
-_bzd,T. Costa
+_b7k,T. Costa
 mrfb,Mathias de Amorim
 7t9p,Bevic Moussiti-Oko
-_bze,T. Gomes
+_b7l,T. Gomes
 kh88,Tidiam Gomis
 lgzd,Yvan Ikia Dimi
 

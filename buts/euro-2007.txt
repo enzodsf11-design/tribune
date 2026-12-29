@@ -1,48 +1,66 @@
-_643,Václav Svěrkoš
+2q0,Václav Svěrkoš
 awk,Pepe
 a5s,Raúl Meireles
+mno,João Moutinho
 llk,Luka Modrić
 bpt,Lukas Podolski
+a,Miroslav Klose
 2mn,Ruud van Nistelrooy
 3lt,Wesley Sneijder
+33e,Dirk Kuyt
 2gn,Giovanni van Bronckhorst
 65o,David Villa
-bmo,Roman Pavlyuchenko
+5zr,Fernando Torres
+5v4,Andrés Iniesta
 6sm,Cesc Fàbregas
+bmo,Roman Pavlyuchenko
+11gm,Roman Shirokov
+5vb,Xavi
 2nz,Zlatan Ibrahimović
-spt,Pär Hansson
+5ae,Petter Hansson
+3dr,Johan Elmander
 ta,Hakan Yakin
+10on,Eren Derdiyok
 5fn,Semih Şentürk
-4l0f,Aykut Turan
+ghl,Arda Turan
+5cm,Tuncay Şanlı
 6lw,Deco
-_557,Libor Sionko
+7je,Libor Sionko
+6ut,Jaroslav Plasil
 6bq,Cristiano Ronaldo
 38c,Ricardo Quaresma
 s3r,Roger Guerreiro
-_1lw,Ivica Vastić
+2do,Marek Saganowski
+2ub,Ivica Vastić
 bj2,Darijo Srna
+jrl,Danijel Pranjic
 5qb,Ivica Olic
+p1v,Ivan Rakitic
 4jb,Adrian Mutu
 4l0,Christian Panucci
-33e,Dirk Kuyt
+mks,Giorgio Chiellini
+38g,Rafael van der Vaart
 3do,Robin van Persie
-2h3,Thierry Henry
 3d4,Arjen Robben
-5zr,Fernando Torres
+2h3,Thierry Henry
+rem,David Silva
+ik9,Fredrik Stoor Siekkinen
+5ry,Joan Capdevila
 bnx,Konstantin Zyryanov
+bv1,Sergey Semak
 
-20080607,2835,2847,1,71,,0
-20080607,2854,2856,0,61,,1;0,90,,2
-20080608,2818,2857,1,4,p,3
-20080608,2827,2849,0,20,,4;0,72,,4
-20080609,2842,2823,0,26,,5;0,31,,6;0,79,,7
-20080610,2829,2820,0,20,,8;0,44,,8;0,75,,8;1,86,,9;0,90,,a
-20080610,2845,2819,1,67,,b;1,72,,c
-20080611,2835,2856,0,32,,d;1,57,,e;1,90,,f
-20080611,2847,2854,1,8,,g;0,17,,h;1,63,,i;1,90,,j
-20080612,2818,2849,1,30,,k;0,90,p,l
-20080612,2857,2827,0,24,,m;0,62,,n;1,79,,4
-20080613,2823,2832,1,55,,o;0,56,,p
-20080613,2842,2817,0,9,,q;0,59,,r;1,71,,s;0,72,,t;0,90,,6
-20080614,2819,2829,1,15,,u;0,34,,b;1,90,,8
-20080614,2845,2820,1,33,,v
+20080607,2835,2847,1,70,,0
+20080607,2854,2856,0,61,,1;0,90,,2,3
+20080608,2818,2857,1,4,p,4
+20080608,2827,2849,0,20,,5,6;0,72,,5,6
+20080609,2842,2823,0,26,,7,8;0,31,,8,9;0,80,,a,9
+20080610,2829,2820,0,20,,b,c;0,44,,b,d;0,75,,b,e;1,86,,f,g;0,90,,e,h
+20080610,2845,2819,1,67,,i;1,72,,j,k
+20080611,2835,2856,0,32,,l,m;1,57,,n;1,90,,o,p
+20080611,2847,2854,1,8,,q;0,17,,r,s;1,63,,t;1,90,,u,t
+20080612,2818,2849,1,30,,v,w;0,90,p,x
+20080612,2857,2827,0,24,,y,z;0,62,,10,11;1,79,,5
+20080613,2823,2832,1,55,,12;0,56,,13,14
+20080613,2842,2817,0,9,,9,15;0,59,,16,17;1,71,,18;0,72,,17,8;0,90,,8,16
+20080614,2819,2829,1,15,,c,19;0,34,,i,1a;1,90,,b,1b
+20080614,2845,2820,1,33,,1c,1d

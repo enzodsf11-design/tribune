@@ -1,36 +1,36 @@
 4,Youri Djorkaeff
-_1a7,José Luis Caminero
-_k6,Alan Shearer
-_wg,Paul Gascoigne
-_el,Matthias Sammer
+_19e,José Luis Caminero
+_k2,Alan Shearer
+_w3,Paul Gascoigne
+_eh,Matthias Sammer
 _o,Jürgen Klinsmann
 133,Davor Suker
-_u1,Zvonimir Boban
+_tp,Zvonimir Boban
 2eh,Laurent Blanc
-_2wn,Lyuboslav Penev
+_2va,Lyuboslav Penev
 64i,Hristo Stoichkov
 _48,Patrice Loko
-_2wo,Javier Manjarín
-_ui,Florin Răducioiu
-_11b,Guillermo Amor
+_2vb,Javier Manjarín
+_u6,Florin Răducioiu
+_10u,Guillermo Amor
 2m8,Teddy Sheringham
-_222,Patrick Kluivert
-_2wp,Ally McCoist
-_2wq,Jan Suchopárek
-_hq,Pavel Kuka
-_2wr,Aleksandr Mostovoi
+_214,Patrick Kluivert
+_2vc,Ally McCoist
+_2vd,Jan Suchopárek
+_hm,Pavel Kuka
+_2ve,Aleksandr Mostovoi
 jbn,Omari Tetradze
-_14k,Vladimir Beschastnykh
+_140,Vladimir Beschastnykh
 2hd,Vladimir Smicer
-_vq,Brian Laudrup
-_2ws,Allan Nielsen
+_ve,Brian Laudrup
+_2vf,Allan Nielsen
 2nq,Luís Figo
-_1zk,João Vieira Pinto
-_15h,Domingos Paciência
-_2wt,Karel Poborský
-_ac,Stefan Kuntz
+_1yl,João Vieira Pinto
+_14v,Domingos Paciência
+_2vg,Karel Poborský
+_a8,Stefan Kuntz
 2he,Patrik Berger
-_2r0,Oliver Bierhoff
+_2pu,Oliver Bierhoff
 
 19960615,2817,2829,0,48,,0;1,85,,1
 19960615,2852,2855,0,53,,2;0,79,,3

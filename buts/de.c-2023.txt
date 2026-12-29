@@ -39,7 +39,7 @@ et69,Daichi Hayashi
 8iv4,Ahmet Gürleyen
 8bfe,Benjamin Goller
 ejoq,Bakary Lambers
-p116,J. Schmidt
+_b81,J. Schmidt
 6ynn,Christoph Daferner
 639t,Tim Handwerker
 6fvg,Palkó Dárdai
@@ -56,7 +56,7 @@ bux1,Tim Lemperle
 7c0l,David Philipp
 2pjs,Michael Schultz
 1m8x,Niclas Füllkrug
-fwyc,Donny Bogićević
+fwyc,Donny Bogicevic
 69py,Eric Smith
 9n0d,Damian Schobert
 ba82,Elias Saad

@@ -1,48 +1,65 @@
 1136,Andy Carroll
+2ed,Steven Gerrard
 2zt,Glen Johnson
 2e2,Olof Mellberg
+oh4,Sebastian Larsson
 q0h,Theo Walcott
 1fqv,Danny Welbeck
 d41,Jérémy Ménez
+elm,Karim Benzema
 mpm,Yohan Cabaye
 4pm,Georgios Karagounis
 1d6h,Petr Jiracek
+2hc,Milan Baros
 bpt,Lukas Podolski
+4uo,Mario Gómez
 dw6,Michael Krohn-Dehli
+qnx,Nicklas Bendtner
 n6z,Lars Bender
+rio,Mesut Özil
 38g,Rafael van der Vaart
+3d4,Arjen Robben
 6bq,Cristiano Ronaldo
+a75,João Pereira
+q0a,Nani
 4lm,Antonio Cassano
+4hl,Andrea Pirlo
 yu2,Mario Balotelli
+hwd,Alessandro Diamanti
 cb8,Jesús Navas
+5v4,Andrés Iniesta
 2nz,Zlatan Ibrahimović
-_9ni,Seb Larsson
+it7,Samuel Holmén
 2kk,Wayne Rooney
+mno,João Moutinho
 1pn,Philipp Lahm
 5af,Georgios Samaras
+box,Dimitrios Salpingidis
 mop,Sami Khedira
+kfp,Jérôme Boateng
 a,Miroslav Klose
 r5z,Marco Reus
-box,Dimitrios Salpingidis
 5ro,Xabi Alonso
-rio,Mesut Özil
-rem,David Silva
 1htj,Jordi Alba
+f06,Riccardo Montolivo
+rem,David Silva
+6sm,Cesc Fàbregas
+5vb,Xavi
 5zr,Fernando Torres
 y04,Juan Mata
 
-20120615,2819,2852,1,23,,0;0,49,c,1;0,59,,2;1,64,,3;1,78,,4
-20120615,2866,2817,1,53,,5;1,56,,6
-20120616,2845,2820,0,45,,7
-20120616,2849,2847,1,72,,8
-20120617,2853,2827,1,19,,9;0,24,,a;1,80,,b
-20120617,2854,2842,1,11,,c;0,28,,d;0,74,,d
-20120618,2823,2833,0,35,,e;0,90,,f
-20120618,2857,2829,1,88,,g
-20120619,2819,2817,0,54,,h;0,90,,i
-20120619,2866,2852,1,48,,j
-20120621,2847,2854,1,79,,d
-20120622,2827,2845,0,39,,k;1,55,,l;0,61,,m;0,68,,n;0,74,,o;1,89,p,p
-20120623,2829,2817,0,19,,q;0,90,p,q
-20120628,2827,2823,1,20,,f;1,36,,f;0,90,p,r
-20120701,2829,2823,0,14,,s;0,41,,t;0,84,,u;0,88,,v
+20120615,2819,2852,1,23,,0,1;0,49,c,2;0,59,,3,4;1,64,,5;1,78,,6,5
+20120615,2866,2817,1,53,,7,8;1,56,,9,8
+20120616,2845,2820,0,45,,a
+20120616,2849,2847,1,72,,b,c
+20120617,2853,2827,1,19,,d,e;0,24,,f,g;1,80,,h,i
+20120617,2854,2842,1,11,,j,k;0,28,,l,m;0,74,,l,n
+20120618,2823,2833,0,35,,o,p;0,90,,q,r
+20120618,2857,2829,1,88,,s,t
+20120619,2819,2817,0,54,,u,4;0,90,,4,v
+20120619,2866,2852,1,48,,w,1
+20120621,2847,2854,1,79,,l,x
+20120622,2827,2845,0,39,,y,i;1,55,,z,10;0,61,,11,12;0,68,,13,i;0,74,,14,13;1,89,p,10
+20120623,2829,2817,0,19,,15,16;0,90,p,15
+20120628,2827,2823,1,20,,q,o;1,36,,q,17;0,90,p,i
+20120701,2829,2823,0,14,,18,19;0,41,,16,1a;0,84,,1b,1a;0,89,,1c,1b

@@ -1,7 +1,7 @@
 4hp,Filippo Inzaghi
 2ph,Mohamed Kallon
 4h1,Christian Vieri
-_27a,Enrico Chiesa
+_26b,Enrico Chiesa
 _10,George Weah
 gsd,Alberto Savino
 2pu,Andriy Shevchenko
@@ -11,195 +11,195 @@ gio,Cristiano Lucarelli
 4mm,Renato Olive
 2fw,Mario Stanic
 4li,Francesco Totti
-_w7,Giovanni Stroppa
-_3ew,Diego López
+_vu,Giovanni Stroppa
+_3cx,Diego López
 4ih,Simone Inzaghi
 2sj6,Fabian Alberto Oneill Dominguez
 5qg,Paolo Poggi
-_3gc,Tomas Locatelli
+_3ec,Tomas Locatelli
 3fl4,Aldo Firicano
-_1uu,Jörg Heinrich
-_4tu,Gustavo Reggi
-_2r0,Oliver Bierhoff
+_1tx,Jörg Heinrich
+_4qk,Gustavo Reggi
+_2pu,Oliver Bierhoff
 4gi,Marco Materazzi
-_3z4,Leonardo
+_3wr,Leonardo
 d1n,Fabian Natale Valtolina
-_w5,Marco Ferrante
+80eq,Marco Ferrante
 mu6,Edoardo Artistico
 d8b,Antonio Marasco
 3krj,Alfredo Aglietti
 4fz,Antonio Conte
-_vb,Giuseppe Signori
-_sn,Klas Ingesson
-_4et,Yksel Osmanovski
-_4tv,Serginho
-_4ei,Hidetoshi Nakata
-_tz,Alessandro Melli
+_uz,Giuseppe Signori
+_sb,Klas Ingesson
+_4by,Yksel Osmanovski
+_4ql,Serginho
+_4bn,Hidetoshi Nakata
+_tn,Alessandro Melli
 3b5,Alessandro Del Piero
 4fx,Gianluca Zambrotta
 bjo,Morten Bisgaard
-_109,Iván Zamorano
+_zs,Iván Zamorano
 2mq,Hernán Crespo
-_26n,Francesco Moriero
+_25n,Francesco Moriero
 2pt,Lilian Thuram
 2fb,Juan Sebastián Verón
 2mv,Marcelo Salas
-_1an,Gabriel Batistuta
+_19u,Gabriel Batistuta
 gvg,Martino Melis
 h60,Davide Possanzini
-_26y,Marco Delvecchio
+_25z,Marco Delvecchio
 15pk,Dejan Petkovic
-_28b,Dmitriy Alenichev
+_27b,Dmitriy Alenichev
 lm7,Davide Dionigi
 bs8,Maurizio Ganz
 fqz,Lima
-_3zb,Alessandro Conticchio
+_3wy,Alessandro Conticchio
 4lk,Vincenzo Montella
-_4tw,Marcos Assunção
-_27s,Stefano Fiore
-_27k,Daniele Berretta
+_4qm,Marcos Assunção
+_26t,Stefano Fiore
+_26l,Daniele Berretta
 _46,Alain Boghossian
-_4f9,Matías Almeyda
+_4cd,Matías Almeyda
 4oe,Bruno Cirillo
 4l0,Christian Panucci
-_3yx,Ronaldo
-_1dy,Patrick M'Boma
-_26f,Siniša Mihajlović
-_zv,Diego Simeone
+_3wk,Ronaldo
+_1d3,Patrick M'Boma
+_25f,Siniša Mihajlović
+_zg,Diego Simeone
 4kx,Cafu
 4lb,Damiano Tommasi
-_x4,Davide Fontolan
-_3fp,Amoroso
-_3ez,Ariel Ortega
+_wr,Davide Fontolan
+_3dq,Amoroso
+_3d0,Ariel Ortega
 4r8,Duccio Innocenti
-_4tx,Warley
-_4ty,Lorenzo Stovini
-_4tz,Simone Giacchetta
+_4qn,Warley
+_4qo,Lorenzo Stovini
+_4qp,Simone Giacchetta
 37u,Marco Di Vaio
 2r7,Alen Bokšić
-_xo,Domenico Morfeo
+_xb,Domenico Morfeo
 2ef,Zinédine Zidane
-_u2,Andrea Silenzi
-_3zp,Alessio Scarchilli
-_4u0,Fabrizio Cammarata
+_tq,Andrea Silenzi
+_3xc,Alessio Scarchilli
+_4qq,Fabrizio Cammarata
 guf,Alessandro Calori
 4p5,Roberto Baronio
-_1c7,David Sesa
-_3ze,Claudio Bonomi
+_1bd,David Sesa
+_3x1,Claudio Bonomi
 37a,Nicola Amoruso
 4i1,Giuseppe Pancaro
 2n8,Dejan Stanković
-_2rh,Eusebio Di Francesco
-_2ox,Henry van der Vegt
+_2qb,Eusebio Di Francesco
+_2nr,Henry van der Vegt
 4fr,Gianluca Pessotto
-_4em,Gionatha Spinesi
+_4br,Gionatha Spinesi
 4hl,Andrea Pirlo
-_26v,Paolo Cristallini
+_25v,Paolo Cristallini
 er7,Arturo Di Napoli
-_4u1,Vincenzo Sommese
-_u4,Abel Balbo
+_4qr,Vincenzo Sommese
+_ts,Abel Balbo
 bxa,Fábio Bilica
 h1j,Luis Oliveira
 4gf,Fabio Cannavaro
-_26k,Angelo Di Livio
-_4ep,Daniel Andersson
-_1w9,Phil Masinga
+_25k,Angelo Di Livio
+_4bu,Daniel Andersson
+_1vb,Phil Masinga
 4hj,Ibrahim Bá
-_wa,Pierluigi Orlandini
-_xm,Paolo Negro
+_vx,Pierluigi Orlandini
+_x9,Paolo Negro
 _9,Kennet Andersson
 cpo,Joseph Dayo Oshadogan
 26d6,Fábio Júnior
 4oj,Alessandro Pierini
 4me,Michele Paramatti
-_27q,Andrea Sottil
-_2qh,Darko Kovačević
+_26r,Andrea Sottil
+_2pb,Darko Kovačević
 7m9,Grigoris Georgatos
 w9,Javier Zanetti
-_u6,Vladimir Jugović
+_tu,Vladimir Jugović
 4h0,Álvaro Recoba
-_u1,Zvonimir Boban
-_4ex,Fabio Macellari
-_4ey,Davide Olivares
-_4u2,William Viali
+_tp,Zvonimir Boban
+_4c2,Fabio Macellari
+_4c3,Davide Olivares
+_4qs,William Viali
 63s,Sérgio Conceição
 mu4,Nello Russo
 4kz,Vincent Candela
-_4u3,Matteo Pivotto
+_4qt,Matteo Pivotto
 gv1,Adaílton
 1u7m,Rúben Trigo
-_uk,Ruggiero Rizzitelli
+_u8,Ruggiero Rizzitelli
 f03,Michele Marcolini
-_1bw,Rachid Neqrouz
-_3qa,Nono Mayélé
+_1b2,Rachid Neqrouz
+_3o5,Nono Mayélé
 ixu,Hugo
 4lm,Antonio Cassano
 4fs,Igor Tudor
 4jo,Martin Jørgensen
-_3g3,Stefano Torrisi
+_3e4,Stefano Torrisi
 2kh,Pierre Womé
 4tan,Roberto Ripa
 37s,Clarence Seedorf
 46wr,Hilário Leal
 h6k,Emanuele Calaiò
-_12e,José Mari
+_11v,José Mari
 2s3,Pavel Nedved
-_uq,Fabrizio Ravanelli
-_3z9,Daniele Adani
+_ue,Fabrizio Ravanelli
+_3ww,Daniele Adani
 4ki,Simone Perrotta
 4jl,Thomas Manfredini
-_3z5,Sergio Volpi
+_3ws,Sergio Volpi
 1yk,Dario Simic
-_xc,Luigi Apolloni
+_wz,Luigi Apolloni
 4mp,Emiliano Salvetti
-_vh,Fabio Pecchia
+_v5,Fabio Pecchia
 4vos,Gianpiero Piovani
 4h7,Paolo Maldini
-_4u4,Hiroshi Nanami
+_4qu,Hiroshi Nanami
 2pb,Martin Laursen
-_uc,Roberto Baggio
-_27z,Leonardo Colucci
-_4u5,Giovanni Sulcis
-_278,Aldair
-_uz,Giovanni Bia
+_u0,Roberto Baggio
+_26z,Leonardo Colucci
+_4qv,Giovanni Sulcis
+_269,Aldair
+_un,Giovanni Bia
 iko,Runar Berg
-_3fs,Alessandro Grandoni
+_3dt,Alessandro Grandoni
 4fp,Ciro Ferrara
 324,Bruno Ngotty
 4je,Roberto Sensini
-_wq,Fabio Galante
-2so,Rui Costa
-_3za,Massimo Rastelli
+_wd,Fabio Galante
+_25x,Rui Costa
+_3wx,Massimo Rastelli
 4hh,Gennaro Gattuso
-_4eq,Luciano
-_3fx,Gustavo Mendez
+_4bv,Luciano
+_3dy,Gustavo Mendez
 gu1,Massimiliano Esposito
 4ic,Giuliano Giannichedda
 evp,Roberto Sosa
 4hg,Cristian Brocchi
-_ue,Diego Fuser
+_u2,Diego Fuser
 2eh,Laurent Blanc
-_26s,Daniele Delli Carri
-_yf,Predrag Mijatović
+_25s,Daniele Delli Carri
+_y2,Predrag Mijatović
 4fy,Edgar Davids
 h4p,Massimo Margiotta
 647,Luigi Di Biagio
-_v4,Massimiliano Cappioli
-_vf,Demetrio Albertini
+_us,Massimiliano Cappioli
+_v3,Demetrio Albertini
 fzr,Massimo Brambilla
 3oh1,Gianluigi Lentini
-_3fg,Francesco Cozza
-_3fb,Carlo Nervo
-_4el,Tiziano De Patre
+_3dh,Francesco Cozza
+_3dc,Carlo Nervo
+_4bq,Tiziano De Patre
 9p3,Milan Rapaic
 4ja,Alberto Gilardino
-_v1,Attilio Lombardo
-_27u,Massimo Paganin
+_up,Attilio Lombardo
+_26v,Massimo Paganin
 4of,Gianluca Falsini
 4or,Erjon Bogdani
-_2r8,Carmine Gautieri
+_2q2,Carmine Gautieri
 4hm,Massimo Ambrosini
-_4u6,Pinga
+_4qw,Pinga
 4gr,Andrés Guglielminpietro
 ezx,Igor Budan
 c96,Benoît Cauet
@@ -209,9 +209,9 @@ d1g,Francesco Pedone
 3flf,Andrea Tarozzi
 irk,Alessandro Dal Canto
 ppq,Mauro Bressan
-_4u7,Antônio Carlos Zago
+_4qx,Antônio Carlos Zago
 g0d,David Suazo
-_ty,Matteo Villa
+_tm,Matteo Villa
 12z,Taribo West
 
 19990829,166,207,0,31,,0;1,47,,1

@@ -1,10 +1,10 @@
 326,Djibril Cissé
-_7ez,Súni Olsen
+sq0,Súni Olsen
 2h3,Thierry Henry
 13n,Ludovic Magnin
 2ef,Zinédine Zidane
-_1dr,Sylvain Wiltord
-_1eo,Vikash Dhorasoo
+2gk,Sylvain Wiltord
+_1dt,Vikash Dhorasoo
 437,Ludovic Giuly
 
 20050903,2817,2881,0,14,,0;0,18,c,1;0,76,,0

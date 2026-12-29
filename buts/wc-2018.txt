@@ -3,7 +3,7 @@
 yjv,Diego Costa
 1eby,Sergio Busquets
 4tpe,Gonçalo Guedes
-hyv,Nacho
+19fo,Nacho Fernández
 1tt4,Isco
 5djx,José María Giménez
 1ldx,Carlos Sánchez
@@ -18,7 +18,7 @@ llk,Luka Modrić
 3dmr,Yussuf Poulsen
 1hq9,Christian Eriksen
 6sih,Hirving Lozano
-ffhz,Javier Hernández
+13av,Chicharito
 1q2k,Philippe Coutinho
 1ght,Steven Zuber
 1uyw,Xherdan Shaqiri
@@ -31,7 +31,7 @@ mjh,Andreas Granqvist
 2txe,Harry Kane
 442n,Ferjani Sassi
 3t9v,Harry Maguire
-_avn,Ahmed Fathy
+tg8,Ahmed Fathi
 23v6,Denis Cheryshev
 279w,Mário Fernandes
 1137,Artem Dzyuba
@@ -55,8 +55,8 @@ y80,Luis Suárez
 p1v,Ivan Rakitic
 13pr,Mateo Kovacic
 25gv,Nicolai Jørgensen
-7s91,Gabriel Jesus
 1goy,Neymar
+7s91,Gabriel Jesus
 1mcf,Douglas Costa
 3lw1,Ahmed Musa
 1a6y,Victor Moses
@@ -79,7 +79,7 @@ rlp,Carlos Vela
 wye,Toby Alderweireld
 3u9c,Michy Batshuayi
 5ckd,Youri Tielemans
-_avo,Hamdi Nagguez
+5ue0,Hamdi Nagguez
 4aps,Sadio Mané
 23t5,Takashi Inui
 1pcy,Yuto Nagatomo
@@ -94,14 +94,15 @@ u7k,Radamel Falcao
 2vq1,Raheem Sterling
 4cjq,Ruben Loftus-Cheek
 15cd,Felipe Baloy
-_avp,Ricardo Ávila
+9fsw,Ricardo Ávila
 1194,Edinson Cavani
+16ds,Diego Godín
 4yyt,Khalid Boutaïb
 9a55,Youssef En-Nesyri
 3qiw,Fayçal Fajr
 1jlb,Iago Aspas
 2z73,Daniel Carvajal
-_avq,Abdallah El Said
+1f7e,Abdallah Said
 3bz3,Salman Al-Faraj
 46pw,Salem Al-Dawsari
 451j,Abdullah Otayf
@@ -118,8 +119,8 @@ vcp,Milan Badelj
 zcy,Josip Pivaric
 1xsy,Gylfi Sigurdsson
 wrg,Ivan Perišić
-_avr,Kim Young-gwon
-_avs,Ju Se-jong
+2pps,Young-gwon Kim
+_a7p,Ju Se-jong
 7ov,Blerim Dzemaili
 53dq,Breel Embolo
 46vo,Kendall Waston
@@ -129,7 +130,7 @@ _avs,Ju Se-jong
 wkd,Yann Sommer
 3no6,Ludwig Augustinsson
 8los,Edson Álvarez
-_avt,Paulinho
+185p,Paulinho
 mk9,Thiago Silva
 57is,Jan Bednarek
 442f,Rafal Kurzawa
@@ -140,10 +141,10 @@ mk9,Thiago Silva
 yyw,Ángel Di María
 7knq,Benjamin Pavard
 61kb,Lucas Hernández
-_avu,Pepe
+awk,Pepe
 3nxm,Raphaël Guerreiro
 7fw,Sergey Ignashevich
-_avv,Mathias Jørgensen
+1463,Zanka
 1yvd,Thomas Delaney
 qoc,Mario Mandžukić
 1p8x,Genki Haraguchi
@@ -155,7 +156,7 @@ um7,Marouane Fellaini
 2tot,Roberto Firmino
 2dpi,Emil Forsberg
 k9n,Fernandinho
-4z34,Renato Augusto
+14xu,Renato Augusto
 3j4y,Raphaël Varane
 42wp,Corentin Tolisso
 ava,Ashley Young
@@ -182,14 +183,14 @@ zk3,Domagoj Vida
 20180618,2863,2852,1,11,,u;0,35,p,v;1,90,,u,w
 20180619,2820,2877,0,47,c,x;0,59,,y,z;0,62,,10,11;1,73,p,12
 20180619,2831,2826,1,6,p,13;0,39,,14;1,73,,15,16
-20180619,2849,2870,1,37,c,17;1,60,,18;0,86,,19,1a
+20180619,2849,2870,1,38,c,17;1,61,,18;0,86,,19,1a
 20180620,2854,2837,0,4,,1,1b
 20180620,2862,2829,1,54,,2,1c
 20180620,2871,2843,0,23,,1d,8
 20180621,2817,2897,0,34,,1e,1f
 20180621,2844,2857,1,53,,1g;1,80,,g,1h;1,90,,1i,1j
 20180621,2853,2825,0,7,,i,1k;1,38,p,a
-20180622,2841,2874,0,90,,l,1l;0,90,,1m,1n
+20180622,2841,2874,0,90,,1l,1m;0,90,,l,1n
 20180622,2846,2864,0,49,,1o,1p;0,75,,1o,1q
 20180622,2861,2835,0,5,,1r,1s;1,52,,1t;1,90,,n,1u
 20180623,2827,2819,1,32,,1v,1w;0,48,,1x,1y;0,90,,1z,1x
@@ -198,34 +199,34 @@ zk3,Domagoj Vida
 20180624,2826,2870,1,11,,2a;0,34,,2b,2c;1,71,,2d,18;0,78,,16,2b
 20180624,2849,2831,1,40,,2e,2f;1,70,,2g,14;1,75,,2h,2f
 20180624,2852,2898,0,8,,2i,2j;0,22,p,u;0,36,,2k,2l;0,40,,2i;0,45,p,u;0,62,,u,2m;1,78,,2n,2o
-20180625,2820,2871,1,10,,1d;1,23,c,y;1,90,,2p
-20180625,2829,2837,1,14,,2q;0,19,,6,1c;1,81,,2r,2s;0,90,,2t,2u
-20180625,2843,2877,1,22,,12,2v;0,45,p,2w;0,90,,2x,2y
-20180625,2862,2854,1,45,,2z,30;0,90,p,31
-20180626,2825,2897,1,18,,32,33;1,50,,33,34
-20180626,2846,2844,1,14,,35,36;0,51,p,1p;1,86,,d,37
-20180626,2864,2857,1,53,,38,39;0,76,p,3a;1,90,,3b,38
-20180627,2830,2827,0,90,,3c;0,90,,21,3d
-20180627,2835,2874,0,31,,3e,3f;1,56,,3g,3h;0,88,,3i,3j;1,90,c,3k
-20180627,2840,2819,1,50,,3l,1w;1,62,p,p;1,74,c,3m
-20180627,2861,2841,1,36,,3n,l;1,68,,3o,1m
-20180628,2826,2849,1,59,,3p,3q
-20180628,2852,2836,1,51,,3r,28
+20180625,2820,2871,1,10,,1d;1,23,c,y;1,90,,2p,2q
+20180625,2829,2837,1,14,,2r;0,19,,6,1c;1,81,,2s,2t;0,90,,2u,2v
+20180625,2843,2877,1,22,,12,2w;0,45,p,2x;0,90,,2y,2z
+20180625,2862,2854,1,45,,30,31;0,90,p,32
+20180626,2825,2897,1,18,,33,34;1,50,,34,35
+20180626,2846,2844,1,14,,36,37;0,51,p,1p;1,86,,d,38
+20180626,2864,2857,1,53,,39,3a;0,76,p,3b;1,90,,3c,39
+20180627,2830,2827,0,90,,21;0,90,,3d,3e
+20180627,2835,2874,0,31,,3f,3g;1,56,,3h,3i;0,88,,3j,3k;1,90,c,3l
+20180627,2840,2819,1,50,,3m,1w;1,62,p,p;1,74,c,3n
+20180627,2861,2841,1,36,,3o,l;1,68,,3p,1l
+20180628,2826,2849,1,59,,3q,3r
+20180628,2852,2836,1,51,,3s,28
 20180628,2870,2831,1,74,,2e,14
-20180628,2898,2863,0,33,c,3s;1,51,,3t,24;1,66,,24,3u
-20180630,2817,2844,0,13,p,9;1,41,,3v,36;1,48,,37,35;0,57,,3w,3x;0,64,,1e;0,68,,1e,1f;1,90,,c,35
-20180630,2871,2854,0,7,,2p,1d;1,55,,3y,3z;0,62,,2p,3z
-20180701,2820,2829,1,12,c,40;0,41,p,10
-20180701,2857,2853,1,1,,41,42;0,4,,43
-20180702,2836,2826,1,48,,44,45;1,52,,2b,13;0,69,,46;0,74,,47,t;0,90,,48,25
-20180702,2841,2840,0,51,,1m,49;0,88,,4a,1m
-20180703,2819,2835,0,66,,4b,1v
+20180628,2898,2863,0,33,c,3t;1,51,,3u,24;1,66,,24,3v
+20180630,2817,2844,0,13,p,9;1,41,,3w,37;1,48,,38,36;0,57,,3x,3y;0,64,,1e;0,68,,1e,1f;1,90,,c,36
+20180630,2871,2854,0,7,,2p,1d;1,55,,3z,40;0,62,,2p,40
+20180701,2820,2829,1,12,c,41;0,41,p,10
+20180701,2857,2853,1,1,,42,43;0,4,,44
+20180702,2836,2826,1,48,,45,46;1,52,,2b,13;0,69,,47;0,74,,48,t;0,90,,49,25
+20180702,2841,2840,0,51,,1l,4a;0,88,,4b,1l
+20180703,2819,2835,0,66,,4c,1v
 20180703,2831,2852,1,57,p,u;0,90,,2e,2h
-20180706,2841,2836,1,13,c,4c;1,31,,s,r;0,76,,4d,l
-20180706,2871,2817,1,40,,4e,9;1,61,,9,4f
-20180707,2819,2852,1,30,,w,4g;1,59,,4h,2k
-20180707,2820,2857,0,31,,y,10;1,39,,4i,43;1,101,,4j,g;0,115,,z,4k
-20180710,2817,2836,0,51,,4l,9
-20180711,2857,2852,1,5,,2j;0,68,,3b,4m;0,109,,43,3b
-20180714,2836,2852,0,4,,25,48;0,82,,t,s
-20180715,2817,2857,0,18,c,43;1,28,,3b,4j;0,38,p,9;0,59,,4n;0,65,,1e,3x;1,69,,43
+20180706,2841,2836,1,13,c,4d;1,31,,s,r;0,76,,4e,l
+20180706,2871,2817,1,40,,4f,9;1,61,,9,4g
+20180707,2819,2852,1,30,,w,4h;1,59,,4i,2k
+20180707,2820,2857,0,31,,y,10;1,39,,4j,44;1,101,,4k,g;0,115,,z,4l
+20180710,2817,2836,0,51,,4m,9
+20180711,2857,2852,1,5,,2j;0,68,,3c,4n;0,109,,44,3c
+20180714,2836,2852,0,4,,25,49;0,82,,t,s
+20180715,2817,2857,0,18,c,44;1,28,,3c,4k;0,38,p,9;0,59,,4o;0,65,,1e,3y;1,69,,44

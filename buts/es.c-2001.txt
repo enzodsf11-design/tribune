@@ -1,141 +1,141 @@
-_3j1,Roberto Acuña
-_3jt,Jamelli
+_3h1,Roberto Acuña
+_3ht,Jamelli
 66r,Simão
 5tf,Eduardo Berizzo
 5tw,Aleksandr Mostovoy
 5u0,Jesuli
-_5p5,Daniel Fagiani
-_222,Patrick Kluivert
-_135,Xavier Aguado
+_5ku,Daniel Fagiani
+_214,Patrick Kluivert
+_12m,Xavier Aguado
 65n,Yordi
 1dom,Rubén Espinosa
 2xy,Doriva
 5tz,Catanha
-_5f6,Edu
+_5b7,Edu
 5zr,Fernando Torres
-_5fh,Pablo Sanz
+_5bj,Pablo Sanz
 mgm,Bolo
-_5p6,Camuñas
-_5fy,Escoda
+_5kv,Camuñas
+_5bz,Escoda
 2ms,Martín Palermo
-_5ki,Roa
-_5p7,Javi Peña
-_5ku,Macanás
+_5gg,Roa
+_5kw,Javi Peña
+_5gs,Macanás
 5sk,Pablo Amo
-_5p8,Óscar Álvarez
+_5kx,Óscar Álvarez
 65u,David Pirri
 65o,David Villa
 1iy4,Geni
 608,Ivan Leko
 5iiw,Israel
-_4hl,Roteta
+_4eo,Roteta
 mhn,Jonathan Sesma
 6op1,Dani Ruiz
-_5p9,Javi Rico
-_4e8,Robert
+_5ky,Javi Rico
+_4bd,Robert
 49a,Ariza Makukula
-_5pa,Pedro Nieto
+_5kz,Pedro Nieto
 mfi,Perico
-_2dz,Pepelu
+_2cv,Pepelu
 616,Óscar González
-_5pb,Gaizko
-_5pc,Idiakez
+_5l0,Gaizko
+_5l1,Idiakez
 kev,Rolando Zárate
-_5pd,Kiko Ratón
+_5l2,Kiko Ratón
 jj8,Rubén Castro
-_2cp,Sequeiros
+_2bl,Sequeiros
 9uv5,Fran Nogueira
-_5pe,Txiki
-_3jm,Marcelino
-_4rm,Jóhannes Guðjónsson
+_5l3,Txiki
+_3hm,Marcelino
+_4od,Jóhannes Guðjónsson
 mir,Pedro Ríos
-_5pf,Puli
+_5l4,Puli
 605,Alexis Ruano
-_5pg,Nakor
-_5kz,Epitié
-_149,Mirosław Trzeciak
-_5ph,Espadas
-_5kt,David Karanka
-_5pi,Atxabal
-_3jj,Ezquerro
-_4ia,Tiko
-_3ek,Veljko Paunović
+_5l5,Nakor
+_5gx,Epitié
+_13q,Mirosław Trzeciak
+_5l6,Espadas
+_5gr,David Karanka
+_5l7,Atxabal
+_3hj,Ezquerro
+_4fd,Tiko
+_3cm,Veljko Paunović
 1jvf,Javi García
-_5pj,Siscu
-_5fx,Gabilondo
+_5l8,Siscu
+_5by,Gabilondo
 5t6,Guti
 65k,Sávio
 1edd,Fali
-_5pk,Maciot
-_4p8,Esteban Fuertes
-_zx,Arroyo
+_5l9,Maciot
+_4m3,Esteban Fuertes
+_zi,Arroyo
 13sv,Iván Alonso
-_5pl,Rodri
-_2di,Turiel
-_5pm,Raúl Pérez
-_13g,Palacios
-_5f0,Sabino
+_5la,Rodri
+_2cd,Turiel
+_5lb,Raúl Pérez
+_12x,Palacios
+_5b1,Sabino
 1je1,Kali Garrido
-_5pn,Ramón Benéitez
+_5lc,Ramón Benéitez
 5rz,César Martín
 5xn,Walter Pandiani
 1gd7,Victor
-_5po,Melgarejo
-_3e2,Soto
+_5ld,Melgarejo
+_3c4,Soto
 60j,Juanito
-_5kh,Peragón
-_3je,Pablo Zegarra
+_5gf,Peragón
+_3he,Pablo Zegarra
 13rt,Mario Bermejo
-_12a,Pedro Alberto
-_5pp,Borja
-_13e,Urzáiz
+_11r,Pedro Alberto
+_5le,Borja
+_12v,Urzáiz
 848u,Rubén Piaggio
 66e,Luis García
 612,Fernando Sales
-_25x,Raúl Ibáñez
+_24x,Raúl Ibáñez
 5sg,Diego Tristán
-_2d2,Celades
+_2bx,Celades
 qay,Vladimir
-_5pq,Pavón
+_5lf,Pavón
 1612,Lima
-_5pr,Bomba
-_5ps,Castillejo
-2r9n,Golo
+_5lg,Bomba
+_5lh,Castillejo
+7bal,Óscar Martinez
 xy8,Pablo Álvarez
-_2df,Gică Craioveanu
+_2ca,Gică Craioveanu
 61w,Jorge López
 13qd,Quique Martín
-_5pt,Platero
+_5li,Platero
 5ot,Albert Riera
 ctm,Lawal
-_251,Karanka
+_241,Karanka
 a6l,Rogério
-_4dl,Turu Flores
-_5my,Tote
-_5pu,Arnau
-_5pv,Madrigal
-_5pw,Eloi
-_246,Cuéllar
+_4ar,Turu Flores
+_5it,Tote
+_5lj,Arnau
+_5lk,Madrigal
+_5ll,Eloi
+_236,Cuéllar
 5o5,Raúl
-_5px,Manolo Herrero
-_y8,Guerrero
+_5lm,Manolo Herrero
+_xv,Guerrero
 5w4,Fran Yeste
-_5fa,Diego Cagna
+_5bb,Diego Cagna
 3a9,Samuel Etoo
-_5py,Cámara
-_3dm,Roberto Carlos
+_5ln,Cámara
+_1yy,Roberto Carlos
 2ef,Zinédine Zidane
 2nq,Luís Figo
-_4hu,Capdevila
+_4ex,Capdevila
 32y,Roy Makaay
-_5pz,Peña Revilla
-_2d5,Fernando
+_5lo,Peña Revilla
+_2c0,Fernando
 ldd,Mario
-_26d,Etxeberria
+_25d,Etxeberria
 61d,Pepe Reina
 18t8,Piti
-_24l,Larraínzar
-_3ju,Sergio González
+_23l,Larraínzar
+jbyw,Sergio González
 
 20010620,124,144,1,29,,0;1,69,,1
 20010621,131,123,1,6,,2;0,45,,3;0,51,,4;0,70,,5

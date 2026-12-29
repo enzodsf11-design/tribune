@@ -137,7 +137,7 @@ bfoh,Rostyslav Lyakh
 86lz,Oleksandr Snizhko
 8hv4,Ilya Putrya
 1ykp,Andriy Zaporozhan
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 1a7s,Dmytro Khomchenovskyi
 7osu,Alexandru Boiciuc
 6pcv,Vadym Paramonov

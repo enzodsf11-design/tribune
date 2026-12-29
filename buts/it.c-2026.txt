@@ -6,7 +6,7 @@ bjk9,Tommaso Milanese
 c5fz,Giovanni Corradini
 n7hw,Vinicius
 k2py,Matteo Maggio
-_cqx,Antonio Prisco
+_bp0,Antonio Prisco
 5gr9,Francesco Salvemini
 k0u2,Raffaele Romano
 32by,Stefano Scognamillo
@@ -33,7 +33,7 @@ edml,Omari Forson
 9xrl,Oumar Solet
 f5r3,Giuseppe Ambrosino
 kx75,Antonio Imputato
-_cqy,A. Adams
+_bp1,A. Adams
 8j4e,Giuseppe Caso
 9ffu,John Yeboah
 eki2,Niklas Pyyhtiä
@@ -42,21 +42,21 @@ is8g,Simone Pafundi
 1cen,Pietro Iemmello
 hhp9,Kenny Mixtur
 eoxx,Simone Tronchin
-d6i6,Francesco Di Ruocco
+da06,Francesco Ruocco
 f3gv,Davide Bragantini
 pb19,Ismael Cajazzo
 bhxf,Andrea Silipo
 iy5d,Simone Duffizi
 hjio,Alessandro Marcandalli
-_cqz,M. Mitaj
+_bp2,M. Mitaj
 dr0h,Tommaso Baldanzi
 fmal,Brooke Norton-Cuffy
 agf7,Lorenzo Colombo
 assf,Morten Frendrup
-_cr0,E. Havel
-_cgd,S. Wiafe
+_bp3,E. Havel
+_bkn,S. Wiafe
 dk0y,Bernat Guiu
-_ce6,A. Franzoni
+99ex,Andrea Franzoni
 biqt,Mattia Compagnon
 g1ge,Amin Sarr
 7o2s,Domagoj Bradarić
@@ -75,7 +75,7 @@ p2zy,Darryl Bakola
 k64r,Tommaso Marras
 7gzd,Mehdi Léris
 bg51,Edoardo Saporiti
-62jr,Daniel Stückler
+j7my,David Stückler
 9bav,Michele Collocolo
 jh7k,Tommaso Berti
 k2sj,Dominic Vavassori
@@ -112,7 +112,6 @@ fcdy,David Puczka
 7knq,Benjamin Pavard
 1707,Henrikh Mkhitaryan
 lj8z,Fellipe Jack
-_cr1,David Stuckler
 9lf1,Douglas Luiz
 4n3t,Jérémie Boga
 eq2d,Juan Cabal
@@ -152,7 +151,7 @@ hl7f,Costantino Favasuli
 20260915,173,189,0,40,,2w;0,71,,2x,2y;0,92,,2z,30
 20260915,177,590,0,87,,31,32
 20261201,168,177,0,33,,33,34
-20261202,187,190,1,70,,35;1,88,,27,36
-20261203,166,185,0,11,,37,38;1,21,c,39;0,43,p,3a
-20261215,174,198,0,35,,3b,3c;1,62,,3d,2r
-20261216,169,173,1,24,,2y,3e;0,72,,3f
+20261202,187,190,1,70,,35;1,88,,27,25
+20261203,166,185,0,11,,36,37;1,21,c,38;0,43,p,39
+20261215,174,198,0,35,,3a,3b;1,62,,3c,2r
+20261216,169,173,1,24,,2y,3d;0,72,,3e

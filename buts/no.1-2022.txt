@@ -5,7 +5,7 @@ j7po,Ole Enersen
 4ofa,Amahl Pellegrino
 3gi1,Kristoffer Løkberg
 7x82,Mohamed Ofkir
-_8xj,Alexander Tveter
+_8he,Alexander Tveter
 6c2c,Stefano Holmquist Vecchia
 79gw,Ifeanyi Mathew
 6uy6,Vetle Dragsnes
@@ -13,17 +13,17 @@ dyvr,Magnus Knudsen
 afuy,Solomon Owusu
 gvfk,David Datro Fofana
 5u1a,Tobias Lauritsen
-_bbb,Alioune Ndour
+b027,Alioune Ndour
 5p1g,Lasse Nilsen
 8a99,Sigurd Haugen
-_ant,Torbjørn Kallevåg
-_bpw,Jacob Eng
+5kks,Torbjørn Kallevåg
+_azb,Jacob Eng
 54g6,Ivan Näsberg
 3uxp,Pål Alexander Kirkevold
 4j3h,Aleksander Melgalvis
 3nkt,Felix Schröter
 e8qx,Ole Sæter
-_b3e,Amidou Diop
+_aed,Amidou Diop
 e66t,Daniel Karlsbakk
 55i0,Samúel Fridjónsson
 32f1,Søren Reese
@@ -33,7 +33,7 @@ bbdr,Jack Ipalibo
 2foz,Kristoffer Tokstad
 77r4,Lars-Jørgen Salvesen
 69xo,Hasan Kuruçay
-_aw2,Jonathan Lindseth
+50tl,Jonathan Lindseth
 6w6k,Kristian Eriksen
 3e9m,Jonas Enkerud
 6xgg,William Kurtovic
@@ -45,12 +45,12 @@ g030,Isak Helstad Amundsen
 ilt,Espen Ruud
 avfy,Adrian Pereira
 5ow9,Mikkel Maigaard
-_adr,Deyver Vega
+_9rm,Deyver Vega
 36d7,Serge-Junior Ngouali
 3wkg,Bendik Bye
 d0e2,Akor Adams
 37qk,Hólmbert Aron Fridjónsson
-_a82,Steffen Skålevik
+_9m8,Steffen Skålevik
 apm6,Hugo Vetlesen
 4brd,Ulrik Saltnes
 e2p5,Victor Boniface
@@ -64,12 +64,12 @@ c62i,Igoh Ogbu
 9d5r,Henrik Udahl
 4h68,Amor Layouni
 asbe,Bilal Njie
-_and,Mats Haakenstad
-_bpx,Nenass
+5kpd,Mats Haakenstad
+_azc,Nenass
 45ou,Dario Canadjija
-_bpy,Amadou Diallo
-_bb7,Lars Markmanrud
-_b3f,Quint Jansen
+_azd,Amadou Diallo
+gv1y,Lars Markmanrud
+_aee,Quint Jansen
 7cpk,Magnus Grødem
 4s4y,Kevin Kabran
 6pc3,Niklas Sandberg
@@ -90,13 +90,13 @@ cg1d,Osame Sahraoui
 apm7,Ola Brynhildsen
 4xkt,Andreas Hopmark
 ez7k,Filip Jørgensen
-_bhr,Keanin Ayer Boya
+_arp,Keanin Ayer Boya
 7end,Carlo Holse
 h0wo,Abel Stensrud
 cvj0,August Mikkelsen
-_ann,Kristoffer Ødemarksbakken
+5p74,Kristoffer Ødemarksbakken
 2x2e,Christoffer Aasbak
-_9a1,Jonatan Tollås
+_8sd,Jonatan Tollås
 8yyk,Mikael Ugland
 26ta,Mathias Wichmann
 b1af,Aral Şimşir
@@ -113,10 +113,10 @@ wel,Lars Christopher Vilsvik
 f7et,Ernest Boahene
 6m09,Nikolas Walstad
 516f,Martin Samuelsen
-_bpz,Youssef Chaib
-_6hi,Vebjørn Hagen
+_aze,Youssef Chaib
+iq0p,Vebjörn Hagen
 cge1,Bryan Fiabema
-_9a0,Kristoffer Barmen
+40f8,Kristoffer Barmen
 vw7,Ruben Yttergård Jenssen
 5vzx,Jasse Tuominen
 9duk,Sander Kartum
@@ -130,7 +130,7 @@ jopq,Benjamin Faraas
 da4p,Tobias Gulliksen
 8u8z,Jesper Taaje
 31ay,Etzaz Hussain
-_9aa,Jørgen Horn
+st1,Jørgen Horn
 l0s3,Edvin Austbø
 ezbt,Max Williamsen
 aiu3,Kristall Máni Ingason
@@ -151,7 +151,7 @@ arry,Odin Bjørtuft
 csdr,Kobe Hernández-Foster
 9yd8,Brynjólfur Willumsson
 1ye6,Liridon Kalludra
-_bq0,Fredrik Flo
+_azf,Fredrik Flo
 ed27,Dennis Gjengaar
 gqty,Lasse Nordås
 anh9,Nino Zugelj
@@ -216,7 +216,7 @@ hfbv,Sory Diarra
 6mqu,Frederik Børsting
 8nhm,Japhet Sery Larsen
 cl3q,Aune Heggebø
-_bq1,Fede Bikoro
+_azg,Fede Bikoro
 81nv,Kristoffer Tønnessen
 58fz,Curtis Edwards
 bmvx,Kasper Høgh
@@ -227,7 +227,7 @@ j4b1,Niklas Jensen Wassberg
 99v8,Harald Tangen
 b9nn,Yaw Paintsil
 ik9u,Danilo Al-Saed
-_bq2,David Fällman
+25xj,David Fällman
 axra,Sivert Mannsverk
 ql1,Birkir Bjarnason
 4usi,Bjørn Inge Utvik
@@ -258,11 +258,11 @@ kl6j,Jones El-Abdellaoui
 vs3,Steffen Hagen
 js9y,Faniel Tewelde
 h93c,Eskil Edh
-_bq3,Kaloyan Kostadinov
+_azh,Kaloyan Kostadinov
 7ilm,Ole Erik Midtskogen
 isyj,Bjørn Martin Kristensen
 b556,Markus Karlsbakk
-_bhq,Franklin Nyenetue
+9yem,Franklin Nyenetue
 
 20220618,1431,1099,0,13,,0;0,18,,1;0,38,,2;0,45,,2;1,45+3,,3;0,90+2,,1
 20220618,3523,352,1,53,,4;1,72,,4
@@ -408,7 +408,7 @@ _bhq,Franklin Nyenetue
 20221030,1030,1237,1,82,,4z;1,87,,4a
 20221030,1281,3525,0,75,,5c;0,76,,1m;1,86,,43;1,90+7,,2r
 20221030,3519,3513,1,24,,3t;0,49,,5d;1,60,,l
-20221030,3523,1352,0,38,,3q;0,41,,47;0,57,c,5e;0,83,,1d
+20221030,3523,1352,0,38,,3q;0,41,,47;0,57,,5e;0,83,,1d
 20221106,352,940,0,5,,4;1,13,,q;0,23,,1h;1,33,,5;1,55,,21;1,67,,21;0,70,,2w;0,80,,54;0,84,,1h
 20221106,370,3519,0,27,,d;1,64,,5f;0,66,,4x
 20221106,1237,1099,0,1,,5g;0,20,,2j;1,26,,4y;0,47,,5g;0,83,,16;0,88,,2m

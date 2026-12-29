@@ -1,136 +1,136 @@
-_24v,Morientes
+_23v,Morientes
 12t,Michael Owen
 6op1,Dani Ruiz
 5sg,Diego Tristán
-_3f8,Farinós
+_3d9,Farinós
 htq,Riki
-_720,Irurzun
-_4i7,Rubén Suárez
-_3f2,Moisés
-_5mz,Fredi
+_6uh,Irurzun
+_4fa,Rubén Suárez
+_3d3,Moisés
+_5iu,Fredi
 mhe,Manolo Pérez
-_721,Enrique
+_6ui,Enrique
 mhn,Jonathan Sesma
 b7c,Pablo Contreras
-_6bz,Keko
-_722,Gavilán
+_66k,Keko
+_6uj,Gavilán
 lcp,Antonio Hidalgo
-_723,Juan Úbeda
-_za,Pinilla
-_2d5,Fernando
-_724,Zapater
+_6uk,Juan Úbeda
+_yw,Pinilla
+_2c0,Fernando
+_6ul,Zapater
 5zr,Fernando Torres
-_105,Salva
-_5km,Nano
-_5fe,Bravo
-_2qh,Darko Kovačević
+_zo,Salva
+_5gk,Nano
+_5bf,Bravo
+_2pb,Darko Kovačević
 c3x,Xabi Prieto
 5rm,Mikel Alonso
 65w,Jesús Muñoz
-_4e5,Martín Posse
-_6bg,Aranda
-_725,Javi Rodríguez
+_4ba,Martín Posse
+_661,Aranda
+o0e2,Javi Rodríguez
 5vc,Dani García
-_6ch,Salcedo
-_726,Vázquez
-_727,Sebastián Trigo
-_4e8,Robert
+_672,Salcedo
+_6um,Vázquez
+_6un,Sebastián Trigo
+_4bd,Robert
 1cmg,Txitxo
-_728,Solaun
+_6uo,Solaun
 30v,Pape Thiaw
 45y2,Roberto
 ctk,Iván Díaz
-_729,Ollés
-_72a,Crusat
-_6g9,Cristian Álvarez
+_6up,Ollés
+_6uq,Crusat
+_6ao,Cristian Álvarez
 62e,Mehdi Nafti
 1je1,Kali Garrido
 4oj,Alessandro Pierini
-_5ex,Morán
-_72b,Calvillo
-_72c,Gustavo García
-_5pk,Maciot
+_5ay,Morán
+_6ur,Calvillo
+_6us,Gustavo García
+_5l9,Maciot
 13rt,Mario Bermejo
-_6zh,Moreno
-64vq,Jorge Sánchez
-_72d,Alexandre
-_72e,Huegún
+_6s6,Moreno
+_6ut,Jorge Sánchez
+_6uu,Alexandre
+_6uv,Huegún
 ctj,Cătălin Munteanu
 5w4,Fran Yeste
-_5k7,Aldo Osorio
-_5fh,Pablo Sanz
-_24x,Pineda
+_5g5,Aldo Osorio
+_5bj,Pablo Sanz
+_23x,Pineda
 13po,Paco Esteban
-_6zm,Juan Rodríguez
+_6sb,Juan Rodríguez
 2y8k,Juanfri
-_72f,Caballero
+_6uw,Caballero
 1khy,Eloi Amagat
 suv,Manu del Moral
-_6bc,Muñoz
-_72g,Oriol
-_3km,Sousa
+_65x,Muñoz
+_6ux,Oriol
+_3il,Sousa
 mh0,Aritz Aduriz
-_6g0,Ricardo Oliveira
-_267,Cañas
-_5kh,Peragón
-_5pe,Txiki
+_6af,Ricardo Oliveira
+_257,Cañas
+_5gf,Peragón
+_5l3,Txiki
 5vx,Carlos Merino
-_72h,Cristo Marrero
+_6uy,Cristo Marrero
 5t3,Santiago Solari
-_72i,Arnal
+_6uz,Arnal
 1mir,Abraham
-_6ck,Monty
-_5pg,Nakor
-_2cx,Carlitos
+_676,Monty
+_5l5,Nakor
+_2bs,Carlitos
 1by8,Antoñito
-_6zd,Nano Rivas
+_6s2,Nano Rivas
 3avf,Charles
-_5n3,Orbaiz
-_72j,Paulino
-_3jj,Ezquerro
-_3jy,Jofre
-_3f4,Alexis Suárez
-_72k,Miki Albert
-_6zi,Guillermo Pereyra
-_52u,Geijo
+_5ix,Orbaiz
+_6v0,Paulino
+_3hj,Ezquerro
+_3hx,Jofre
+_3d5,Alexis Suárez
+_6v1,Miki Albert
+_6s7,Guillermo Pereyra
+_4z9,Geijo
 1don,Sergio Francisco
-_72l,Perona
+_6v2,Perona
 7py,García Calvo
 cb4,Júlio Baptista
 1iqr,Mario Carrizosa
 156b,Dimas Delgado
 5yv,Moha
-_5pl,Rodri
-_5f6,Edu
+_5la,Rodri
+_5b7,Edu
 5iiw,Israel
-_11x,Alejandro
+_11f,Alejandro
 cxtm,Antonio López
 69g,Pablo Ibáñez
-_3by,Bráulio
+_3a2,Bráulio
 1698,Xavi Jiménez
-_72m,Pablo Ruiz
-_72n,Santos
+_6v3,Pablo Ruiz
+_6v4,Santos
 clc,Xavi Moré
 rfw,Fernando Llorente
-_26d,Etxeberria
-_2df,Gică Craioveanu
+_25d,Etxeberria
+_2ca,Gică Craioveanu
 hsm,Daniel Komé
-_2e2,Mario Cotelo
-_3jw,Miguel
+_2cy,Mario Cotelo
+_3hv,Miguel
 65s,Iñaki Hurtado
 5vl,Asier del Horno
 c70,Andoni Iraola
 5z1,John Aloisi
 cb8,Jesús Navas
 60j,Juanito
-_4tw,Marcos Assunção
-_4if,Rivas
-_72o,Rubén Blaya
+_4qm,Marcos Assunção
+_4fh,Rivas
+_6v5,Rubén Blaya
 1fgr,Aarón Bueno
-_6bq,Valdo
+_66b,Valdo
 csg,Carlos Cuéllar
 49a,Ariza Makukula
-_2dj,Dani
+_2ce,Dani
 
 20041026,141,122,1,19,,0;1,48,,1;0,56,,2
 20041026,2528,132,1,22,,3;1,83,,3

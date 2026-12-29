@@ -1,10 +1,10 @@
-_4u8,Karapet Mikaelyan
+_4qy,Karapet Mikaelyan
 4,Youri Djorkaeff
 2ef,Zinédine Zidane
 _2s,Lilian Laslandes
-_42y,Armen Shahgeldyan
-_4ef,Ríkharður Daðason
-_f5,Eyjólfur Sverrisson
+_40h,Armen Shahgeldyan
+_4bk,Ríkharður Daðason
+_f1,Eyjólfur Sverrisson
 7ml,Brynjar Gunnarsson
 376,David Trezeguet
 

@@ -1,235 +1,235 @@
-_y6,Romário
-_y7,Luis García Postigo
-_y8,Guerrero
-_y9,Andrinúa
-_ya,Sala
-_yb,Alfonso
-_yc,Butragueño
+_xt,Romário
+_xu,Luis García Postigo
+_xv,Guerrero
+_xw,Andrinúa
+_xx,Sala
+_xy,Alfonso
+_xz,Butragueño
 13pg,Míchel
-_yd,Predrag Spasić
+_y0,Predrag Spasić
 64n,Juanele
-_ye,Monchu
+_y1,Monchu
 133,Davor Suker
 2ld,Gustavo Poyet
-_yf,Predrag Mijatović
-_yg,Fernando Gómez
-_yh,Michel Pineda Ozaeta
+_y2,Predrag Mijatović
+_y3,Fernando Gómez
+_y4,Michel Pineda Ozaeta
 16fm,Felipe
 c3c,Alberto
-_yi,Cuaresma
-_yj,Bango
+_y5,Cuaresma
+_y6,Bango
 _d,Jacek Ziober
-_yk,Luboslav Penev
-_yl,Pirri Mori
-_ym,Alkiza
-_yn,Aragón
-_yo,Meho Kodro
-_yp,Higuera
-_yq,Carreras
-_yr,Berges
+_y7,Luboslav Penev
+_y8,Pirri Mori
+_y9,Alkiza
+_ya,Aragón
+_yb,Meho Kodro
+_yc,Higuera
+_yd,Carreras
+_ye,Berges
 4vda,Diego Latorre
-_ys,Antonio Calderón
-_yt,Chano
+mf1,Antonio Calderón
+_yf,Chano
 nabz,Hugo Sánchez
-_yu,Pablo
-_yv,Pier
-_yw,Nando
-_yx,Manjarín
-_yy,Ziganda
-_yz,Aguilá
-_z0,Garitano
-_z1,Vizcaíno
-_z2,Kiko
-_z3,Vladimir Gudelj
-_z4,Losada
-_z5,Claudio
-_z6,Fran
-_z7,Carlos Xavier
-_z8,Rubén Baraja
-_z9,Menéndez
+_yg,Pablo
+_yh,Pier
+_yi,Nando
+_yj,Manjarín
+_yk,Ziganda
+_yl,Aguilá
+_ym,Garitano
+_yn,Vizcaíno
+_yo,Kiko
+_yp,Vladimir Gudelj
+_yq,Losada
+_yr,Claudio
+_ys,Fran
+_yt,Carlos Xavier
+_yu,Rubén Baraja
+_yv,Menéndez
 6s7r,Juan Esnáider
-_za,Pinilla
-_zb,Janko Janković
-_zc,Begiristáin
-_zd,Quique Estebaranz
-_ze,Oceano
-_zf,Abelardo
-_zg,Manolo
-_zh,Raúl Dos Santos
-_zi,Cordero
-_zj,Oleg Salenko
-_zk,Poyatos
-_zl,Nikola Milinković
+_yw,Pinilla
+_yx,Janko Janković
+_yy,Begiristáin
+_yz,Quique Estebaranz
+_z0,Oceano
+_z1,Abelardo
+_z2,Manolo
+_z3,Raúl Dos Santos
+_z4,Cordero
+_z5,Oleg Salenko
+_z6,Poyatos
+_z7,Nikola Milinković
 23rk,Carlos García
-_zm,Urrutia
-_zn,Merino
+_z8,Urrutia
+_z9,Merino
 64i,Hristo Stoichkov
-_zo,Onésimo
-_zp,Paco Fernández
-_zq,Mandiá
-_zr,Gracia
-_zs,Adepoju Mutiu
-_zt,Juan Antonio Pizzi
-_zu,Dmitri Radchenko
+_za,Onésimo
+dha4,Paco Fernández
+_zb,Mandiá
+_zc,Gracia
+_zd,Adepoju Mutiu
+_ze,Juan Antonio Pizzi
+_zf,Dmitri Radchenko
 qsg,Moacir
-_zv,Diego Simeone
-_zw,Orejuela
-_zx,Arroyo
-_zy,Eloy
+_zg,Diego Simeone
+_zh,Orejuela
+_zi,Arroyo
+_zj,Eloy
 1p09,Slavisa Jokanovic
-_zz,Herrero
-_100,Quevedo
-_101,Luis Pérez
-_102,Bustingorri
-_103,Martín Domínguez
-_104,Bebeto
-_105,Salva
-_106,Quique Setién
-_107,Eraña
+_zk,Herrero
+_zl,Quevedo
+fhep,Luis Pérez
+_zm,Bustingorri
+njlm,Martín Dominguez
+_zn,Bebeto
+_zo,Salva
+_zp,Quique Setién
+_zq,Eraña
 5y8,Tomás Hervás
-_108,Virgilio Hernández
-_109,Iván Zamorano
-_10a,Bakero
-_10b,Moya
-_10c,Patxi Ferreira
-_10d,Patxi Salinas
-_10e,Solana
-_10f,Muñiz
+_zr,Virgilio Hernández
+_zs,Iván Zamorano
+_zt,Bakero
+_zu,Moya
+_zv,Patxi Ferreira
+_zw,Patxi Salinas
+_zx,Solana
+_zy,Muñiz
 2fw,Mario Stanic
-_10g,Geli
-_10h,Roman Kosecki
-_10i,Pedro
-_10j,Caminero
-_10k,Donato
+_zz,Geli
+_100,Roman Kosecki
+_101,Pedro
+_102,Caminero
+_103,Donato
 joq,Carlos
-_10l,Pardeza
-_10m,Oscar Dertycia
-_10n,Conte
-_10o,Pikabea
-_10p,Escaich
-_10q,Marcos
-_10r,Hierro
-_10s,Iturrino
-_10t,Carvajal
-_10u,Txema
-_10v,Rubio
+_104,Pardeza
+_105,Oscar Dertycia
+_106,Conte
+_107,Pikabea
+_108,Escaich
+_109,Marcos
+_10a,Hierro
+_10b,Iturrino
+_10c,Carvajal
+_10d,Txema
+_10e,Rubio
 3noc,Sören Andersen
-_10w,Gil
-_10x,Ernesto Valverde
-_10y,Sánchez Jara
-_10z,Percy Olivares
-_110,José Zalazar
-_111,Escurza
-_112,Ramis
-_113,Jaime Quesada
-_114,Dejan Marković
-_115,Amavisca
-_116,Toni Muñoz
-_117,José Gay
-_118,Miroslav Đukić
-_119,Antonio Rivas
-_11a,Stjepan Andrijašević
-_11b,Guillermo Amor
-_11c,Ronald Koeman
-_11d,Robert Prosinečki
-_11e,Óscar
-_11f,Villanova
-_11g,Miner
-_11h,Alejo
-_11i,Luque
-_11j,Antonio
-_11k,Coco
-_11l,Rodríguez
-_11m,Alfredo Santaelena
-_11n,Romero
-_11o,Pares
-_11p,Michael Laudrup
-_11q,Jan Urban
-_11r,Luis Delgado
+_10f,Gil
+_10g,Ernesto Valverde
+_10h,Sánchez Jara
+_10i,Percy Olivares
+_10j,José Zalazar
+_10k,Escurza
+_10l,Ramis
+_10m,Jaime Quesada
+_10n,Dejan Marković
+_10o,Amavisca
+_10p,Toni Muñoz
+_10q,José Gay
+_10r,Miroslav Đukić
+_10s,Antonio Rivas
+_10t,Stjepan Andrijašević
+_10u,Guillermo Amor
+_10v,Ronald Koeman
+_10w,Robert Prosinečki
+_10x,Óscar
+_10y,Villanova
+_10z,Miner
+_110,Alejo
+_111,Luque
+_112,Antonio
+_113,Coco
+_114,Rodríguez
+_115,Alfredo Santaelena
+_116,Romero
+_117,Pares
+_118,Michael Laudrup
+_119,Jan Urban
+i4dm,Luis Delgado
 q8n,Nilson
 7q2,Santi Denia
-_11s,Solozábal
-_11t,Ivan Iglesias
-_11u,Belsué
-_11v,Juan Andrades
-_11w,Maqueda
-_11x,Alejandro
-_11y,Gálvez
-_11z,Mauro Silva
+_11a,Solozábal
+_11b,Ivan Iglesias
+_11c,Belsué
+_11d,Juan Andrades
+_11e,Maqueda
+_11f,Alejandro
+_11g,Gálvez
+_11h,Mauro Silva
 65s,Iñaki Hurtado
-_120,Josip Višnjić
-_121,Ezequiel Castillo
-_122,Juanma
-_123,Grzegorz Lewandowski
-_124,Dmitri Popov
-_125,Daniel Šarić
-_126,Gonzalo Arguiñano
-_127,Julio Salinas
-_128,Pizo Gómez
-_129,Uria
-_12a,Pedro Alberto
-_12b,José Del Solar
-_12c,Morales
-_12d,Oliete
+_11i,Josip Višnjić
+_11j,Ezequiel Castillo
+_11k,Juanma
+_11l,Grzegorz Lewandowski
+7fwt,Dmitri Popov
+_11m,Daniel Šarić
+_11n,Gonzalo Arguiñano
+_11o,Julio Salinas
+_11p,Pizo Gómez
+_11q,Uria
+_11r,Pedro Alberto
+_11s,José Del Solar
+_11t,Morales
+_11u,Oliete
 k2,Thomas Christiansen
-_12e,José Mari
+_11v,José Mari
 5tg,Fernando Cáceres
-_12f,Chili
-_12g,Mendieta
-_12h,Gustavo Matosas
-_12i,Ribera
+_11w,Chili
+_11x,Mendieta
+_11y,Gustavo Matosas
+_11z,Ribera
 j5w,Moisés
-_12j,José Ignacio
-_12k,Tevenet
+_120,José Ignacio
+_121,Tevenet
 5rc,Aitor López Rekarte
-_12l,Quique Sánchez Flores
-_12m,Andrey Zygmantovich
-_12n,Luis Enrique
-_12o,Gelucho
-_12p,Camarasa
-_12q,Aitor Larrazábal
-_12r,Marcel Sabou
+_122,Quique Sánchez Flores
+_123,Andrey Zygmantovich
+_124,Luis Enrique
+_125,Gelucho
+_126,Camarasa
+_127,Aitor Larrazábal
+_128,Marcel Sabou
 5rj,Igor Gabilondo
-_12s,Albístegui
-_12t,Julio Llorente
-_12u,Otero
-_12v,Iván Rocha
-_12w,Nayim
-_12x,Sanjuán
-mgu,Diego Torres
-_12y,Armando
-_12z,Martín Vázquez
-_130,Sanchís
-_131,Peter Dubovský
-_132,Álvaro Cervera
-_133,Pedro Riesco
-_134,Soler Bayona
-_135,Xavier Aguado
-_136,Luis Sierra
-_137,Castaño
-_138,Juanito
-_139,Milorad Ratković
-_13a,Aguilera
-_13b,Urbano
-_13c,Sietes
+_129,Albístegui
+_12a,Julio Llorente
+_12b,Otero
+_12c,Iván Rocha
+_12d,Nayim
+_12e,Sanjuán
+hzp9,Diego Rodríguez
+_12f,Armando
+_12g,Martín Vázquez
+_12h,Sanchís
+_12i,Peter Dubovský
+_12j,Álvaro Cervera
+_12k,Pedro Riesco
+_12l,Soler Bayona
+_12m,Xavier Aguado
+_12n,Luis Sierra
+_12o,Castaño
+_12p,Juanito
+_12q,Milorad Ratković
+_12r,Aguilera
+_12s,Urbano
+_12t,Sietes
 g7em,Miguel Fuentes
-_13d,Imanol Alguacil
-_13e,Urzáiz
-_13f,Prieto
-_13g,Palacios
+_12u,Imanol Alguacil
+_12v,Urzáiz
+_12w,Prieto
+_12x,Palacios
 4zzy,Darío Franco
-_13h,Joseba
-_13i,Uribarrena
-_13j,Momparlet
-_13k,Pablo Alfaro
-_13l,Villabona
-_13m,Arozarena
-_13n,Pascual
-722q,Carlos Perez
+_12y,Joseba
+_12z,Uribarrena
+_130,Momparlet
+_131,Pablo Alfaro
+_132,Villabona
+_133,Arozarena
+_134,Pascual
+722q,Carlos Pérez
 4hf,Fernando Redondo
-_13o,César Gómez
-_13p,Txomin Larrainzar
-_13q,Herrera
+_135,César Gómez
+_136,Txomin Larrainzar
+_137,Herrera
 
 19930905,123,130,0,15,,0;0,65,,0;0,88,,0
 19930905,124,422,0,33,,1

@@ -1,4 +1,4 @@
-_7k3,Cephas Chimedza
+_7ap,Cephas Chimedza
 a1r,Igor de Camargo
 a1t,Vincent Euvrard
 e7k,Aloys Nong
@@ -7,18 +7,18 @@ kod,Julien Gorius
 v7g,Bertin Tomou
 iik,Moubarak Boussoufa
 d2r,Marcin Wasilewski
-_89w,Sulejman Smajić
+tpn,Sulejman Smajic
 eyj,Stijn Meert
 p97,Mahamadou Dissa
 a2f,Daniel Cruz
 ary,Dominic Foley
-_89n,Zlatan Ljubijankić
+qq7,Zlatan Ljubijankic
 h0z,Stijn De Smet
 emg,Milos Maric
 tmc,Vadis Odjidja-Ofoe
 mmc,Cyril Théréau
 tbk,Joseph Akpala
-_4yt,Bart Goor
+_4vc,Bart Goor
 bit,Milan Jovanovic
 1ffo,Matías Suárez
 e7m,Anthony Portier
@@ -29,20 +29,20 @@ c9c,Dániel Tőzsér
 5al,Karel Adriaan Roby Korneel Dhaene
 18dm,Teddy Chevalier
 7fv,Karel Geraerts
-_8i5,Daniel Chávez
+_83a,Daniel Chávez
 uj0,Randall Azofeifa
 3c3,Jelle Van Damme
 hgj,Franck Berrier
 7ek,Oleg Iachtchouk
-_8i6,Moussa Koita
+_83b,Moussa Koita
 a2v,Jonas Ivens
-_63e,Ibrahima Sidibé
+260,Ibrahima Sidibé
 5f9,Marcel Mbayo
 dvz,Samir El Gaaouiri
 wyi,Mehdi Carcela-González
 yfk,Dieumerci Mbokani
 vu5,Habib Habibou
-_4m9,Adnan Čustović
+_4j7,Adnan Čustović
 a47,Stef Wils
 ppe,Mario Carevic
 3nq,Christophe Lepoint
@@ -50,10 +50,10 @@ o3x,Jonathan Wilmet
 22c5,Romelu Lukaku
 fpb,Sanharib Malki
 ya0,Abdul-Yakuni Iddi
-_7ki,Ebrahima Ibou
+_7b3,Ebrahima Ibou
 h9l,Fabien Camus
 a9p,Rachid Farssi
-t7l,Ernest Nfor
+t7l,Ernest Webnje Nfor
 lgw,Leon Benko
 onk,Guillaume Gillet
 16k,Wesley Sonck
@@ -67,21 +67,21 @@ wzg,Jelle Vossen
 q4s,Roland Juhász
 12qh,Christian Benteke
 wrg,Ivan Perišić
-_8i7,Bavon Tshibuabua
-_75w,Dawid Janczyk
+_83c,Bavon Tshibuabua
+_6y6,Dawid Janczyk
 gs5,Grégory Christ
 z2n,Geoffrey Mujangi Bia
 7es,Sherjill MacDonald
-_8i8,Felipe
+_83d,Felipe
 i37,Ondrej Mazuch
 oio,Oleksandr Yakovenko
 1jzr,Ronald Vargas
 mjo,Dorge Kouemaha
 ive,Elyaniv Barda
-_7k1,Alexandre
-_8a3,Cris Makiese
+_7an,Alexandre
+_7wb,Cris Makiese
 7wk,Bernt Evens
-_74y,Adnan Mravac
+_6xa,Adnan Mravac
 eaa,Giuseppe Rossini
 zpq,Boubacar Dialiba
 x65,Torben Joneleit
@@ -93,7 +93,7 @@ qcu,Hassan El Mouataz
 k7m,David Vandenbroeck
 9yk,Alessandro Cordaro
 alr,Jimmy Hempte
-_77q,Dieter Dekelver
+_6zw,Dieter Dekelver
 1z44,Mats Rits
 b03,Antolín Alcaraz
 wpl,Tom De Sutter
@@ -102,73 +102,73 @@ a3u,Bram Vandenbussche
 7ga,Kevin Roelandts
 1lc4,Bojan Bozovic
 ut4,Joachim Mununga
-_8a5,Romeo Van Dessel
-_8i9,Gohi Bi Cyriac
-_78v,Majid Oulmers
+_7wd,Romeo Van Dessel
+_83e,Gohi Bi Cyriac
+_70z,Majid Oulmers
 1270,Roberto Rosales
 vpo,Steven De Petter
 lb6,Damir Mirvic
 1e49,Stefan Nikolic
 a35,Mohamed Messoudi
 kcn,Ludwin Van Nieuwenhuyze
-_8ia,Hervé Onana
-_6u2,Tosin Dosunmu
+_83f,Hervé Onana
+_6n4,Tosin Dosunmu
 1bqh,Joeri Dequevy
 r1j,Axel Witsel
 fdl,Jurgen Sierens
-_7js,Mohamed Dahmane
+_7ae,Mohamed Dahmane
 ghn,Jugoslav Lazic
 a9g,Peter Delorge
-_7kc,Vuza Nyoni
+_7ay,Vuza Nyoni
 rt9,Nebojsa Pavlovic
 hwl,Steffen Ernemann
 abc,Bernd Thijs
 qzz,Elimane Coulibaly
 1xq8,Yassine El Ghanassy
 c83,Jonathan Legear
-_78b,Nicolás Frutos
+_70g,Nicolás Frutos
 tn2,Ryan Donk
 52v9,Tiago Silva
 wy7,Brecht Capon
-_7yx,Marc Wagemakers
+_7n7,Marc Wagemakers
 1cdo,Nils Schouterden
 e9v,Issame Charaï
 7fq,Hans Cornelis
 wm3,Nabil Dirar
-_8ib,Cédric Ciza
-_89s,João Carlos
+_83g,Cédric Ciza
+_7w1,João Carlos
 qux,Ibrahima Gueyé
-_8ic,Moussa Traoré
+_83h,Moussa Traoré
 uye,Dejan Kelhar
 9yo,Davy De Beule
 12on,Nikita Rukavytsya
-_8aa,Yoav Ziv
+xxz,Yoav Ziv
 1l14,Kanu
 1zoo,Reynaldo
 a97,Koen Daerden
 wjx,Yoni Buyens
-_66d,Joris Van Hout
+_617,Joris Van Hout
 q4q,Steven Defour
-_78r,Mahamadou Kéré
+_70v,Mahamadou Kéré
 aqd,Tony Sergeant
 mso,Gunther Vanaudenaerde
-_7ju,Olivier Doll
+_7ag,Olivier Doll
 1whf,Kevin De Bruyne
 wz3,Sven Kums
-_7yn,Ederson
+_7mx,Ederson
 1hxt,Emil Lyng
 h8i,Laurent Ciman
 dqk,Sébastien Pocognoli
-_77x,Orlando
+_702,Orlando
 1qel,Jarno Molenberghs
-_8id,Glenn Van Asten
-_5ac,Tom Soetaers
-_4uf,Tomo Šokota
+_83i,Glenn Van Asten
+_56j,Tom Soetaers
+_4r5,Tomo Šokota
 qts,Maxime Biset
-_8ie,Samuel Yeboah
+_83j,Samuel Yeboah
 2z9a,Liliu
 608,Ivan Leko
-_6vq,Luigi Pieroni
+_6op,Luigi Pieroni
 fns,Steve Colpaert
 mai,Tomislav Mikulic
 1fna,Cheikhou Kouyaté

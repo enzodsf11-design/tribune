@@ -1,91 +1,91 @@
 _10,George Weah
 _1q,Daniel Bravo
-_rg,Stefan Pettersson
+_r4,Stefan Pettersson
 2mm,Ryan Giggs
 2vy,Andrey Kanchelskis
-_281,Stefan Rehn
-_jn,Lee Sharpe
-_13x,Kubilay Türkyilmaz
-_11c,Ronald Koeman
-_11b,Guillermo Amor
+_271,Stefan Rehn
+_jj,Lee Sharpe
+_13e,Kubilay Türkyilmaz
+_10v,Ronald Koeman
+_10u,Guillermo Amor
 2pr,Ronald de Boer
-_ox,Jari Litmanen
-_154,Nikolay Pisarev
+_om,Jari Litmanen
+_14i,Nikolay Pisarev
 jbo,Andrey Tikhonov
-_141,Viktor Leonenko
-_14u,Serhiy Rebrov
-_w7,Giovanni Stroppa
-_v5,Marco Simone
+_13i,Viktor Leonenko
+_14a,Serhiy Rebrov
+_vu,Giovanni Stroppa
+_ut,Marco Simone
 61,Mehmet Scholl
-_1ay,Claudio Caniggia
-_20j,Tavares
-_282,Paulo Madeira
-_283,Toni Savevski
-_222,Patrick Kluivert
-_284,Rashid Rakhimov
+_1a4,Claudio Caniggia
+_1zl,Tavares
+_272,Paulo Madeira
+_273,Toni Savevski
+_214,Patrick Kluivert
+_274,Rashid Rakhimov
 _2j,Paul Le Guen
 _3q,Valdo
 64i,Hristo Stoichkov
-_285,Magnus Erlingmark
-_286,Jesper Blomqvist
+_275,Magnus Erlingmark
+_276,Jesper Blomqvist
 _12,Aljoša Asanović
-_j0,Mark Hughes
-_y6,Romário
-_10a,Bakero
-_1zk,João Vieira Pinto
-_287,Damian Militaru
+_iw,Mark Hughes
+_xt,Romário
+_zt,Bakero
+_1yl,João Vieira Pinto
+_277,Damian Militaru
 _28,Vincent Guérin
 5c,Markus Babbel
-_288,Nenad Pralija
-_289,Darko Butorović
-_28a,Josip Weber
+_278,Nenad Pralija
+_279,Darko Butorović
+_27a,Josip Weber
 2fk,Albert Ferrer
 4l0,Christian Panucci
-_ct,Christian Nerlinger
-_28b,Dmitriy Alenichev
+_co,Christian Nerlinger
+_27b,Dmitriy Alenichev
 5s,Samuel Kuffour
-_1l3,Tomica Kocijan
-_14b,Nica Panduru
-_209,Hélder
-_27j,Franco Baresi
+_1k8,Tomica Kocijan
+_13s,Nica Panduru
+_1zc,Hélder
+_26k,Franco Baresi
 33jk,Isaias
-_11a,Stjepan Andrijašević
+_10t,Stjepan Andrijašević
 2lf,Hakan Şükür
-_13y,Arif Erdem
-_1ku,Heimo Pfeifenberger
-_13r,Michalis Vlachos
-_1kj,Ralph Hasenhüttl
-_28c,Mukhsin Mukhamadiev
-_28d,Pontus Kåmark
-_14d,John Bosman
-_28e,Anton Doboș
+_13f,Arif Erdem
+_1jz,Heimo Pfeifenberger
+_138,Michalis Vlachos
+_1jo,Ralph Hasenhüttl
+_27c,Mukhsin Mukhamadiev
+_27d,Pontus Kåmark
+_13u,John Bosman
+_27e,Anton Doboș
 28xt,David Ginola
 _23,Raí
-_14j,Sergey Rodionov
+8mi1,Sergey Rodionov
 34o,Simon Davies
 2f7,David Beckham
 2mc,Roy Keane
-_1q4,Bülent Korkmaz
-_p5,Tarik Oulida
-_28f,Graeme Rutjes
-_20i,Edílson
-_u3,Daniele Massaro
+_1p7,Bülent Korkmaz
+_ou,Tarik Oulida
+_27f,Graeme Rutjes
+_1zk,Edílson
+_tr,Daniele Massaro
 2pu,Andriy Shevchenko
 _2,Jean-Pierre Papin
-_28g,Adrian Ilie
-_28h,Marius Lăcătuş
+_27g,Adrian Ilie
+_27h,Marius Lăcătuş
 61n,Constantin Gâlcă
-_28i,Igor Korneev
+b8xf,Igor Korneev
 2f1,Nwankwo Kanu
-_rz,Frank de Boer
+_rn,Frank de Boer
 6b,Alexander Zickler
-_1v0,Mats Lilienberg
-_28j,Mikael Martinsson
-_u1,Zvonimir Boban
-_15o,Dejan Savićević
-_fb,Marcel Witeczek
-_p6,Finidi George
-_oj,Marc Overmars
+_1u3,Mats Lilienberg
+_27i,Mikael Martinsson
+_tp,Zvonimir Boban
+_152,Dejan Savićević
+_f7,Marcel Witeczek
+_ov,Finidi George
+_o8,Marc Overmars
 
 19940914,2,217,0,41,,0;0,83,,1
 19940914,99,375,1,27,,2;0,33,,3;0,48,,4;1,50,,5;0,65,,3;0,70,,6

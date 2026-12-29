@@ -2,14 +2,14 @@
 16zh,Emmanuel Mayuka
 3q1,Goran Obradovic
 14jw,Christian Schneuwly
-_4kb,Mauro Lustrinelli
+304,Mauro Lustrinelli
 3ank,Christopher Routis
 4mut,Tomislav Puljic
-_7x2,Alain Wiss
+18vp,Alain Wiss
 1a1t,Adrian Winter
 1ght,Steven Zuber
 1exy,Innocent Emeghara
-_7x8,Dusan Đurić
+_7lp,Dusan Đurić
 1eyy,Admir Mehmedi
 pq1,Goran Karanovic
 jmr,Patrik Baumann
@@ -25,7 +25,7 @@ ziv,Frank Feltscher
 3pb,Jérôme Schneider
 xm1,Matias Vitkieviez
 hit,Vilmos Vanczák
-_8qc,Adailton
+_8be,Adailton
 1uyw,Xherdan Shaqiri
 36q2,Adilson Goiano
 2jrw,Ishmael Yartey
@@ -33,46 +33,46 @@ _8qc,Adailton
 put,Marcos de Azevedo
 3r9,Silvan Aegerter
 hlq,Alexandre Alphonse
-_9cq,Raphael Koch
-_8yr,Stjepan Kukuruzović
+1ejy,Raphael Koch
+1gz3,Stjepan Kukuruzovic
 1cwo,Adrian Nikci
-_9cr,Jahmir Hyka
+vq1,Jahmir Hyka
 18w2,David Abraham
 453,Mathieu Beda
 1ble,Amine Chermiti
 7wv,Alexander Farnerud
 vsn,Moreno Costanzo
 4d2,Matt Moussilou
-_9cs,Andreas Wittwer
-_7x5,Vallori
+1yw7,Andreas Wittwer
+_7ln,Vallori
 ets,Eudis
 1ez1,Stéphane Nater
 2kaz,Max Veloso
 14p4,Sébastien Wüthrich
-r2x,Nélson Santos
+3rg,Nelson Ferreira
 vhp,Xavier Hochstrasser
 3rj,Marco Streller
 1pr3,Darío Lezcano
 30q,Pascal Feindouno
 gk6,Florian Stahel
 p1b,Bastien Geiger
-_5qp,Nicolas Marazzi
-_6zp,Arizmendi
+_5me,Nicolas Marazzi
+_6sf,Arizmendi
 14kz,Fabian Frei
 3td,Alain Nef
 1vc4,François Affolter
 2dzz,Granit Xhaka
 2d5i,Nico Siegrist
 p4u,Raphaël Nuzzolo
-_7x1,Mario Mutsch
+vji,Mario Mutsch
 52x,Kalu Uche
 2caw,Haris Seferovic
 1lbk,Nassim Ben Khalifa
 27r,Christoph Spycher
 xpg,Geoffrey Tréand
 ta,Hakan Yakin
-_4k7,Milaim Rama
-_62u,Michel Renggli
+_4h7,Milaim Rama
+_5xt,Michel Renggli
 19js,Aleksandar Dragovic
 cfq,Paíto
 m5d,Dusan Veskovac
@@ -82,20 +82,20 @@ pqc,Enrico Schirinzi
 13ma,Michael Lang
 2mx9,François Moubandje
 1uyo,Ricardo Rodríguez
-_7wx,Cristian Ianu
+_7lh,Cristian Ianu
 1gh0,Nzuzi Toko
-_78f,Dragan Mrđa
-1chy,J. Lecjaks
+_70k,Dragan Mrđa
+1chy,Jan Lecjaks
 2qsv,Issaga Diallo
 1e4o,Dennis Hediger
 473,Nicolas Marin
-_6hz,Xavier Margairaz
+_6cc,Xavier Margairaz
 2b61,Oliver Buff
 jox,Guilherme Afonso
 1bfc,Karim Yoda
 3tj,Daniel Gygax
 24wy,Sally Sarr
-_8zg,Júnior Negrão
+_8iw,Júnior Negrão
 3r0,Marco Wölfli
 f6f,Daniel Pavlovic
 2xxp,Abdou Dampha
@@ -106,36 +106,36 @@ yuy,Valentin Stocker
 4kmw,Pedro Henrique
 c9i,Daniël de Ridder
 11en,Moshe Ohayon
-_9ct,Danilo
+_8v0,Danilo
 28f,Philipp Degen
 rfb,Julian Esteban
-_9cu,Danick Yerly
+_8v1,Danick Yerly
 7re,Arnaud Bühler
-_6i9,Stipe Matić
+_6cm,Stipe Matić
 wkd,Yann Sommer
 3py,Tibert Pont
 5tv,Peter Luccin
 3wca,Kwang-ryong Pak
-uut,Yacine Chikhaoui
+uut,Yassine Chikhaoui
 1nyk,Geoffroy Serey Dié
 bob,Michael Silberbauer
 2dz0,Janick Kamber
 1lv8,Izet Hajrovic
-_9cv,Daniel Soares
+_8v2,Daniel Soares
 qmw,Scott Sutter
 1td4,Asmir Kajevic
 cwm,Markus Steinhöfer
-_9cw,Aislan
+_8v3,Aislan
 2ecc,Ju-ho Park
 1e04,Thierry Moutinho
 35uy,Alexander González
 fho,Didier Crettenand
-_3kl,Paiva
+_3ik,Paiva
 35gj,Michael Frey
 3jpl,Berat Djimsiti
-_9cx,David Zibung
+3si,David Zibung
 1eh6,Burim Kukeli
-_9cy,Ardit Zenuni
+_8v4,Ardit Zenuni
 
 20110716,339,338,1,50,,0;0,56,,1
 20110716,355,341,0,74,,2

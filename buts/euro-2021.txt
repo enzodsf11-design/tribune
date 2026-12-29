@@ -1,46 +1,70 @@
 unk,Mats Hummels
 3nxm,Raphaël Guerreiro
 6bq,Cristiano Ronaldo
-_bhk,Aleksei Miranchuk
+53on,Rafa Silva
+5h3u,Aleksey Miranchuk
+1137,Artem Dzyuba
 5ojk,Manuel Locatelli
+3t83,Domenico Berardi
+5hhi,Nicolò Barella
 29f5,Ciro Immobile
+1jw9,Rafael Tolói
 12mh,Aaron Ramsey
+udx,Gareth Bale
 4lmy,Connor Roberts
 3lii,Memphis Depay
 6w3c,Denzel Dumfries
+6zkd,Donyell Malen
 3dmr,Yussuf Poulsen
+3lh3,Pierre-Emile Højbjerg
 26vm,Thorgan Hazard
 1whf,Kevin De Bruyne
+12qi,Eden Hazard
 1h93,Andriy Yarmolenko
+19ru,Oleksandr Karavaev
 4r9i,Roman Yaremchuk
 2s04,Ezgjan Alioski
 2dpi,Emil Forsberg
 56sm,Patrik Schick
 wrg,Ivan Perišić
+zxw,Andrej Kramaric
+7b2u,Diogo Jota
 5j2s,Rúben Dias
 6mqg,Kai Havertz
 5ur0,Robin Gosens
-7b2u,Diogo Jota
+3g9s,Joshua Kimmich
 2qxr,Álvaro Morata
+3sxn,Gerard Moreno
 til,Robert Lewandowski
+674f,Kamil Jozwiak
 2bul,Attila Fiola
+74se,Roland Sallai
 2p1x,Antoine Griezmann
 74b7,Matteo Pessina
+274u,Marco Verratti
 2caw,Haris Seferovic
+1ght,Steven Zuber
 1uyw,Xherdan Shaqiri
 4n4r,İrfan Can Kahveci
+2pji,Hakan Çalhanoğlu
 111r,Lukas Hradecky
 22c5,Romelu Lukaku
 126z,Georginio Wijnaldum
 ble5,Mikkel Damsgaard
-1137,Artem Dzyuba
 47ys,Andreas Christensen
 7x8q,Joakim Mæhle
 6y7q,Christoph Baumgartner
+19jc,David Alaba
 2vq1,Raheem Sterling
+4czo,Jack Grealish
 6a8g,Nikola Vlašić
 2lch,Callum McGregor
 llk,Luka Modrić
+13pr,Mateo Kovacic
+7hca,Alexander Isak
+9957,Dejan Kulusevski
+3vrk,Piotr Zieliński
+54zj,Przemyslaw Frankowski
 2hyu,Viktor Claesson
 u6a,Ádám Szalai
 9qz3,András Schäfer
@@ -48,71 +72,87 @@ u6a,Ádám Szalai
 1lu8,Martin Dúbravka
 3s89,Aymeric Laporte
 1l9y,Pablo Sarabia
+1htj,Jordi Alba
 8j8o,Ferran Torres
 1ltr,Juraj Kucka
 elm,Karim Benzema
-7b6s,Federico Chiesa
-7x5r,Sasa Kalajdzic
-62ik,Kasper Dolberg
-21v8,Martin Braithwaite
-4mvq,Tomas Holes
 2m95,Paul Pogba
+7b6s,Federico Chiesa
+2jkx,Leonardo Spinazzola
+2t4z,Francesco Acerbi
+7x5r,Sasa Kalajdzic
+35st,Louis Schaub
+62ik,Kasper Dolberg
+6usz,Mathias Jensen
+21v8,Martin Braithwaite
+4cyc,Andreas Cornelius
+25x6,Thomas Meunier
+4mvq,Tomas Holes
+36pd,Tomas Kalas
+7c2d,Kylian Mbappé
+3xg9,Kevin Mbabu
 1bd0,Mario Gavranovic
+2dzz,Granit Xhaka
 ennk,Pedri
 18d8,César Azpilicueta
+8kgw,Pau Torres
 2jxq,Mislav Orsic
 4ewi,Mario Pasalić
+6adl,Dani Olmo
 7j7a,Mikel Oyarzabal
 4dal,Oleksandr Zinchenko
 7d2p,Artem Dovbyk
+3xfc,Luke Shaw
 2txe,Harry Kane
 764e,Denis Zakaria
-5hhi,Nicolò Barella
+36e4,Remo Freuler
 2vd8,Lorenzo Insigne
 1yvd,Thomas Delaney
+1hqm,Jens Stryger Larsen
+3dns,Vladimír Coufal
 3t9v,Harry Maguire
 1bkj,Jordan Henderson
+7fcj,Mason Mount
 11p7,Simon Kjær
-3xfc,Luke Shaw
 uun,Leonardo Bonucci
 
 20210615,2827,2817,1,20,c,0
-20210615,2882,2854,1,84,,1;1,87,p,2;1,90,,2
-20210616,2820,2821,0,45,,3
-20210616,2823,2835,0,26,,4;0,52,,4;0,89,,5
-20210616,2856,2896,1,42,,6;1,90,,7
-20210617,2842,2818,0,11,p,8;0,67,,9
-20210617,2853,2836,0,2,,a;1,55,,b;1,70,,c
-20210617,2866,2901,0,29,,d;0,34,,e;1,57,,f
-20210618,2819,2848,0,77,p,g
-20210618,2857,2847,1,37,p,h;0,47,,i
-20210619,2827,2854,1,15,,2;0,35,c,j;0,39,c,1;0,51,,k;0,60,,l;1,67,,m
-20210619,2829,2849,0,25,,n;1,54,,o
-20210619,2882,2817,0,45,,p;1,66,,q
-20210620,2823,2896,0,39,,r
-20210620,2835,2856,0,6,,s;0,26,,t;1,62,,u;0,68,,t
-20210621,2821,2836,1,74,c,v;1,81,,w
-20210621,2842,2901,0,24,,8;0,50,,x;0,58,,x
-20210621,2853,2820,0,38,,y;0,59,,a;1,70,p,z;0,79,,10;0,82,,11
-20210621,2866,2818,1,21,,12
-20210622,2852,2847,0,12,,13
-20210622,2855,2857,1,17,,14;0,42,,15;1,62,,16;1,77,,i
-20210623,2819,2849,0,2,,g;0,59,,g;1,61,,o;1,84,,o;0,90,,17
-20210623,2827,2882,1,11,,18;0,66,,k;1,68,,19;0,84,,1a
-20210623,2829,2848,0,30,c,1b;0,45,,1c;0,56,,1d;0,67,,1e;0,71,c,1f
-20210623,2854,2817,0,31,p,2;1,45,p,1g;1,47,,1g;0,60,p,2
-20210626,2823,2818,0,95,,1h;0,105,,r;1,114,,1i
-20210626,2896,2853,1,27,,1j;1,48,,1j;1,88,,11;1,90,,1k
-20210627,2836,2854,0,42,,b
-20210627,2842,2847,1,68,,1l;1,80,,h
-20210628,2817,2835,1,15,,s;0,57,,1g;0,59,,1g;0,75,,1m;1,81,,s;1,90,,1n
-20210628,2857,2829,0,20,c,1o;1,38,,1d;1,57,,1p;1,77,,1e;0,85,,1q;0,90,,1r;1,100,,n;1,103,,1s
-20210629,2819,2866,1,27,,1t;0,43,,g;1,120,,1u
-20210629,2852,2827,0,75,,13;0,86,,1v
-20210702,2835,2829,1,8,c,1w;0,68,,t
-20210702,2836,2823,1,31,,1x;1,44,,1y;0,45,p,w
-20210703,2847,2853,1,5,,1z;1,42,,1j;0,49,,h
-20210703,2866,2852,1,4,,1v;1,46,,20;1,50,,1v;1,63,,21
-20210706,2823,2829,0,60,,1h;1,80,,n
-20210707,2852,2853,1,30,,y;0,39,c,22;0,104,,1v
-20210711,2852,2823,0,2,,23;1,67,,24
+20210615,2882,2854,1,84,,1;1,87,p,2;1,90,,2,3
+20210616,2820,2821,0,45,,4,5
+20210616,2823,2835,0,26,,6,7;0,52,,6,8;0,89,,9,a
+20210616,2856,2896,1,42,,b,c;1,90,,d,c
+20210617,2842,2818,0,11,p,e;0,67,,f,g
+20210617,2853,2836,0,2,,h,i;1,54,,j,k;1,70,,k,l
+20210617,2866,2901,0,29,,m,n;0,34,,o,m;1,57,,p
+20210618,2819,2848,0,77,p,q
+20210618,2857,2847,1,37,p,r;0,47,,s,t
+20210619,2827,2854,1,15,,2,u;0,35,c,v;0,39,c,1;0,51,,w,x;0,60,,x,y;1,67,,u,2
+20210619,2829,2849,0,25,,z,10;1,54,,11,12
+20210619,2882,2817,0,45,,13,14;1,66,,15
+20210620,2823,2896,0,39,,16,17
+20210620,2835,2856,0,6,,18,19;0,26,,1a,19;1,62,,1b,1c;0,68,,1a,19
+20210621,2821,2836,1,74,c,1d;1,81,,1e,k
+20210621,2842,2901,0,24,,e,g;0,51,,1f,e;0,58,,1f
+20210621,2853,2820,0,38,,1g,i;0,59,,h;1,70,p,5;0,79,,1h;0,82,,1i,i
+20210621,2866,2818,1,21,,1j,1k
+20210622,2852,2847,0,12,,1l,1m
+20210622,2855,2857,1,17,,1n,s;0,42,,1o;1,62,,1p,1q;1,77,,s,1p
+20210623,2819,2849,0,2,,q,1r;0,59,,q,1s;1,61,,11,1t;1,84,,11,1u;0,90,,1v,1s
+20210623,2827,2882,1,11,,1w,14;0,66,,w,0;1,68,,1x,1w;0,84,,1y
+20210623,2829,2848,0,30,c,1z;0,45,,20,10;0,56,,21,22;0,67,,23,21;0,71,c,24
+20210623,2854,2817,0,30,p,2;1,45,p,25;1,47,,25,26;0,60,p,2
+20210626,2823,2818,0,95,,27,28;0,105,,16,29;1,114,,2a,2b
+20210626,2896,2853,1,27,,2c,1g;1,48,,2c;1,88,,1i,2d;1,90,,2e,2f
+20210627,2836,2854,0,42,,j,2g
+20210627,2842,2847,1,68,,2h,2i;1,80,,r,2h
+20210628,2817,2835,1,15,,18,19;0,57,,25,2j;0,59,,25;0,75,,26;1,81,,18,2k;1,90,,2l,2m
+20210628,2857,2829,0,20,c,2n;1,38,,21;1,57,,2o,23;1,76,,23,2p;0,85,,2q;0,90,,2r,2q;1,100,,z,2s;1,103,,2t,2s
+20210629,2819,2866,1,27,,2u,m;0,43,,q,1r;1,120,,2v,2u
+20210629,2852,2827,0,75,,1l,2w;0,86,,2x,1m
+20210702,2835,2829,1,8,c,2y;0,68,,1a,2z
+20210702,2836,2823,1,31,,8,17;1,44,,30,8;0,45,p,1e
+20210703,2847,2853,1,5,,31,32;1,42,,2c,1i;0,49,,r,33
+20210703,2866,2852,1,4,,2x,1l;1,46,,34,2w;1,50,,2x,2w;1,63,,35,36
+20210706,2823,2829,0,60,,27;1,80,,z,2s
+20210707,2852,2853,1,30,,1g;0,39,c,37;0,104,,2x
+20210711,2852,2823,0,2,,2w;1,67,,38

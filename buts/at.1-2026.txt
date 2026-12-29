@@ -19,7 +19,7 @@ liee,Moses Usor
 8rzh,Yorbe Vertessen
 4yoy,Jannes Horn
 1pfg,Stefan Schwab
-_cm2,Moulaye Haïdara
+ureq,Moulaye Haïdara
 qbs0,Pape Sissoko
 ds7k,Samuel Adeniran
 bb39,Christoph Lang
@@ -29,7 +29,7 @@ lz2q,Antonio Verinac
 cucv,Tonni Adamsen
 6uii,Nenad Cvetkovic
 bqv3,Yusuf Demir
-_cm3,Daniel Nnodim
+mh4b,Daniel Nnodim
 eh85,Julian Hettwer
 cyao,Frans Krätzig
 edu2,Sota Kitano
@@ -37,7 +37,7 @@ b87y,Angelo Gattermayer
 f29t,Ousmane Diawara
 b1qw,Benjamin Markus
 8l2e,Nikolai Baden
-_cm4,Marc Striednig
+_blm,Marc Striednig
 5tzz,Florian Flecker
 fqnv,Kang-hee Lee
 4cqb,Haris Tabakovic
@@ -71,7 +71,7 @@ jmpk,Oliver Lukic
 h7n0,Nikolaus Wurmbrand
 bp5e,Jacob Italiano
 f7mn,Kévin Boma
-_cm5,Aboubacar Camara
+_bln,Aboubacar Camara
 62au,Ante Bajic
 4bbz,Isaac Kiese Thelin
 mf4m,Matteo Kitz
@@ -81,7 +81,7 @@ lfto,Jed Drew
 bagx,Claudy Mbuyi
 agkw,Benjamin Böckle
 4st2,Albin Gashi
-_cm6,Nikolaus Feldhofer
+_blo,Nikolaus Feldhofer
 nan6,Magnus Dalpiaz
 5dwn,Johannes Eggestein
 7x5r,Sasa Kalajdzic
@@ -92,7 +92,7 @@ p2bn,Luca Weinhandl
 5t9z,Jürgen Heil
 592i,Jon Gorenc Stankovic
 e1lb,Moritz Wels
-_cm7,Haris Ismailcebioglu
+_blp,Haris Ismailcebioglu
 h98j,Konstantin Schopp
 das0,Simon Seidl
 7kv6,Robert Ljubicic
@@ -103,7 +103,7 @@ e3dz,Abubakr Barry
 dp2r,Tae-seok Lee
 47er,Donis Avdijaj
 n9f4,Miguel Freckleton
-_cm8,Alemão
+_blq,Alemão
 qdew,Seydou Diarra
 gv46,Leandro Morgalla
 19js,Aleksandar Dragovic
@@ -115,11 +115,11 @@ e7fc,Rodney Elongo-Yombo
 ecby,Marco Boras
 2hhx,Dejan Stojanovic
 i924,Boris Matic
-_cm9,Niklas Ramsbacher
+_blr,Niklas Ramsbacher
 h9j3,Fabian Rossdorfer
 cyfs,Marco Sulzner
 kbw9,Anrie Chase
-_cma,Valentin Zabransky
+kl3b,Valentin Zabransky
 ifmd,Ismaël Guerti
 7k2c,Otar Kiteishvili
 

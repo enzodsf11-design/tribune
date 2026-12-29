@@ -25,7 +25,7 @@ yc5,Marcelo
 omd,Toni Kroos
 5eyt,José Luis Morales
 3avf,Charles
-_971,José Ángel
+_8pu,José Ángel
 34h5,Sergio León
 ftm,Andrés Guardado
 2ru2,Zouhair Feddal
@@ -209,7 +209,7 @@ lqj,Chory Castro
 1tu4,Borja Bastón
 1tt5,Jordi Amat
 5puz,Gonzalo Escalante
-_ald,Ivi
+_9yd,Ivi
 48fd,Ander Capa
 1f0g,Keko Gontán
 5a11,Burgui

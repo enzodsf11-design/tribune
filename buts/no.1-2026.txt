@@ -25,12 +25,12 @@ mf3a,Filip Thorvaldsen
 7x82,Mohamed Ofkir
 dtdr,Ole Didrik Blomberg
 e9zn,Denzel De Roeve
-_clv,Seydina Mohamed Diop
+_blh,Seydina Mohamed Diop
 46oa,Zlatko Tripic
 81wm,Evangelos Patoulidis
 l0s3,Edvin Austbø
 jk2o,Rasmus Eggen Vinge
-_bq4,Vá
+ao3r,Felix Vá
 8z3z,Simen Bolkan Nordli
 vw7,Ruben Yttergård Jenssen
 fyrr,Ieltsin Camões
@@ -75,7 +75,7 @@ gxr9,Henrik Heggheim
 6v0s,Sondre Sørli
 4xli,Haitam Aleesami
 vigf,Gabriel Rajković
-_clw,Gabriel Wesseh
+tx9f,Gabriel Wesseh
 h784,Noah Sahsah
 m4lx,Leander Alvheim
 k8i4,Trent Kone-Doherty
@@ -101,7 +101,7 @@ op9n,Jalal Abdullai
 d8mb,Caleb Zady Sery
 cgsk,Altin Ujkani
 7wss,Erlend Dahl Reitan
-_clx,Deni Dasjajev
+_bli,Deni Dasjajev
 5ry7,Sander Svendsen
 r3cq,Blerton Isufi
 ik9u,Danilo Al-Saed
@@ -115,12 +115,12 @@ f0n5,Claus Niyukuri
 8yyn,Erik Botheim
 qvel,Niklas Fuglestad
 978n,Olaus Skarsem
-l8gc,Ousmane Touré
+h24u,Ousmane Diallo
 qdfi,Jesper Cornelius
 o8mi,Kristian Lonebu
 chsb,Jakob Dunsby
 jslm,Julian Gonstad
-_cly,Isak Gabriel Skotheim
+_blj,Isak Gabriel Skotheim
 jmfl,David Tufekcic
 mgy0,Mads Bomholt
 g3k1,Eggert Aron Gudmundsson
@@ -174,8 +174,8 @@ dc9h,Sander Risan Mørk
 bkem,Brage Skaret
 jkfz,Fredrik Sjøvold
 99va,Joshua Kitolano
-_clz,Brage Berg Haugen
-_cm0,Julian Laegreid
+_blk,Brage Berg Haugen
+mwz7,Julian Lægreid
 2x2t,Havard Nielsen
 3wf5,Veton Berisha
 6fjq,Samuel Leach Holm
@@ -184,7 +184,7 @@ ar7e,Johannes Nuñez
 b4or,Stian Kristiansen
 mw5w,Mads Eikrem Myklebust
 99uy,Lars Olden Larsen
-_cm1,Aleksander Elvebu
+_bll,Aleksander Elvebu
 7geh,Fredrik Pallesen Knudsen
 fgxk,Fredrik Carson Pedersen
 j9i5,Jakob Vester

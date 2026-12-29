@@ -1,41 +1,41 @@
-_6p,Oliver Neuville
-_2kl,Bernd Schneider
+29,Oliver Neuville
+_2jf,Bernd Schneider
 2hv,Rio Ferdinand
 2f7,David Beckham
 12t,Michael Owen
 2qf,Nicky Butt
-_378,Emile Heskey
+2fa,Emile Heskey
 2pm,Henrik Larsson
-_5wq,Anders Svensson
+2ug,Anders Svensson
 30c,Henri Camara
 2s4,El-Hadji Diouf
 30v,Pape Thiaw
 5t7,Fernando Morientes
 5uy,Carles Puyol
 2fc,Robbie Keane
-_1ph,Brian McBride
+_1ok,Brian McBride
 kq4,Josh Wolff
 1w,Landon Donovan
 2os,Eddie Lewis
 2lo,Rivaldo
 2lp,Ronaldinho
-_425,Ronaldo
+2f8,Ronaldo
 2lh,Kléberson
-_2nx,Ümit Davala
-_35r,Ergün Penbe
+_2mr,Ümit Davala
+_341,Ergün Penbe
 4h1,Christian Vieri
 4li,Francesco Totti
-_61i,Seol Ki-hyeon
-_617,Ahn Jung-hwan
-_61h,Lee Young-pyo
+_5wk,Seol Ki-hyeon
+2ox,Jung-hwan Ahn
+_5wj,Lee Young-pyo
 1r,Michael Ballack
-_dr,Christian Ziege
+_dn,Christian Ziege
 5az,İlhan Mansız
 2gq,Gilberto Silva
 2lf,Hakan Şükür
-_60z,Lee Eul-yong
-_61j,Song Chong-gug
-_42i,Yoo Sang-chul
+_5w6,Lee Eul-yong
+_5wl,Song Chong-gug
+_401,Yoo Sang-chul
 
 20020615,2827,2859,0,88,,0,1
 20020615,2853,2852,1,5,,2,3;1,22,,4,5;1,44,,6,3

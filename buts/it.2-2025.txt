@@ -44,7 +44,7 @@ d525,Tobías Reinhart
 8hsj,Danilo Quaranta
 8g8w,Manolo Portanova
 48vk,Manuel Marras
-_ce6,A. Franzoni
+99ex,Andrea Franzoni
 iuws,Marco Dalla Vecchia
 3fq0,Leonardo Mancuso
 5it8,Marco Festa
@@ -74,7 +74,7 @@ ea3g,Daniel Fila
 jnun,Antoine Hainaut
 7g94,Antonio Di Nardo
 65yn,Luca Valzania
-_c7f,G. Bracaglia
+_bdu,G. Bracaglia
 bkce,Massimo Zilli
 8nie,Matias Antonini
 423g,Gianluca Di Chiara
@@ -128,7 +128,7 @@ aij1,Seid Korac
 55a9,Tommaso Biasci
 3ljb,Tommaso Cancellotti
 hbvz,Justin Kumi
-_cg7,F. Grosso
+_bkh,F. Grosso
 91g4,Edoardo Vergani
 b7ax,Ben Lhassine Kone
 6l53,Raphael Odogwu
@@ -168,14 +168,14 @@ biqt,Mattia Compagnon
 9ffu,John Yeboah
 bixz,Antonio Casas
 61q1,Marin Šverko
-_bzz,D. Veroli
+_b85,D. Veroli
 c5v2,Samuel Giovane
 ef5q,Leonardo Cerri
 9q7c,Marvin Cuni
 e4a1,Emanuele Pecorino
 dhco,Marco Nasti
 f3k8,Nosa Edward Obaretin
-_c7e,A. Debenedetti
+_bdt,A. Debenedetti
 9sys,Giuseppe Aurelio
 8af7,Gianluca Frabotta
 8evg,Andrea Ciofi
@@ -214,7 +214,7 @@ hg21,Patrick Nuamah
 hl7f,Costantino Favasuli
 41qx,Matteo Luigi Brunori
 exgm,Salim Diakité
-_cg8,A. Vasic
+_bki,A. Vasic
 3i7y,Salvatore Molina
 4age,Roberto Insigne
 d87m,Martin Palumbo
@@ -267,7 +267,7 @@ jktx,Alessandro Seghetti
 agf7,Lorenzo Colombo
 4w9o,Ridgeciano Haps
 ahsb,Filippo Ranocchia
-_cg9,F. Conti
+_bkj,F. Conti
 6gfo,Francesco Cassata
 8d1v,Andrea Ghion
 4cmb,Gennaro Tutino
@@ -300,7 +300,7 @@ d7sk,Giorgio Cittadini
 4yj9,Andrea Fulignati
 6n5k,Tyronne Ebuehi
 jh87,Matteo Francesconi
-_cga,M. Viti
+_bkk,M. Viti
 f6fu,Tjas Begic
 7859,Andrea Meroni
 8prc,Cas Odenthal
@@ -319,7 +319,7 @@ e5em,Mattia Tirelli
 k37t,Simone Bonetti
 6li0,Lion Lauberbach
 876v,Matteo Cotali
-_cgb,M. Mane
+_bkl,M. Mane
 78bp,Andrea Cistana
 2t5x,Gastón Brugman
 o8hj,Lorenzo Berardi
@@ -342,8 +342,8 @@ l11s,Fabio Rispoli
 78nn,Francesco Gelli
 9j3q,Niccolò Corrado
 8z7o,Andrea Cagnano
-_cgc,F. Benaissa-Yahia
-_cgd,S. Wiafe
+_bkm,F. Benaissa-Yahia
+_bkn,S. Wiafe
 oub2,Mateus Lusuardi
 fiq3,Luca Di Maggio
 3fd7,Ernesto Torregrossa
@@ -354,7 +354,7 @@ bwbt,Patryk Peda
 jj3s,Alessandro Romano
 bvsx,Christian Pierobon
 aget,Christian Dalle Mura
-_cge,A. Okoro
+_bko,A. Okoro
 9t54,Manuel Ricciardi
 momq,Matteo Palma
 fvtu,Jonas Rouhi
@@ -383,7 +383,7 @@ c5um,Lorenzo Lucchesi
 6pvp,Paolo Ghiglione
 1l1i,Davide Faraoni
 birw,Fabrizio Bagheria
-_cgf,N. Koffi
+_bkp,N. Koffi
 4n4n,Domen Crnigoj
 
 20250822,204,200,1,31,,0,1;0,35,,2,3;1,49,,4,5;1,64,,6

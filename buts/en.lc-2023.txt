@@ -1,5 +1,5 @@
 3zqd,Luke Norris
-6sfc,T. Davies
+6sfc,Tom Davies
 6qh9,Herbie Kane
 au3d,Jon Russell
 lqkv,Sam Taylor
@@ -10,7 +10,7 @@ bls8,Oisin McEntee
 dda4,Ross Tierney
 dy83,Zak Gilsenan
 6zpy,Ryan Hedges
-fyt3,J. Foulkes
+fyt3,Joe Foulkes
 7wur,Niall Ennis
 c862,Jake Garrett
 aspx,John Buckley
@@ -54,7 +54,7 @@ ej3j,Ricky-Jade Jones
 6qgt,Rushian Hepburn-Murphy
 ehll,Frazer Blake-Tracy
 fpe4,Sean Roughan
-7svs,Padhraic John Oconnor
+7svs,Paudie Oconnor
 7o7j,Lasse Sørensen
 fkz5,Cian Hayes
 ex7p,Armando Quitirna
@@ -82,7 +82,7 @@ ddor,Dale Taylor
 jf9q,Chris Forino
 6otu,Fejiri Okenabirhie
 9os3,Harry Smith
-2sw0,Josh Taylor
+2sw0,Harry Beautyman
 c4nr,Klaidi Lolos
 hl9a,Harry Ransom
 c1u6,Kyle Taylor
@@ -129,7 +129,7 @@ areh,Taylor Perry
 94jr,Tom Bayliss
 asvg,Joe Gelhardt
 8swk,Pascal Struijk
-34b5,Matt Godden
+34b5,Matty Godden
 agfb,Omar Bugiel
 jtio,Ryan McLean
 h7b9,Isaac Ogundere
@@ -206,7 +206,7 @@ arzi,Callum Wright
 902q,Jean-Philippe Mateta
 aadb,Eberechi Eze
 3dj6,Jeffrey Schlupp
-36wc,Aiden Obrien
+36wc,Aiden Anthony Obrien
 d0rm,Josh Coley
 cx9e,Tyler Smith
 5aw8,Will Boyle
@@ -224,7 +224,7 @@ asvn,Noni Madueke
 dw5f,Enzo Fernández
 breh,Zeki Amdouni
 6aip,Josh Brownhill
-_bzf,N.
+_b7m,N.
 3t9p,Joe Ironside
 1fyb,Tommy Rowe
 crq9,Beto

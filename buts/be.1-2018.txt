@@ -52,7 +52,7 @@ bfu2,Jonathan David
 ihq,Jérémy Perbet
 2bsb,Amara Baby
 8zuz,Elias Cobbaut
-_azi,E. Makarenko
+_aaq,E. Makarenko
 2l75,Knowledge Musona
 3f5y,Adrien Trébel
 2tbd,Goran Milovic
@@ -171,7 +171,7 @@ nhg,Stergos Marinos
 2doy,Arnaud Souquet
 4elq,Marco Ilaimaharitra
 zx5,Nikola Gulan
-_azj,P. Cavanda
+_aar,P. Cavanda
 q0b,Siebe Blondelle
 4ha3,Kenny Saief
 9b9u,Benjamin Van Durmen

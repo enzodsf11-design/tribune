@@ -4,14 +4,14 @@ qyo,Konstantinos Mitroglou
 10qa,Bogdan Mara
 2o27,Apostolos Vellios
 4tx,Daniel Cousin
-_71a,Mário Breška
+fuy,Mario Breska
 wqh,Nikola Beljic
 r73,Vieirinha
 4oe,Bruno Cirillo
 x4q,Athanasios Papazoglou
-_72g,Oriol
+_6ux,Oriol
 1436,Antonis Ladakis
-_6pe,Athanasios Tsigas
+aoy,Athanasios Tsigas
 e7x,Denis Epstein
 g4n,Rafik Djebbour
 2e2,Olof Mellberg
@@ -26,8 +26,8 @@ w7z,Mario Budimir
 16mv,Douglão
 45i,Jean-Claude Darcheville
 1hja,Diego Romano
-_96e,Juan Martín
-_6w6,Vladimir Ivić
+_8p7,Juan Martín
+_6p4,Vladimir Ivić
 e71,Salim Arrache
 3dk3,Konstantinos Fortounis
 13f4,Ignacio Scocco
@@ -44,7 +44,7 @@ g94,Danijel Cesarec
 m9e,Benjamin Onwuachi
 z11,Mauro Poy
 13ko,Khalifa Sankaré
-_4fd,Nikos Liberopoulos
+_4ch,Nikos Liberopoulos
 1vf9,Javier Umbides
 5b3,Tümer Metin
 1nc2,Flavinho
@@ -52,41 +52,41 @@ j9t,Vasilios Torosidis
 pyf,Kevin Mirallas
 7gf,Nemanja Vucicevic
 79h,Ricardo Vaz Tê
-_7dn,Pulido
+_756,Pulido
 184c,Giannis Karalis
 llw,Javito
-_8r6,Leonardo
-_7ot,Nikos Spyropoulos
+_8c8,Leonardo
+_7ex,Nikos Spyropoulos
 1md9,Maurice Dalé
 cp6,Loukas Vyntra
 2rhf,Giannis Fetfatzidis
 1746,Sergio Leal
-_8d1,Tasos Papazoglou
+_7yx,Tasos Papazoglou
 jxt,Eduardo Brito
 usn,Massamba Sambou
 1q94,Peter Dolezaj
-_96f,Cris
+_8p8,Cris
 45y2,Roberto
 z9h,Vicente Monje
 nne,Zlatan Muslimovic
 box,Dimitrios Salpingidis
 crb,Georgios Fotakis
 juh,Giannis Maniatis
-_866,Giorgi Shashiashvili
+j4l,Giorgi Shashiashvili
 eo5,Ilias Ioannou
 nh8,Nikolaos Lazaridis
-_6g3,Néstor Canobbio
+_6ai,Néstor Canobbio
 17zp,Matias Iglesias
 b7c,Pablo Contreras
-_8rj,Shaloze Chigozie
+_8ck,Shaloze Chigozie
 104a,Leozinho
 7in,Spyros Vallas
 741,Jordan Stewart
 145p,Athanasios Panteliadis
-_5h6,Ilias Solakis
+_5d7,Ilias Solakis
 j6j,Michalis Fragoulakis
 np7,Ismael Blanco
-_8r9,Éder
+_8cb,Éder
 d8a,Stephen Makinwa
 5yx,Pablo García
 qgb,Lazaros Christodoulopoulos
@@ -95,39 +95,39 @@ qgb,Lazaros Christodoulopoulos
 22pd,Andreas Tatos
 19ah,Pitu García
 66e,Luis García
-_96g,Orozco
+_8p9,Orozco
 3d5,Dennis Rommedahl
 1kgw,Álvaro Portilla
 2do,Marek Saganowski
 301s,Andreas Samaris
 1p24,Chumbinho
-_5hv,Stylianos Sfakianakis
-_8cx,Adrián Bastía
-_89d,Chris Katongo
-_7oi,Diego Quintana
-_6pt,Kostas Kapetanos
+_5dw,Stylianos Sfakianakis
+_7yt,Adrián Bastía
+_7vp,Chris Katongo
+_7em,Diego Quintana
+_6jc,Kostas Kapetanos
 qko,Davor Kukec
 46i,Jean-Alain Boumsong
 3nge,Pablo
-_8ri,Neto
+_8cj,Neto
 1mdb,Ilias Anastasakos
 zgy,Stefanos Athanasiadis
 xhy,Lucas Favalli
-_5i2,Traianos Dellas
+_5e3,Traianos Dellas
 p5z,Egutu Oliseh
 bvw,Maris Verpakovskis
 14fn,Dimitrios Siovas
 4au,Bartholomew Ogbeche
-_6is,Tomasz Wisio
+2bp,Tomasz Wisio
 1adf,Dimitrios Souanis
 qs2,Dani
 yfp,Manolis Papasterianos
-_5hu,Ieroklis Stoltidis
+_5dv,Ieroklis Stoltidis
 9zm,Panagiotis Katsiaros
 1jvp,Carlos Ruiz
 hlm,Vangelis Nastos
-_8cu,Marcelo Sarmiento
-_96h,Emanuel Fernández Francou
+_7yq,Marcelo Sarmiento
+_8pa,Emanuel Fernández Francou
 aol,Serge Dié
 qth,Victoras Iacob
 2la,George Boateng
@@ -136,29 +136,29 @@ k4z,Lino
 qeq,Djamel Abdoun
 rgb,Jan Blazek
 1k66,Joel Tshibamba
-_79u,Goran Maznov
-_4s0,Igor Tomašić
-_7dv,Marc Pfertzel
+bmm,Goran Maznov
+_4oq,Igor Tomašić
+gcl,Marc Pfertzel
 2gq,Gilberto Silva
 4by,Cédric Kanté
-_8rn,Sebastián Carrera
+_8cm,Sebastián Carrera
 m3n,Romeu
-_7wt,Louis N'Gwat-Mahop
-_8mc,Olubayo Adefemi
+oqp,Louis Ngwat-Mahop
+_87f,Olubayo Adefemi
 ao7,Marius Niculae
 b43,Júnior
-_8rc,Beto
+_8ce,Beto
 9y0,Vlasis Kazakis
 qdx,Gustavo Veronesi
 uag,Sebastián Leto
 44t,Sidney Govou
 nu1,Leonel Ríos
-_96i,Nathan Burns
+_8pb,Nathan Burns
 7m7,Nikolaos Georgeas
 1438,Rogério Martins
 30u2,Danilo Pereira
 13mk,Raúl Bobadilla
-_643,Václav Svěrkoš
+2q0,Václav Svěrkoš
 118m,Krisztián Németh
 1mvd,Xavier Tomas
 eb2,François Modesto
@@ -174,15 +174,15 @@ q75,Ricardo Faty
 7hr,Nery Castillo
 1l9x,Koke
 n2e,Georgios Galitsios
-_3u1,Nikolaos Dabizas
+_3ru,Nikolaos Dabizas
 vq0,Jose Cholevas
-_96j,Bernard Parker
+_8pc,Bernard Parker
 t99,Nabil El Zhar
-_8d4,Mohammed Abubakari
-_3po,Mario Hieblinger
+y9p,Mohammed Abubakari
+_3nk,Mario Hieblinger
 s3r,Roger Guerreiro
 qe0,Christos Pipinis
-_8dc,Portilla
+_7z6,Portilla
 28ts,Konstantinos Manolas
 dak,Panagiotis Lagos
 1900,Stavros Stathakis

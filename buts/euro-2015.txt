@@ -1,35 +1,51 @@
 1rm2,Olivier Giroud
-1002,Bogdan Stancu
 t1r,Dimitri Payet
+1002,Bogdan Stancu
+4tob,N'Golo Kanté
 3rl6,Eric Dier
 buq,Vasiliy Berezutski
+1i35,Georgiy Shchennikov
 2wfj,Fabian Schär
+1uyw,Xherdan Shaqiri
 udx,Gareth Bale
 4zc2,Ondrej Duda
+1z4k,Robert Mak
 1ewo,Hal Robson-Kanu
+12mh,Aaron Ramsey
 1wcu,Shkodran Mustafi
+omd,Toni Kroos
 1xu,Bastian Schweinsteiger
+rio,Mesut Özil
 442b,Arkadiusz Milik
+n0r,Jakub Blaszczykowski
 llk,Luka Modrić
 em8,Gerard Piqué
+5v4,Andrés Iniesta
 iz1,Wes Hoolahan
+1grq,Séamus Coleman
 23sw,Ciaran Clark
 1tgj,Emanuele Giaccherini
+uun,Leonardo Bonucci
 mu2,Graziano Pellè
+jo0,Antonio Candreva
 u6a,Ádám Szalai
+4q9c,László Kleinheisler
 1biv,Zoltán Stieber
+xqc,Tamás Priskin
 q0a,Nani
+4qjl,André Gomes
 ql1,Birkir Bjarnason
+1wun,Jóhann Berg Gudmundsson
 
-20160610,2817,2832,0,57,,0;1,65,p,1;0,89,,2
-20160611,2852,2820,0,73,,3;1,90,,4
-20160611,2894,2835,1,5,,5
-20160611,2896,2848,0,10,,6;1,61,,7;0,81,,8
-20160612,2827,2866,0,19,,9;0,90,,a
-20160612,2849,2867,0,51,,b
-20160612,2856,2857,1,41,,c
-20160613,2829,2847,0,87,,d
-20160613,2833,2819,0,48,,e;1,71,c,f
-20160613,2836,2823,1,32,,g;1,90,,h
-20160614,2818,2882,1,62,,i;1,87,,j
-20160614,2854,2864,0,31,,k;1,50,,l
+20160610,2817,2832,0,57,,0,1;1,65,p,2;0,89,,1,3
+20160611,2852,2820,0,73,,4;1,90,,5,6
+20160611,2894,2835,1,5,,7,8
+20160611,2896,2848,0,10,,9;1,61,,a,b;0,81,,c,d
+20160612,2827,2866,0,19,,e,f;0,90,,g,h
+20160612,2849,2867,0,51,,i,j
+20160612,2856,2857,1,41,,k
+20160613,2829,2847,0,87,,l,m
+20160613,2833,2819,0,48,,n,o;1,71,c,p
+20160613,2836,2823,1,32,,q,r;1,90,,s,t
+20160614,2818,2882,1,62,,u,v;1,87,,w,x
+20160614,2854,2864,0,31,,y,z;1,50,,10,11

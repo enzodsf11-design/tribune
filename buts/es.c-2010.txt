@@ -10,7 +10,7 @@ tgx,Iñigo Díaz de Cerio
 4tyu,José Mari
 19rv,Cristhian Stuani
 13rt,Mario Bermejo
-_97z,Larrea
+_8qt,Larrea
 mh0,Aritz Aduriz
 1dov,Vicente Guaita
 edw,Álvaro Negredo
@@ -21,22 +21,22 @@ kdb,Sergio Agüero
 yjv,Diego Costa
 x48,Fran Mérida
 udu,Jozy Altidore
-_6zh,Moreno
+_6s6,Moreno
 2p4e,Adrián Sardinero
 13oi,Markel Bergara
 rex,Jeffrey Sarpong
-_980,Elustondo
+_8qu,Elustondo
 59y,Henok Goitom
 16cq,Leonardo Ulloa
 5ti,Juanfran
 17b6,Saúl
 5vz,Carlos Gurpegui
 sul,Daniel Osvaldo
-_6hs,Barragán
+_6c5,Barragán
 18i3,Iván Bolado
 dad,Kennedy
 1los,Edu Bedia
-_11i,Luque
+_111,Luque
 y01,Esteban Granero
 u7l,Gonzalo Higuaín
 6bq,Cristiano Ronaldo
@@ -44,12 +44,12 @@ elm,Karim Benzema
 5ro,Xabi Alonso
 1iqe,Nolito
 65c,Gabriel Milito
-_7f3,Guzmán
+_76h,Guzmán
 ygz,Bojan Krkic
 llv,Lionel Messi
 1jq6,Aridane Santana
-_5fx,Gabilondo
-_5n3,Orbaiz
+_5by,Gabilondo
+_5ix,Orbaiz
 mgq,Eneko Romo
 6ar,Rodri
 1due,Bernardo Espinosa
@@ -65,21 +65,21 @@ jja,Matteo Contini
 c0t,Jiri Jarosik
 jj8,Rubén Castro
 sxp,Imanol Agirretxe
-_981,Osado
+_8qv,Osado
 1tt4,Isco
 183u,Sofiane Feghouli
 19ye,Emilio Nsue
-_5n9,Mate Bilić
+65l,Mate Bilic
 1tv1,Juan Muñiz
 ay8,Eliseu
 mnq,Edinho
-2z3n,Francisco Portillo
+5t8,Javier Portillo
 suk,Abel Aguilar
 1dsx,Sebastián Fernández
 1iqx,Pepe Díaz
 rio,Mesut Özil
 13sz,Pedro León
-_7w5,Simão
+_7kv,Simão
 1pvp,Salomón Rondón
 b87,Quincy Owusu-Abeyie
 c74,Romaric
@@ -93,7 +93,7 @@ rf8,Víctor Casadesús
 cst,Pierre Webó
 42r,Éric Abidal
 rfw,Fernando Llorente
-_249,Arteaga
+_239,Arteaga
 z0n,Adrián López
 16fc,Diego Perotti
 eq2,Luís Fabiano
@@ -103,22 +103,22 @@ c6v,Santi Cazorla
 eqo,Giuseppe Rossi
 ns9,Marco Ruben
 66e,Luis García
-_5mx,Casquero
+_5is,Casquero
 179f,Pablo Piatti
 5o9,Juanma Ortiz
 35sr,Michaël Pereira
-_5n0,Xisco Muñoz
+bxl,Xisco Muñoz
 6mf1,Sergio González
 48e,Seydou Keita
 65r,Cani
 605,Alexis Ruano
 2mo,Diego Forlán
 jpx,Sergio Ramos
-_7bx,Renato
+_755,Renato
 2us,Frédéric Kanouté
-_6b5,Arzu
+_65q,Arzu
 64p,Miguel Ángel Corona
-_72a,Crusat
+_6uq,Crusat
 xy8,Pablo Álvarez
 65o,David Villa
 6ur,Emmanuel Adebayor

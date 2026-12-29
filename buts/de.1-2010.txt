@@ -2,14 +2,14 @@
 lws,Edin Džeko
 1xu,Bastian Schweinsteiger
 13hc,Jens Hegeler
-_8ki,J. Judt
+_85k,J. Judt
 17q,Mohamadou Idrissou
 r5z,Marco Reus
 2mn,Ruud van Nistelrooy
 lgd,Eljero Elia
 cuh,Jefferson Farfán
 p1v,Ivan Rakitic
-_3zs,Zé Roberto
+2h,Zé Roberto
 cgy,Milivoje Novakovic
 qoj,Srdjan Lakic
 193p,Rodnei
@@ -34,18 +34,18 @@ u8u,Didier Ya Konan
 7p,Sérgio da Silva Pinto
 54l,Tranquillo Barnetta
 t2a,Arturo Vidal
-4z34,Renato Augusto
+14xu,Renato Augusto
 10on,Eren Derdiyok
 sk5,Sami Allagui
 16tw,Lewis Holtby
-_95r,Morten 'Duncan' Rasmussen
+_8ol,Morten 'Duncan' Rasmussen
 bjy,Bo Svensson
 1brh,Mohammed Abdellaoue
 10p,Jermaine Jones
 g7,Ioannis Amanatidis
 3ir,Joris Mathijsen
 2b1,Paolo Guerrero
-_95s,F. Rost
+_8om,F. Rost
 vxk,Marko Arnautovic
 es,Claudio Pizarro
 bpt,Lukas Podolski
@@ -53,7 +53,7 @@ wz7,Kevin Pezzoni
 7kw,Hugo Almeida
 zh,Clemens Fritz
 4x,Kevin McKenna
-_95t,M. Lanig
+_8on,M. Lanig
 148n,Isaac Vorsah
 qoc,Mario Mandžukić
 3a0,Diego
@@ -64,9 +64,9 @@ u6a,Ádám Szalai
 j6g,Radoslav Zabavník
 18uk,Julian Schieber
 ung,Mehmet Ekici
-_8jd,J. Jager
+_84d,J. Jager
 p8n,Patrick Herrmann
-_8jb,M. Idrissou
+_84b,M. Idrissou
 3jz,Roel Brouwers
 k3z,Juan Arango
 4t9,Stefan Kießling
@@ -80,7 +80,7 @@ o26,Andreas Beck
 nzr,Nuri Şahin
 be,Sebastian Kehl
 1r3t,Shinji Kagawa
-_8kn,T. Gekas
+_85p,T. Gekas
 cnm,Theofanis Gekas
 b7p,Pirmin Schwegler
 1dr,Halil Altıntop
@@ -91,13 +91,13 @@ u5n,Felix Bastians
 n1l,Julian Schuster
 15k,Heiko Butscher
 182,Christian Schulz
-_95u,P. Helmes
+_8oo,P. Helmes
 4vm,Patrick Helmes
 14t7,Taner Yalçın
 jw9,Erwin Hoffer
 n7a,Niko Bungert
 o1x,Jan Rosenthal
-_8jz,M. Nicu
+_850,M. Nicu
 ocy,Georg Niedermeier
 4g2,Mauro Camoranesi
 a26,Arthur Boka
@@ -108,7 +108,7 @@ czl,Ciprian Marica
 z2,Miroslav Karhan
 13fg,Peter Pekarík
 14tq,Josué
-_95v,D. Ba
+_8op,D. Ba
 h1,Christian Tiffert
 1xsy,Gylfi Sigurdsson
 n0r,Jakub Blaszczykowski
@@ -130,7 +130,7 @@ n6z,Lars Bender
 b2,Florian Bruns
 z8c,Eric-Maxim Choupo-Moting
 ern,Jonathan Pitroipa
-_76r,Grafite
+_6z0,Grafite
 6f1,Marcel Schäfer
 1rcp,Joel Matip
 10nt,Mato Jajalo
@@ -148,15 +148,15 @@ mv,Hanno Balitsch
 u66,Sidney Sam
 120,Guy Demel
 3m7,Aaron Hunt
-_95w,Wesley
+_8oq,Wesley
 cl3,Rouwen Hennings
-_8k4,L. Barrios
+_855,L. Barrios
 t7,Marius Ebbers
 158d,Bastian Oczipka
 bm4,Thomas Kahlenberg
 uaj,Makoto Hasebe
 m4r,Gojko Kacar
-_8kh,P. Cissé
+_85j,P. Cissé
 gf6,Youssef Mohamad
 14ri,Adam Matuszczyk
 nvi,Mike Frantz
@@ -171,27 +171,27 @@ wrj,Timo Gebhart
 2u1b,Jurado
 o1j,Martin Harnik
 j7,Simon Rolfes
-_95x,N. Jørgensen
+_8or,N. Jørgensen
 13mk,Raúl Bobadilla
 1om1,Bamba Anderson
-_8k5,M. Bradley
+_856,M. Bradley
 17h,Alexander Meier
 12de,Sebastian Jung
 56e,Per Mertesacker
 1cmm,Jan Moravek
 17k,Stefan Reisinger
 31i,Martin Lanig
-_8kc,M. Novakovic
+_85e,M. Novakovic
 15di,İlkay Gündoğan
 1hb,Antônio da Silva
 297,Andreas Ivanschitz
-_8kg,T. Gebhart
+_85i,T. Gebhart
 2ab,Martín Demichelis
 jrl,Danijel Pranjic
-_95y,A. Putsila
+_8os,A. Putsila
 bj4,Anatoliy Tymoshchuk
 cwr,Edson Braafheid
-_8jh,M. Marin
+_84i,M. Marin
 7gdr,Caio César
 1yv9,Heung-min Son
 bt0,Miso Brecko
@@ -208,7 +208,7 @@ p4o,Pedro Geromel
 3ub,Florian Dick
 xe2,Stefan Reinartz
 eqw,Christian Gentner
-p5h,Ilian Micanski
+_6xy,Ilian Micanski
 1am,Mathias Abel
 18vn,Boris Vukcevic
 r60,Marcel Schmelzer
@@ -217,9 +217,9 @@ lj0,Mensur Mujdza
 183,Mario Eggimann
 13o,Mike Hanke
 fng,Stiven Rivic
-_95z,S. Rivic
+_8ot,S. Rivic
 1z4k,Robert Mak
-_8jy,A. Wolf
+_84z,A. Wolf
 20g,Markus Thorandt
 vn,Nikolce Noveski
 vmr,Neven Subotic
@@ -228,7 +228,7 @@ ua7,Tunay Torun
 lh,David Jarolím
 2ei,Jan Schlaudraff
 10r,Martin Amedick
-_960,F. Dick
+_8ou,F. Dick
 14d6,Said Husejinovic
 maj,Cícero
 u3w,Benedikt Höwedes
@@ -236,25 +236,25 @@ cqw,Marco Russ
 tt,Manuel Friedrich
 mc3,Gonzalo Castro
 yi1,Christian Clemens
-_7nk,Christian Eigler
+35l,Christian Eigler
 1eb,Oliver Barth
-_961,M. Fenin
+_8ov,M. Fenin
 2y1,Malik Fathi
 va,Matthias Lehmann
 4un,Marco Caligiuri
 113,Steven Cherundolo
 bgo,Andreas Ottl
 gyc,Cristian Molinaro
-_8ke,G. Demel
-_962,K. Yano
+_85g,G. Demel
+_8ow,K. Yano
 16i9,Oliver Baumann
 1a6,Sascha Riether
 v8e,Roman Neustädter
 rog,Änis Ben-Hatira
 3d4,Arjen Robben
 1nq,Oliver Kirch
-_8jn,F. Ehret
-_963,Andrezinho
+_84o,F. Ehret
+_8ox,Andrezinho
 d30,Slawomir Peszko
 tn3,Johannes Flum
 oat,Rubin Okotie
@@ -268,16 +268,16 @@ a,Miroslav Klose
 17rb,Almog Cohen
 eyh,Karim Matmour
 cg8,Dante
-_964,Patrick Funk
+vdq,Patrick Funk
 12d7,Timothy Chandler
-_965,C. Takyi
-_966,M. Silvestre
+_8oy,C. Takyi
+_8oz,M. Silvestre
 1rjz,Petar Sliskovic
-_967,F. Boll
+_8p0,F. Boll
 4tb,Marek Mintál
 1d6,Ralph Gunesch
 exm,Dennis Aogo
-_968,T. Sanli
+_8p1,T. Sanli
 7c,Tamás Hajnal
 uf,Peer Kluge
 1cgg,Adam Hlousek
@@ -287,7 +287,7 @@ cts,Marcell Jansen
 1lp,Florian Heller
 unz,Sandro Wagner
 aql,Petit
-_8ka,A. Chihi
+_85c,A. Chihi
 167,Angelos Charisteas
 dbf,Manuel Neuer
 dys,Per Nilsson
@@ -298,16 +298,17 @@ a1p,Logan Bailly
 g7x,Martin Fenin
 1ty,Patrick Owomoyela
 cg7,Ryan Babel
-_969,F. Bruns
+_8p2,F. Bruns
 wl6,Håvard Nordtveit
 qox,Serdar Taşçı
 2tot,Roberto Firmino
-_96a,R. Babel
+_8p3,R. Babel
 14d9,Deniz Naki
-_96b,D. Daube
+_8p4,D. Daube
 2q2,Jan Polak
 1yv5,Ja-cheol Koo
-_96c,A. Lala
+_84n,C. Eigler
+_8p5,A. Lala
 yb6,Sebastian Rode
 jng,Sebastian Freis
 hcn,Leon Jessen
@@ -319,7 +320,7 @@ wfl,Philipp Bargfrede
 4q9,Marcel Eger
 206v,Julian Wießmeier
 dst,Karim Haggui
-_96d,P. De Wit
+_8p6,P. De Wit
 
 20100820,217,235,0,9,,0;1,55,,1;0,90+1,,2
 20100821,224,247,1,15,,3,4;0,31,,5,6
@@ -575,20 +576,20 @@ _96d,P. De Wit
 20110416,231,225,1,51,,2w,7s;1,53,,4r,8e;1,63,p,25;0,68,,c,6l
 20110416,234,221,0,77,,8f,8g
 20110416,235,228,0,39,,1l,1m;1,60,,8h,7k;1,77,,6q,8i;0,88,,8j,8k
-20110416,246,247,1,34,,6m,7j;1,90+2,,64,6m
+20110416,246,247,1,34,,6m,7j;1,90+2,,64,8l
 20110417,217,220,0,7,c,4s;0,28,,4l,0;0,44,,4l,0;0,45+1,,4l,2;1,62,,11;0,75,,3d,3e
 20110417,218,232,0,23,,23,5x;0,43,,36;0,78,,22,23
-20110421,232,244,1,24,,16,6c;1,31,,6c,8l;1,58,,t,3g;0,79,,2q,2j
+20110421,232,244,1,24,,16,6c;1,31,,6c,8m;1,58,,t,3g;0,79,,2q,2j
 20110423,219,246,1,42,,d,7u
 20110423,220,234,1,28,,34;0,40,,41,z;0,51,,z,1z
-20110423,221,217,0,53,,8m,2a;1,88,p,4l
+20110423,221,217,0,53,,8n,2a;1,88,p,4l
 20110423,224,218,0,36,,5
 20110423,225,227,0,6,,24,4r;0,78,,5t,7s;0,88,,24,4r
 20110423,228,226,0,29,,l,7p;1,51,c,66;1,73,,1d,m;1,75,,1d,5d
-20110424,235,231,0,14,,1l,1m;0,39,,1l,3p;1,40,,8n;0,58,,5l,3o;0,88,,5l,1l
+20110424,235,231,0,14,,1l,1m;0,39,,1l,3p;1,40,,8o;0,58,,5l,3o;0,88,,5l,1l
 20110429,226,235,1,22,,6y
-20110429,246,228,0,29,,33,8o;0,68,,5v,33
-20110430,217,219,0,6,,71,4l;1,8,c,8p;0,13,,0;0,19,,4l,0;0,84,,0
+20110429,246,228,0,29,,33,8p;0,68,,5v,33
+20110430,217,219,0,6,,71,4l;1,8,c,8q;0,13,,0;0,19,,4l,0;0,84,,0
 20110430,218,247,0,32,,21;0,43,,36,3h
 20110430,227,232,1,16,,g,h;1,88,,g,51
 20110430,231,220,0,67,,c,5g;0,82,,c
@@ -597,19 +598,19 @@ _96d,P. De Wit
 20110430,244,224,1,76,,6
 20110507,219,233,0,47,,37,3x;1,52,,1o,13;1,82,,13,12;1,85,,67,13
 20110507,220,227,1,2,,5p;0,54,,1z,z
-20110507,221,231,1,24,,8q,53;1,90+3,p,1e
+20110507,221,231,1,24,,8r,53;1,90+3,p,1e
 20110507,224,232,0,80,,61;0,82,,6,61
-20110507,225,244,0,58,,7s,4r;0,61,,8r,24;1,66,,5z,6c
-20110507,226,218,0,5,,8s;0,63,,1d,8t
-20110507,228,217,1,10,,4l;1,32,,3e,71;1,52,,4l,71;1,54,,71,0;1,74,,3d;0,78,,8u;1,84,,71,3d;1,86,,4l,71;1,88,,3d
+20110507,225,244,0,58,,7s,4r;0,61,,8s,24;1,66,,5z,6c
+20110507,226,218,0,5,,8t;0,63,,1d,8u
+20110507,228,217,1,10,,4l;1,32,,3e,71;1,52,,4l,71;1,54,,71,0;1,74,,3d;0,78,,8v;1,84,,71,3d;1,86,,4l,71;1,88,,3d
 20110507,235,246,0,6,,1l;1,25,,d,33;1,44,,6d,33
 20110507,247,234,0,16,,7w,1t;1,40,,8f,34;1,86,,34,q
-20110514,217,225,1,24,,8r,4r;0,36,,4l,71;0,70,,2,4n
-20110514,218,221,1,46,,8m,2a;0,68,,21,3i;0,72,c,6i;0,90,,21,36
+20110514,217,225,1,24,,8s,4r;0,36,,4l,71;0,70,,2,4n
+20110514,218,221,1,46,,8n,2a;0,68,,21,3i;0,72,c,6i;0,90,,21,36
 20110514,227,224,1,41,,1y;0,71,,70
 20110514,231,219,0,25,,c,5g;0,60,,3r;1,87,,3x,5j
 20110514,232,220,1,45,,42
 20110514,233,228,1,42,,6q,49;0,58,p,1o;0,82,,12,2y
 20110514,234,235,0,49,,8f,3c;1,60,,1l,6g;1,73,,1l,5l;1,78,,3o,6y
-20110514,244,247,1,25,,8v,6m;0,30,,8w,t;0,61,,t,6c;0,78,p,u
-20110514,246,226,0,7,,5h,8o;0,9,,e,33;0,30,,d,8x;1,43,,m,5d;1,55,,1c,5d
+20110514,244,247,1,25,,8w,8l;0,30,,8x,t;0,61,,t,6c;0,78,p,u
+20110514,246,226,0,7,,5h,8p;0,9,,e,33;0,30,,d,8y;1,43,,m,5d;1,55,,1c,5d

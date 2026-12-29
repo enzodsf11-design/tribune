@@ -21,15 +21,15 @@ wgo,Tobias Kempe
 1zc5,Vladimir Rankovic
 472d,Mirnes Pepic
 4znd,Steffen Kienle
-2n8d,Vitalij Lux
-1ox7,L. Campagna
+2n8d,Vitaliy Lux
+1ox7,Luigi Campagna
 3w2z,Gonçalo Paciência
 w1x,Danny Blum
 2rxl,Alexandru Maxim
 70ib,Ridle Baku
 4fda,Robin Quaison
 15ap,Pascal Testroet
-1nwe,P. Riese
+1nwe,Philipp Riese
 3ajp,Mikael Ishak
 914s,Marc Rubio
 5lib,Adam Zrelak
@@ -47,22 +47,22 @@ lky,Markus Karl
 wfl,Philipp Bargfrede
 rx2,Max Kruse
 u2e,Cédric Mimbala
-47vp,L. Radau
+47vp,Linus Radau
 42to,Maximilian Eggestein
 5dwn,Johannes Eggestein
 16tw,Lewis Holtby
 7cx5,Fiete Arp
 3akg,Khaled Narey
 atb6,Tatsuya Yamazaki
-61t3,N. Saka
+61t3,Nino Saka
 5yqz,Niklas Hunold
-118v,P. Bohmer
+118v,Philipp Böhmer
 1kc5,Pierre-Michel Lasogga
 70q8,Stephan Ambrosius
 67g8,Orel Mangala
 8jon,Till Hilchenbach
 532a,Manfredas Ruzgis
-7775,T. Knost
+7775,Tobias Knost
 til,Robert Lewandowski
 3a4c,Leon Goretzka
 3yc9,Haris Duljevic
@@ -91,7 +91,7 @@ b7p,Pirmin Schwegler
 35v9,Sebastian Andersson
 1mkx,Christopher Trimmel
 4t87,Maximilian Wolfram
-36qc,D. Bock
+36qc,Dominik Bock
 ome,Felix Kroos
 2i78,Simon Hedlund
 50kt,Grischa Prömel
@@ -115,7 +115,7 @@ u69,Tom Schütz
 5za9,Marco Richter
 2a3p,Jeffrey Gouweleeuw
 31v,Nico Herzig
-_b2a,D. Bisanovic
+_adc,D. Bisanovic
 x0f,André Hahn
 2duz,Philipp Max
 6hzv,Dodi Lukébakio
@@ -126,12 +126,12 @@ cl3,Rouwen Hennings
 2f4y,Benito Raman
 2k91,Kenan Karaman
 1l8h,Kevin Schulz
-wly,F. Meyer
+wly,Florian Meyer
 1vmq,Julian-Maurice Derstroff
 5voz,Albion Vrenezi
 63d9,Philipp Wendt
 2nxr,Kai Druschky
-29lq,A. Bury
+29lq,Alexander Bury
 3ahf,Sebastian Griesbeck
 47cb,Robert Glatzel
 1ube,Kolja Pusch
@@ -139,7 +139,7 @@ wly,F. Meyer
 tsh,Arne Feick
 56v,Björn Lindemann
 1o1n,Thorsten Tönnies
-369w,J. Bennert
+369w,Julian Bennert
 79hb,Kevin Lankford
 2o00,Patrick Schmidt
 26vm,Thorgan Hazard
@@ -151,7 +151,7 @@ ew9,Oscar Wendt
 10pv,Tony Jantschke
 p8n,Patrick Herrmann
 9j0a,Diyar Kücük
-_b2b,M. Kenneweg
+_add,M. Kenneweg
 2bhi,Sebastian Ernst
 wl2,Daniel Keita-Ruel
 r1j,Axel Witsel
@@ -162,8 +162,8 @@ r5z,Marco Reus
 1alm,Philipp Klement
 1ox2,Sonny Kittel
 1x4o,Marvin Plattenhardt
-3yqw,Mërgim Fejzullahu
-4za0,D. Sauerland
+3yqw,Mergim Fejzullahu
+4za0,David Sauerland
 gc7,Vedad Ibisevic
 7owm,Dennis Jastrzembski
 7afl,Marcelo Freitas
@@ -172,7 +172,7 @@ nvi,Mike Frantz
 44y1,Tim Kleindienst
 x4o,Nils Petersen
 1n5e,Fabio Viteritti
-41ur,D. Stanese
+41ur,Daniel Stănese
 2qfp,Phillipp Mwene
 1rji,Stefan Bell
 2q4p,Gaëtan Bussmann
@@ -194,7 +194,7 @@ ef0,Marc Schnatterer
 unz,Sandro Wagner
 5j3f,Renato Sanches
 1912,Thomas Müller
-55rd,K. Lunga
+55rd,Kelvin Lunga
 7c64,Babacar Gueye
 75cc,Sebastian Vasiliadis
 6rnn,Christian Pulisic
@@ -219,6 +219,7 @@ wzh,Kevin Wolze
 3hmk,Cauly
 z9e,Andreas Wiegel
 210t,Pascal Breier
+47vv,Merveille Biankadi
 3zab,Tim Leibold
 44xu,Jonas Hildebrandt
 34q8,Federico Palacios
@@ -302,20 +303,20 @@ unk,Mats Hummels
 20181031,231,219,0,43,,5u,2u;1,89,p,0
 20181031,240,232,1,1,,4s,5v;0,26,,5w,26;0,79,,5x,28
 20181031,241,254,1,12,,5y,5z;1,39,,60,61;1,45,,62,63
-20181031,255,247,0,35,,64;1,90,,y,65;0,95,,66;1,103,,67
-20181031,2464,226,1,8,,68;0,27,,69;1,37,,18,6a;1,44,p,6b;1,76,,6c;1,81,,6c,18
-20190205,218,226,1,5,,6d,1b;0,45+3,,4d;0,105,,5j,6e;1,108,,68;0,113,,6f,5m;1,119,,6c,1b
-20190205,227,247,0,54,,6g
-20190205,238,220,1,44,,5p,6h;0,47,,52,3q;0,72,,3t,3u
-20190205,254,248,0,47,,62,5y;1,52,,6i,5i;1,61,,6j,6k;1,76,,4g,6k
-20190206,219,242,0,30,,6l,6m;0,48,,6n;0,53,,6m;1,71,,3d,6o;0,87,,6n,6p
-20190206,222,235,0,9,,6q,30
-20190206,229,217,0,3,,54,6r;1,7,,6s;1,48,,6s,6t;0,67,,6u;1,98,,6v,1t
-20190206,240,236,1,85,,4y,6w
-20190402,236,222,1,74,,5n,6x;0,90+4,,50,36;1,120+1,p,5o
+20181031,255,247,0,35,,64,65;1,90,,y,66;0,95,,67;1,103,,68
+20181031,2464,226,1,8,,69;0,27,,6a;1,37,,18,6b;1,44,p,6c;1,76,,6d;1,81,,6d,18
+20190205,218,226,1,5,,6e,1b;0,45+3,,4d;0,105,,5j,6f;1,108,,69;0,113,,6g,5m;1,119,,6d,1b
+20190205,227,247,0,54,,6h
+20190205,238,220,1,44,,5p,6i;0,47,,52,3q;0,72,,3t,3u
+20190205,254,248,0,47,,62,5y;1,52,,6j,5i;1,61,,6k,6l;1,76,,4g,6l
+20190206,219,242,0,30,,6m,6n;0,48,,6o;0,53,,6n;1,71,,3d,6p;0,87,,6o,6q
+20190206,222,235,0,9,,6r,30
+20190206,229,217,0,3,,54,6s;1,7,,6t;1,48,,6t,6u;0,67,,6v;1,98,,6w,1t
+20190206,240,236,1,85,,4y,6x
+20190402,236,222,1,74,,5n,6y;0,90+4,,50,36;1,120+1,p,5o
 20190402,248,227,1,54,,1n,5c;1,68,,1n,1p
-20190403,217,238,0,12,,1u,6y;1,26,,3r,51;1,39,,51,3q;0,53,,5f,1t;0,56,,1t,5f;0,65,,6s,6z;1,74,,3r,3t;1,77,p,3r;0,84,p,1t
-20190403,219,226,1,66,,6d,70;1,73,,6b,19
-20190423,227,222,1,12,,2z,5o;0,24,,71;1,53,c,72;1,72,,31,73
-20190424,226,217,1,36,,1t;1,63,,5f,1u;0,74,,17,6d;0,75,,6d,1e;1,80,p,1t
-20190525,222,217,1,29,,1t,74;1,78,,6v;1,85,,1t,6y
+20190403,217,238,0,12,,1u,6z;1,26,,3r,51;1,39,,51,3q;0,53,,5f,1t;0,56,,1t,5f;0,65,,6t,70;1,74,,3r,3t;1,77,p,3r;0,84,p,1t
+20190403,219,226,1,66,,6e,71;1,73,,6c,19
+20190423,227,222,1,12,,2z,5o;0,24,,72;1,53,c,73;1,72,,31,74
+20190424,226,217,1,36,,1t;1,63,,5f,1u;0,74,,17,6e;0,75,,6e,1e;1,80,p,1t
+20190525,222,217,1,29,,1t,75;1,78,,6w;1,85,,1t,6z

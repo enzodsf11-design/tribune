@@ -1,6 +1,6 @@
 _2,Jean-Pierre Papin
 _48,Patrice Loko
-_29p,Ondrej Krištofík
+_28n,Ondrej Krištofík
 28xt,David Ginola
 2eh,Laurent Blanc
 _28,Vincent Guérin

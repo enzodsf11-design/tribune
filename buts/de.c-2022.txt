@@ -46,14 +46,14 @@ ahlb,Ao Tanaka
 1pcd,Daniel Ginczek
 1x4n,Felix Klaus
 3zad,Denis Zagaria
-1ox7,L. Campagna
+1ox7,Luigi Campagna
 2ga0,David Braig
 9hk2,Jaron Vicario
-5436,S. Harouz
+5436,Said Harouz
 69py,Eric Smith
 ah4j,Jakov Medic
 9cgu,Amoros Nshimirimana
-ab7q,M. Cirillo
+ab7q,Marco Cirillo
 7rgo,David Otto
 5dwn,Johannes Eggestein
 6fva,Luke Hemmerich
@@ -118,7 +118,7 @@ bjvl,Georginio Rutter
 1oar,Fabian Klos
 158d,Bastian Oczipka
 9rmi,Jonathan Kap
-20ui,K. Lahn
+20ui,Kevin Lahn
 6kx8,Masaya Okugawa
 15f5,Marc Rzatkowski
 a851,Bryan Lasme
@@ -134,7 +134,7 @@ ceag,Maximilian Beier
 3l41,Alassane Pléa
 at09,Joe Scally
 8cko,Nico Huber
-5p5l,L. Fritz
+5p5l,Luca Fritz
 5yrg,Florian Neuhaus
 6cp9,Arne Maier
 5c91,Fredrik Jensen

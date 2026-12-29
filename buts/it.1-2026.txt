@@ -1,7 +1,7 @@
 2pji,Hakan Çalhanoğlu
 f9d4,Andy Diouf
 jz24,Gustavo Varela
-_cvj,Mathis Mout
+_bsv,Mathis Mout
 3vrk,Piotr Zieliński
 jy71,Pio Esposito
 9h1e,Yann Bisseck
@@ -39,7 +39,7 @@ af0v,Nico Gonzalez
 5ojk,Manuel Locatelli
 hjuw,Antonio Raimondo
 8uhi,Giorgi Kvernadze
-_c7f,G. Bracaglia
+_bdu,G. Bracaglia
 6gfn,Giacomo Calò
 g0az,Cristian Volpato
 k8u2,Vasilije Adžić
@@ -50,7 +50,7 @@ e5u2,Fedde Leysen
 832z,Jakub Piotrowski
 8f7j,Andrea Colpani
 6r0g,Ricardo Mangas
-_cvk,G. Varela
+_bsw,G. Varela
 kru0,Ebenezer Akinsanmiro
 cfvn,Martin Baturina
 mqw2,Assane Diao
@@ -82,7 +82,7 @@ d10u,Éderson
 icwi,Mateo Pellegrino
 c6pb,Radu Drăgușin
 6lvb,Rolando Mandragora
-_cvl,E. Comert
+_bsx,E. Comert
 iiwi,Rafik Belghali
 awri,Federico Gatti
 c5ll,Josh Doig
@@ -104,16 +104,16 @@ jnun,Antoine Hainaut
 8anb,Danilho Doekhi
 bjzy,Daniel Maldini
 etju,Jacopo Fazzini
-_cqy,A. Adams
+_bp1,A. Adams
 mntw,Franco Mastantuono
 fvyh,Álex Jiménez
 crq9,Beto
-_cvm,M. Pellegrino
+_bsy,M. Pellegrino
 99ei,Nicolò Fagioli
 4w9o,Ridgeciano Haps
 bsgq,Matteo Cancellieri
 9t6w,Tijjani Noslin
-_cvn,D. Moreira
+_bsz,D. Moreira
 6rnn,Christian Pulisic
 tehd,Paul Mendy
 6rq3,Gianluca Scamacca
@@ -135,7 +135,7 @@ p2zy,Darryl Bakola
 agip,Randal Kolo Muani
 cfh6,Armand Laurienté
 dw0w,James Abankwah
-_cvo,U. Gomez
+_bt0,U. Gomez
 hqom,Ange-Yoan Bonny
 p9bs,Idrissa Gueye
 8211,Vakoun Bayo
@@ -170,7 +170,7 @@ jf74,Saba Goglichidze
 jxl6,Kerim Alajbegovic
 7wbm,Riccardo Orsolini
 9ua7,Nicolò Cambiaghi
-_cvp,A. Fatah
+_bt1,A. Fatah
 ej6b,Jay Enem
 llk,Luka Modrić
 6bh4,Franck Kessié
@@ -178,13 +178,13 @@ llk,Luka Modrić
 9wfr,Daniel Bragança
 c3sh,Kristian Thorstvedt
 i7hs,Santiago Castro
-_cvq,Emanuele Lulli
+p6v6,Emanuele Lulli
 8evu,Tommaso Pobega
 d0e2,Akor Adams
 avku,Simon Sohm
 dt88,Oliver Provstgaard
 bdiu,Fisayo Dele-Bashiru
-_cvr,G. Ramos
+_bt2,G. Ramos
 d945,Mario Gila
 7o88,Raoul Bellanova
 l738,Mattia Liberali
@@ -254,7 +254,7 @@ pfb9,Víctor Valdepeñas
 bb6a,Kike Pérez
 5d0p,Pasquale Mazzocchi
 7ek2,Sebastian Walukiewicz
-_c7g,Kialonda Gaspar
+_bdv,Kialonda Gaspar
 7wmz,Arthur Theate
 acyc,Djed Spence
 9rl9,Nick Woltemade
@@ -262,7 +262,7 @@ ouyg,Mariano Troilo
 eq2d,Juan Cabal
 fzg2,Gabriele Calvani
 d19o,Ardon Jashari
-_cvs,Elif Elmas
+_bt3,Elif Elmas
 eet9,Jonathan Rowe
 8dqx,Hamed Traoré
 74b7,Matteo Pessina
@@ -280,13 +280,13 @@ rfae,Christ Inao Oulaï
 7t0u,Andrea Adorante
 77ct,Mërgim Vojvoda
 bsh0,Ilario Monterisi
-_cvt,Sulemana
+_bt4,Sulemana
 96oj,Lewis Ferguson
-_cvu,Tasos Douvikas
+_bt5,Tasos Douvikas
 9jgm,Emanuele Valeri
 76vw,Idrissa Touré
 absa,Andrea Carboni
-_cvv,Jon Rowe
+_bt6,Jon Rowe
 b9mw,Nicolò Rovella
 8v3x,Jhon Lucumí
 8f7g,Enrico Delprato

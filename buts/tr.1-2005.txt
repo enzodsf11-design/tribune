@@ -1,110 +1,110 @@
-_1fr,Mirosław Szymkowiak
+_1ew,Mirosław Szymkowiak
 5c5,İbrahim Yattara
 7t4,Bülent Karaman
 5fo,İlyas Kahraman
-_2nm,Cenk Isler
-_1rt,Sergen Yalçin
-_3t4,Mert Korkmaz
-_59m,Hakki Hocaoğlu
-36y,Sasa Ilic
-_59i,Levent Kartop
+_2mg,Cenk Isler
+_1qw,Sergen Yalçin
+_3qx,Mert Korkmaz
+_55u,Hakki Hocaoğlu
+7y2,Sasa Ilic
+_55q,Levent Kartop
 5gg,Mustafa Keçeli
-_6wh,Silvino
+_6pe,Silvino
 5mf,Erdal Güneş
 5lt,İlhan Özbay
 7ta,Zdravko Lazarov
-_1rj,Serkan Aykut
+_1qm,Serkan Aykut
 4dq,Georgi Ivanov
 7tr,Umut Bulut
-_6wx,Onur Acar
-_1qm,Ismet Taşdemir
+_6pu,Onur Acar
+_1pp,Ismet Taşdemir
 5ax,Sinan Kaloğlu
 2lu,Ümit Karan
-_79u,Goran Maznov
+bmm,Goran Maznov
 eax,Alex
 5cm,Tuncay Şanlı
-_3sr,Serkan Dökme
-_79v,Fabio
+_3qk,Serkan Dökme
+_71u,Fabio
 px,Uğur İnceman
-_5tn,Michal Meduna
-_6lm,Kaies Ghodhbane
-_59h,Okan Öztürk
-_1s4,Celil Sağır
-_79w,Ailton
-_47c,Ahmed Hassan
+_5p2,Michal Meduna
+_6fl,Kaies Ghodhbane
+_55p,Okan Öztürk
+_1r7,Celil Sağır
+_71v,Ailton
+96l7,Ahmed Hassan
 dgn,Burak Akdiş
-_79x,Muhammet Hanifi
+_71w,Muhammet Hanifi
 5cc,Fatih Tekke
-_59x,Aleksander Y. Aleksandrov
+_564,Aleksander Y. Aleksandrov
 d84,Mehmet Topuz
 5pe,Gökhan Ünal
-_4o7,Yusuf Şimşek
+_4l2,Yusuf Şimşek
 5b3,Tümer Metin
-_79y,Anderson
-_476,Altan Aksoy
+_71x,Anderson
+_44j,Altan Aksoy
 5m6,Mustafa Özkan
-_2op,Hasan Şaş
-_4p2,Murat Erdoğan
-_79z,Goce Sedloski
+_2nj,Hasan Şaş
+_4lx,Murat Erdoğan
+_71y,Goce Sedloski
 c7h,Mert Nobre
 5fn,Semih Şentürk
 mob,Hasan Kabze
 2hm,Nicolas Anelka
-_4oi,Abdel-Zaher El Saqqa
+_4ld,Abdel-Zaher El Saqqa
 5ls,İbrahim Toraman
-_413,Victor Agali
+_3yn,Victor Agali
 1gdb,Héverton
 iyh,Aleksandar Rodic
 gkw,Tita
 5q5,Mehmet Aurélio
 5m9,Bülent Bölükbaşı
 7gw,Jiri Homola
-_7a0,Pape Cire Dia
+_71z,Pape Cire Dia
 12p,Erhan Albayrak
 f75,Igor Bogdanovic
-_7a1,Mehmet Akdemir
+_720,Mehmet Akdemir
 ax3,Kürşat Duymuş
 7tj,Pini Balili
 q2l,Isaac Promise
 5az,İlhan Mansız
 7ty,Ömer Riza
-_7a2,Ahmed Belal
+_721,Ahmed Belal
 5g8,Ceyhun Eriş
 5k1,Murat Hacıoğlu
-_6lw,Serdar Samatyalı
+_6fv,Serdar Samatyalı
 2lh,Kléberson
-_478,Timucin Bayazit
+_44l,Timucin Bayazit
 dey,Hürriyet Gücer
 q7h,Mustafa Çiçek
 5ib,Musa Aydın
 5d1,Necati Ateş
 mqq,Zoltán Böőr
-_6wi,Tarik Al-Taib
+_6pf,Tarik Al-Taib
 qw1,Fatih Egedik
 q2n,Mehmet Cakir
 16sw,Rafael Marques
-_2lz,Charles-Edouard Coridon
-_7a3,Jean
-_1qw,Evren Turhan
-_7a4,Balász Molnár
+_2kt,Charles-Edouard Coridon
+_722,Jean
+_1pz,Evren Turhan
+_723,Balász Molnár
 t9z,Yasin Çakmak
 og0,Aytek Aşıkoğlu
 pw2,Burhan Coşkun
-_7a5,Mutlu Kiziltan
+_724,Mutlu Kiziltan
 2lf,Hakan Şükür
 8i,Marek Heinz
-_7a6,Mehmet Yılmaz
+_725,Mehmet Yılmaz
 u1,Souleymane Youla
 5fw,Adnan Güngör
-_1tq,Hasan Özer
+_1st,Hasan Özer
 6pj,Jean-Emmanuel Effa-Owona
 5m5,Fabio Luciano
 5hy,Cem Yanık
 6pf,Sedat Ağçay
 5e5,Hüseyin Kartal
 pwi,Mehmet Yıldız
-_7a7,Muhammet Şeker
-_6lp,Miikka Multaharju
+_726,Muhammet Şeker
+_6fo,Miikka Multaharju
 dgr,Fatih Ceylan
 2cz,Ekrem Dag
 5ja,Mehmet Yozgatlı
@@ -115,19 +115,19 @@ q2q,Erhan Güven
 7u0,Çağdaş Atan
 5o2,Ugur Boral
 aol,Serge Dié
-_580,Petr Johana
-_366,Mithat Yavas
+_549,Petr Johana
+_34g,Mithat Yavas
 5bw,Mustafa Yalçınkaya
 q7j,Deniz Kolgu
-_7a8,Fran Sergio
-_67a,Cem Baki
+_727,Fran Sergio
+_624,Cem Baki
 mra,Hakan Balta
 7t6,Baki Mercimek
 q7a,Burhan Eşer
 5n5,Erman Güraçar
 og2,Volkan Çekiç
 pw0,Gökhan Bozkaya
-_7a9,Emre Aktaş
+_728,Emre Aktaş
 5aq,Cihan Haspolatli
 hpj,Ufukhan Bayraktar
 5c0,Erdinç Yavuz
@@ -137,96 +137,96 @@ d7n,İbrahim Akın
 64h,Abdurrahman Dereli
 hpt,Eul-yong Lee
 5pl,Bekir İrtegün
-_6lj,Tayfun Türkmen
+_6fi,Tayfun Türkmen
 q38,Gökhan Güleç
 5jx,Evren Kürkçü
 5mp,Ömer Közen
-_49y,Ünal Alpuğan
+_478,Ünal Alpuğan
 5il,Musa Kuş
 5al,Karel Adriaan Roby Korneel Dhaene
-_5s8,Abdellilah Fahmi
+_5ns,Abdellilah Fahmi
 5gv,Bülent Ertuğrul
 7tm,Musa Büyük
-_4oc,Ersen Martin
+_4l7,Ersen Martin
 q2v,Tuna Üzümcü
-_4o4,Bülent Akin
+_4kz,Bülent Akin
 aes,Önder Turacı
 sm5,Gustave Bebbe
 5g7,Serhat Gülpinar
 4lz,Stephen Appiah
-_6lc,Roman Kratochvíl
+_6fc,Roman Kratochvíl
 5e9,Adem Dursun
-_4os,Yasin Celik
+_4ln,Yasin Celik
 7vc,Zafer Demiray
 ghl,Arda Turan
 t48,Aydin Yilmaz
-_7aa,Ferdi Elmas
+_729,Ferdi Elmas
 5kq,Serkan Özdemir
 b8,Ali Güneş
 5oy,Selahattin Kınalı
 gko,Wederson
 67e,Niyazi Güney
-_5u3,Lukáš Zelenka
+_5ph,Lukáš Zelenka
 5et,Özgür Yıldırım
-_59b,Volkan Arslan
+56fm,Volkan Arslan
 moq,Balázs Tóth
 cef,Tamer Tuna
 ta0,Bobô
-_7ab,Ermin Rakovič
+_72a,Ermin Rakovič
 7h8,Tomas Jun
 r0y,Selcuk Inan
-_7ac,Ali Güzeldal
-_5vr,Burak Özsaraç
+_72b,Ali Güzeldal
+_5r7,Burak Özsaraç
 g7d,Tomas Abraham
-_6wt,Bayram Toysal
+_6pq,Bayram Toysal
 5q6,Ali Cansun Begeçarslan
 5ft,İsmail Güldüren
-_7ad,Gökhan Kaba
-_5vu,Özgür Bayer
+_72c,Gökhan Kaba
+_5ra,Özgür Bayer
 glu,Mustafa Sarp
-_5tq,Adam Petrouš
-_470,Ivaylo Petkov
-_7ae,Ardijan Djokaj
-_5tw,Zdeněk Šenkeřík
-_7af,Enver Isik
+_5p5,Adam Petrouš
+_44d,Ivaylo Petkov
+_72d,Ardijan Djokaj
+_5pa,Zdeněk Šenkeřík
+_72e,Enver Isik
 ge5,Filip Holosko
 13f,Rigobert Song
 5l1,Sabri Sarioglu
-_2nc,Elvir Baljić
+_2m6,Elvir Baljić
 p15,Ferhat Çökmüş
-_6lg,Goran Stavrevski
-_7ag,Borislav Mikić
+_6ff,Goran Stavrevski
+_72f,Borislav Mikić
 5qs,Bilal Kısa
 5ip,Mehmet Nas
 og1,Ali Bayraktar
 5av,Gökdeniz Karadeniz
-_4tf,Alessandro Cambalhota
+_4q6,Alessandro Cambalhota
 sz7,Alex Alves
 4gv,Okan Buruk
 2if,Mustafa Dogan
 5jv,Can Cumhur Bozacı
 5q7,Ömer Erdoğan
-_7ah,Ibrahim Yavuz
+_72g,Ibrahim Yavuz
 k2m,Emre Güngör
-_46w,Yilmaz Özlem
-_1tw,Ayhan Akman
-_598,Kenan Yelek
-_2nj,Tayfun Korkut
+_449,Yilmaz Özlem
+_1sz,Ayhan Akman
+_55h,Kenan Yelek
+_2md,Tayfun Korkut
 qd1,Yasir Elmacı
 q2y,İlkem Özkaynak
-_2ok,Ramazan Tunc
-_4o6,Volkan Bekiroğlu
+_2ne,Ramazan Tunc
+_4l1,Volkan Bekiroğlu
 ucl,Caner Erkin
-_7ai,Tufan Esin
+_72h,Tufan Esin
 5n9,Tayfun Seven
 5c2,İbrahim Üzülmez
 5ov,Erman Özgür
 5gw,Hakan Bayraktar
 5qq,Fahri Tatan
-_6ws,Eyyüp Uğur
-_6lf,Caner Altin
+_6pp,Eyyüp Uğur
+_6fe,Caner Altin
 8dgn,Allyson
-_5w4,Okan Koç
+_5rk,Okan Koç
 mor,Mehmet Çoğum
 5bn,İbrahim Ege
 5ep,Sertan Eser
@@ -235,7 +235,7 @@ smb,Ilhan Parlak
 5jr,Devran Ayhan
 5f5,Selçuk Şahin
 mv0,Ali Ölmez
-_7aj,Douglas
+_72i,Douglas
 ypk,Aydın Kuzu
 
 20050806,334,671,0,26,,0;0,32,,1;1,81,,2

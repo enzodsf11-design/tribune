@@ -3,104 +3,104 @@ ygz,Bojan Krkic
 2rvo,David López
 18pq,David Rodríguez
 1b9h,José Callejón
-_6bq,Valdo
+_66b,Valdo
 dhv,Roberto Lago
 g4p,Esteban Solari
-_6gd,Perera
-_7qh,Cheli
+_6as,Perera
+_7g9,Cheli
 48km,Alhassane Keita
 htq,Riki
 62j,Rodolfo Bodipo
-_8db,Omar
+_7z5,Omar
 1los,Edu Bedia
 zpq,Boubacar Dialiba
-_65z,Adrian Sikora
+_60t,Adrian Sikora
 59y,Henok Goitom
 yyp,Damián Escudero
 4au,Bartholomew Ogbeche
 1jlg,Dani Carril
 13sz,Pedro León
-_5f6,Edu
-_122,Juanma
-_8dc,Portilla
+_5b7,Edu
+_11k,Juanma
+_7z6,Portilla
 18m9,Jorge Molina
 1caz,Gregory
-_24v,Morientes
+_23v,Morientes
 1dov,Vicente Guaita
 1zqn,Urko Vera
 f81,Nikola Zigic
 2mo,Diego Forlán
-_8ch,Domínguez
+_7yf,Domínguez
 u7l,Gonzalo Higuaín
 1jvs,Iosu Villar
 5vf,Javier Saviola
-_258,Goikoetxea
-_8dd,Abasolo
+_248,Goikoetxea
+_7z7,Abasolo
 bx8,Raúl Albiol
-_6ch,Salcedo
+_672,Salcedo
 yzb,Alberto Bueno
 mgq,Eneko Romo
 llv,Lionel Messi
-_6kj,Achille Emaná
+5f0,Achille Emaná
 642,Sergio García
 mgr,Igor Angulo
-_4hj,Míchel
-_7w4,Pablo Hernández
-_7dj,Guillermo Franco
+_4em,Míchel
+_7ku,Pablo Hernández
+sza,Guillermo Franco
 xy8,Pablo Álvarez
 o8x,Omar Bravo
-_7fk,Jarque
-_8de,Renan
-_6zo,Navarro
-_253,Víctor
+_76y,Jarque
+_7z8,Renan
+_6sd,Navarro
+_243,Víctor
 nnu,Haris Medunjanin
-_6hj,Sendoa
-_8df,Lillo
+_6bu,Sendoa
+_7z9,Lillo
 152v,Jonathan Pereira
 fp6,David Barral
 kumm,Ortiz
 64p,Miguel Ángel Corona
 9b0,Kanga Akalé
-_4oc,Ersen Martin
+_4l7,Ersen Martin
 rfw,Fernando Llorente
 2us,Frédéric Kanouté
 eq2,Luís Fabiano
 cuj,Enzo Maresca
 5xn,Walter Pandiani
 91,Tomas Ujfalusi
-_5fo,Colsa
+_5bq,Colsa
 rf7,Mehdi Lacen
 xza,Carmelo
-_6g3,Néstor Canobbio
-_7dg,Damiá
+_6ai,Néstor Canobbio
+_74z,Damiá
 c5w,Moisés Hurtado
 1mip,Juli
 14zy,Román Martínez
-_8ce,Chico
-_7wd,Cléber Santana
+_7yc,Chico
+_7l3,Cléber Santana
 o5w,Varela
 394,Florent Sinama-Pongolle
 2g8,Eidur Gudjohnsen
-_6b5,Arzu
+_65q,Arzu
 5wv,Joaquín
 cb8,Jesús Navas
-_8ci,Jorge
+_7yg,Jorge
 179f,Pablo Piatti
 k3z,Juan Arango
-_5fx,Gabilondo
+_5by,Gabilondo
 65o,David Villa
-qm7,Adriano
-_z8,Rubén Baraja
+_6c4,Adriano
+_yu,Rubén Baraja
 y04,Juan Mata
 em8,Gerard Piqué
-_6hm,Coro
+_6by,Coro
 5uc,Carlos Marchena
 431,Sébastien Squillaci
 31u,Aldo Duscher
 yyj,Lautaro Acosta
 2h3,Thierry Henry
 28o,Rafa Márquez
-_7q7,Javi Martínez
+_7g0,Javi Martínez
 1jfk,Gaizka Toquero
 mc3,Gonzalo Castro
 a3n,Yaya Touré

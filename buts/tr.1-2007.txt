@@ -1,17 +1,17 @@
 6lg,Kerim Zengin
 vwb,Murat Ocak
 ta0,Bobô
-_4os,Yasin Celik
+_4ln,Yasin Celik
 5an,Ahmet Dursun
-_6lj,Tayfun Türkmen
+_6fi,Tayfun Türkmen
 z0,Lincoln
 qzu,Volkan Yaman
 2lf,Hakan Şükür
 og1,Ali Bayraktar
-_7ne,Cristian Zurita
+_7dr,Cristian Zurita
 q2n,Mehmet Cakir
 q35,Serkan Atak
-_1sy,Kemal Yıldırım
+_1s1,Kemal Yıldırım
 5pe,Gökhan Ünal
 mra,Hakan Balta
 mq3,Koray Çölgeçen
@@ -20,7 +20,7 @@ d84,Mehmet Topuz
 5av,Gökdeniz Karadeniz
 5fd,Kemal Aslan
 5fn,Semih Şentürk
-_6bk,Antonio De Nigris
+_665,Antonio De Nigris
 5g9,Giani Kiriță
 5oy,Selahattin Kınalı
 yq1,Murat Duruer
@@ -29,50 +29,50 @@ sm5,Gustave Bebbe
 2lu,Ümit Karan
 5k1,Murat Hacıoğlu
 pwi,Mehmet Yıldız
-_7ad,Gökhan Kaba
+_72c,Gökhan Kaba
 iir,Mamadou Diallo
-_673,Metin Akan
-_80l,Oumar Kalabane
+_61x,Metin Akan
+_7om,Oumar Kalabane
 ypx,Ediz Bahtiyaroğlu
 hbv,Jens Berthel Askou
 5ls,İbrahim Toraman
-_7n3,Ricardinho
+_7dg,Ricardinho
 6hb,Engin Baytar
-_3dm,Roberto Carlos
+_1yy,Roberto Carlos
 14by,Batuhan Karadeniz
 5ax,Sinan Kaloğlu
 q2v,Tuna Üzümcü
 5g8,Ceyhun Eriş
-_80m,Elionar Bombinha
+_7on,Elionar Bombinha
 5fo,İlyas Kahraman
-_2eu,Júlio César
-_6lc,Roman Kratochvíl
-_4o7,Yusuf Şimşek
-_7mt,Leonardo Iglesias
+_2dp,Júlio César
+_6fc,Roman Kratochvíl
+_4l2,Yusuf Şimşek
+_7d5,Leonardo Iglesias
 mcf,Murat Tosun
 5fs,Veysel Cihan
 yq9,Yenal Tuncer
-_59h,Okan Öztürk
-_5cp,Neca
-_79y,Anderson
+_55p,Okan Öztürk
+_58v,Neca
+_71x,Anderson
 5qq,Fahri Tatan
-_5vm,Zafer Biryol
-_80n,Uğur Işıkal
+_5r2,Zafer Biryol
+_7oo,Uğur Işıkal
 7tj,Pini Balili
 ge5,Filip Holosko
 r0y,Selcuk Inan
-_7a8,Fran Sergio
+_727,Fran Sergio
 u5b,Jonathan Téhoué
 sad,Tevfik Köse
 eax,Alex
 4d4,Mile Sterjovski
 15by,Leandro Chaves
-_5ad,Mateja Kežman
+_56k,Mateja Kežman
 162b,Serdar Akdoğan
 mvd,Murat Sözgelmez
-_2wx,Shabani Nonda
-_80o,Marcelo Carrusca
-_2op,Hasan Şaş
+_2vk,Shabani Nonda
+_7op,Marcelo Carrusca
+_2nj,Hasan Şaş
 14sx,Marcus Vinícius
 fe9,Franco Cángele
 dd7,Uğur Yıldırım
@@ -80,73 +80,73 @@ px,Uğur İnceman
 1zv,Elyasa Süme
 qw1,Fatih Egedik
 2mt,Rodrigo Tello
-_7n4,Dimitar Ivankov
+_7dh,Dimitar Ivankov
 28j,Hervé Tum
-_80p,Bülent Kocabey
+_7oq,Bülent Kocabey
 pwa,Mohamed Ali
 5q5,Mehmet Aurélio
 1f5,Ali Bilgin
 5ep,Sertan Eser
 gdk,Josef Dvornik
-qm7,Adriano
+_7df,Adriano
 5gv,Bülent Ertuğrul
-_80q,Nick Carle
+_7or,Nick Carle
 q3t,Kahê
 r7h,Veli Acar
 5aq,Cihan Haspolatli
 glu,Mustafa Sarp
 5jo,Şener Aşkaroğlu
 c7h,Mert Nobre
-_6wh,Silvino
-_80r,Washington
+_6pe,Silvino
+_7os,Washington
 mw8,Efe Inanc
 mdb,Serhat Akyüz
 5q6,Ali Cansun Begeçarslan
 gko,Wederson
-_7nj,Edu Dracena
+_7dw,Edu Dracena
 5c5,İbrahim Yattara
 qzv,Burak Yılmaz
 6uu,Matías Delgado
-_7w9,Sergio Órteman
-_4ot,Alioum Saidou
+_7kz,Sergio Órteman
+_4lo,Alioum Saidou
 5ib,Musa Aydın
 13lr,Savaş Esen
-_7nf,Kemal Okyay
-_64t,Veliče Šumulikoski
+_7ds,Kemal Okyay
+_5zn,Veliče Šumulikoski
 1no,Erdal Kilicaslan
-_7a6,Mehmet Yılmaz
-_7aa,Ferdi Elmas
-_80s,İbrahim Şahin
+_725,Mehmet Yılmaz
+_729,Ferdi Elmas
+_7ot,İbrahim Şahin
 5b3,Tümer Metin
-_7n1,Deivid
+_7dd,Deivid
 k2p,Burak Karaduman
-_5vr,Burak Özsaraç
+_5r7,Burak Özsaraç
 12p,Erhan Albayrak
 5fl,Servet Çetin
 5g7,Serhat Gülpinar
 q2l,Isaac Promise
 xwq,Ilqar Qurbanov
-_4p2,Murat Erdoğan
+_4lx,Murat Erdoğan
 ihx,Cédric Sabin
-_476,Altan Aksoy
+_44j,Altan Aksoy
 gkw,Tita
 5fu,Ümit Bozkurt
 un3,André Moritz
 q2t,Kerem Şeras
 y9e,Mehmet Topal
-_80t,Serkan Çalık
+_7ou,Serkan Çalık
 ypf,Mehmet Eren Boyraz
-_1tf,Hasan Yiğit
+_1si,Hasan Yiğit
 q2q,Erhan Güven
 ax3,Kürşat Duymuş
-_5vy,Gustavo Victoria
+_5re,Gustavo Victoria
 q7a,Burhan Eşer
 5gg,Mustafa Keçeli
 17ia,Volkan Sen
 10qc,Sercan Yıldırım
 5d1,Necati Ateş
-_80u,Merthan Açıl
-_80v,Özgür Öçal
+_7ov,Merthan Açıl
+_7ow,Özgür Öçal
 2cz,Ekrem Dag
 pwf,İlhan Ummak
 pcc,Barış Özbek
@@ -161,37 +161,37 @@ pcc,Barış Özbek
 1cro,Yekta Kurtuluş
 vn7,Erkan Sekman
 5jv,Can Cumhur Bozacı
-_7mz,Gökhan Kök
+_7db,Gökhan Kök
 6pf,Sedat Ağçay
 ghl,Arda Turan
 19fj,Gökhan Emreciksin
 r81,Eser Yağmur
 5mu,Ivan Tsvetkov
-_45z,Édouard Cissé
+_43d,Édouard Cissé
 svp,Sandro Mendonça
-_80w,Metin Tuğlu
+_7ox,Metin Tuğlu
 4ar,Kaba Diawara
 q38,Gökhan Güleç
 5ea,Adem Kocak
-_7my,Kauê
+_7da,Kauê
 5qs,Bilal Kısa
 5gf,Fatih Yiğen
 5b9,Tayfun Cora
 5df,Ayman Abdelaziz
 d7n,İbrahim Akın
-_1uf,Emre Aşık
+_1ti,Emre Aşık
 ypv,Murat Akyüz
 13t8,Ilhan Eker
-_80x,Christian Kotchoni
+_7oy,Christian Kotchoni
 5f5,Selçuk Şahin
-_4pi,Ysrael Zuñiga
-_80y,Beto
+_4md,Ysrael Zuñiga
+_7oz,Beto
 smf,Aydın Toscalı
-_7mv,Kamber Arslan
-_35r,Ergün Penbe
+_7d7,Kamber Arslan
+_341,Ergün Penbe
 5ip,Mehmet Nas
-_80z,Yusuf Kurtuluş
-_810,Erhan Kücük
+_7p0,Yusuf Kurtuluş
+_7p1,Erhan Kücük
 6pd,Sezer Öztürk
 64h,Abdurrahman Dereli
 5l1,Sabri Sarioglu
@@ -200,15 +200,15 @@ _810,Erhan Kücük
 q7h,Mustafa Çiçek
 5ce,Michael Petkovic
 5nb,Egemen Korkmaz
-_811,Remzi Kaçar
-_812,Ronald Gutiérrez
+_7p2,Remzi Kaçar
+_7p3,Ronald Gutiérrez
 p5v,Sezer Badur
 ltn,Emrah Eren
 5q7,Ömer Erdoğan
 t8r,Aydın Karabulut
-_813,Mert Erdoğan
-_6oy,Carlos Alberto
-_814,Joseph Mawaye
+_7p4,Mert Erdoğan
+_6ij,Carlos Alberto
+_7p5,Joseph Mawaye
 5m9,Bülent Bölükbaşı
 13td,Murat Kalkan
 4gv,Okan Buruk
@@ -217,25 +217,25 @@ ozg,Kadir Bekmezci
 mwg,İlhan Şahin
 mor,Mehmet Çoğum
 16dq,Hamilton
-_815,Serkan Sen
-_679,Murat Karakoç
+_7p6,Serkan Sen
+_623,Murat Karakoç
 14c9,Güray Vural
 r11,İbrahim Kaş
 red,Ergin Keleş
 5mf,Erdal Güneş
 pwh,Hayrettin Yerlikaya
 7tn,Güven Varol
-_76v,Zé António
+_6z4,Zé António
 7u0,Çağdaş Atan
 qcx,Hakan Aslantas
-_5vu,Özgür Bayer
+_5ra,Özgür Bayer
 13f,Rigobert Song
-_1tw,Ayhan Akman
+_1sz,Ayhan Akman
 1ec,Barbaros Barut
 5fy,Ali Tandoğan
-_816,Engin Memişler
+_7p7,Engin Memişler
 yf4,Cem Can
-_817,Alparslan Kartal
+_7p8,Alparslan Kartal
 
 20070810,392,332,0,19,,0;0,27,,1
 20070811,333,669,0,37,,2

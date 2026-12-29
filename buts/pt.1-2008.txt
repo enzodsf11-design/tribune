@@ -1,41 +1,41 @@
 1get,Douglas Jesus
-_7py,Elias
+_7fr,Elias
 as4,Tonel
 7fx,Marat Izmailov
 xtx,Yannick Djaló
 b2t,Pinheiro
 dei,Albert Meyong
 b2l,Paulo César
-gip,Mariano González
+_6td,Mariano González
 1q5u,Hulk
 q0e,Semedo
 2sq,Nuno Gomes
-_8ag,Celsinho
-_5uq,Bruno
-_6zx,Wesley
+_7wn,Celsinho
+_5q5,Bruno
+_6sm,Wesley
 hej,Bruno Amaro
-_7bz,Édson
-_7pl,Zé Pedro
+_73s,Édson
+_7ff,Zé Pedro
 14pt,Willian
-_8ah,Rodrigo Arroz
+_7wo,Rodrigo Arroz
 k90,Lucho González
 ze1,Óscar Cardozo
 ta3,Mateus
 lxqz,Alonso
 yho,Paulão
 17ta,Mateus Borges
-_7q4,José Garcés
-_5cl,Zé Manel
+_7fx,José Garcés
+_58r,Zé Manel
 2pdn,Ricardo Nascimento
 3zl,Hélder Postiga
 45y2,Roberto
-_7c5,Leandro Romagnoli
-_7er,Cléber Manttuy
-_8ai,Dudu
-_6od,Marcelinho
-_8aj,Miguel Ângelo
-_8ak,Alexandre Hauw
-_83f,Marqués
+c3y,Leandro Romagnoli
+_767,Cléber Manttuy
+_7wp,Dudu
+_6i1,Marcelinho
+_7wq,Miguel Ângelo
+_7wr,Alexandre Hauw
+_7r2,Marqués
 z9x,Nenê
 1lzc,Ozéia
 18mi,Maxi Pereira
@@ -44,25 +44,25 @@ dc6,Jorge Ribeiro
 a5s,Raúl Meireles
 5yd,José Antonio Reyes
 l4e,Sidnei
-_8al,Bruno Lazaroni
-_701,Ricardo Chaves
-_7bu,Marcinho
+_7ws,Bruno Lazaroni
+ejq,Ricardo Chaves
+_73n,Marcinho
 13hz,Djalma
-_2c1,Vidigal
+_2ax,Vidigal
 17a7,Luciano Amaral
-_5gi,Marcelo Lipatín
+_5cj,Marcelo Lipatín
 1p20,Braga
 ifm,Sekou Baradji
-_8am,Richard Porta
-_7bt,Lisandro López
+_7wt,Richard Porta
+_73m,Lisandro López
 mno,João Moutinho
 a4h,Bruno Alves
-_2c0,Gaspar
-_4c1,Cristiano
+_2aw,Gaspar
+_498,Cristiano
 pyn,Chidi
 t7g,Deme Ndiaye
 hj7,Nuno Piloto
-_5vg,Manú
+_5qw,Manú
 hzf,Bruno China
 a7i,Luisão
 b2d,Niquinha
@@ -73,54 +73,54 @@ z6k,Márcio Mossoró
 13pa,Luis Aguiar
 y2x,Valdomiro
 ark,Liedson
-_8an,Daniel
+_7wu,Daniel
 g0d,David Suazo
-_689,Wender
+_631,Wender
 o5w,Varela
-_8ao,Pedrinho
+_7wv,Pedrinho
 hye,Diogo Valente
-_8ap,Felipe
+_7ww,Felipe
 pvl,Olberdam
 eaz,Ernesto Farías
-_8aq,Roberto De Sousa
-_8ar,Edivaldo Rojas
+_7wx,Roberto De Sousa
+_7wy,Edivaldo Rojas
 b2n,Paulo Sousa
 15y4,Vinícius Pacheco
 a50,Rogério Matias
 2qxo,Luis Alberto
 jd9,Rúben Amorim
-_831,Anderson do Ó
-_8as,Michel Simplício
-_81p,Matheus
+_7qr,Anderson do Ó
+_7wz,Michel Simplício
+_7pm,Matheus
 18ut,Laionel
 7lo,Konstantinos Katsouranis
 17xj,Robson
 pt4,Cristian Rodríguez
-_81y,Cris
-_7c4,Anselmo
+_7pt,Cris
+_73x,Anselmo
 l0n,Simon Vukcevic
 11kv,Mano
 42qx,Marcelo
 azc,Cléber Monteiro
 u5u,Fredy Guarín
 b1x,Lito
-_70f,Orlando
-_8at,António Livramento
+_6t3,Orlando
+int,António Livramento
 j2j,Fajardo
-_81z,Vítor Moreno
+qum,Vítor Moreno
 z6g,Wason Rentería
 b2q,Pedrinha
 rg7,Edu Souza
-_81u,Gabriel Gómez
+18rf,Gabriel Gómez
 z0b,Celestino
 jxd,Grégory Arnolin
 b77,Luís Filipe
-_8au,Bruno Mendes
+_7x0,Bruno Mendes
 vhi,Yves Desmarets
-_68m,Paulo Jorge
-_8av,Vitor Junior
+_63d,Paulo Jorge
+_7x1,Vitor Junior
 azk,Miguel Fidalgo
-_8aw,Reguila
+_7x2,Reguila
 up4,Hélder Barbosa
 7l2,César Peixoto
 102d,David Luiz
@@ -130,22 +130,22 @@ w40,Mourtala Diakité
 a4k,Carlos Carneiro
 q3r,Modou Sougou
 18xg,Marinho
-_8ax,Rui Varela
-33n4,Diogo Campos
+z00,Rui Varela
+eb8z,Diogo Gomes
 a4g,Nuno Assis
-_81n,Dédé
-_3k0,Ferreira
+_7pk,Dédé
+_3hz,Ferreira
 rcv,André Marques
 1548,Marquinho
 a7l,Mantorras
-_8ay,Víctor Aquino
+_7x3,Víctor Aquino
 1jui,Saulo
 13hi,Fernando
 1p24,Chumbinho
 9j3,Hassan Yebda
 7kh,Derlei
 177y,Yazalde
-_4bm,Frechaut
+_48u,Frechaut
 1im8,Ytalo
 yta,Leandro Tatu
 yyw,Ángel Di María
@@ -153,24 +153,24 @@ yyw,Ángel Di María
 pyo,Fábio Coentrão
 19s5,Diego Ângelo
 ayk,Rui Borges
-_8az,Charles Chad
+_7x4,Charles Chad
 2mv6,Jardel
 18zu,Luiz Nunes
 13ea,Licá
 a75,João Pereira
 y31,Rodrigo Silva
-_8b0,Elvis
-_1zf,Beto
-_8b1,Michel
+_7x5,Elvis
+_1yh,Beto
+_7x6,Michel
 bje,Nicolas Godemèche
-_4ss,Gilmar
+_4pi,Gilmar
 cu6,Edson Henrique
 ejs,João Alves
 1dsn,Orlando Sá
 2mr,Pablo Aimar
-_4to,Auri
+_4qe,Auri
 ey7,Ricardo Silva
-_5mu,Fábio Rochemback
+_5ip,Fábio Rochemback
 z08,Carlos Saleiro
 u7b,Juliano Mineiro
 l2c,Rolando
@@ -182,20 +182,20 @@ zep,Pereirinha
 awf,Alan
 17u8,Marcelo Goianira
 1td3,João Aurélio
-_8b2,Tomás Costa
+_7x7,Tomás Costa
 14vq,Leandro Carrijó
-_81s,Hugo Morais
+jdv,Hugo Morais
 viy,Nuno André Coelho
 19l8,Fernando Varela
-_3la,Paulinho
+_3j8,Paulinho
 c0g,Bruno Gama
 b0q,Danielson
-_8b3,Éder
+_7x8,Éder
 1lkt,Jonathan Urretaviscaya
 2z9k,Silas
 o0n,Fellipe Bastos
 17tq,Pedro Pereira
-_8b4,Edimar
+_7x9,Edimar
 
 20080822,265,275,0,45,,0;1,82,,1
 20080823,263,442,0,4,,2;0,24,,3;0,27,,4;1,65,,5

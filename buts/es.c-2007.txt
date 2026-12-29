@@ -1,86 +1,86 @@
 2us,Frédéric Kanouté
-_7qb,Llera
-_5py,Cámara
+_7g4,Llera
+_5ln,Cámara
 rfw,Fernando Llorente
 5vl,Asier del Horno
 2h3,Thierry Henry
 2g8,Eidur Gudjohnsen
 ygz,Bojan Krkic
 4yc,Javier Chevantón
-_7wa,Pablo Vidal
-_7dj,Guillermo Franco
+_7l0,Pablo Vidal
+sza,Guillermo Franco
 2gh,Robert Pirès
 18oi,Sergio Suárez
 18oh,Francis Suárez
 y9o,Bruno Soriano
 3f5,Riga Mustapha
 13o0,Natalio
-_6kz,Fernando Baiano
+_6f1,Fernando Baiano
 hvx,Diego Camacho
-_7qc,Marquitos
+_7g5,Marquitos
 176h,Víctor Ormazabal
 5xn,Walter Pandiani
 rgw,Miguel Flaño
-_7wb,Juan Cobo
+_7l1,Juan Cobo
 l6u,Mariano Pavone
-_7d5,Kepa
+_74q,Kepa
 2mo,Diego Forlán
 bxg,Mista
-_11i,Luque
-6mf1,Sergio González
-_6hm,Coro
-_5pp,Borja
+_111,Luque
+_7kt,Sergio González
+_6by,Coro
+_5le,Borja
 ri0,Javier Balboa
 1don,Sergio Francisco
 f81,Nikola Zigic
 3d4,Arjen Robben
-_6fz,Guti
-_3jj,Ezquerro
-_72l,Perona
-_5pu,Arnau
-_6bg,Aranda
-_6bc,Muñoz
+_6ae,Guti
+_3hj,Ezquerro
+_6v2,Perona
+_5lj,Arnau
+_661,Aranda
+_65x,Muñoz
 mh0,Aritz Aduriz
 eq2,Luís Fabiano
 yyq,Federico Fazio
-_7wc,José Jaime
+_7l2,José Jaime
 1caz,Gregory
 1kis,Migue
-_5n0,Xisco Muñoz
+bxl,Xisco Muñoz
 gs6,Mark González
-_5f6,Edu
+_5b7,Edu
 5wv,Joaquín
 eqo,Giuseppe Rossi
 66e,Luis García
 63f,Raúl Tamudo
-_2e2,Mario Cotelo
+_2cy,Mario Cotelo
 req,Rubén de la Red
 xyz,Ikechukwu Uche
 1dor,Nacho Garrido
 bxh,Jaime Gavilán
 k3z,Juan Arango
-_5fw,Güiza
+_5bx,Güiza
 13rg,Kike Sola
 18i3,Iván Bolado
-_773,Sergio Sánchez
+_6zb,Sergio Sánchez
 4au,Bartholomew Ogbeche
-_6cg,Richi
+_671,Richi
 ref,Fabián Estoyanoff
 17du,Iñigo Vélez
 1by8,Antoñito
 b73,Carlos Martins
 arr,Igor
 h4q,Diego Milito
-_6g0,Ricardo Oliveira
+_6af,Ricardo Oliveira
 642,Sergio García
-_7dn,Pulido
+_756,Pulido
 31fv,Álvaro Vázquez
 639,Jonathan Soriano
 15ut,Markel Susaeta
 l73,Diego Capel
 4hc,Cosmin Contra
-_5mx,Casquero
-_7w4,Pablo Hernández
+_5is,Casquero
+_7ku,Pablo Hernández
 rqb,Ezequiel Garay
 16dz,Martín Cáceres
 ne9,Oscar Trejo
@@ -91,26 +91,26 @@ u7l,Gonzalo Higuaín
 61s,Marcos Senna
 c70,Andoni Iraola
 kdb,Sergio Agüero
-_4hx,Llorente
+_4f0,Llorente
 emd,Mémé Tchité
-_72g,Oriol
+_6ux,Oriol
 kcl,Óscar Serrano
 rem,David Silva
-_5ax,Ebi Smolarek
-_3jw,Miguel
-_7wd,Cléber Santana
+_573,Ebi Smolarek
+_3hv,Miguel
+_7l3,Cléber Santana
 y04,Juan Mata
-_7di,Valera
+_751,Valera
 y01,Esteban Granero
 rfg,Fernando Amorebieta
 31u,Aldo Duscher
 65o,David Villa
 5vb,Xavi
 suv,Manu del Moral
-_z8,Rubén Baraja
+_yu,Rubén Baraja
 3a9,Samuel Etoo
 605,Alexis Ruano
-_24v,Morientes
+_23v,Morientes
 
 20070623,126,134,0,10,,0
 20071113,162,125,0,9,,1;0,36,,2;1,71,,3;1,77,,4

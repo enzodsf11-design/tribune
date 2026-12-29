@@ -1,92 +1,92 @@
-_ox,Jari Litmanen
+_om,Jari Litmanen
 6s7r,Juan Esnáider
-_zv,Diego Simeone
+_zg,Diego Simeone
 2r7,Alen Bokšić
-_v5,Marco Simone
-_1ya,Artur
+_ut,Marco Simone
+_1xb,Artur
 _10,George Weah
-_3bo,Jardel
-_fg,Heiko Herrlich
-_2ib,Marek Citko
-_1qr,Elvir Bolić
-_1kl,Christian Stumpf
+_39s,Jardel
+_fc,Heiko Herrlich
+_2h5,Marek Citko
+_1pu,Elvir Bolić
+_1jq,Christian Stumpf
 r,Murat Yakin
-_13x,Kubilay Türkyilmaz
-_2s5,Mini Jakobsen
-_285,Magnus Erlingmark
-_2ss,Steffen Iversen
-_2sh,Harald Brattbakk
+_13e,Kubilay Türkyilmaz
+_2qz,Mini Jakobsen
+_275,Magnus Erlingmark
+_2rl,Steffen Iversen
+_2ra,Harald Brattbakk
 2ma,Ole Gunnar Solskjær
 2f7,David Beckham
-_3cc,Jorge Costa
-_34c,Thomas Deniaud
-_wg,Paul Gascoigne
+_3ag,Jorge Costa
+_32o,Thomas Deniaud
+_w3,Paul Gascoigne
 2ch6,Trond Soltvedt
-_hm,Lars Ricken
-_1uu,Jörg Heinrich
-_em,Stéphane Chapuisat
+_hi,Lars Ricken
+_1tx,Jörg Heinrich
+_ei,Stéphane Chapuisat
 3oj0,Milinko Pantic
-_z2,Kiko
-_a5,Stefan Reuter
-_3av,Dani
-_p2,Tijjani Babangida
-_15f,Ian Durrant
-_223,Nordin Wooter
+_yo,Kiko
+_a1,Stefan Reuter
+_38z,Dani
+_or,Tijjani Babangida
+_14t,Ian Durrant
+_215,Nordin Wooter
 _0,Éric Cantona
 4h1,Christian Vieri
-_1vh,Andrzej Lesiak
+_1uj,Andrzej Lesiak
 2vo,Erik Wahlstedt
-_3ga,Niclas Alexandersson
-_2j2,Daniel Bogusz
+_3ea,Niclas Alexandersson
+_2hw,Daniel Bogusz
 4fn,Paolo Montero
 3b5,Alessandro Del Piero
-_u1,Zvonimir Boban
-_vf,Demetrio Albertini
-_286,Jesper Blomqvist
-_3gb,Andreas Andersson
-_3gc,Tomas Locatelli
-_uc,Roberto Baggio
-_24h,Roberto
+_tp,Zvonimir Boban
+_v3,Demetrio Albertini
+_276,Jesper Blomqvist
+_3eb,Andreas Andersson
+_3ec,Tomas Locatelli
+_u0,Roberto Baggio
+_23h,Roberto
 a7m,Zlatko Zahovic
-_15p,Ljubinko Drulović
-_px,Arnold Scholten
+_153,Ljubinko Drulović
+_pm,Arnold Scholten
 49b,Viorel Moldovan
-_7u,Mats Gren
-_1h2,Sławomir Majak
+_7t,Mats Gren
+_1g7,Sławomir Majak
 mxn,Ryszard Czerwiec
 4fy,Edgar Davids
-_1yy,Edmilson
-_1cp,Bernard Diomède
-_34d,Steve Marlet
-_2wp,Ally McCoist
-_3gd,Jan Berger
-_3ge,Sabin Ilie
+_1xz,Edmilson
+_1bv,Bernard Diomède
+_32p,Steve Marlet
+_2vc,Ally McCoist
+_3ed,Jan Berger
+_3ee,Sabin Ilie
 32m,Paul Lambert
-_15c,Jacek Dembiński
-_v7,Jürgen Kohler
+_14q,Jacek Dembiński
+_uv,Jürgen Kohler
 27ab,Jes Högh
-_3gf,Bent Skammelsrud
+_3ef,Bent Skammelsrud
 _2s,Lilian Laslandes
-_2s9,Richard Gough
-_tq,Michele Padovano
+_2r3,Richard Gough
+_te,Michele Padovano
 37a,Nicola Amoruso
 _18,Christophe Dugarry
-_2sp,Vegard Heggem
-_28g,Adrian Ilie
-_1vm,René Tretschok
-_3gg,Marius Baciu
-_ez,Karl-Heinz Riedle
-_f0,Michael Zorc
-_3gh,Aurel Călin
+_2ri,Vegard Heggem
+_27g,Adrian Ilie
+_1uo,René Tretschok
+_3eg,Marius Baciu
+_ev,Karl-Heinz Riedle
+_ew,Michael Zorc
+_3eh,Aurel Călin
 2mm,Ryan Giggs
-_222,Patrick Kluivert
+_214,Patrick Kluivert
 2qa,David May
 2hy,Andy Cole
 6v,René Schneider
-_1df,Sabri Lamouchi
-_to,Andreas Möller
+_1cl,Sabri Lamouchi
+_tc,Andreas Möller
 2ef,Zinédine Zidane
-_v1,Attilio Lombardo
+_up,Attilio Lombardo
 2fq,Mario Melchiot
 
 19960911,14,288,1,3,,0

@@ -6,14 +6,14 @@ ga,Marcelo Bordon
 10z,Kevin Kuranyi
 1ky,Nelson Valdez
 4vm,Patrick Helmes
-_6l4,Florian Kringe
+za,Florian Kringe
 vmr,Neven Subotic
 4t9,Stefan Kießling
 cgy,Milivoje Novakovic
 eqw,Christian Gentner
 1s5,Zvjezdan Misimovic
 l81,Markus Rosenberg
-_2y0,Artur Wichniarek
+_2wn,Artur Wichniarek
 8el,Christian Eichner
 gc7,Vedad Ibisevic
 v0t,Demba Ba
@@ -22,13 +22,13 @@ p66,Patrick Ebert
 17p,Thomas Hitzlsperger
 czl,Ciprian Marica
 4uo,Mario Gómez
-_6t3,Rob Friend
+soo,Rob Friend
 n0r,Jakub Blaszczykowski
-_5st,Tim Borowski
+j8,Tim Borowski
 cnm,Theofanis Gekas
 eo,Torsten Frings
 1by,Heiko Westermann
-_6wg,Tim Sebastian
+6b0,Tim Sebastian
 jng,Sebastian Freis
 3ir,Joris Mathijsen
 f7r,Marko Pantelic
@@ -45,13 +45,13 @@ tt,Manuel Friedrich
 eyh,Karim Matmour
 cpm,Alexander Baumjohann
 es,Claudio Pizarro
-_7nl,Diego
+_7dx,Diego
 g7,Ioannis Amanatidis
-_76r,Grafite
+_6z0,Grafite
 asb,Ashkan Dejagah
 ue8,Faton Toski
-_89d,Chris Katongo
-_3xc,Bastian Reinhardt
+_7vp,Chris Katongo
+_3v2,Bastian Reinhardt
 5qb,Ivica Olic
 lh,David Jarolím
 4m4,Luca Toni
@@ -59,7 +59,7 @@ lh,David Jarolím
 a,Miroslav Klose
 mtn,Pável Pardo
 cuh,Jefferson Farfán
-_7np,Rafinha
+_7e1,Rafinha
 3u9,Alexander Frei
 pnh,Boubacar Sanogo
 27u,Mladen Petric
@@ -67,34 +67,34 @@ m4r,Gojko Kacar
 maj,Cícero
 1a6,Sascha Riether
 yv,Marcin Mieciel
-_7dv,Marc Pfertzel
+gcl,Marc Pfertzel
 e57,Szabolcs Huszti
 2ei,Jan Schlaudraff
 2ev,Mikael Forssell
 j7,Simon Rolfes
-_6i3,Naldo
+_6cg,Naldo
 rio,Mesut Özil
-_6yd,Patrick Ochs
+_6r5,Patrick Ochs
 blr,Jonas Kamper
 hdf,Dennis Sørensen
 4b6,Anthar Yahia
 mop,Sami Khedira
-_7y8,Carlos Eduardo
+_7mm,Carlos Eduardo
 15wo,Felipe Santana
 24v,Alexander Madlung
 gf6,Youssef Mohamad
 7c,Tamás Hajnal
 3m7,Aaron Hunt
 77g,Marvin Compper
-_80h,Branko Jelić
+_7oj,Branko Jelić
 t2a,Arturo Vidal
-4z34,Renato Augusto
+14xu,Renato Augusto
 5ax,Sinan Kaloğlu
 98,Benjamin Köhler
 ju,Massimilian Porcello
 31v,Nico Herzig
 3no,Daniel Van Buyten
-_3zs,Zé Roberto
+2h,Zé Roberto
 k3x,Dennis Grote
 tv,Andriy Voronin
 4cb,Fabrice Ehret
@@ -107,12 +107,12 @@ lws,Edin Džeko
 15rt,Caiuby
 fbl,Steve Gohouri
 v0,Thomas Kleine
-_4a2,Frank Baumann
+_47c,Frank Baumann
 unk,Mats Hummels
-_6wc,Mohamed Zidan
+_6pa,Mohamed Zidan
 1t5,Maximilian Nicu
 13m,Cacau
-_7nq,Alexander Laas
+_7e2,Alexander Laas
 182,Christian Schulz
 179,Jiri Stajner
 w5b,Chinedu Obasi
@@ -124,7 +124,7 @@ h10,Franck Ribéry
 7kw,Hugo Almeida
 uso,Dimitar Rangelov
 3wj,Michael Fink
-_4fd,Nikos Liberopoulos
+_4ch,Nikos Liberopoulos
 be,Sebastian Kehl
 2ab,Martín Demichelis
 ivl,Valeri Domovchiyski
@@ -140,7 +140,7 @@ g8i,Michal Kadlec
 bc,Alexander Iashvili
 2sc,Florian Fromlowitz
 nlt,Michael Bradley
-_4ne,Ervin Skela
+_4kc,Ervin Skela
 1dr,Halil Altıntop
 cs5,Daniel Halfar
 10lc,Emil Jula
@@ -164,28 +164,28 @@ n3,Selim Teber
 7p,Sérgio da Silva Pinto
 n9,Thorben Marx
 54c,Christian Fuchs
-_3do,Diego Klimowicz
+_3bq,Diego Klimowicz
 d7y,Lukas Sinkiewicz
 167,Angelos Charisteas
-_89e,Wellington
-_5sn,Collin Benjamin
+_7vq,Wellington
+_5o7,Collin Benjamin
 1aq,Giovanni Federico
 brh,Stanislav Angelov
-_498,Frank Fahrenhorst
+_46j,Frank Fahrenhorst
 mc3,Gonzalo Castro
 1cl,Mimoun Azaouagh
 l9,Jacek Krzynowek
 7u0,Çağdaş Atan
 xxs,Daniel Brosinski
-_6p,Oliver Neuville
-_80i,Andre Mijatović
-_80j,Caio
+29,Oliver Neuville
+izt,Andre Mijatovic
+_7ok,Caio
 7y4,Ivica Iliev
 cts,Marcell Jansen
 9c,Pál Dárdai
-_5yk,Joël Epalle
+_5tt,Joël Epalle
 3cy,Arnold Bruggink
-_89f,Élson
+_7vr,Élson
 10p,Jermaine Jones
 1ds,Hamit Altıntop
 o34,Tobias Levels
@@ -197,10 +197,10 @@ mv,Hanno Balitsch
 183,Mario Eggimann
 ern,Jonathan Pitroipa
 qox,Serdar Taşçı
-_593,Lúcio
+_55c,Lúcio
 7gf,Nemanja Vucicevic
 cg8,Dante
-_7nm,Vlad Munteanu
+_7dy,Vlad Munteanu
 25x,Christian Pander
 5f8,Filip Daems
 omd,Toni Kroos
@@ -209,7 +209,7 @@ omd,Toni Kroos
 u5y,Sebastian Langkamp
 hmd,Leon Andreasen
 vzm,Robert Tesche
-_89g,Habib Bellaïd
+_7vs,Habib Bellaïd
 4ck,Matthieu Delpierre
 tax,Ümit Korkmaz
 ivj,Roberto Colautti
@@ -217,7 +217,7 @@ maz,Adil Chihi
 p1v,Ivan Rakitic
 9xv,Alexandros Tziolis
 hf,Paul Freier
-_7nn,Tinga
+_7dz,Tinga
 8h,Vahid Hashemian
 3gp,Khalid Boulahrouz
 f0,Mladen Krstajic

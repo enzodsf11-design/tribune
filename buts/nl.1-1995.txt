@@ -1,230 +1,230 @@
-_s4,Peter Hoekstra
-_rk,Ronald Hamming
-_14w,Luc Nilis
-_pc,Phillip Cocu
+_rs,Peter Hoekstra
+_r8,Ronald Hamming
+_14c,Luc Nilis
+_p1,Phillip Cocu
 38ku,Jean-Paul van Gastel
-_2ox,Henry van der Vegt
-_q2,Earnie Stewart
-_2oy,Dennis de Bruin
+_2nr,Henry van der Vegt
+_pr,Earnie Stewart
+_2ns,Dennis de Bruin
 3js,Jack de Gier
-_22b,Mariano Bombarda
-_sh,Mark Schenning
+_21c,Mariano Bombarda
+_s5,Mark Schenning
 3cd,Victor Sikora
-_22r,Romeo Wouden
-_ps,Richard Roelofsen
-_s0,Johan de Kock
+_21s,Romeo Wouden
+_ph,Richard Roelofsen
+_ro,Johan de Kock
 4fy,Edgar Davids
-_222,Patrick Kluivert
-_sb,Danny Blind
-_2oz,Martijn Reuser
-_22s,Orlando Trustfull
-_qp,Regi Blinker
+_214,Patrick Kluivert
+_rz,Danny Blind
+_2nt,Martijn Reuser
+_21t,Orlando Trustfull
+_qe,Regi Blinker
 _2i,Edwin Gorter
 2pm,Henrik Larsson
 6cz1,Raymond Atteveld
-_q9,Michel Boerebach
+_py,Michel Boerebach
 3cy,Arnold Bruggink
-_2p0,Radoslav Samardžić
+_2nu,Radoslav Samardžić
 2xx,Tony Vidmar
-_23r,Graham Arnold
-_s6,Geert Brusselers
-_23n,Željko Petrović
-_2p1,Antti Sumiala
-_225,Jeffrey Kooistra
-_2p2,Edwin Godee
-_2p3,Marcel Koning
-_2p4,Robert Fuchs
-_p6,Finidi George
-_oj,Marc Overmars
-_qu,Erik Tammer
-_sy,Romeo van Aerde
+_22s,Graham Arnold
+_ru,Geert Brusselers
+_22o,Željko Petrović
+_2nv,Antti Sumiala
+_217,Jeffrey Kooistra
+_2nw,Edwin Godee
+_2nx,Marcel Koning
+_2ny,Robert Fuchs
+_ov,Finidi George
+_o8,Marc Overmars
+_qj,Erik Tammer
+_sm,Romeo van Aerde
 37t,Jon Dahl Tomasson
-_qx,Jorg Smeets
-_s9,Ferdi Vierklau
-_238,Ferdino Hernandez
-_sm,Raymond Graanoogst
+_qm,Jorg Smeets
+_rx,Ferdi Vierklau
+_229,Ferdino Hernandez
+_sa,Raymond Graanoogst
 2gn,Giovanni van Bronckhorst
-_2n2,Aurelio Vidmar
-_s2,Dennis de Nooijer
+_2lw,Aurelio Vidmar
+_rq,Dennis de Nooijer
 9ce,Arjan van der Laan
-_pt,Nico Jalink
-_2p5,Raymond Victoria
+_pi,Nico Jalink
+_2nz,Raymond Victoria
 9ch,Yassine Abdellaoui
-_qq,Peter Remie
-_pb,Roberto Straal
+_qf,Peter Remie
+_p0,Roberto Straal
 3gw,Carlos van Wanrooij
 32y,Roy Makaay
-_224,Ronaldo
+_216,Ronaldo
 36rf,Boudewijn Pahlplatz
-_2p6,René Eijkelkamp
-_230,Patrick van Diemen
-_ov,John Lammers
+_2o0,René Eijkelkamp
+_221,Patrick van Diemen
+_ok,John Lammers
 2qt,Jaap Stam
 2f1,Nwankwo Kanu
-_te,Elroy Kromheer
-_11c,Ronald Koeman
-_2p7,Virgil Breetveld
-_pf,Marco Heering
+_t2,Elroy Kromheer
+_10v,Ronald Koeman
+_2o1,Virgil Breetveld
+_p4,Marco Heering
 4rpl,Romano Sion
-_sp,Harris Huizingh
-_tk,Carlos Fortes
-_174,Mark Burke
-_qn,Hans Visser
-_rp,Cees Marbus
-_rz,Frank de Boer
+_sd,Harris Huizingh
+_t8,Carlos Fortes
+_16h,Mark Burke
+_qc,Hans Visser
+_rd,Cees Marbus
+_rn,Frank de Boer
 2pr,Ronald de Boer
-_td,Ernest Faber
-_pw,Harry Decheiver
-_23p,Danny Muller
-_pu,Barry van Galen
-_2p8,René van den Brink
-_23b,Johan Hansma
+_t1,Ernest Faber
+_pl,Harry Decheiver
+_22q,Danny Muller
+_pj,Barry van Galen
+_2o2,René van den Brink
+_22c,Johan Hansma
 3nr,Arthur Numan
-_tp,Wim Jonk
-_23f,René van Rijswijk
-_qe,Gaston Taument
-_22p,Raymond Beerens
-_qb,Nico Jan Hoogma
-_2p9,Arne van den Berg
+_td,Wim Jonk
+_22g,René van Rijswijk
+_q3,Gaston Taument
+_21q,Raymond Beerens
+_q0,Nico Jan Hoogma
+_2o3,Arne van den Berg
 3ga,Arco Jochemsen
-_2pa,Patrick van Zundert
-_rs,Martin Laamers
-_rj,Berthil ter Avest
+_2o4,Patrick van Zundert
+_rg,Martin Laamers
+_r7,Berthil ter Avest
 3ju,Yuriy Petrov
-_pr,Twan Scheepers
-_ou,Ton Lokhoff
+_pg,Twan Scheepers
+_oj,Ton Lokhoff
 57s,Peter Hofstede
 36ig,Erik ten Hag
 3jj,Chris van der Weerden
-_ox,Jari Litmanen
-_qw,Clyde Wijnhard
-_r1,Jan Oosterhuis
-_22t,Dejan Čurović
-_pq,Leeroy Echteld
-_2pb,Jeffrey Talan
+_om,Jari Litmanen
+_ql,Clyde Wijnhard
+_qq,Jan Oosterhuis
+_21u,Dejan Čurović
+_pf,Leeroy Echteld
+_2o5,Jeffrey Talan
 3vg,Rik Platvoet
-_22o,Tomasz Iwan
-_qf,Mike Obiku
+_21p,Tomasz Iwan
+_q4,Mike Obiku
 2ans,Dean Gorré
-_rc,Marcel van der Net
-_2pc,Regillio Simons
-_ta,Robert Roest
-_p3,René Trost
-_sq,Willem Korsten
-_2pd,Oleg Putilo
+_r0,Marcel van der Net
+_2o6,Regillio Simons
+_sy,Robert Roest
+_os,René Trost
+_se,Willem Korsten
+_2o7,Oleg Putilo
 489q,John Feskens
-_23v,Fons Groenendijk
-_pe,Paul Bosvelt
-_py,Edwin de Kruyff
-_23a,Boudewijn Zenden
-_2pe,Juan Viedma
-_p1,Jurgen Streppel
-_ry,Marco Roelofsen
-_p0,Clemens Zwijnenberg
+_22w,Fons Groenendijk
+_p3,Paul Bosvelt
+_pn,Edwin de Kruyff
+_22b,Boudewijn Zenden
+_2o8,Juan Viedma
+_oq,Jurgen Streppel
+_rm,Marco Roelofsen
+_op,Clemens Zwijnenberg
 2fn,Winston Bogarde
-_23m,Stan Valckx
-_223,Nordin Wooter
-_t0,Juul Ellerman
-_r2,Dennis Krijgsman
-_2pf,Mattias Rosén
-_sv,Arno Doomernik
+_22n,Stan Valckx
+_215,Nordin Wooter
+_so,Juul Ellerman
+_qr,Dennis Krijgsman
+_2o9,Mattias Rosén
+_sj,Arno Doomernik
 dd2,Dennis Hulshoff
 2pk,Michael Mols
 79t,Fernando Ricksen
-_22h,Erwin van de Looi
-_r6,Louis Laros
+_21i,Erwin van de Looi
+_qu,Louis Laros
 3jh,Patrick Pothuizen
-_2pg,Michael Ferrier
-_22j,Jan Michels
+_2oa,Michael Ferrier
+_21k,Jan Michels
 4qw4,Ab Persijn
-_pg,Maurice Graef
-_2ph,Marco van Hoogdalem
+_p5,Maurice Graef
+_2ob,Marco van Hoogdalem
 4fdj,Emiel van Eijkeren
-_2pi,André van der Zander
-_pa,Bart Latuheru
-_2pj,Sander Oostrom
-_2pk,Maikel Renfurm
-_om,Edwin Vurens
-_22i,Maarten de Jong
-_2pl,Serghei Cleşcenco
-_rd,Ab Plugboer
-_2pm,Patrick Leytens
-_rb,Erik Regtop
-_2pn,Jeffrey van der Steen
-_23c,Wilfried Elzinga
+_2oc,André van der Zander
+_oz,Bart Latuheru
+_2od,Sander Oostrom
+_2oe,Maikel Renfurm
+_ob,Edwin Vurens
+_21j,Maarten de Jong
+_2of,Serghei Cleşcenco
+_r1,Ab Plugboer
+_2og,Patrick Leytens
+_qz,Erik Regtop
+_2oh,Jeffrey van der Steen
+_22d,Wilfried Elzinga
 2oz,Marc Nygaard
-_pl,Roberto Lanckohr
-_23s,Danny Hesp
-_23k,Ruud Brood
-_t3,Dick van Burik
-_22g,Dick Schreuder
-_r7,Henny Meijer
-_2hd,Krzysztof Bociek
-_p2,Tijjani Babangida
-_22m,Anton Janssen
-_23g,Peter Bosz
-_cs,Jan Wouters
-_ro,Toine Rorije
-_1kn,Marchanno Schultz
-_22q,Gérard de Nooijer
-_2mj,Eric Viscaal
-_232,Kees van Wonderen
-_2po,Tommie van der Leegte
-_q8,John van Loen
-_qh,Marcel Brands
-_px,Arnold Scholten
+_pa,Roberto Lanckohr
+_22t,Danny Hesp
+_22l,Ruud Brood
+_sr,Dick van Burik
+_21h,Dick Schreuder
+_qv,Henny Meijer
+_2g7,Krzysztof Bociek
+_or,Tijjani Babangida
+_21n,Anton Janssen
+_22h,Peter Bosz
+_cn,Jan Wouters
+_rc,Toine Rorije
+_1js,Marchanno Schultz
+_21r,Gérard de Nooijer
+_2ld,Eric Viscaal
+_223,Kees van Wonderen
+_2oi,Tommie van der Leegte
+_px,John van Loen
+_q6,Marcel Brands
+_pm,Arnold Scholten
 _f,Henk Vos
-_si,Huub Loeffen
+_s6,Huub Loeffen
 2g8,Eidur Gudjohnsen
-_2pp,Martin van Ophuizen
+_2oj,Martin van Ophuizen
 3o7,Regillio Vrede
-_oz,Jan Gaasbeek
-_23q,Danny Hoekman
+_oo,Jan Gaasbeek
+_22r,Danny Hoekman
 3k3,Ger Senden
 3jl,Björn van der Doelen
-_qm,Marc van Hintum
-_qo,Pieter Bijl
-_xi,Marciano Vink
-_28i,Igor Korneev
-_2pq,Jochem van der Hoeven
-_2pr,Ansar Ayupov
+_qb,Marc van Hintum
+_qd,Pieter Bijl
+_x5,Marciano Vink
+b8xf,Igor Korneev
+_2ok,Jochem van der Hoeven
+_2ol,Ansar Ayupov
 60b,Kiki Musampa
 3zse,Theo ten Caat
 3j8,Dmitriy Shukov
-_of,Eric van der Luer
-_29m,Mike Jeffrey
-_2ps,Robert van der Weert
-_ob,Hans van Arum
-_2pt,Rastislav Mores
-_s8,Jan-Hendrik Veenhof
-_pk,Johan Steur
+_o4,Eric van der Luer
+_28k,Mike Jeffrey
+_2om,Robert van der Weert
+_o0,Hans van Arum
+_2on,Rastislav Mores
+_rw,Jan-Hendrik Veenhof
+_p9,Johan Steur
 3fr,Alfred Schreuder
-_2pu,Mark Verkuyl
-_2pv,Ali El-Khattabi
-_t4,Jerry Simons
-_23o,Maarten Atmodikoro
-_2pw,Darije Kalezić
+_2oo,Mark Verkuyl
+_2op,Ali El-Khattabi
+_ss,Jerry Simons
+_22p,Maarten Atmodikoro
+_2oq,Darije Kalezić
 9qt,André Karnebeek
-_229,David Nascimento
-_23d,Michel Langerak
-_2px,Jatto Ceesay
+_21a,David Nascimento
+_22e,Michel Langerak
+_2or,Jatto Ceesay
 4to,Bert Konterman
-_sa,Jan de Visser
-_2py,Dejan Govedarica
-_2pz,Erik van Veldhuizen
-_pv,Michael Reiziger
+_ry,Jan de Visser
+_2os,Dejan Govedarica
+_2ot,Erik van Veldhuizen
+_pk,Michael Reiziger
 2la,George Boateng
-_23y,Ceylan Arikan
+_22z,Ceylan Arikan
 3cp,André Ooijer
-_1gi,Piotr Kasperski
-_pj,Miroslav Stefanović
+_1fn,Piotr Kasperski
+_p8,Miroslav Stefanović
 3el,Jimmy van Fessem
-_2q0,Eric Redeker
-_qd,Erwin Koeman
-_p7,Rob Maas
-_q7,Ruud Heus
-_t9,Wilco Hellinga
-_2q1,Joost Volmer
+_2ou,Eric Redeker
+_q2,Erwin Koeman
+_ow,Rob Maas
+_pw,Ruud Heus
+_sx,Wilco Hellinga
+_2ov,Joost Volmer
 
 19950818,301,289,1,31,,0;0,41,,1;1,56,,2;1,60,,3
 19950819,299,298,0,23,,4;0,30,,5;0,32,,6;0,40,,7;0,72,,5;0,89,,8

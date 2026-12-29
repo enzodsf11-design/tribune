@@ -1,4 +1,4 @@
-_1xu,Andrzej Juskowiak
+_1wv,Andrzej Juskowiak
 4,Youri Djorkaeff
 2fm,Marcel Desailly
 _28,Vincent Guérin
@@ -8,7 +8,7 @@ _18,Christophe Dugarry
 2ef,Zinédine Zidane
 _q,Christophe Cocard
 73t,Christian Karembeu
-_28h,Marius Lăcătuş
+_27h,Marius Lăcătuş
 5u,Bixente Lizarazu
 
 19950816,2817,2849,1,35,,0;0,87,,1

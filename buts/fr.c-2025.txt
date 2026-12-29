@@ -4,7 +4,7 @@ l50z,Andrija Bulatovic
 mket,Nolan Bonte
 hf8o,Moustapha Cissé
 he3q,Malik Sellouki
-_ckl,N. Sabihi
+_bkx,N. Sabihi
 3nj0,Jessy Pi
 jo5u,Rémy Labeau Lascary
 7kon,Romain Del Castillo
@@ -18,7 +18,7 @@ ntyg,Adama Bojang
 2q44,Téji Savanier
 axpw,Taylor Luvambo
 bego,Lucas Buadés
-_ckm,R. Rousseau
+_bky,R. Rousseau
 7ydj,Milan Robin
 kpf9,Brice Oggad
 hp14,Nesta Zahui
@@ -37,12 +37,12 @@ fxrj,Emersonn
 a7xg,Aron Dønnum
 a0ts,Cristian Cásseres Jr.
 qhe3,Amir Etien
-_ckn,Q. Mayette
-_cko,B. Renaux
-_ckp,P. Aubel
-_ckq,N. Sommer
-_ckr,S. Diaby
-_cks,L. Lassilaa
+_bkz,Q. Mayette
+_bl0,B. Renaux
+_bl1,P. Aubel
+_bl2,N. Sommer
+_bl3,S. Diaby
+_bl4,L. Lassilaa
 teqf,Elijah Odede
 k00r,Mouhamed Diop
 kxr1,Merwan Ifnaoui
@@ -61,13 +61,13 @@ ks13,Dermane Karim
 d9z9,Mohamed Bamba
 lo7k,Trevan Sanusi
 98z7,Gouné Niangadou
-_ckt,T. Evrard
+_bl5,T. Evrard
 8tyz,Kapit Djoco
 p5k6,Elson Mendes
 c2hm,Boubacar Fofana
 c50j,Benjamin Gomel
-_cku,T. Verbeke
-_aqo,C. Traoré
+_bl6,T. Verbeke
+_a35,C. Traoré
 fowh,Abel Rodrigues
 5dpx,Dramane Koné
 5fug,Nianankoro Doumbia
@@ -95,7 +95,7 @@ a0pq,Antoine Leautey
 d4bz,Kylian Kaïboue
 je1j,Jordan Morel
 cn09,Fahd El Khoumisti
-_b4y,P. Bâ
+_afw,P. Bâ
 omt2,Esteban Mouton
 ccfy,Leonardo Balerdi
 8f2a,Angel Gomes
@@ -104,7 +104,7 @@ bf4q,Mason Greenwood
 3lh3,Pierre-Emile Højbjerg
 e0bu,Igor Paixão
 e4w0,Bilal Nadir
-_ckv,T. Mmadi
+pv6w,Tadjidine Mmadi
 p7kn,Bahmed Deuff
 e4wn,Matthis Abline
 aez1,Nicolas Cozza
@@ -114,11 +114,11 @@ gif8,Amadou Samoura
 h90x,Youssouf Soukouna
 jurk,Omar Daf
 klft,Marvin Adélaïde
-_ckw,Q. Jeanpierre
-_bpf,Naissim Ayadi
+_bl7,Q. Jeanpierre
+_ayz,Naissim Ayadi
 c21g,Idris Kadded
 8hbe,Anthony Adel
-_ckx,M. Khaouad
+_bl8,M. Khaouad
 516a,Renaud Ripart
 hgu8,Martin Adeline
 l7k6,Santiago Hidalgo
@@ -135,9 +135,9 @@ mtnr,Joaquín Panichelli
 e1em,Diego Moreira
 l9ym,Martial Godo
 cfh4,Sebastian Nanasi
-_cky,R. Poncet
-_ckz,S. Messili
-_c3n,M. Kone
+_bl9,R. Poncet
+_bla,S. Messili
+vaah,Mamadou Koné
 gfd8,Théo Le Bris
 fyrr,Ieltsin Camões
 lj26,Yanis Rafii
@@ -173,17 +173,18 @@ cgth,CJ Egan-Riley
 7knq,Benjamin Pavard
 7y5a,Timothy Weah
 19f4,Pierre-Emerick Aubameyang
-_ce4,Y. Benhattab
+h2nh,Yassine Benhattab
 8ot1,Keito Nakamura
 nv57,Kojo Peprah Oppong
 nijd,Kaïl Boudache
 e4wm,Elye Wahi
+j49q,Antoine Mendy
 9xq5,Yann Gboho
 62jf,Rasmus Nicolaisen
 etx2,Noah Cadiou
 dwsi,Moustapha Mbow
 7lpi,Florian Sotoca
-_cl0,N. Donkor
+_blb,N. Donkor
 o9y2,Ange Martial Tia
 2q51,Geoffrey Kondogbia
 4r9i,Roman Yaremchuk
@@ -239,14 +240,14 @@ pwug,Djibril Coulibaly
 20260203,1,8,0,2,,4p,4t;0,46,,2t,4p;0,83,,4u,2t
 20260203,23,29,0,38,,e;0,71,,e,a;0,84,,4v,4w
 20260204,0,48,0,80,,44,22;0,90,,24,44
-20260204,6,12,1,3,c,4x;1,69,,g;0,72,,4y,4z;0,89,,g;0,90,,46,26
-20260204,13,38,0,39,,50,51
-20260204,16,47,0,55,,52;0,82,c,53
-20260204,22,10,1,41,,54,4e;0,45,,3e,55;1,50,,4f,4e;1,52,,2;1,58,,4f,54;0,63,,3d
+20260204,6,12,1,3,c,4x;1,69,,g;0,72,,4y,4z;0,89,,50;0,90,,46,26
+20260204,13,38,0,39,,51,52
+20260204,16,47,0,55,,53;0,82,c,54
+20260204,22,10,1,41,,55,4e;0,45,,3e,56;1,50,,4f,4e;1,52,,2;1,58,,4f,55;0,63,,3d
 20260205,11,4,0,7,,3r,3p;0,55,,2c,2d;1,58,,2g,2j;0,61,,2c
-20260303,11,23,0,83,p,3p;0,87,p,2c;1,90,,c,56
-20260304,1,13,0,2,p,2t;1,13,,50;0,56,,2w,57;1,60,,3g,10
-20260305,0,10,1,23,,4g;1,45,,4f,4g;0,67,,58,59;0,90,,59,45
-20260421,10,13,0,9,p,4g;0,18,,5a,4g;1,21,,3f,z;0,35,,4e,1;0,74,,5b,1
+20260303,11,23,0,83,p,3p;0,87,p,2c;1,90,,c,57
+20260304,1,13,0,2,p,2t;1,13,,51;0,56,,2w,58;1,60,,3g,10
+20260305,0,10,1,23,,4g;1,45,,4f,4g;0,67,,59,5a;0,90,,5a,45
+20260421,10,13,0,9,p,4g;0,18,,5b,4g;1,21,,3f,z;0,35,,4e,1;0,74,,5c,1
 20260422,11,6,1,51,,4z,26;1,82,p,4z
-20260522,10,6,0,25,,4g,4e;0,42,,4c,4g;1,45,,5c,26;0,78,,4f
+20260522,10,6,0,25,,4g,4e;0,42,,4c,4g;1,45,,5d,26;0,78,,4f

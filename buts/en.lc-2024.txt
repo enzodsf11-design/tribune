@@ -58,8 +58,8 @@ acon,Harvey Saunders
 8tbb,Omari Patrick
 jqx0,Josh Williams
 q7ao,Sol Solomon
-733j,D. Wilson
-7cw5,K. Green
+733j,Donovan Wilson
+7cw5,Kieran Green
 2uxh,Andy Cook
 bcr7,Clarke Oduor
 f0gp,Tyler Goodrham
@@ -71,7 +71,7 @@ bik6,Louie Sibley
 950s,Harry Pickering
 covo,Yuki Ohashi
 aspx,John Buckley
-rtgv,John Buckley
+rtgv,Nathaniel Mapengu
 d08x,Makhtar Gueye
 an84,Jack Vale
 jn7i,Millenic Alli
@@ -126,7 +126,7 @@ ehqg,Jayden Sweeney
 8wug,Diallang Jaiyesimi
 94a8,Sean Clare
 8o0t,Brandon Cooper
-d3aa,Ollie Oneill
+d3aa,Oliver John Oneill
 1fv3,James Clarke
 asn7,Anthony Driscoll-Glennon
 dkt0,Charlie Kelman
@@ -259,7 +259,7 @@ d34l,Ali Al-Hamadi
 351p,Conor Townsend
 agfb,Omar Bugiel
 3z3v,Jake Reeves
-79lb,Mathew Stevens
+79lb,Matty Stevens
 7hof,Conor Chaplin
 5hd8,Cameron Burgess
 4tpe,Gonçalo Guedes
@@ -267,7 +267,7 @@ pl6z,Pedro Lima
 5ia9,Daniel Podence
 dt81,Keane Lewis-Potter
 a50a,Kevin Schade
-be8t,Dishon Bernard
+be8t,Dishon Joel Bernard
 6yup,Tom James
 bzj3,Fábio Carvalho
 ble5,Mikkel Damsgaard
@@ -285,7 +285,7 @@ cwl5,Antony
 3azv,Michael Rose
 kmar,Sol Sidibé
 h1a8,Rhys Bennett
-asnm,P. Patterson
+asnm,Phoenix Patterson
 7alh,Reiss Nelson
 8f2f,Ryan Sessegnon
 3ogv,Matt Doherty

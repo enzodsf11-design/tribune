@@ -13,7 +13,7 @@ asvo,Alex Mighten
 2g16,Jón Dadi Bödvarsson
 571o,Gethin Jones
 c4zx,Matty Daly
-6z8n,J. Muldoon
+6z8n,Jack Muldoon
 5yks,Jack Payne
 g0lf,Tyreece Campbell
 2vmd,Jayden Stockley
@@ -21,7 +21,7 @@ g0lf,Tyreece Campbell
 8ppa,Steven Sessegnon
 2mo6,Chuks Aneke
 b38d,Gold Omotayo
-mf3b,A. Crowther
+mf3b,Adam Crowther
 dks7,Adam Randell
 fxvh,Andy Smith
 asn7,Anthony Driscoll-Glennon
@@ -57,22 +57,22 @@ a5wx,Liam Gordon
 aezw,Isaac Hutchinson
 84ya,Jordan Gibson
 9v22,Jayden Harris
-f27u,T. Charters
+f27u,Taylor Charters
 2ls0,Neill Byrne
 b8an,Michael Fernandes
-hvkl,Francis Amartey
+hvkl,Franny Amartey
 21gl,Sam Deering
 9yle,Ben Wynter
 aczd,Nicke Kabamba
 meqv,Charlie Ruff
-hxx4,T. Blackwell
+hxx4,Tom Blackwell
 ocg,Scott Sinclair
 9q26,James Gibbons
 94js,Jordan Shipley
 94jr,Tom Bayliss
 4veb,Luke Leahy
 cvmy,Manny Duku
-_av1,L. James
+_a74,L. James
 e8sl,Armando Dobra
 7x5n,Liam Mandeville
 n36t,Danny Waldron
@@ -93,16 +93,16 @@ ak5u,Callum Morton
 7dfy,Aaron Lewis
 9shv,Will Evans
 94ml,Toby Edser
-9tjb,G. Cundle
+9tjb,Greg Cundle
 h7x5,Jamie Cooke
 a513,Harvey Gilmour
 4mcc,Rakish Bingham
-73fx,O. Sterling James
+73fx,Omari Sterling-James
 4l07,Jordan Roberts
 3zae,Danny Rose
 a7eb,Kenton Richardson
 g5pi,Will Harris
-8zjy,O. Bailey
+8zjy,Owen Bailey
 fpyu,Kamil Conteh
 5ipp,Greg Olley
 3zqd,Luke Norris
@@ -113,9 +113,9 @@ fpyu,Kamil Conteh
 8hry,Ethan Hamilton
 2n5y,Sean McConville
 8cz8,Josh Walker
-8tbv,M. Sagaf
+8tbv,Mo Sagaf
 h8eg,George Broadbent
-3ctq,F. Ilesanmi
+3ctq,Femi Ilesanmi
 a5sx,Lee Ndlovu
 4geh,Danny Newton
 9o86,Charlie Carter
@@ -135,7 +135,7 @@ bcr7,Clarke Oduor
 8k2k,Kyle McAllister
 5fa3,Diego De Girolamo
 6v8o,Jason Gilchrist
-23rs,L. Meikle
+23rs,Lindon Meikle
 a2r4,Sam Dalby
 5yw5,Paul Mullin
 d2c4,William Osula
@@ -143,7 +143,7 @@ afcw,Max Bird
 dfzk,Lewis Dobbin
 1fe9,Asa Hall
 ig46,Will Goodwin
-bggv,A. Jarvis
+bggv,Aaron Jarvis
 n3d5,Daniel Bayliss
 50jy,Freddie Ladapo
 7i8o,Kane Vincent-Young
@@ -158,9 +158,9 @@ a344,Paris Maghoma
 dnfz,Ethan Chislett
 fefn,Josh Davison
 7g08,Bradley Ash
-hsow,T. Blair
+hsow,Tom Blair
 98ep,Lewis Walker
-208q,Stuart Antony Alan Okeefe
+208q,Stuart Okeefe
 a9r7,Ryan Barnett
 dekf,James Clarke
 68zw,Reghan Tumilty
@@ -226,7 +226,7 @@ dkk0,Gassan Ahadme
 bfwp,Tom Hamer
 bzxx,Bobby Kamwa
 fygf,Harry Parsons
-hcd6,T. Mehew
+hcd6,Tom Mehew
 349h,Sam Winnall
 5lyi,Joseph Dodoo
 3cw0,Will Evans
@@ -295,7 +295,7 @@ bg29,Alexis Mac Allister
 79te,Deniz Undav
 4hfg,Solly March
 eate,Kelvin Abrefa
-_8p8,S. Hutchinson
+_8ab,S. Hutchinson
 ss8,Shane Long
 79r7,Tom McIntyre
 7khn,Dennis Adeniran
@@ -450,7 +450,7 @@ a0tj,Lyle Foster
 74ye,Sander Berge
 9rjm,Danny Amos
 cm0s,Carlos Mendes
-asnm,P. Patterson
+asnm,Phoenix Patterson
 5zmn,Harry Wilson
 b9bb,Carlos Vinícius
 4cxu,Andreas Pereira

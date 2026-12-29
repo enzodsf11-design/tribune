@@ -32,7 +32,7 @@ men,Paulo Machado
 1arg,Eric Tié Bi
 jdl,Bruno Grougi
 hgs,Benoît Lesoimier
-_92w,R. Poyet
+_8m4,R. Poyet
 9yi,Michaël Ciani
 19f4,Pierre-Emerick Aubameyang
 fqy,Jussiê
@@ -40,7 +40,7 @@ eb3,Víctor Montaño
 tqg,Razak Boukari
 luw,Julien Féret
 yn3,Brice Jovial
-_8l5,G. Thil
+_865,G. Thil
 3p8,Kader Mangane
 9k0,Alexander Tettey
 usi,Romain Danzé
@@ -52,18 +52,18 @@ y2q,Miralem Pjanić
 l4t,Kévin Gameiro
 d41,Jérémy Ménez
 ern,Jonathan Pitroipa
-_8ly,S. Dalmat
+_871,S. Dalmat
 7tr,Umut Bulut
 zht,Moussa Sissoko
 pwk,Henrique
 6ut,Jaroslav Plasil
 23vx,Romain Hamouma
 30d,Pierre-Alain Frau
-_9jc,K. Traoré
+_915,K. Traoré
 18bt,Jamel Saihi
 z17,André Ayew
 md7,Roy Contout
-_8lo,D. Dudka
+_86r,D. Dudka
 1hbh,Saber Khalifa
 nqd,Renato Civelli
 2pu4,Adrien Regattin
@@ -112,11 +112,11 @@ v7i,Jirès Kembo Ekoko
 1czq,Étienne Capoue
 16lr,Javier Pastore
 tlk,Mevlüt Erdinç
-_8l0,M. Maïga
+_860,M. Maïga
 17tm,Fabien Lemoine
 7gb,David Rozehnal
-_8l6,M. Sow
-_9jd,J. Cole
+_867,M. Sow
+_916,J. Cole
 1lmk,Édouard Butin
 1exy,Innocent Emeghara
 2t9s,Joel Campbell
@@ -127,7 +127,7 @@ ige,David Ducourtioux
 1frg,Fabián Monzón
 1bk5,Emmanuel Rivière
 o92,Issam Jemâa
-_9je,E. Cissé
+_917,E. Cissé
 2iq,Jérémie Aliadière
 usq,Mathieu Coutadeur
 49d,Grégory Pujol
@@ -142,8 +142,8 @@ l2h,Mathieu Bodmer
 yho,Paulão
 18ak,Jean-Armel Kana-Biyik
 104v,Modibo Maïga
-_8ls,Y. Hadji
-1aql,Yann Mvila
+_86v,Y. Hadji
+1aql,Yann Gerard Mvila
 1a9h,Benjamin Moukandjo
 12fg,Jordan Lotiès
 2fqj,Rémy Cabella
@@ -161,17 +161,17 @@ q96,Siaka Tiéné
 4ea,Cédric Barbosa
 20ai,Brice Dja Djedje
 4cb,Fabrice Ehret
-_84o,Kandia Traoré
-_9jf,F. Bulot
+_7ry,Kandia Traoré
+_918,F. Bulot
 27y,Yassin Mikari
-_9jg,A. Traoré
-_6vk,Richard Socrier
+_919,A. Traoré
+_6oj,Richard Socrier
 v78,Ben Sahar
 20aw,Josuha Guilavogui
 qis,Landry N'Guémo
 3pn,Hilton
 2c4v,Loïc Poujol
-_6kf,Eric Mouloungui
+_6ej,Eric Mouloungui
 y9t,Cédric Mongongu
 2e0q,Eric Bauthéac
 474,Romain Poyet
@@ -179,13 +179,13 @@ y9t,Cédric Mongongu
 lv3,Christophe Jallet
 44k,Florent Balmont
 el9,Jimmy Briand
-_932,Jo-gook Jung
+_8ma,Jo-gook Jung
 ely,Thomas Mangani
-_535,David Hellebuyck
+_4zk,David Hellebuyck
 9d2,François Clerc
 1fj8,Kafoumba Coulibaly
-_65m,Ireneusz Jeleń
-_3hj,Laurent Batlles
+_60g,Ireneusz Jeleń
+_3fi,Laurent Batlles
 1cyv,Daniel Wass
 35sv,Vincent Aboubakar
 s03,Gaëtan Bong
@@ -198,7 +198,7 @@ xj6,Clément Chantôme
 lpo,Max Gradel
 sy4,Larsen Touré
 18di,Aldo Angoula
-_8lj,J. Leroy
+_86m,J. Leroy
 18co,Mapou Yanga-Mbiwa
 qmo,Daniel Niculae
 hgr,Reynald Lemaître
@@ -222,14 +222,14 @@ xds,Benoît Trémoulinas
 18dn,Aly Cissokho
 20bc,Alexandre Lacazette
 9c9,Grégory Leca
-_8ml,J. Calvé
-_6vz,Ederson
+_87o,J. Calvé
+_6oy,Ederson
 2vm,Kim Källström
 394,Florent Sinama-Pongolle
 3dj9,Kurt Zouma
 2s85,Molla Wagué
 3dj0,Lenny Nangis
-_936,G. Leca
+_8me,G. Leca
 1t1p,Benjamin André
 1f82,Samuel Bouhours
 18b0,Lamine Koné
@@ -241,7 +241,7 @@ dfy,Fousseni Diawara
 hlw,Túlio de Melo
 27wr,Tongo Doumbia
 1ar0,Abdoul Camara
-_8la,B. Traoré
+_86b,B. Traoré
 16r5,Younousse Sankharé
 18d8,César Azpilicueta
 urv,Morgan Amalfitano
@@ -249,7 +249,7 @@ ve8,Fabrice Abriel
 184i,Bakary Koné
 2ej,David Bellion
 103r,Bakary Sako
-_9jh,B. Sahar
+_91a,B. Sahar
 2dv7,Cédric Cambon
 2pmu,Salif Sané
 20ce,Lamine Sané
@@ -264,7 +264,7 @@ rt3,Pavle Ninkov
 302,Eduardo
 44t,Sidney Govou
 4df,Sébastien Puygrenier
-_45z,Édouard Cissé
+_43d,Édouard Cissé
 uvi,Alaixys Romao
 1ap1,Yacine Brahimi
 swk,Onyekachi Apam
@@ -284,7 +284,7 @@ bj9,Rio Mavuba
 bwc,Alex
 igu,Guillaume Hoarau
 2ym3,Mathias Autret
-_922,L. Nabab
+_8lf,L. Nabab
 u0d,Ceará
 16h0,Abraham Gneki Guié
 s8a,Bennard Kumordzi
@@ -299,9 +299,9 @@ q6b,Blaise Matuidi
 q62,Mouhamadou Dabo
 u6i,Lucas Mareque
 9na,Sigamary Diarra
-_7mp,Albin Ebondo
+_7d2,Albin Ebondo
 188p,Karim Aït-Fana
-_9ji,Steven Paulle
+_91b,Steven Paulle
 16h2,Benjamin Angoua
 t72,Dejan Lovren
 dnh,Sébastien Roudet
@@ -310,7 +310,7 @@ yuo,Bakaye Traoré
 1arb,Samuel Souprayen
 lub,Jonathan Brison
 1l30,Zié Diabaté
-_9jj,O. Kossoko
+_91c,O. Kossoko
 2q0o,Serge Aurier
 ep1,David Sauget
 30p,Omar Daf

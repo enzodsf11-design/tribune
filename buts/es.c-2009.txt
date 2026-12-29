@@ -1,33 +1,33 @@
 178u,Daniel Candeias
-_5n9,Mate Bilić
-_8uu,Guille Roldán
+65l,Mate Bilic
+1j2a,Guille Roldán
 eq2,Luís Fabiano
 cb8,Jesús Navas
 l73,Diego Capel
 1zrn,Antonio Troyano
-ey4e,Maximiliano Rodríguez
-_5pp,Borja
+_6ac,Maximiliano Rodríguez
+_5le,Borja
 lt0,Álvaro Arbeloa
 66ks,Ernesto Gómez
 1jui,Saulo
 1imd,Michu
-_6cg,Richi
+_671,Richi
 y23,Juan Albín
 bxh,Jaime Gavilán
 15ut,Markel Susaeta
-_5ey,Pachón
+_5az,Pachón
 rfu,Ángel Lafita
 18rh,Apoño
 62x,Alberto Lopo
-5tk,Sergio Fernández
+_3cb,Sergio Fernández
 qvb,Dady
-_8uv,Giancarlo Maldonado
-_8ce,Chico
+_8fl,Giancarlo Maldonado
+_7yc,Chico
 ez1,Ionel Dănciulescu
 rmf,Sergio Alejandro
 5wv,Joaquín
 1eda,Pedro
-_6zq,Arzo
+_6sg,Arzo
 cb7,Josep Lluís Martí
 yjv,Diego Costa
 19db,Salva Sevilla
@@ -45,23 +45,23 @@ llv,Lionel Messi
 5uc,Carlos Marchena
 f81,Nikola Zigic
 69x,Víctor Curto
-_8uw,Carpio
+_8fm,Carpio
 eqo,Giuseppe Rossi
 fp6,David Barral
 16jr,Jerónimo Barrales
-_82r,Danilo Sacramento
+_7qg,Danilo Sacramento
 rfw,Fernando Llorente
 18t8,Piti
-_7q7,Javi Martínez
+_7g0,Javi Martínez
 18q1,Edu Albacar
 qwm,Roberto Soldado
 13sv,Iván Alonso
 48km,Alhassane Keita
-_7su,Perico Pinazo
+_7i6,Perico Pinazo
 emd,Mémé Tchité
-_7qf,Murillo
+_7g7,Murillo
 qo4,Xisco
-_8ux,Tiago Gomes
+_8fn,Tiago Gomes
 2nz,Zlatan Ibrahimović
 edw,Álvaro Negredo
 ftm,Andrés Guardado
@@ -70,48 +70,48 @@ rem,David Silva
 j9mk,Arthur
 1k23,Bruno Fornaroli
 119i,Bolaño
-_52u,Geijo
+_4z9,Geijo
 1m1y,Iñigo López
-_6b9,Moratón
+_65u,Moratón
 1e78,Borja Gómez
-_4hj,Míchel
+_4em,Míchel
 65z,Julio Álvarez
-_8uy,Collantes
+_8fo,Collantes
 mnq,Edinho
 m56,Milan Stepanov
-_6c0,Cristian
+_66l,Cristian
 1clq,Jorge Galán
 18n0,Joseba del Olmo
-_8uz,Trashorras
+_8fp,Trashorras
 grh,Filipe Luís
-_6zm,Juan Rodríguez
+_6sb,Juan Rodríguez
 cl7,Rafa López
 13sz,Pedro León
 2psh,Juanmi
 19yh,Dani Parejo
 ki6,Masoud Shojaei
-_7w5,Simão
+_7kv,Simão
 kdb,Sergio Agüero
 azo,Paulo Assunção
-_8v0,Carmona
+_8fq,Carmona
 rf8,Víctor Casadesús
 st5,Mario Suárez
-_7bx,Renato
+_755,Renato
 suv,Manu del Moral
 18r5,Miku
 mc3,Gonzalo Castro
 6l6,Tiago Mendes
-_5fo,Colsa
+_5bq,Colsa
 usj,Pape Diop
 5xn,Walter Pandiani
 62j,Rodolfo Bodipo
-_8t3,Henrique
+_8e4,Henrique
 1f0a,Sergio Canales
 2mo,Diego Forlán
 mh0,Aritz Aduriz
 ldd,Mario
 5yd,José Antonio Reyes
-_7di,Valera
+_751,Valera
 
 20091027,160,147,0,4,,0;1,47,,1
 20091027,2542,126,0,9,,2;1,18,,3;1,19,,3;0,22,,2;1,28,,4;1,36,,5

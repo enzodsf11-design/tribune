@@ -3,11 +3,11 @@ gio,Cristiano Lucarelli
 2n8,Dejan Stanković
 4qy,Franco Semioli
 4ko,Sergio Pellissier
-qm7,Adriano
+_5ke,Adriano
 4lk,Vincenzo Montella
 f07,Giampaolo Pazzini
-_5om,Guillermo Giacomazzi
-_vf,Demetrio Albertini
+4yk,Guillermo Giacomazzi
+_v3,Demetrio Albertini
 380,Valeri Bozhinov
 2ur,Paolo Di Canio
 fzz,Mauro Esposito
@@ -18,7 +18,7 @@ fzz,Mauro Esposito
 4pe,Andrea Caracciolo
 h4b,Sasa Bjelanovic
 4ih,Simone Inzaghi
-_5k0,Emiliano Bonazzoli
+_5fz,Emiliano Bonazzoli
 4pd,Fabrizio Miccoli
 4lu,Dario Dainelli
 g0d,David Suazo
@@ -28,27 +28,27 @@ g0d,David Suazo
 2q4,Marek Jankulovski
 4os,David Di Michele
 bwa,Dino Fava
-_270,Igor Protti
-_5ol,Federico Cossato
-_26z,Francesco Flachi
+_261,Igor Protti
+_5kd,Federico Cossato
+_260,Francesco Flachi
 gqt,Simone Vergassola
 gqo,Daniele Portanova
-_70k,Alessandro Parisi
-_70l,Salvatore Sullo
+_6t6,Alessandro Parisi
+_6t7,Salvatore Sullo
 er8,Domenico Giampà
-_70m,Riccardo Zampagna
+_6t8,Riccardo Zampagna
 4i1,Giuseppe Pancaro
 d3j,Marco Cassetti
 4lm,Antonio Cassano
-_6r8,Mancini
+_6kk,Mancini
 ezx,Igor Budan
 4h0,Álvaro Recoba
 3b5,Alessandro Del Piero
-_3gc,Tomas Locatelli
-_3g4,Fabio Petruzzi
+_3ec,Tomas Locatelli
+_3e5,Fabio Petruzzi
 4iq,Paolo Cannavaro
 4ne,Tommaso Rocchi
-_26g,Fernando Couto
+_25g,Fernando Couto
 lme,Alessandro Lucarelli
 56l,Giuseppe Colucci
 4mh,Cristian Zaccardo
@@ -59,31 +59,31 @@ lme,Alessandro Lucarelli
 4gy,Obafemi Martins
 4j5,Marco Marchionni
 70h,Fabio Bazzani
-_v2,Stefano Sacchetti
+_uq,Stefano Sacchetti
 4lq,Marius Stankevicius
 gqi,Daniele Mannini
-_2r8,Carmine Gautieri
-_70n,Luca Vigiani
+_2q2,Carmine Gautieri
+_6t9,Luca Vigiani
 4p5,Roberto Baronio
 gqs,Simone Tiribocchi
 4z4,Mirko Vucinić
 2g9,Gianfranco Zola
-_70o,Antonio Langella
-_70p,Ivan Franceschini
+_6ta,Antonio Langella
+_6tb,Ivan Franceschini
 5sw,Esteban Cambiasso
 2fb,Juan Sebastián Verón
 4l7,Daniele De Rossi
 4jw,Roberto Muzzi
 4g7,Marcelo Zalayeta
 d0o,Fausto Rossini
-_3zd,Aimo Diana
+_3x0,Aimo Diana
 cg9,Franco Brienza
 er7,Arturo Di Napoli
 37a,Nicola Amoruso
 4nv,Stefano Mauri
 4h1,Christian Vieri
 4j0,Matteo Brighi
-_279,Claudio Bellucci
+_26a,Claudio Bellucci
 4mj,Christian Amoroso
 4hl,Andrea Pirlo
 647,Luigi Di Biagio
@@ -92,51 +92,51 @@ f06,Riccardo Montolivo
 4g2,Mauro Camoranesi
 4p7,Fabio Grosso
 4je,Roberto Sensini
-_6r4,Mark Bresciano
+_6kg,Mark Bresciano
 3b7,Samuele Dalla Bona
 37t,Jon Dahl Tomasson
 2na,Kakhaber Kaladze
-_4tv,Serginho
+_4ql,Serginho
 4ii,Christian Manfredini
 hgc,Claudio De Sousa
-_3z5,Sergio Volpi
-_3jf,Nelson Abeijón
-_vh,Fabio Pecchia
+_3ws,Sergio Volpi
+_3hf,Nelson Abeijón
+_v5,Fabio Pecchia
 g6u,Massimo Mutarelli
-_2c1,Vidigal
+_2ax,Vidigal
 25jv,Juan Carlos Paredes
 cuj,Enzo Maresca
 hps,Leonardo Talamonti
-_5i2,Traianos Dellas
+_5e3,Traianos Dellas
 4ki,Simone Perrotta
 4jo,Martin Jørgensen
-_6e4,Chris Obodo
+_68k,Chris Obodo
 mks,Giorgio Chiellini
-_70q,Alessandro Doga
-_27a,Enrico Chiesa
-_1lu,Markus Schopp
+_6tc,Alessandro Doga
+_26b,Enrico Chiesa
+_1kz,Markus Schopp
 4no,Marco Zamboni
 d0l,Massimo Loviso
 4k0,Vincenzo Iaquinta
-gip,Mariano González
+_6td,Mariano González
 4g8,Rubén Olivera
-_26f,Siniša Mihajlović
+_25f,Siniša Mihajlović
 4js,David Pizarro
-_xo,Domenico Morfeo
+_xb,Domenico Morfeo
 btx,Stefano Argilli
 2t,Igli Tare
 gbl,Christian Riganò
 4t6,Amauri
 3150,Vinicio Angulo
 9oz,Goran Pandev
-_5k3,Massimo Oddo
+_5g1,Massimo Oddo
 2mq,Hernán Crespo
-_3zf,Lamberto Zauli
-_70r,Luca Ariatti
-_70s,Dimitrios Eleftheropoulos
+_3x2,Lamberto Zauli
+_6te,Luca Ariatti
+_6tf,Dimitrios Eleftheropoulos
 d1f,Biagio Pagano
 4z0,Erminio Rullo
-_70t,Tomas Danilevičius
+_6tg,Tomas Danilevičius
 4lt,Gilberto Martínez
 lm0,Babù
 2dl,Tore André Flo
@@ -146,85 +146,86 @@ h22,Gaetano De Rosa
 4z3,Max Tonetto
 50q,Vitaliy Kutuzov
 ldcg,Nahuel Rodriguez
-_3g9,Marcello Castellini
+_3e9,Marcello Castellini
 bu6,Rodrigo Taddei
 lmc,Massimo Gobbi
 4ol,Shunsuke Nakamura
 gcj,Matteo Melara
 f03,Michele Marcolini
 30g,Ousmane Dabo
-_5kd,Andrea Zanchetta
+_5gb,Andrea Zanchetta
 rkl,Francesco Pisano
-_5k5,Mozart
+_5g3,Mozart
 4j2,Massimo Donati
 h2r,Jaime Valdés
-_70u,Gigi Di Pasquale
+_6th,Gigi Di Pasquale
 m8p,Davide Sinigaglia
-_5ka,Emerson
+_5g8,Emerson
 gdr,Corrado Colombo
 gqh,Davide Mandelli
 57i,Maurizio Domizzi
 4ht,Marco Borriello
 2pt,Lilian Thuram
-_5or,Axel Konan
-_6dm,César
-_5ox,Fabio Moro
-_3ew,Diego López
+_5ki,Axel Konan
+_682,César
+_5ko,Fabio Moro
+_3cx,Diego López
 fzq,Rolando Bianchi
-_5oo,Andrea Sussi
-_70v,Tonino Sorrentino
+_5kf,Andrea Sussi
+_6ti,Tonino Sorrentino
 17w9,Francesco Della Rocca
-_2rm,Luigi Sala
-_70w,Fábio Simplício
+_2qg,Luigi Sala
+_6tj,Fábio Simplício
 4gc,Iván Córdoba
 d8a,Stephen Makinwa
 4ie,Fabio Liverani
-_70x,Davide Zoboli
+gqu,Davide Zoboli
 ddg,Davide Chiumiento
 59y,Henok Goitom
 73xp,Gianmarco Tedesco
 56p,Mario Santana
-_5oz,Alex Pinardi
+f08,Alex Pinardi
 d7t,Sulley Muntari
 1tld,Alberto Filippini
 4gf,Fabio Cannavaro
 4hm,Massimo Ambrosini
-_70y,Andrea Gasbarroni
+g6f,Andrea Gasbarroni
 4io,Daniele Bonera
 gdu,Dario Passoni
 2v5,Massimo Maccarone
-_70z,Carmine Coppola
+_6tk,Carmine Coppola
 4mu,Julio Cruz
 gbj,Christian Maggio
-_710,Filippo Cristante
+_6tl,Filippo Cristante
 4r1,Gaetano Dagostino
 4fs,Igor Tudor
 4s3,Cristiano Doni
 d0m,Cesare Natali
-_711,Victor Mareco
-2so,Rui Costa
+_6tm,Victor Mareco
+_25x,Rui Costa
 2kh,Pierre Womé
 3bu,Cristian Chivu
 4jp,Giampiero Pinzi
 lmi,Massimo Paci
 7y4,Ivica Iliev
 4lz,Stephen Appiah
-_74,Zé Maria
-_3fh,Federico Giunti
-_712,Mattia Marchesetti
-_3fg,Francesco Cozza
-_5oy,Emanuele Filippini
+_73,Zé Maria
+_3di,Federico Giunti
+_6tn,Mattia Marchesetti
+_3dh,Francesco Cozza
+_5kp,Emanuele Filippini
 g5p,Christian Terlizzi
 4kx,Cafu
-_713,Rafael
+_6to,Rafael
 f02,Andrea Lazzari
 jjf,Andrea Pisanu
 6bh,Souleymane Diamoutene
+16sa,Da Silva
 ezw,Antonino Bernardini
 gt8,Mark Edusei
 azr,Ricardo Esteves
 4m6,Simone Del Nero
-_714,Marco Pisano
+_6tp,Marco Pisano
 cx4,Giandomenico Mesto
 pnw,Bruno Silva
 lly,Édgar Álvarez
@@ -544,28 +545,28 @@ lly,Édgar Álvarez
 20050501,208,178,1,27,,w;0,31,,12;0,60,,12;1,75,,2t
 20050508,167,166,1,28,,e
 20050508,171,176,1,65,,3b
-20050508,172,208,1,37,,12;0,49,,5;0,53,,66
-20050508,178,183,0,23,,26;0,32,,42;0,87,,67
+20050508,172,208,1,37,,12;0,49,,66;0,53,,67
+20050508,178,183,0,23,,26;0,32,,42;0,87,,68
 20050508,180,173,1,43,,l;1,80,,a;0,86,,4k
 20050508,182,170,1,4,,15;0,63,,3g;0,79,,1l
 20050508,194,168,1,55,,1m;1,66,,1m;1,90,,2b
 20050508,203,205,1,15,,3h;0,35,p,1;1,38,,37;1,53,,x;0,54,,1;1,60,,x;1,62,,5e;0,72,,4j;1,81,,5e
-20050508,207,174,1,16,,2d;0,32,,68
+20050508,207,174,1,16,,2d;0,32,,69
 20050515,166,182,0,6,,19;0,23,,f
 20050515,168,203,0,13,,2b
-20050515,174,194,1,50,,69;1,77,,1q;0,90,,2d
-20050515,176,178,1,25,,44;0,36,c,6a
+20050515,174,194,1,50,,6a;1,77,,1q;0,90,,2d
+20050515,176,178,1,25,,44;0,36,c,6b
 20050515,183,167,1,12,,2p;0,46,,4o;1,53,,o;0,82,,1w
-20050515,198,207,1,37,,6b;0,90,,6c
+20050515,198,207,1,37,,6c;0,90,,6d
 20050515,205,180,1,80,,3
-20050515,208,181,0,45,p,5j;1,52,,6d;0,87,,29
-20050520,167,198,0,8,,2q;1,9,c,6e;0,16,,2q;0,32,,2o;1,77,p,g;1,79,,6c
+20050515,208,181,0,45,p,5j;1,52,,6e;0,87,,29
+20050520,167,198,0,8,,2q;1,9,c,6f;0,16,,2q;0,32,,2o;1,77,p,g;1,79,,6d
 20050522,171,173,1,2,,2z;0,18,,5z
 20050522,172,170,1,50,,15
 20050522,178,168,1,36,,5
 20050522,180,174,0,81,,4k
 20050522,181,176,1,47,,3b;0,66,,c
-20050522,194,208,0,62,,2g;0,72,,6f;1,90,,29
+20050522,194,208,0,62,,2g;0,72,,6g;1,90,,29
 20050522,203,166,1,10,,d;0,47,,u;0,55,,1;1,66,,e
 20050522,207,183,0,9,,k;1,15,,1w;0,31,,2y;1,43,,1w
 20050529,166,181,0,43,,19;0,50,,e;0,57,,5u;1,57,,1x;0,73,,e;1,90,,1x

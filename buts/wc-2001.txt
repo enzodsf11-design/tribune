@@ -2,15 +2,15 @@
 2s4,El-Hadji Diouf
 a,Miroslav Klose
 1r,Michael Ballack
-_dr,Christian Ziege
+_dn,Christian Ziege
 5m,Carsten Jancker
 eo,Torsten Frings
-_2kl,Bernd Schneider
+_2jf,Bernd Schneider
 5t,Thomas Linke
-_2r0,Oliver Bierhoff
-_1dy,Patrick M'Boma
+_2pu,Oliver Bierhoff
+_1d3,Patrick M'Boma
 3a9,Samuel Etoo
-_3vq,Matt Holland
+_3tg,Matt Holland
 37t,Jon Dahl Tomasson
 2f5,Jesper Grønkjær
 22z,Darío Rodríguez
@@ -18,54 +18,54 @@ aeo,Gonzalo Sorondo
 4jo,Martin Jørgensen
 5o5,Raúl
 5sd,Juan Carlos Valerón
-_60v,Javier de Pedro
-_5os,Sebastjan Cimirotič
-_60w,Milenko Ačimovič
-_1bh,Fernando Hierro
-_1an,Gabriel Batistuta
+_5w2,Javier de Pedro
+_5kj,Sebastjan Cimirotič
+_5w3,Milenko Ačimovič
+_1an,Fernando Hierro
+_19u,Gabriel Batistuta
 2fb,Juan Sebastián Verón
 2gu,Sol Campbell
 2f7,David Beckham
-_3ga,Niclas Alexandersson
+_3ea,Niclas Alexandersson
 5z,Roque Santa Cruz
-_42d,Francisco Arce
+_3zw,Francisco Arce
 3o4,Aaron Mokoena
-_60x,MacDonald Mukasi
+_5w4,MacDonald Mukasi
 2qd,Quinton Fortune
 4h1,Christian Vieri
 4li,Francesco Totti
 647,Luigi Di Biagio
-_2op,Hasan Şaş
+_2nj,Hasan Şaş
 h6,Yıldıray Baştürk
-_425,Ronaldo
+2f8,Ronaldo
 2lo,Rivaldo
 lnm,Cuauhtémoc Blanco
-_31c,Marc Wilmots
-_3zv,Eric Van Meir
+_2zy,Marc Wilmots
+_3xh,Eric Van Meir
 a1l,Takayuki Suzuki
 3dn,Shinji Ono
 2r4,Junichi Inamoto
 57n,Atsushi Yanagisawa
-_60y,Peter Van Der Heyden
-_1b2,Hwang Sun-hong
-_60z,Lee Eul-yong
-_42i,Yoo Sang-chul
-_3e8,Rónald Gómez
-_610,Mauricio Wright
-_611,Yegor Titov
+_5w5,Peter Van Der Heyden
+_1a8,Hwang Sun-hong
+_5w6,Lee Eul-yong
+_401,Yoo Sang-chul
+rak,Rónald Gómez
+_5w7,Mauricio Wright
+_5w8,Yegor Titov
 32t,Dmitriy Sychev
 5rk,Valeriy Karpin
 2fc,Robbie Keane
-_ke,Niall Quinn
-_4ad,John O'Brien
-_3cc,Jorge Costa
-_1ph,Brian McBride
+4tt2,Niall Quinn
+_47n,John O'Brien
+_3ag,Jorge Costa
+_1ok,Brian McBride
 9s,Tony Sanneh
 r6y,Beto
 nlr,Jeff Agoos
 2lq,Njitap Geremi
 2s0,Salif Diao
-_54e,Khalilou Fadiga
+_50q,Khalilou Fadiga
 bil,Julius Aghahowa
 2iu,Joseph Yobo
 2pm,Henrik Larsson
@@ -76,74 +76,74 @@ bil,Julius Aghahowa
 5qb,Ivica Olic
 mt0,Robert Jarni
 9p3,Milan Rapaic
-_36p,Niko Kovač
+8r,Niko Kovač
 5su,Roberto Carlos
 2lp,Ronaldinho
 4kx,Cafu
 4jy,Siyabonga Nomvethe
-_612,Agustín Delgado
+2yx,Agustín Delgado
 2yq,Ulises de la Cruz
 mth,Jared Borgetti
 mtl,Ramón Morales
 5y9,Gerardo Torrado
-_613,Johan Rodríguez
+_5w9,Johan Rodríguez
 4gm,Emre Belözoğlu
-_614,Winston Parks
-_615,Steven Bryce
-_616,Clint Mathis
-_617,Ahn Jung-hwan
-_3iw,Pauleta
-bq7k,João Pinto
+_5wa,Winston Parks
+_5wb,Steven Bryce
+_5wc,Clint Mathis
+2ox,Jung-hwan Ahn
+2sn,Pauleta
+_3b7,João Pinto
 2nq,Luís Figo
-2so,Rui Costa
-_618,Nuno Capucho
-_4pc,Branko Strupar
-_619,Raouf Bouzaiene
-_eh,Marco Bode
+_25x,Rui Costa
+_5wd,Nuno Capucho
+_4m7,Branko Strupar
+_5we,Raouf Bouzaiene
+_ed,Marco Bode
 2sv,Gary Kelly
 2zm,Gary Breen
 2yn,Steve Staunton
 2ij,Damien Duff
 3d5,Dennis Rommedahl
-_49t,Stig Tøfting
+_473,Stig Tøfting
 30c,Henri Camara
 css,Richard Morales
 2mo,Diego Forlán
 4h0,Álvaro Recoba
-_5wq,Anders Svensson
+2ug,Anders Svensson
 2mq,Hernán Crespo
-_4yv,Gaizka Mendieta
+_4vd,Gaizka Mendieta
 2dv,Benni McCarthy
-_408,Lucas Radebe
+_3xt,Lucas Radebe
 5wv,Joaquín
 k9,Dzoni Novak
 k9f,Nelson Cuevas
-_61a,Jorge Luis Campos
-_61b,Denis Caniza
+ln96,Jorge Campos
+_5wf,Denis Caniza
 3b5,Alessandro Del Piero
 4lk,Vincenzo Montella
-_2nx,Ümit Davala
-_1q4,Bülent Korkmaz
-_61c,Edison Méndez
+_2mr,Ümit Davala
+_1p7,Bülent Korkmaz
+268,Édison Méndez
 1lxn,Edílson
-_61d,Edmílson
-_61e,Jenílson Ângelo de Souza
-_37w,Paulo Wanchope
+_5wg,Edmílson
+_5wh,Jenílson Ângelo de Souza
+2hq,Paulo Wanchope
 2si8,Hiroaki Morishima
-_4ei,Hidetoshi Nakata
-_61f,Daisuke Ichikawa
-_61g,Park Ji-sung
-_61h,Lee Young-pyo
-_3z6,Johan Walem
-_14k,Vladimir Beschastnykh
+_4bn,Hidetoshi Nakata
+_5wi,Daisuke Ichikawa
+3jk,Ji-sung Park
+_5wj,Lee Young-pyo
+_3wt,Johan Walem
+_140,Vladimir Beschastnykh
 16k,Wesley Sonck
-_4yt,Bart Goor
+_4vc,Bart Goor
 bv9,Aleksandr Kerzhakov
-_3ni,Emmanuel Olisadebe
+_3le,Emmanuel Olisadebe
 l9,Jacek Krzynowek
-_2hc,Paweł Kryszałowicz
+_2g6,Paweł Kryszałowicz
 abw,Marcin Zewlakow
-_3zc,Marek Koźmiński
+_3wz,Marek Koźmiński
 1w,Landon Donovan
 
 20020531,2817,2870,1,30,,0,1

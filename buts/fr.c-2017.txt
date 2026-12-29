@@ -11,12 +11,12 @@ ut0,Antony Robic
 2e0t,Vincent Créhin
 6bix,Thiago Maia
 2wn5,Thiago Mendes
-_aql,Ibrahima Touré
+_a32,Ibrahima Touré
 8rwq,Arsène Elogo
 747j,Jessy Benet
 cpjj,Woyo Coulibaly
-_ava,Reyza Soudant
-_8w4,Thomas Vauvy
+_a7d,Reyza Soudant
+_8gd,Thomas Vauvy
 8tyz,Kapit Djoco
 37da,Michaël Barreto
 5gxg,Romain Philippoteaux
@@ -25,14 +25,14 @@ nzx,Mickaël Tacalfred
 7ysm,Carlens Arcus
 2ril,Oumare Tounkara
 686c,Saïd Benrahma
-_avb,Mehdi Feqrache
+_a7e,Mehdi Feqrache
 3yhs,Guido Carrillo
 20ck,Malick Seck
 zko,Stevan Jovetić
 3b1p,Jérémy Hardouin
 4u59,Fabinho
-_avc,Rodrigue Bongongui
-_avd,Clément Dorangeon
+_a7f,Rodrigue Bongongui
+_a7g,Clément Dorangeon
 3nvd,Florian David
 h9u,Daniel Congré
 2ckh,Carlos Miranda
@@ -41,15 +41,15 @@ h9u,Daniel Congré
 8yzm,Guillaume Heinry
 e372,Jordan Kassa
 5bee,Christopher Martins
-_ave,Maki Tall
-_avf,Julien Delonglée
+_a7h,Maki Tall
+_a7i,Julien Delonglée
 b8ia,Julio Donisa
 4iak,Said Id Azza
 m32h,Morgan Barbier
-_avg,Bastien Posteraro
-_avh,Pierre Mahieu
-_avi,Joseph Milié
-_avj,Kévin Cardinali
+_a7j,Bastien Posteraro
+_a7k,Pierre Mahieu
+_a7l,Joseph Milié
+_a7m,Kévin Cardinali
 c1yo,Tony Patrao
 1mon,Ronny Rodelin
 bre4,Yoël Armougom
@@ -126,7 +126,7 @@ c2vx,Jacques Coffi
 5l8m,Isaac Mbenza
 88r5,Alexis Claude-Maurice
 6at4,Habib Maïga
-_avk,Kael Montout
+_a7n,Kael Montout
 c2xg,Guillaume Jacquat
 2ms2,Lakdar Boussaha
 c2xh,Saïd Dardouri
@@ -152,7 +152,7 @@ qyo,Konstantinos Mitroglou
 1bp0,Yuri Berchiche
 2czu,Anthony Soubervie
 4gwu,Stef Peeters
-_avl,L. Bongongui
+_a7o,L. Bongongui
 5tem,Joachim Eickmayer
 7dq5,Christopher Nkunku
 cb3,Dani Alves

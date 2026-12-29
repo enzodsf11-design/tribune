@@ -1,165 +1,165 @@
-_6bt,Dwight Pezzarossi
+_66e,Dwight Pezzarossi
 1ipp,David Pérez
-_3vv,Alberto Méndez
-_6bu,Lafuerza
+_3tl,Alberto Méndez
+_66f,Lafuerza
 2ms,Martín Palermo
-_6bv,Borge
-_4i7,Rubén Suárez
-_5f8,Mateo
-_13g,Palacios
-_5fn,Alfredo
+_66g,Borge
+_4fa,Rubén Suárez
+_5b9,Mateo
+_12x,Palacios
+_5bp,Alfredo
 jj8,Rubén Castro
-_6bw,Alberto Ruiz
-_2df,Gică Craioveanu
-_6bx,Soriano
-_25b,De Pedro
+_66h,Alberto Ruiz
+_2ca,Gică Craioveanu
+_66i,Soriano
+_24b,De Pedro
 65n,Yordi
 63p,Goran Drulic
 619,David Aganzo
 65o,David Villa
-_3km,Sousa
-_5n9,Mate Bilić
+_3il,Sousa
+65l,Mate Bilic
 3y8i,Eloy Jiménez
 kumm,Ortiz
-_4t3,Whelliton
+_4pu,Whelliton
 gpoh,Jorge Pérez
 rfr,Gaizka Garitano
 rfs,Mikel González
-_3it,Kortina
-_5fr,Diego Jaume
-_6by,Núñez
-_tx,Julio Dely Valdés
-_4i3,Romerito
-_3f2,Moisés
-_5n2,Gallardo
-_5f6,Edu
-_6bz,Keko
-_6c0,Cristian
-_6c1,Asier Garitano
+_3gs,Kortina
+_5bt,Diego Jaume
+_66j,Núñez
+_tl,Julio Dely Valdés
+_4f6,Romerito
+_3d3,Moisés
+_5iw,Gallardo
+_5b7,Edu
+_66k,Keko
+_66l,Cristian
+_66m,Asier Garitano
 62l,Javi Guerrero
-_6c2,Badiola
+_66n,Badiola
 62n,Mario Regueiro
 1don,Sergio Francisco
-_2d9,Ángel Luis
-_4hj,Míchel
+_2c4,Ángel Luis
+_4em,Míchel
 18pt,José Vega
 5xj,Álvaro Novo
-_4hi,Martín Astudillo
-_6c3,Arregi
+_4el,Martín Astudillo
+_66o,Arregi
 13sv,Iván Alonso
 mgj,Rubén Navarro
-_6c4,Luis Roa
-_5my,Tote
-_5yj,Portillo
+_66p,Luis Roa
+_5it,Tote
+_5ts,Portillo
 5t3,Santiago Solari
-_24v,Morientes
-_y8,Guerrero
-_6c5,Jaba
-_13e,Urzáiz
+_23v,Morientes
+_xv,Guerrero
+_66q,Jaba
+_12v,Urzáiz
 5vd,Geovanni
-_5pv,Madrigal
+_5lk,Madrigal
 2z2,Juan Román Riquelme
 1jb5,Sergio Vera
 5zr,Fernando Torres
-_4hw,Movilla
-_6c6,Toño Fernández
-_6c7,Sarabia
-_6c8,Edu Aguilar
+_4ez,Movilla
+_66r,Toño Fernández
+_66s,Sarabia
+_66t,Edu Aguilar
 3l8z,Mariano Armentano
 2piu,Benja
-_6c9,Maxi
-_5fb,Ariel Zárate
-_5kv,Melo
+_66u,Maxi
+_5bc,Ariel Zárate
+_5gt,Melo
 5wy,Gastón Casas
-_11i,Luque
-_6ca,Simón
+_111,Luque
+_66v,Simón
 5rz,César Martín
-_2ds,Gómez
-_6cb,Gallego
-_6cc,Falín
+_2cm,Gómez
+_66w,Gallego
+_66x,Falín
 13rt,Mario Bermejo
 5sg,Diego Tristán
-_246,Cuéllar
-_6cd,Sotaro Yasunaga
-_yv,Pier
-_6ce,Dot
-_6cf,Juan Carlos
-_5ey,Pachón
-_5fo,Colsa
+_236,Cuéllar
+_66y,Sotaro Yasunaga
+_yh,Pier
+_66z,Dot
+_670,Juan Carlos
+_5az,Pachón
+_5bq,Colsa
 65r,Cani
-_6cg,Richi
+_671,Richi
 mip,Dani Pendín
 mi8,Katxorro
 bxg,Mista
-_6ch,Salcedo
-_3dx,Juan Sánchez
+_672,Salcedo
+_3bz,Juan Sánchez
 1mip,Juli
-_2cn,Toni
-_5kx,Sukia
-_6ci,Etxarri
+_2bj,Toni
+_5gv,Sukia
+_673,Etxarri
 4qu,Fabricio Coloccini
-_3dz,Fernando Correa
+_3c1,Fernando Correa
 c4l,Melli
 5wv,Joaquín
-_2d5,Fernando
-_4if,Rivas
-_4tw,Marcos Assunção
+_2c0,Fernando
+_4fh,Rivas
+_4qm,Marcos Assunção
 o5w,Varela
 1by8,Antoñito
 5y8,Tomás Hervás
-_4dr,Serrano
-_5fc,Laurenţiu Roşu
-_6cj,Morante
-_3ju,Sergio González
-_1b1,Harold Lozano
+_4ax,Serrano
+_5bd,Laurenţiu Roşu
+_674,Morante
+jbyw,Sergio González
+_1a7,Harold Lozano
 clc,Xavi Moré
 5xn,Walter Pandiani
 5y9,Gerardo Torrado
-2etw,Miguel Pérez
+_675,Miguel Pérez
 5yd,José Antonio Reyes
-_5mz,Fredi
-_vf,Demetrio Albertini
+_5iu,Fredi
+_v3,Demetrio Albertini
 6a3,Haruna Babangida
 5t6,Guti
-_6ck,Monty
-_249,Arteaga
+_676,Monty
+_239,Arteaga
 mi7,Gorka Brit
 5yt,Leonel Gancedo
-_2d2,Celades
-_10r,Hierro
-_jk,Steve McManaman
+_2bx,Celades
+_10a,Hierro
+_jg,Steve McManaman
 5zs,Javi Moreno
-_13a,Aguilera
-_6cl,Sestelo
-_3j1,Roberto Acuña
+_12r,Aguilera
+_677,Sestelo
+_3h1,Roberto Acuña
 mhe,Manolo Pérez
-_115,Amavisca
-_5fz,Jusué
-_6bc,Muñoz
-_5kt,David Karanka
-_5fd,Setvalls
-_2cx,Carlitos
+_10o,Amavisca
+_5c0,Jusué
+_65x,Muñoz
+_5gr,David Karanka
+_5be,Setvalls
+_2bs,Carlitos
 616,Óscar González
 c6p,Raúl Molina
-_6cm,Javi Navarro
+_678,Javi Navarro
 31u,Aldo Duscher
-_3kr,Viqueira
-_26a,Nadal
-_5fk,Fernando Niño
+_3iq,Viqueira
+_25a,Nadal
+_5bm,Fernando Niño
 3a9,Samuel Etoo
 5yz,Patxi Puñal
-_5mx,Casquero
-_122,Juanma
-_6cn,Tito
+_5is,Casquero
+_11k,Juanma
+_679,Tito
 5s4,Manuel Pablo
 bx8,Raúl Albiol
 32y,Roy Makaay
-_6bj,Benítez
-_z6,Fran
+_664,Benítez
+_ys,Fran
 5xe,Ariel Ibagaza
 5z1,John Aloisi
 5yv,Moha
-_5n0,Xisco Muñoz
+bxl,Xisco Muñoz
 
 20020908,164,552,1,7,,0;1,33,,1;1,45,,0;1,75,,2
 20020910,162,129,0,11,,3;1,65,,4;0,82,,5

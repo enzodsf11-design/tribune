@@ -108,7 +108,7 @@ a7vm,Mykhailo Meskhi
 18r4,Artem Fedetskyi
 3lac,Vladyslav Kulach
 4blz,Igor Perduta
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 14tv,Júnior Moraes
 4l3s,Igor Kharatin
 801i,Silas

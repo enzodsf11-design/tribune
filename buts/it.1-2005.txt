@@ -1,32 +1,32 @@
-_27s,Stefano Fiore
+_26t,Stefano Fiore
 4m4,Luca Toni
-_3zd,Aimo Diana
+_3x0,Aimo Diana
 gio,Cristiano Lucarelli
-_5oz,Alex Pinardi
+f08,Alex Pinardi
 m9j,Raffaele Palladino
 376,David Trezeguet
-qm7,Adriano
+_5ke,Adriano
 9oz,Goran Pandev
 d7t,Sulley Muntari
 g5p,Christian Terlizzi
-_6r4,Mark Bresciano
+_6kg,Mark Bresciano
 fzz,Mauro Esposito
-_27a,Enrico Chiesa
-_6r8,Mancini
+_26b,Enrico Chiesa
+_6kk,Mancini
 4l7,Daniele De Rossi
-_2wx,Shabani Nonda
-_7do,Mirko Cudini
+_2vk,Shabani Nonda
+_757,Mirko Cudini
 2pu,Andriy Shevchenko
 4hm,Massimo Ambrosini
 4fs,Igor Tudor
 2li,Kaká
-_27b,Eugenio Corini
+_26c,Eugenio Corini
 d8a,Stephen Makinwa
 4mu,Julio Cruz
-_5k0,Emiliano Bonazzoli
-_3fg,Francesco Cozza
-_3z5,Sergio Volpi
-_70y,Andrea Gasbarroni
+_5fz,Emiliano Bonazzoli
+_3dh,Francesco Cozza
+_3ws,Sergio Volpi
+g6f,Andrea Gasbarroni
 rkz,Simone Missiroli
 gqh,Davide Mandelli
 g0d,David Suazo
@@ -40,17 +40,17 @@ erm,Marco Zoro
 2n8,Dejan Stanković
 4ij,Bernardo Corradi
 3b5,Alessandro Del Piero
-_7dp,Alfredo Cariello
+_758,Alfredo Cariello
 4ne,Tommaso Rocchi
-_4u6,Pinga
-_5k3,Massimo Oddo
+_4qw,Pinga
+_5g1,Massimo Oddo
 4yj,Marco Donadel
 4k0,Vincenzo Iaquinta
 4ja,Alberto Gilardino
 4z3,Max Tonetto
 4j2,Massimo Donati
-_3gc,Tomas Locatelli
-_6dn,Daniele Franceschini
+_3ec,Tomas Locatelli
+_683,Daniele Franceschini
 4li,Francesco Totti
 4iq,Paolo Cannavaro
 4l0,Christian Panucci
@@ -59,27 +59,27 @@ _6dn,Daniele Franceschini
 4n8,Francesco Tavano
 4jm,Sergio Almirón
 4or,Erjon Bogdani
-xap,Michael Ferrante
-_26y,Marco Delvecchio
-_7dq,Simone Cavalli
+80eq,Marco Ferrante
+_25z,Marco Delvecchio
+_759,Simone Cavalli
 4pe,Andrea Caracciolo
-gip,Mariano González
+_6td,Mariano González
 4ii,Christian Manfredini
-_26z,Francesco Flachi
+_260,Francesco Flachi
 rnw,Victor Obinna
 cfp,Nicola Pozzi
 4nj,Antonio Di Natale
 4kz,Vincent Candela
 2s3,Pavel Nedved
 4h7,Paolo Maldini
-_xm,Paolo Negro
+_x9,Paolo Negro
 bu6,Rodrigo Taddei
-_3fu,Francesco Colonnese
+_3dv,Francesco Colonnese
 4jo,Martin Jørgensen
 f07,Giampaolo Pazzini
-_wq,Fabio Galante
+_wd,Fabio Galante
 56q,Stefano Morrone
-_5or,Axel Konan
+_5ki,Axel Konan
 4yu,Cristian Ledesma
 4ht,Marco Borriello
 4r1,Gaetano Dagostino
@@ -93,18 +93,18 @@ d93,Pasquale Foggia
 4gc,Iván Córdoba
 4h0,Álvaro Recoba
 59s,Luciano Zauri
-_70w,Fábio Simplício
+_6tj,Fábio Simplício
 bwa,Dino Fava
 4t6,Amauri
 73xp,Gianmarco Tedesco
-_5p4,Vittorio Tosto
+_5kt,Vittorio Tosto
 4n9,Vincenzo Grella
-_70m,Riccardo Zampagna
-_5k2,Gianluca Comotto
+_6t8,Riccardo Zampagna
+cvh,Gianluca Comotto
 4hh,Gennaro Gattuso
 4hp,Filippo Inzaghi
 gqt,Simone Vergassola
-_5oq,Lorenzo D'Anna
+_5kh,Lorenzo D'Anna
 2nz,Zlatan Ibrahimović
 4jb,Adrian Mutu
 4g7,Marcelo Zalayeta
@@ -117,10 +117,10 @@ nne,Zlatan Muslimovic
 h4c,Massimo Bonanni
 g6u,Massimo Mutarelli
 g54,Michele Ferri
-_5ou,Luigi Beghetto
+_5kl,Luigi Beghetto
 i10,Francesco Parravicini
 h1e,Michele Fini
-_2c1,Vidigal
+_2ax,Vidigal
 37s,Clarence Seedorf
 4hl,Andrea Pirlo
 57i,Maurizio Domizzi
@@ -128,101 +128,101 @@ _2c1,Vidigal
 4qy,Franco Semioli
 gbl,Christian Riganò
 4j5,Marco Marchionni
-_xo,Domenico Morfeo
+_xb,Domenico Morfeo
 91,Tomas Ujfalusi
 d7r,Felipe
 2nq,Luís Figo
 4z4,Mirko Vucinić
-_7dr,Giuseppe Cozzolino
+_75a,Giuseppe Cozzolino
 37a,Nicola Amoruso
-_3jf,Nelson Abeijón
+_3hf,Nelson Abeijón
 25jv,Juan Carlos Paredes
 i11,Reginaldo
 cg9,Franco Brienza
 4lb,Damiano Tommasi
 i0h,Barreto
 30g,Ousmane Dabo
-_7ds,Riccardo Bonetto
+_75b,Riccardo Bonetto
 2t,Igli Tare
 4ie,Fabio Liverani
-_4fk,Kakha Kaladze
+_4cn,Kakha Kaladze
 gqs,Simone Tiribocchi
 2ur,Paolo Di Canio
-_6dm,César
-_2rp,Angelo Peruzzi
-_6e4,Chris Obodo
+_682,César
+_2qj,Angelo Peruzzi
+_68k,Chris Obodo
 4lm,Antonio Cassano
 fzu,Daniele Conti
 gwg,Francesco Bega
 cyz,Giuseppe Cardone
 h22,Gaetano De Rosa
-_7dt,Fabio Vignati
+_75c,Fabio Vignati
 2qt,Jaap Stam
 g4x,Giuseppe Biava
-_3zk,Diego De Ascentis
+_3x7,Diego De Ascentis
 1tld,Alberto Filippini
 qeb,Cristiano Del Grosso
-_7du,Mattia Biso
-_7dv,Marc Pfertzel
+_75d,Mattia Biso
+gcl,Marc Pfertzel
 n4a,Daniele Dessena
 4js,David Pizarro
 4gf,Fabio Cannavaro
 4ki,Simone Perrotta
 qi0,Cristian Zapata
-_3g9,Marcello Castellini
+_3e9,Marcello Castellini
 h88,Fabio Quagliarella
 lme,Alessandro Lucarelli
 4m0,Roberto Guana
 alx,Gaby Mudingayi
 h1c,Gennaro Delvecchio
-_5kd,Andrea Zanchetta
+_5gb,Andrea Zanchetta
 4je,Roberto Sensini
-_70o,Antonio Langella
+_6ta,Antonio Langella
 4lh,Alberto Aquilani
 70h,Fabio Bazzani
 nel,Marco Motta
 mbr,Paolo Dellafiore
-_70p,Ivan Franceschini
+_6tb,Ivan Franceschini
 58p,Angelo Palombo
 5hh,Andrea Barzagli
-_713,Rafael
+_6to,Rafael
 lmc,Massimo Gobbi
 3bu,Cristian Chivu
-_7dw,Marco Rossi
-_7dx,Reginaldo
+_75e,Marco Rossi
+_75f,Reginaldo
 50q,Vitaliy Kutuzov
-_6dq,Denis Godeas
+_686,Denis Godeas
 ppx,Gustavo Lazzaretti
-_6dy,Simone Barone
+_68e,Simone Barone
 4hg,Cristian Brocchi
-gu5,Luis Jiménez
-_7dy,Giuseppe Scurto
+_75g,Luis Jiménez
+_75h,Giuseppe Scurto
 4n6,Manuel Belleri
-_7dz,Salvatore Foti
+_75i,Salvatore Foti
 nn2,Sergio Floccari
 gwh,Valon Behrami
 15on,Roberto Volpato
 ezx,Igor Budan
-_5ka,Emerson
+_5g8,Emerson
 23,Robert Kovac
-_5oy,Emanuele Filippini
+_5kp,Emanuele Filippini
 4nv,Stefano Mauri
-_5om,Guillermo Giacomazzi
-_33x,Ibrahima Bakayoko
+4yk,Guillermo Giacomazzi
+_329,Ibrahima Bakayoko
 4j0,Matteo Brighi
 4z0,Erminio Rullo
 lm0,Babù
-_7e0,Roberto Nanni
+_75j,Roberto Nanni
 lmi,Massimo Paci
 7ee,Walter Baseggio
 bu1,Paolo Foglio
-_7e1,Marco Malagó
+_75k,Marco Malagó
 gu6,Houssine Kharja
-_6ds,Antonio Buscè
+_688,Antonio Buscè
 5t3,Santiago Solari
 4l5,Leandro Cufré
 d0m,Cesare Natali
-_26f,Siniša Mihajlović
+_25f,Siniša Mihajlović
 37v,Alessandro Nesta
 jja,Matteo Contini
 4ny,Giuseppe Sculli
@@ -240,7 +240,7 @@ fzq,Rolando Bianchi
 4kx,Cafu
 h4r,Antonio Nocerino
 h1p,Guglielmo Stendardo
-_3fp,Amoroso
+_3dq,Amoroso
 4lu,Dario Dainelli
 4jq,Mirko Pieri
 
@@ -351,7 +351,7 @@ _3fp,Amoroso
 20051120,168,182,0,70,,3p;0,83,,2j
 20051120,173,167,0,9,,1;1,24,,1c;0,46,,25;0,88,,1
 20051120,178,171,0,73,,2;0,74,,1v
-20051120,180,212,0,14,,33;1,43,,2y
+20051120,180,212,0,14,,33;1,43,,2u
 20051120,183,205,0,16,,3q;0,55,,29;0,90,,3r
 20051120,203,184,0,31,,28;0,88,,3
 20051120,207,181,0,2,,3s;0,37,p,q;1,67,,3t;0,81,,3u

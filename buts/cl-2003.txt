@@ -4,52 +4,52 @@
 2qf,Nicky Butt
 491,Eric Djemba Djemba
 310,Didier Drogba
-_3dm,Roberto Carlos
-_3dy,Ronaldo
+_1yy,Roberto Carlos
+_3c0,Ronaldo
 2nq,Luís Figo
 3no,Daniel Van Buyten
 4hp,Filippo Inzaghi
 5ti,Juanfran
-_4wo,Bengt Sæternes
+_4td,Bengt Sæternes
 10z,Kevin Kuranyi
-_ct,Christian Nerlinger
+_co,Christian Nerlinger
 7f8,Peter Løvenkrands
 2qt,Jaap Stam
-_27s,Stefano Fiore
+_26t,Stefano Fiore
 2fo,William Gallas
-_4yu,Costinha
+_5q4,Costinha
 7xt,Andrija Delibasic
-_5s5,Juninho Pernambucano
+44q,Juninho Pernambucano
 4mu,Julio Cruz
 2ws,Andy van der Meyde
 4gy,Obafemi Martins
-_2qh,Darko Kovačević
+_2pb,Darko Kovačević
 3b5,Alessandro Del Piero
 2lf,Hakan Şükür
 2ot,Alan Thompson
 32y,Roy Makaay
-_24v,Morientes
-_45z,Édouard Cissé
+_23v,Morientes
+_43d,Édouard Cissé
 3ci,Wilfred Bouma
 5xn,Walter Pandiani
-_3ey,Vassilios Tsiartas
-_6rf,Diogo Rincón
+_3cz,Vassilios Tsiartas
+_6kr,Diogo Rincón
 437,Ludovic Giuly
-_4m8,Dado Pršo
-_3ju,Sergio González
-_3z9,Daniele Adani
-_6rg,Sergey Fedorov
+_4j6,Dado Pršo
+jbyw,Sergio González
+_3ww,Daniele Adani
+_6ks,Sergey Fedorov
 4h1,Christian Vieri
 7f3,Ivica Mornar
 5z,Roque Santa Cruz
 7c1,Liam Miller
 5r1,Chris Sutton
 5ro,Xabi Alonso
-_5hu,Ieroklis Stoltidis
+_5dv,Ieroklis Stoltidis
 2s3,Pavel Nedved
-_1rt,Sergen Yalçin
-_557,Libor Sionko
-_2wt,Karel Poborský
+_1qw,Sergen Yalçin
+7je,Libor Sionko
+_2vg,Karel Poborský
 4ih,Simone Inzaghi
 2de,Imre Szabics
 2mn,Ruud van Nistelrooy
@@ -57,27 +57,27 @@ _2wt,Karel Poborský
 5t3,Santiago Solari
 2ef,Zinédine Zidane
 16k,Wesley Sonck
-_6rh,Emerson
+_6kt,Emerson
 7hb,Pantelis Konstantinidis
 30s,Péguy Luyindula
 5sg,Diego Tristán
 376,David Trezeguet
 37u,Marco Di Vaio
 4fs,Igor Tudor
-_25b,De Pedro
+_24b,De Pedro
 7el,Aruna Dindane
 5aq,Cihan Haspolatli
 3ct,Theo Lucius
 7k6,Maksim Shatskikh
-_5g9,Valentin Belkevich
+_5ca,Valentin Belkevich
 2h3,Thierry Henry
 7fy,Dmitriy Loskov
-_6ri,Mikheil Ashvetia
-_3yk,Dmitriy Khokhlov
-_4bq,Maniche
+_6ku,Mikheil Ashvetia
+cjel,Dmitriy Khokhlov
+_48y,Maniche
 7kh,Derlei
-_28b,Dmitriy Alenichev
-_34d,Steve Marlet
+_27b,Dmitriy Alenichev
+_32p,Steve Marlet
 2fv,Frank Lampard
 4jb,Adrian Mutu
 5o5,Raúl
@@ -85,12 +85,12 @@ _34d,Steve Marlet
 gy,Zvonimir Soldo
 2nz,Zlatan Ibrahimović
 2mk,Phil Neville
-_5u3,Lukáš Zelenka
-_66k,Daniel Pancu
+_5ph,Lukáš Zelenka
+_61e,Daniel Pancu
 2mo,Diego Forlán
 5tv,Peter Luccin
-_2q5,Savo Milošević
-_5fu,Vágner
+_2oz,Savo Milošević
+_5bv,Vágner
 38g,Rafael van der Vaart
 2mq,Hernán Crespo
 2g8,Eidur Gudjohnsen
@@ -98,8 +98,8 @@ _5fu,Vágner
 2dv,Benni McCarthy
 2li,Kaká
 5bb,Ronaldo
-_5hn,Michalis Konstantinou
-_6p8,Panagiotis Fyssas
+_5do,Michalis Konstantinou
+_6it,Panagiotis Fyssas
 gn,Andreas Hinkel
 438,Jérôme Rothen
 5sb,Lionel Scaloni
@@ -109,47 +109,47 @@ gn,Andreas Hinkel
 _6a,Giovane Élber
 3d4,Arjen Robben
 2pm,Henrik Larsson
-_403,Dimitrios Mavrogenidis
+_3xp,Dimitrios Mavrogenidis
 7hr,Nery Castillo
 2htw,Giovanni
 3d6,Jan Vennegoor of Hesselink
-_6be,Héctor
+_65z,Héctor
 5sd,Juan Carlos Valerón
-_11i,Luque
+_111,Luque
 2f2,Freddie Ljungberg
-_5d6,Edu Gaspar
+_59c,Edu Gaspar
 2gh,Robert Pirès
 7ew,Hannu Tihinen
-_5fx,Gabilondo
+_5by,Gabilondo
 5re,Gabriel Schürrer
-_5yf,Maksim Buznikin
+_5to,Maksim Buznikin
 7fw,Sergey Ignashevich
-_614,Winston Parks
+_5wa,Winston Parks
 2f7,David Beckham
 3c9,Mido
 5tw,Aleksandr Mostovoy
-_4wj,Rune Lange
+_4t8,Rune Lange
 4jw,Roberto Muzzi
-_5sk,Timo Wenzel
+_5o4,Timo Wenzel
 2pu,Andriy Shevchenko
 2mm,Ryan Giggs
 5u0,Jesuli
-_12j,José Ignacio
+_120,José Ignacio
 2pk,Michael Mols
-_6ed,Raimondas Žutautas
+_68t,Raimondas Žutautas
 7kt,Angelos Basinas
 2g7,Jimmy Floyd Hasselbaink
 2ua,Wayne Bridge
-_55t,Marek Kincl
+_524,Marek Kincl
 2dy,John Hartson
-_2d7,De Paula
+_2c2,De Paula
 4pd,Fabrizio Miccoli
 cuj,Enzo Maresca
 4g7,Marcelo Zalayeta
-_3yi,John de Jong
-_5f6,Edu
+_3w7,John de Jong
+_5b7,Edu
 7fx,Marat Izmailov
-_5y9,Vladimir Maminov
+_5tj,Vladimir Maminov
 13s,Fernando Meira
 2md,Paul Scholes
 7h8,Tomas Jun
@@ -159,11 +159,11 @@ _5y9,Vladimir Maminov
 7l0,Ricardo Carvalho
 431,Sébastien Squillaci
 5yd,José Antonio Reyes
-_z6,Fran
-_2wx,Shabani Nonda
+_ys,Fran
+_2vk,Shabani Nonda
 2f5,Jesper Grønkjær
 5e1,Hugo Ibarra
-_6oy,Carlos Alberto
+_6ij,Carlos Alberto
 
 20030916,99,390,0,13,,0;0,14,,1;0,33,,2;0,40,,3;0,83,,4
 20030916,122,1,1,26,,5;0,29,,6;0,34,,7;0,57,,7;0,61,,8;1,83,,9

@@ -1,17 +1,17 @@
 2f2,Freddie Ljungberg
-_5b4,Marcus Allbäck
+2ir,Marcus Allbäck
 354,Peter Crouch
 2f7,David Beckham
 2ed,Steven Gerrard
-_7hh,Carlos Tenorio
+ure,Carlos Tenorio
 pvs,Antonio Valencia
-2ndl,Ángel Mena
-_61c,Edison Méndez
-_4ez,Iván Kaviedes
+2yx,Agustín Delgado
+268,Édison Méndez
+5u1,Iván Kaviedes
 3do,Robin van Persie
 2mn,Ruud van Nistelrooy
 3d4,Arjen Robben
-_76e,Bakari Koné
+ih1,Bakari Koné
 abx,Didier Zokora
 63b,Maxi Rodríguez
 5vf,Javier Saviola
@@ -29,56 +29,57 @@ d7t,Sulley Muntari
 2nq,Luís Figo
 6bq,Cristiano Ronaldo
 2h3,Thierry Henry
-_1dr,Sylvain Wiltord
-_61g,Park Ji-sung
-_7hp,Cho Jae-jin
-qm7,Adriano
-355w,Ronaldo
-_7hq,Fred
-_7hr,Jawhar Mnari
+2gk,Sylvain Wiltord
+3jk,Ji-sung Park
+l50,Jae-jin Cho
+4j8,Adriano
+2f8,Ronaldo
+nx9,Fred
+o2n,Jawhar Mnari
 5o5,Raúl
 5zr,Fernando Torres
 6sm,Cesc Fàbregas
 ik2,Andriy Rusol
 bmj,Maksym Kalynychenko
-_7hs,Serhii Rebrov
+2eq,Serhii Rebrov
 bj4,Anatoliy Tymoshchuk
 2pu,Andriy Shevchenko
 3u9,Alexander Frei
 54l,Tranquillo Barnetta
-_4kb,Mauro Lustrinelli
+304,Mauro Lustrinelli
 2zo,Joe Cole
-_4xs,Tobias Linderoth
+2rm,Tobias Linderoth
 2pm,Henrik Larsson
 3e2,Erik Edman
 a,Miroslav Klose
 1xu,Bastian Schweinsteiger
 1r,Michael Ballack
 bpt,Lukas Podolski
-_7ht,Brent Sancho
+2i,Miroslav Klose
+9wx,Brent Sancho
 k9f,Nelson Cuevas
 5z,Roque Santa Cruz
-_3e8,Rónald Gómez
+rak,Rónald Gómez
 ean,Bartosz Bosacki
-_3n2,Maciej Żurawski
-_4bq,Maniche
+bii,Maciej Żurawski
+7ku,Maniche
 66r,Simão
 o6u,Francisco Fonseca
 mtn,Pável Pardo
-_7hu,Flávio Amado
-_7hv,Zé Kalanga
-_59t,Sohrab Bakhtiarizadeh
+ty5,Flávio Amado
+uus,Zé Kalanga
+t3q,Sohrab Bakhtiarizadeh
 8t,Mehdi Mahdavikia
 f81,Nikola Zigic
-36y,Sasa Ilic
+7y2,Sasa Ilic
 7el,Aruna Dindane
-_7hw,Abdul Kader Keïta
-_3yp,Bonaventure Kalou
+pqu,Abdul Kader Keïta
+37o,Bonaventure Kalou
 la0,Keiji Tamada
-_7hx,Alex
-_7hy,Cicinho
-_5s5,Juninho Pernambucano
-3ijx,Gilberto
+l8j,Alex
+k51,Cicinho
+44q,Juninho Pernambucano
+ege,Gilberto
 2lp,Ronaldinho
 18f,Juan
 4gi,Marco Materazzi
@@ -87,7 +88,7 @@ _5s5,Juninho Pernambucano
 4ki,Simone Perrotta
 bj2,Darijo Srna
 8rr,Craig Moore
-_36p,Niko Kovač
+8r,Niko Kovač
 2i1,Harry Kewell
 5z1,John Aloisi
 qjf,Draman Haminu
@@ -95,70 +96,70 @@ la1,Clint Dempsey
 fvs,DaMarcus Beasley
 3at,Philippe Senderos
 ta,Hakan Yakin
-60j,Juanito
+5wf,Juanito
 5yd,José Antonio Reyes
 2gf,Patrick Vieira
 h10,Franck Ribéry
 28o,Rafa Márquez
 o6y,Mario Méndez
 2z2,Juan Román Riquelme
-_6fy,Juan Pablo Sorín
-_3iw,Pauleta
+645,Juan Pablo Sorín
+2sn,Pauleta
 65o,David Villa
 2ef,Zinédine Zidane
-_7hl,Kaká
+2li,Kaká
 4kx,Cafu
-_3zs,Zé Roberto
-29tl,Ricardinho
+2h,Zé Roberto
+ao9,Ricardinho
 4fx,Gianluca Zambrotta
 4m4,Luca Toni
-_3g8,Roberto Ayala
-_5st,Tim Borowski
+5u5,Roberto Ayala
+j8,Tim Borowski
 4p7,Fabio Grosso
 3b5,Alessandro Del Piero
 aql,Petit
-_6p,Oliver Neuville
+29,Oliver Neuville
 2sq,Nuno Gomes
 
 20060615,2819,2859,0,89,,0,1
 20060615,2852,2884,0,83,,2,3;0,90,,4,3
 20060615,2872,2874,0,8,,5,6;0,54,,7,8;0,90,,9,8
-20060616,2842,2883,0,23,,a;0,27,,b,c;1,38,,d,e
+20060616,2842,2883,0,23,,a;0,26,,b,c;1,38,,d,e
 20060616,2844,2861,0,6,,f,g;0,31,,h,i;0,41,,f;0,78,,i,j;0,84,,k;0,88,,j,k
 20060617,2823,2834,0,22,,l,m;1,27,c,n
 20060617,2847,2886,1,2,,o,p;1,82,,q,o
 20060617,2854,2862,0,63,,r,s;0,80,p,t
 20060618,2817,2830,0,9,,u,v;1,81,,w,x
 20060618,2841,2825,0,49,,y,z;0,90,,10
-20060619,2829,2863,1,8,,11;0,71,,12;0,76,,13,14;0,90,p,13
+20060619,2829,2863,1,8,,11;0,72,,12;0,77,,13,14;0,90,p,13
 20060619,2843,2866,1,4,,15,16;1,36,,17,18;1,46,,19,16;1,84,,16,19
 20060619,2887,2835,1,16,,1a,1b;1,88,,1b,1c
-20060620,2819,2852,1,34,,1d;0,51,,1,1e;1,85,,4,1d;0,90,,1f,1g
-20060620,2827,2872,0,4,,1h,1i;0,44,,1h,1j;0,57,,1k,1h
-20060620,2859,2884,0,25,c,1l;0,86,,1m,1n
-20060620,2874,2849,0,25,,1o;1,33,,1p,1q;1,65,,1p,1q
-20060621,2854,2840,0,6,,1r,1s;0,24,p,1s;1,29,,1t,1u
-20060621,2862,2885,1,60,,1v,1w;0,75,,1x,1y
-20060621,2883,2861,1,10,,1z,20;1,20,,20;0,37,p,21;0,67,,21,22;0,86,p,23
-20060622,2826,2841,0,34,,24,25;1,45,,z,26;1,53,,27,28;1,59,,28,29;1,81,,z,2a
-20060622,2847,2823,1,26,,2b,2c;1,87,,2d,2e
-20060622,2857,2825,0,2,,2f;1,38,p,2g;0,56,,2h;1,79,,2i,2j
-20060622,2886,2834,0,22,,2k;1,43,,2l,2m;0,45,p,p
-20060623,2835,2830,0,23,,2n,2o;0,77,,1a
-20060623,2843,2829,1,36,,2p,2q
+20060620,2819,2852,1,34,,1d;0,51,,1,1e;1,86,,4,1d;0,90,,1f,1g
+20060620,2827,2872,0,4,,1h,1i;0,44,,1h,1j;0,57,,1k,1l
+20060620,2859,2884,0,25,c,1m;0,86,,1n,1o
+20060620,2874,2849,0,25,,1p;1,33,,1q,1r;1,66,,1q,1r
+20060621,2854,2840,0,6,,1s,1t;0,24,p,1t;1,29,,1u,1v
+20060621,2862,2885,1,60,,1w,1x;0,75,,1y,1z
+20060621,2883,2861,1,10,,20,21;1,20,,21;0,37,p,22;0,68,,22,23;0,86,p,24
+20060622,2826,2841,0,34,,25,26;1,45,,z,27;1,53,,28,29;1,59,,29,2a;1,81,,z,2b
+20060622,2847,2823,1,26,,2c,2d;1,87,,2e,2f
+20060622,2857,2825,0,3,,2g;1,39,p,2h;0,57,,2i;1,79,,2j,2k
+20060622,2886,2834,0,23,,2l;1,44,,2m,2n;0,45,p,p
+20060623,2835,2830,0,23,,2o,2p;0,77,,1a
+20060623,2843,2829,1,36,,2q,2r
 20060623,2866,2863,0,70,p,19
-20060623,2887,2817,1,55,,2r,2s;1,61,,u,2r
+20060623,2887,2817,1,55,,2s,2t;1,61,,u,2s
 20060624,2827,2819,0,4,,1k;0,12,,1k,1h
-20060624,2844,2840,1,6,,2t,2u;0,10,,i,2v;0,98,,f,2w
+20060624,2844,2840,1,5,,2u,2v;0,9,,i,2w;0,98,,f,2x
 20060625,2852,2872,0,60,,3
-20060625,2854,2842,0,23,,1r,2x
-20060626,2823,2825,0,90,p,2c
-20060627,2829,2817,0,28,p,2y;1,41,,2s,2r;1,83,,2r,2z;1,90,,2z,v
-20060627,2841,2886,0,5,,z,30;0,45,,y,31;0,84,,32,33
-20060630,2823,2866,0,6,,34,2c;0,59,,35,2c;0,69,,35,34
-20060630,2827,2844,1,49,,36,2v;0,80,,1h,37
-20060701,2841,2817,1,57,,u,2z
-20060704,2827,2823,1,119,,38,m;1,120,,39,l
-20060705,2854,2817,1,33,p,2z
-20060708,2827,2854,0,56,,1i;0,60,c,3a;0,78,,1i,3b;1,88,,3c,s
-20060709,2823,2817,1,7,p,2z;0,19,,2b,m
+20060625,2854,2842,0,23,,1s,2y
+20060626,2823,2825,0,90,p,2d
+20060627,2829,2817,0,27,p,2z;1,41,,2t,2s;1,83,,2s,30;1,90,,30,v
+20060627,2841,2886,0,5,,z,31;0,45,,y,32;0,85,,33,34
+20060630,2823,2866,0,6,,35,2d;0,59,,36,2d;0,69,,36,35
+20060630,2827,2844,1,49,,37,2w;0,80,,1h,38
+20060701,2841,2817,1,57,,u,30
+20060704,2827,2823,1,119,,39,m;1,120,,3a,l
+20060705,2854,2817,1,33,p,30
+20060708,2827,2854,0,56,,1i;0,61,c,3b;0,78,,1i,3c;1,88,,3d,s
+20060709,2823,2817,1,7,p,30;0,19,,2c,m

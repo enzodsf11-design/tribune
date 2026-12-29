@@ -1,15 +1,15 @@
-_81p,Matheus
+_7pm,Matheus
 b2l,Paulo César
 1lk8,Elias
 1gfz,Leandro Salino
-_823,Jaílson
+_7px,Jaílson
 2k14,Mario Rondón
 1q5u,Hulk
 azk,Miguel Fidalgo
 1lwb,Franco Jara
 18ut,Laionel
-_8ap,Felipe
-33n4,Diogo Campos
+_7ww,Felipe
+eb8z,Diogo Gomes
 1r3k,Jean-Paul Yontcha
 2qxo,Luis Alberto
 1dsn,Orlando Sá
@@ -30,11 +30,11 @@ ndu,Ivanildo
 1dn7,Pizzi
 1awv,Wilson Eduardo
 q3r,Modou Sougou
-_948,Djamal Mahamat
+_8n5,Djamal Mahamat
 hj7,Nuno Piloto
 ark,Liedson
 xtx,Yannick Djaló
-_4tg,João Pedro
+_20c,João Pedro
 2sl,Edgar
 5vf,Javier Saviola
 j2d,Rui Miguel
@@ -43,7 +43,7 @@ o5w,Varela
 1612,Lima
 1k5c,Nélson Oliveira
 27xd,Kléber
-_949,Calvin Kadi
+_8n6,Calvin Kadi
 1do3,Pedro Moreira
 177y,Yazalde
 178u,Daniel Candeias
@@ -53,12 +53,12 @@ udm,Juninho Arcanjo
 y2z,Serge N'Gal
 ddc,Paulo Sérgio
 rui,Djalmir
-_94a,Maranhão
+_8n7,Maranhão
 1hvf,Baba
 11mc,Rui Sampaio
 a5a,João Tomás
 hye,Diogo Valente
-_8ph,Moisés Moura
+_8ai,Moisés Moura
 1nzs,Baiano
 1c0p,Javier Cohene
 1td3,João Aurélio
@@ -67,64 +67,64 @@ ihy,Romain Salin
 26d6,Fábio Júnior
 169p,Nicolás Otamendi
 pyo,Fábio Coentrão
-_94b,Diogo Melo
+1a70,Diogo Melo
 z08,Carlos Saleiro
 b0q,Danielson
-_94c,Angelo Peña
+_8n8,Angelo Peña
 2835,Carlão
-_7q3,Pitbull
+_7fw,Pitbull
 2yzj,Chengdong Zhang
 dem,Maurício
 1cuk,João Gonçalves
 a5q,Ricardo Silva
 2mv6,Jardel
-_94d,Jumisse
+_8n9,Jumisse
 3hes,Claudemir
 2pyk,Edgar Costa
 2fpy,Faouzi Abdelghani
 25v2,Renan
 a75,João Pereira
 4ai,Hugo Leal
-_831,Anderson do Ó
+_7qr,Anderson do Ó
 yta,Leandro Tatu
 a4y,Abel Ferreira
 1vge,Valentin Roberge
 s1q,Javi García
 15lu,Alan Kardec
-_6zw,Zé Gomes
+_6sl,Zé Gomes
 h2r,Jaime Valdés
 j74,Artur
-_8ar,Edivaldo Rojas
+_7wy,Edivaldo Rojas
 y2x,Valdomiro
-_5cp,Neca
-_81s,Hugo Morais
-_94e,Renatinho
-_94f,Nilson
+_58v,Neca
+jdv,Hugo Morais
+_8na,Renatinho
+_8nb,Nilson
 ta3,Mateus
 xtz,Ronny
 dei,Albert Meyong
-_68r,Cadú
+_63j,Cadú
 3zl,Hélder Postiga
 l0n,Simon Vukcevic
 q94,Tiago Targino
 14de,Bruno Teles
 awf,Alan
-_94g,Miguel García
+_8nc,Miguel García
 1m7m,Nico Gaitán
 2sq,Nuno Gomes
-_94h,Wálter
+_8nd,Wálter
 1p20,Braga
 1uem,Adilson
 w8q,André Leão
-_8ax,Rui Varela
+z00,Rui Varela
 c0g,Bruno Gama
 b1x,Lito
-_76v,Zé António
+_6z4,Zé António
 2z9k,Silas
 1u1u,Pires
-_4bq,Maniche
+_48y,Maniche
 1bn3,André Santos
-_8pg,Camora
+_8ah,Camora
 1172,Nuno Pinto
 z0i,Tchô
 1548,Marquinho
@@ -136,7 +136,7 @@ nx7,Ladji Keita
 zep,Pereirinha
 14y7,Rafael Miranda
 1k77,Diogo Amado
-_94i,Ventura
+_8ne,Ventura
 1uut,Henrique
 dek,Ricardo Pessoa
 u5u,Fredy Guarín
@@ -161,15 +161,15 @@ yqp,Paulo Vinícius
 10i9,Robin Previtali
 17u2,Adrien Silva
 i0c,Rui Duarte
-_724,Zapater
-_8as,Michel Simplício
+_6ul,Zapater
+_7wz,Michel Simplício
 ap2,Custódio
 1q6v,David Addy
 hwr,Carlos Fernandes
 3pyp,Fabrício
 2np8,Ismaily
 t3k,Daniel Carriço
-_94j,Giuliano Amaral
+_8nf,Giuliano Amaral
 177e,Ukra
 1t6p,Éder
 a5h,Filipe Anunciação
@@ -179,25 +179,25 @@ pt4,Cristian Rodríguez
 14pt,Willian
 1tcn,Maicon
 9dg,Selim Benachour
-_7c4,Anselmo
+_73x,Anselmo
 21ho,Manuel Curto
 8wa,Lionel Carole
 2nz4,João Silva
 1l94,Jaime Simões
-_68d,João Paulo
+_634,João Paulo
 1jui,Saulo
 7km,Bruno Moraes
 ecg,Zé Pedro
 kyy,Rúben Fernandes
-_82o,George Mourad
+_7qd,George Mourad
 qal,Tarantini
 2jrw,Ishmael Yartey
 emb,Milhazes
 1u61,Leonel Olímpio
 1u6m,Caetano
 1ubl,Yohan Tavares
-_5v5,Toy
-_94k,Leandro Lima
+_5ql,Toy
+_8ng,Leandro Lima
 2moe,Michel
 1lzc,Ozéia
 48rh,Pedrinho

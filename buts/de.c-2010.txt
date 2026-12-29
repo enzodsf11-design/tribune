@@ -6,9 +6,9 @@ oe2,Sebastian Tyrala
 qoj,Srdjan Lakic
 jw9,Erwin Hoffer
 56v,Björn Lindemann
-_93v,Tufan Tosunoğlu
+_8mu,Tufan Tosunoğlu
 ih,Sven Müller
-_93w,Alon Abelski
+15cv,Alon Abelski
 1fk,Markus Bollmann
 g7,Ioannis Amanatidis
 x4u,Georgios Tzavellas
@@ -16,7 +16,7 @@ x4u,Georgios Tzavellas
 1dr,Halil Altıntop
 o1t,Bernd Nehrig
 zmr,Mathias Fetsch
-_93x,Leonhard Haas
+_8mv,Leonhard Haas
 v0t,Demba Ba
 gc7,Vedad Ibisevic
 1i88,Peniel Mlapa
@@ -29,55 +29,55 @@ r5z,Marco Reus
 o9n,Torsten Oehrl
 ldq,Tim Danneberg
 zut,David Ulm
-_4ng,Roberto Pinto
+_4ke,Roberto Pinto
 e2w,Edmond Kapllani
 23c,Nando Rafael
-_371,Sreto Ristić
+_35a,Sreto Ristić
 q74,Papiss Demba Cissé
-_87x,Andreas Richter
+_7ul,Andreas Richter
 4t9,Stefan Kießling
 4vm,Patrick Helmes
-4z34,Renato Augusto
+14xu,Renato Augusto
 u66,Sidney Sam
-_93y,Sebastian Reich
+_8mw,Sebastian Reich
 10on,Eren Derdiyok
 t2a,Arturo Vidal
 1me8,Thomas Bertels
 r5b,Stefan Aigner
 1kxi,Adrián Ramos
-_6t3,Rob Friend
+soo,Rob Friend
 195g,Lucas Barrios
 vmr,Neven Subotic
 ycp,Kevin Großkreutz
 es,Claudio Pizarro
 7kw,Hugo Almeida
-_5st,Tim Borowski
+j8,Tim Borowski
 r77,Marko Marin
 maj,Cícero
 lws,Edin Džeko
-_76r,Grafite
+_6z0,Grafite
 ohp,Nicolas Feldhahn
-_93z,Steffen Haas
+wk9,Steffen Haas
 bha,Denis Berger
 rc0,Christoph Klippel
 et6,Albert Bunjaku
 ung,Mehmet Ekici
-_940,Johannes Rahn
-_941,Stephan Rahn
+_8mx,Johannes Rahn
+_8my,Stephan Rahn
 2mn,Ruud van Nistelrooy
-_8hx,Daniel Pankau
+_832,Daniel Pankau
 2b1,Paolo Guerrero
 lh,David Jarolím
 16ty,Marco Höger
 swi,Manuel Junglas
-_942,Sebastian Westerhoff
+_8mz,Sebastian Westerhoff
 14t7,Taner Yalçın
 cgy,Milivoje Novakovic
 fmw,Marc-André Kruska
 4r5,Sergiu Radu
-_943,Björn Mickelat
+_8n0,Björn Mickelat
 16tw,Lewis Holtby
-_944,Ibrahim Keser
+_8n1,Ibrahim Keser
 cuh,Jefferson Farfán
 dce,Tim Bauer
 a,Miroslav Klose
@@ -93,11 +93,11 @@ z2w,Sercan Sararer
 10lc,Emil Jula
 2u1b,Jurado
 om3,Michael Stahl
-_945,Marcus Steegmann
+_8n2,Marcus Steegmann
 13fg,Peter Pekarík
 14tq,Josué
 6f1,Marcel Schäfer
-_80j,Caio
+_7ok,Caio
 cnm,Theofanis Gekas
 27u,Mladen Petric
 18uk,Julian Schieber
@@ -119,15 +119,15 @@ rzw,Simon Terodde
 x4o,Nils Petersen
 2ay,Jiayi Shao
 g7x,Martin Fenin
-_946,Thomas Klasen
+_8n3,Thomas Klasen
 16lm,Adam Nemec
 1bd0,Mario Gavranovic
 p1v,Ivan Rakitic
 1tp8,Julian Draxler
-_8kw,Branimir Bajić
+7xk,Branimir Bajic
 14j,Goran Sukalo
 3d4,Arjen Robben
-_947,Srđjan Baljak
+_8n4,Srđjan Baljak
 5o5,Raúl
 3d1,Klaas-Jan Huntelaar
 u3w,Benedikt Höwedes

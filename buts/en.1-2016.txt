@@ -339,7 +339,7 @@ afk,Phil Jagielka
 1f04,Oriol Romeu
 68v2,Lys Mousset
 sg2,Billy Jones
-2qc,John Francis Oshea
+2qc,John Oshea
 oh4,Sebastian Larsson
 3xgm,Patrick Bamford
 1r44,Sung-yueng Ki

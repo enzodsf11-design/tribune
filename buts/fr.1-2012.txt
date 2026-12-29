@@ -40,7 +40,7 @@ idt,Yoan Gouffran
 65f,Salomon Kalou
 1o22,Marvin Martin
 3j8h,Jean-Christophe Bahebeck
-1v2q,Mayele Fabrice Nsakala
+1v2q,Fabrice Nsakala
 h9w,Bafétimbi Gomis
 1jxb,Clément Grenier
 9da,Michel Bastos
@@ -71,7 +71,7 @@ ern,Jonathan Pitroipa
 q0m,François Marque
 tlk,Mevlüt Erdinç
 9bx,Sylvain Marchal
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 zht,Moussa Sissoko
 q6f,Benjamin Nivet
 vm7,Marcos
@@ -198,7 +198,7 @@ ve8,Fabrice Abriel
 fqy,Jussiê
 9k2,Grégory Bourillon
 9ng,Yann Jouffre
-16qh,Granddi Ngoyi
+16qh,Granddi Ngoyi Majundu
 qih,André Luiz
 20a6,Gaëtan Charbonnier
 182e,Anthony Mounier

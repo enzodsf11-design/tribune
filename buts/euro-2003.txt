@@ -7,7 +7,7 @@
 2f2,Freddie Ljungberg
 2pm,Henrik Larsson
 2nz,Zlatan Ibrahimović
-_5b4,Marcus Allbäck
+2ir,Marcus Allbäck
 
 20040612,2829,2820,0,60,,0
 20040612,2854,2845,1,7,,1;1,51,p,2;0,90,,3

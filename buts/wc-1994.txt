@@ -1,137 +1,137 @@
 _o,Jürgen Klinsmann
-_v0,Thomas Häßler
+_uo,Thomas Häßler
 fb61,José Salinas
-_1a6,Jon Andoni Goikoetxea
-_1a7,José Luis Caminero
-_1a8,Hong Myung-bo
-_1a9,Lee Young-jin
-_1aa,Seo Jung-won
-_mn,Ray Houghton
-_ui,Florin Răducioiu
-_1ab,Gheorghe Hagi
-_1ac,Dorinel Munteanu
-_9p,Adolfo Valencia
-_1ad,Wilson Pérez
+_19d,Jon Andoni Goikoetxea
+_19e,José Luis Caminero
+_19f,Hong Myung-bo
+_19g,Lee Young-jin
+_19h,Seo Jung-won
+_mc,Ray Houghton
+_u6,Florin Răducioiu
+_19i,Gheorghe Hagi
+_19j,Dorinel Munteanu
+_9m,Adolfo Valencia
+_19k,Wilson Pérez
 _6f,Georges Bregy
-_ao,Eric Wynalda
+_ak,Eric Wynalda
 26if,Marc Degryse
-_14w,Luc Nilis
-_1ae,Roger Ljung
-_wj,Jonas Thern
-_1af,David Embé
-_1ag,Marc-Vivien Foé
+_14c,Luc Nilis
+_19l,Roger Ljung
+_w6,Jonas Thern
+_19m,David Embé
+_19n,Marc-Vivien Foé
 _2n,François Omam-Biyik
 13f,Rigobert Song
 _3,Martin Dahlin
-_1ah,Kjetil Rekdal
-_mw,Jan Åge Fjørtoft
-_1ai,Romário
-_1aj,Bebeto
-_1ak,Raí
-_1al,Fuad Anwar
-_1am,Fahad Al-Bishi
-_tp,Wim Jonk
-_uh,Bryan Roy
-_qe,Gaston Taument
-_rz,Frank de Boer
+_19o,Kjetil Rekdal
+_ml,Jan Åge Fjørtoft
+_19p,Romário
+_19q,Bebeto
+_19r,Raí
+_19s,Fuad Anwar
+_19t,Fahad Al-Bishi
+_td,Wim Jonk
+_u5,Bryan Roy
+_q3,Gaston Taument
+_rn,Frank de Boer
 2fk,Albert Ferrer
-_1an,Gabriel Batistuta
-_zv,Diego Simeone
+_19u,Gabriel Batistuta
+_zg,Diego Simeone
 4h9,José Chamot
-_1ao,Diego Maradona
+_19v,Diego Maradona
 4hf,Fernando Redondo
-_1ap,Rashidi Yekini
-_p6,Finidi George
-_1aq,Daniel Amokachi
+_19w,Rashidi Yekini
+_ov,Finidi George
+_19x,Daniel Amokachi
 67y,Emmanuel Amunike
-_gn,Alain Sutter
-_em,Stéphane Chapuisat
-_15g,Ilie Dumitrescu
-_fk,Adrian Knup
-_eg,Ciriaco Sforza
-_1ar,Andrés Escobar
-_q2,Earnie Stewart
-_1as,Tab Ramos
-_1at,Dino Baggio
-_vb,Giuseppe Signori
-_zj,Oleg Salenko
-_w0,Tomas Brolin
+_gj,Alain Sutter
+_ei,Stéphane Chapuisat
+_14u,Ilie Dumitrescu
+_fg,Adrian Knup
+_ec,Ciriaco Sforza
+_19y,Andrés Escobar
+_pr,Earnie Stewart
+_19z,Tab Ramos
+_1a0,Dino Baggio
+_uz,Giuseppe Signori
+_z5,Oleg Salenko
+_vo,Tomas Brolin
 _9,Kennet Andersson
-_y7,Luis García Postigo
+_xu,Luis García Postigo
 273o,Carlos Hermosillo
-_1au,Alberto García Aspe
-_166,John Aldridge
-_19u,Jason McAteer
-_fo,Dunga
+_1a1,Alberto García Aspe
+_15k,John Aldridge
+_192,Jason McAteer
+_fk,Dunga
 a60,Márcio Mixirica
 del,Jorginho
-_15n,Philippe Albert
-_vn,Georges Grün
-_1av,Sami Al-Jaber
-_1aw,Mohammed Chaouch
-_1ax,Ahmed Bahja
+_151,Philippe Albert
+_vb,Georges Grün
+o7s,Sami Al-Jaber
+_1a2,Mohammed Chaouch
+_1a3,Ahmed Bahja
 _13,Samson Siasia
-_1ay,Claudio Caniggia
+_1a4,Claudio Caniggia
 64i,Hristo Stoichkov
-_dj,Yordan Letchkov
-_15j,Zlatko Yankov
-_13v,Daniel Borimirov
-_un,Dan Petrescu
-_1az,Hernán Gaviria
-_1b0,Carlos Valderrama
-_1b1,Harold Lozano
-_uu,Faustino Asprilla
-_ez,Karl-Heinz Riedle
-_1b2,Hwang Sun-hong
-_1b3,Park Jung-bae
-_1b4,Pep Guardiola
-_1b5,Sergi
-_1b6,Erwin Sánchez
-_1b7,Ramiro Castillo
-_1b8,Ilya Tsymbalar
-_1b9,Roger Milla
+_df,Yordan Letchkov
+_14x,Zlatko Yankov
+_13c,Daniel Borimirov
+_ub,Dan Petrescu
+_1a5,Hernán Gaviria
+_1a6,Carlos Valderrama
+_1a7,Harold Lozano
+_ui,Faustino Asprilla
+_ev,Karl-Heinz Riedle
+_1a8,Hwang Sun-hong
+_1a9,Park Jung-bae
+_1aa,Pep Guardiola
+_1ab,Sergi
+_1ac,Erwin Sánchez
+_1ad,Ramiro Castillo
+_1ae,Ilya Tsymbalar
+_1af,Roger Milla
 jbn,Omari Tetradze
 1fs6,Dmitriy Khlestov
-_zu,Dmitri Radchenko
-_u3,Daniele Massaro
-_vf,Demetrio Albertini
-_1ba,Marcelino Bernal
+_zf,Dmitri Radchenko
+_tr,Daniele Massaro
+_v3,Demetrio Albertini
+_1ag,Marcelino Bernal
 sbun,Zinho
-_1bb,Saeed Al-Owairan
-_1bc,Mohamed Al-Jawad
-_ud,Dennis Bergkamp
-_st,Peter van Vossen
-_1bd,Hassan Nader
+_1ah,Saeed Al-Owairan
+_1ai,Mohamed Al-Jawad
+_u1,Dennis Bergkamp
+_sh,Peter van Vossen
+_1aj,Hassan Nader
 2yo,Mustapha Hadji
-_tn,Emil Kostadinov
-_15e,Nasko Sirakov
-_1be,Krasimir Balakov
-_1bf,Michael Emenalo
+_tb,Emil Kostadinov
+_14s,Nasko Sirakov
+_1ak,Krasimir Balakov
+_1al,Michael Emenalo
 _1x,Rudi Völler
-_9q,Lothar Matthäus
+_9n,Lothar Matthäus
 _35,Enzo Scifo
-_1bg,Franky Van der Elst
-_1bh,Fernando Hierro
-_1bi,José Mari Bakero
-_12n,Luis Enrique
-_1bj,Txiki Begiristain
-_u4,Abel Balbo
-_1bk,Fahad Al-Ghesheyan
-_1bl,Hamzah Saleh
-_oj,Marc Overmars
-_11c,Ronald Koeman
-_1bm,Ivaylo Yordanov
-_uc,Roberto Baggio
-_1bn,Roberto Mussi
-_1bo,Roberto Donadoni
-_1bp,Branco
-_ok,Rob Witschge
-_vp,Aron Winter
-_8m,Håkan Mild
-_1bq,Roland Nilsson
-_sn,Klas Ingesson
+_1am,Franky Van der Elst
+_1an,Fernando Hierro
+_1ao,José Mari Bakero
+_124,Luis Enrique
+_1ap,Txiki Begiristain
+_ts,Abel Balbo
+_1aq,Fahad Al-Ghesheyan
+_1ar,Hamzah Saleh
+_o8,Marc Overmars
+_10v,Ronald Koeman
+_1as,Ivaylo Yordanov
+_u0,Roberto Baggio
+_1at,Roberto Mussi
+_1au,Roberto Donadoni
+_1av,Branco
+_o9,Rob Witschge
+_vd,Aron Winter
+_8j,Håkan Mild
+_1aw,Roland Nilsson
+_sb,Klas Ingesson
 2pm,Henrik Larsson
-_1br,Stefan Schwarz
+_1ax,Stefan Schwarz
 
 19940617,2827,2828,0,61,,0,1
 19940617,2829,2830,0,51,,2,3;0,55,,3,4;1,85,,5,6;1,90,,7,5

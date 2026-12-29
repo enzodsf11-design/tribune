@@ -4,9 +4,9 @@
 91w3,Jens Petter Hauge
 76pu,Sondre Brunstad Fet
 5t6i,Philip Zinckernagel
-_bb1,Zé Eduardo
+_alo,Zé Eduardo
 2rpw,Torgeir Børven
-_bb2,Sivert Gussiås
+bjoq,Sivert Gussiås
 169j,Magnus Wolff Eikrem
 8z3z,Simen Bolkan Nordli
 31ay,Etzaz Hussain
@@ -21,7 +21,7 @@ a7xg,Aron Dønnum
 6pc3,Niklas Sandberg
 4111,Daniel Pedersen
 3moo,Ohi Omoijuanfo
-_a84,Shuaibu Ibrahim
+_9m9,Shuaibu Ibrahim
 6lzr,Patrick Berg
 5o5c,Kasper Junker
 6v4n,Sammy Skytte
@@ -31,9 +31,9 @@ _a84,Shuaibu Ibrahim
 2p13,Herolind Shala
 546e,Luc Kassi
 80ty,Oliver Edvardsen
-_9o1,Matthías Vilhjálmsson
+152x,Matthías Vilhjálmsson
 8yyl,Johan Hove
-_99i,Lars Grorud
+_8ry,Lars Grorud
 8yyh,Jesper Daland
 5bad,Rufo
 3vgy,Pal Erik Ulvestad
@@ -58,12 +58,12 @@ bc43,Alexander Ammitzbøll
 4vyi,Anders Trondsen
 996r,Ola Solbakken
 5ow9,Mikkel Maigaard
-_85d,Mos Abdellaoue
+_7sg,Mos Abdellaoue
 4y4d,Ylldren Ibrahimaj
-_adr,Deyver Vega
+_9rm,Deyver Vega
 9x9y,Markus Kaasa
 5u1a,Tobias Lauritsen
-wie,Ole Halvorsen
+wie,Ole Jørgen Halvorsen
 1266,Erling Knudtzon
 wb7,Even Hovland
 7end,Carlo Holse
@@ -84,7 +84,7 @@ apoz,Kristoffer Velde
 4ks3,Zymer Bytyqi
 4scn,Fredrik Aursnes
 8ud1,John Kitolano
-_b3f,Quint Jansen
+_aee,Quint Jansen
 2x2x,Gustav Valsvik
 4gkf,Dino Islamovic
 5lek,Kristoffer Zachariassen
@@ -94,11 +94,11 @@ ai9c,Ismaila Coulibaly
 707v,Joachim Soltvedt
 27wv,Pål André Helland
 3y50,Eirik Ulland Andersen
-_bb3,Celorrio
+_alp,Celorrio
 5570,Viljar Vevatne
 7enm,Kasper Lunding
 e2p5,Victor Boniface
-_aw2,Jonathan Lindseth
+50tl,Jonathan Lindseth
 4oe1,Fredrik Oldrup Jensen
 5rc9,Bent Sørmo
 8pw6,Emil Bohinen
@@ -120,24 +120,24 @@ x14,Taijo Teniste
 7es5,Marcus Mølvadgaard
 99va,Joshua Kitolano
 978n,Olaus Skarsem
-_8xn,Mats Solheim
-_9a0,Kristoffer Barmen
+_8hh,Mats Solheim
+40f8,Kristoffer Barmen
 apm7,Ola Brynhildsen
 1t01,Marc Vales
 3v8a,Niklas Gunnarsson
 2foz,Kristoffer Tokstad
 37ez,Elbasan Rashani
 81nv,Kristoffer Tønnessen
-_a82,Steffen Skålevik
+_9m8,Steffen Skålevik
 2zrn,Gjermund Åsen
 2lt5,Mushaga Bakenga
 3v1z,Kristoffer Hansen
-_7w2,Peter Larsen
+_7kr,Peter Larsen
 4t6x,Kasper Skaanes
 4qeh,Aliou Coly
 2qsc,Jon-Helge Tveita
-_bb4,Andreas Hellum
-_bb5,Magnus Lundal
+_alq,Andreas Hellum
+_alr,Magnus Lundal
 wel,Lars Christopher Vilsvik
 bbdr,Jack Ipalibo
 7eqs,Joe Bell
@@ -147,7 +147,7 @@ fc3a,Oskar Sivertsen
 99vg,Edvard Tagseth
 5nhi,Martin Ellingsen
 73uf,Birk Risa
-_bb6,Isaac Twum
+_als,Isaac Twum
 43a2,Darren Maatsen
 54gf,Sondre Rossbach
 5r9o,Henrik Bjørdal
@@ -164,10 +164,10 @@ arc5,Ulrik Fredriksen
 4l0b,Robin Simovic
 ai9b,Ibrahima Koné
 wag,Tommy Høiland
-_9a1,Jonatan Tollås
+_8sd,Jonatan Tollås
 223v,Mikael Dyrestam
 4usi,Bjørn Inge Utvik
-_bb7,Lars Markmanrud
+gv1y,Lars Markmanrud
 7wss,Erlend Dahl Reitan
 37yv,Ruben Kristiansen
 3i9m,Yann-Erik de Lanlay
@@ -176,27 +176,27 @@ b556,Markus Karlsbakk
 cupb,Faris Moumbagna
 bkf1,Sebastian Tounekti
 4wpz,Vegard Moberg
-_9u9,Martin Ovenstad
+359p,Martin Ovenstad
 8kqc,Gaute Vetti
 1bxp,Harmeet Singh
-_bb8,Valdimar Ingimundarson
+_alt,Valdimar Ingimundarson
 arry,Odin Bjørtuft
-_bb9,Kevin Egell-Johnsen
+_alu,Kevin Egell-Johnsen
 4sqg,Pa Konate
 7vd8,Christian Borchgrevink
 2kqt,Martin Kreuzriegler
 4lpy,Jacob Storevik
-_99k,Fredrik Haugen
+1koa,Fredrik Haugen
 39nl,Fredrik Brustad
-_a83,Ole Amund Sveen
-_a05,Stian Aasmundsen
+2ge4,Ole Amund Sveen
+_9ei,Stian Aasmundsen
 5c7i,Anton Salétros
 7wst,Erlend Segberg
 4s4y,Kevin Kabran
 2bp0,Benjamin Tiedemann
 5ry7,Sander Svendsen
 16c7,Hólmar Örn Eyjólfsson
-_bba,Vetle Fiskerstrand
+_alv,Vetle Fiskerstrand
 cp37,Sebastian Sebulonsen
 55i0,Samúel Fridjónsson
 4swg,Morten Konradsen
@@ -206,12 +206,12 @@ cp37,Sebastian Sebulonsen
 ar7t,Sebastian Jarl
 aio8,Tchamba
 vw0,Tore Reginiussen
-_b3j,Jørgen Øveraas
+_aei,Jørgen Øveraas
 1u23,Mathis Bolly
-_84z,Mattias Moström
+dyr,Mattias Moström
 7j8k,Eirik Wichne
 cgdx,Odin Holm
-_a08,Christian Gauseth
+_9ek,Christian Gauseth
 8yyn,Erik Botheim
 5p1g,Lasse Nilsen
 dtdr,Ole Didrik Blomberg
@@ -236,12 +236,12 @@ cvj0,August Mikkelsen
 27xq,Thomas Lehne Olsen
 1km5,Yaw Amankwah
 9duk,Sander Kartum
-_99f,Simen Wangberg
+2ax2,Simen Wangberg
 aw9f,Emil Konradsen Ceide
 7it3,Besim Serbecic
 cl3q,Aune Heggebø
 dyls,Moonga Simba
-_bbb,Alioune Ndour
+_alw,Alioune Ndour
 6abo,Agon Mucolli
 9d5r,Henrik Udahl
 8ruf,Shayne Pattynama

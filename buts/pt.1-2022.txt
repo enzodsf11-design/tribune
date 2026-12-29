@@ -73,7 +73,7 @@ ear5,Rodrigo Gomes
 24rv,Rafael Martins
 entp,Lucas Soares
 6bvj,Saviour Godwin
-_bt0,T. Kunimoto
+_b1z,T. Kunimoto
 bsir,João Carlos
 hi2s,Tiago Santos
 7f77,James Léa Siliki
@@ -94,7 +94,7 @@ ag3h,Juan Manuel Boselli
 8wmd,Kanya Fujimoto
 cnha,Kiko Bondoso
 bk1b,Anderson
-h4gf,Ndri Koffi
+h4gf,Ndri Philippe Koffi
 yhn,Antunes
 a2im,David Neres
 3yqo,Juan Delgado
@@ -243,7 +243,7 @@ cqdx,Yuki Soma
 ac0x,Issah Abass
 9i2y,Alisson Safira
 hxbk,Nuno Lima
-_bt1,S. Juste
+_b20,S. Juste
 edi8,Youssef Chermiti
 84mp,Matheus Reis
 4w9d,Wendell

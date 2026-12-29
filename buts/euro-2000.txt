@@ -1,12 +1,12 @@
-_222,Patrick Kluivert
+_214,Patrick Kluivert
 2pr,Ronald de Boer
-_23a,Boudewijn Zenden
+_22b,Boudewijn Zenden
 2h3,Thierry Henry
-_2wt,Karel Poborský
+_2vg,Karel Poborský
 4,Youri Djorkaeff
-_4yu,Costinha
-_k6,Alan Shearer
-_2q5,Savo Milošević
+7dck,Costinha
+_k2,Alan Shearer
+_2oz,Savo Milošević
 5o5,Raúl
 a7m,Zlatko Zahovic
 5w8,Joseba Etxeberria
@@ -16,25 +16,25 @@ a7m,Zlatko Zahovic
 2lf,Hakan Şükür
 3bu,Cristian Chivu
 12t,Michael Owen
-_1ac,Dorinel Munteanu
-_4nf,Ionel Ganea
+_19j,Dorinel Munteanu
+_4kd,Ionel Ganea
 63s,Sérgio Conceição
 _18,Christophe Dugarry
 376,David Trezeguet
-_rz,Frank de Boer
+_rn,Frank de Boer
 2hd,Vladimir Smicer
 cu2,Álvaro Mejía
-_2py,Dejan Govedarica
+_2os,Dejan Govedarica
 62g,Pedro Munitis
 d,Slobodan Komljenovic
-_4yv,Gaizka Mendieta
+_4vd,Gaizka Mendieta
 4li,Francesco Totti
 4hp,Filippo Inzaghi
 2sq,Nuno Gomes
 2ef,Zinédine Zidane
-_oj,Marc Overmars
-_26y,Marco Delvecchio
-_1dr,Sylvain Wiltord
+_o8,Marc Overmars
+_25z,Marco Delvecchio
+2gk,Sylvain Wiltord
 
 20000616,2842,2853,0,57,,0;0,66,,1;0,77,,2
 20000616,2847,2817,1,7,,3;0,35,p,4;1,60,,5

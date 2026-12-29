@@ -1,108 +1,108 @@
 4h1,Christian Vieri
-_1an,Gabriel Batistuta
+_19u,Gabriel Batistuta
 4mu,Julio Cruz
-_5jz,Luca Saudati
+_5fy,Luca Saudati
 4nj,Antonio Di Natale
 4hp,Filippo Inzaghi
 1yk,Dario Simic
 3b5,Alessandro Del Piero
 4fu,Salvatore Fresi
-_zv,Diego Simeone
-_5oq,Lorenzo D'Anna
-_2r0,Oliver Bierhoff
+_zg,Diego Simeone
+_5kh,Lorenzo D'Anna
+_2pu,Oliver Bierhoff
 4ij,Bernardo Corradi
-_6dj,Ivano Della Morte
-qm7,Adriano
+_680,Ivano Della Morte
+_5ke,Adriano
 4jf,Alberto Valentim
-_3yu,Jonathan Bachini
+_3wh,Jonathan Bachini
 1t2e,Johnnier Montaño
-_3yt,Dario Hübner
+_3wg,Dario Hübner
 4pd,Fabrizio Miccoli
-_27w,Giovanni Tedesco
+_26x,Giovanni Tedesco
 4h7,Paolo Maldini
 37s,Clarence Seedorf
 4li,Francesco Totti
 5qe,Omar Milanetto
 4ny,Giuseppe Sculli
-_3gc,Tomas Locatelli
+_3ec,Tomas Locatelli
 4s3,Cristiano Doni
-_279,Claudio Bellucci
+_26a,Claudio Bellucci
 2t,Igli Tare
-_5ol,Federico Cossato
+_5kd,Federico Cossato
 4lr,Anthony Seric
-_1df,Sabri Lamouchi
+_1cl,Sabri Lamouchi
 4ol,Shunsuke Nakamura
 4h0,Álvaro Recoba
 cuj,Enzo Maresca
-_4ei,Hidetoshi Nakata
+_4bn,Hidetoshi Nakata
 4fs,Igor Tudor
 2my,Claudio López
-_5jw,Massimo Marazzina
-_6dk,Luigi Della Rocca
+_5fv,Massimo Marazzina
+4mx,Luigi Della Rocca
 4je,Roberto Sensini
 2m5,Benny Carbone
-_uc,Roberto Baggio
-_1lu,Markus Schopp
-_w5,Marco Ferrante
-_5ot,Rahman Rezaei
+_u0,Roberto Baggio
+_1kz,Markus Schopp
+80eq,Marco Ferrante
+_5kk,Rahman Rezaei
 4ne,Tommaso Rocchi
 4lk,Vincenzo Montella
 4oj,Alessandro Pierini
 4lz,Stephen Appiah
-_vh,Fabio Pecchia
+_v5,Fabio Pecchia
 4g7,Marcelo Zalayeta
 4hl,Andrea Pirlo
-_4tv,Serginho
-_6dl,Stefano Fattori
-_6dm,César
-_6dn,Daniele Franceschini
-_27b,Eugenio Corini
+_4ql,Serginho
+_681,Stefano Fattori
+_682,César
+_683,Daniele Franceschini
+_26c,Eugenio Corini
 4jb,Adrian Mutu
 4j2,Massimo Donati
 647,Luigi Di Biagio
 2mq,Hernán Crespo
-_5ka,Emerson
+_5g8,Emerson
 4kz,Vincent Candela
 4lb,Damiano Tommasi
 4ih,Simone Inzaghi
-_27a,Enrico Chiesa
+_26b,Enrico Chiesa
 2lo,Rivaldo
-_2rm,Luigi Sala
+_2qg,Luigi Sala
 37t,Jon Dahl Tomasson
-_3ft,Federico Magallanes
+_3du,Federico Magallanes
 4js,David Pizarro
-_2qz,Nicola Caccia
+_2pt,Nicola Caccia
 cyz,Giuseppe Cardone
-_6do,Andrea Fabbrini
+_684,Andrea Fabbrini
 4o5,Diomansy Kamara
 2mv,Marcelo Salas
 2pu,Andriy Shevchenko
 4gi,Marco Materazzi
-_27s,Stefano Fiore
-_26y,Marco Delvecchio
+_26t,Stefano Fiore
+_25z,Marco Delvecchio
 2n8,Dejan Stanković
 gqb,Gianni Comandini
 394n,Pasquale Padalino
-_3zb,Alessandro Conticchio
+_3wy,Alessandro Conticchio
 4or,Erjon Bogdani
 25jv,Juan Carlos Paredes
-_74,Zé Maria
+_73,Zé Maria
 4na,Ighli Vannucchi
 4l0,Christian Panucci
 4ko,Sergio Pellissier
-_6dp,Gianluca Atzori
-_6dq,Denis Godeas
+_685,Gianluca Atzori
+_686,Denis Godeas
 56l,Giuseppe Colucci
 4nv,Stefano Mauri
 30g,Ousmane Dabo
-_4f3,Paolo Vanoli
+_4c7,Paolo Vanoli
 d17,Paolo Castellini
 4kl,Nicola Legrottaglie
-_6dr,Matteo Ferrari
-_5k0,Emiliano Bonazzoli
+_687,Matteo Ferrari
+_5fz,Emiliano Bonazzoli
 4ja,Alberto Gilardino
 w9,Javier Zanetti
-_3z9,Daniele Adani
+_3ww,Daniele Adani
 4n8,Francesco Tavano
 2s3,Pavel Nedved
 4jo,Martin Jørgensen
@@ -110,27 +110,27 @@ _3z9,Daniele Adani
 4lm,Antonio Cassano
 37u,Marco Di Vaio
 2pt,Lilian Thuram
-_vb,Giuseppe Signori
+_uz,Giuseppe Signori
 4ki,Simone Perrotta
-_6ds,Antonio Buscè
+_688,Antonio Buscè
 4o6,Rubens Pasino
 4pe,Andrea Caracciolo
-_xo,Domenico Morfeo
+_xb,Domenico Morfeo
 4gv,Okan Buruk
-_5oy,Emanuele Filippini
+_5kp,Emanuele Filippini
 4fy,Edgar Davids
 5m,Carsten Jancker
 2wud,Jorge Guerrero
 gtx,Nicola Corrent
 4fq,Mark Iuliano
-_2r8,Carmine Gautieri
-_6dt,Gianluca Savoldi
-_6du,Massimiliano Fusani
+_2q2,Carmine Gautieri
+_689,Gianluca Savoldi
+_68a,Massimiliano Fusani
 4p2,Mauro Milanese
-_2rh,Eusebio Di Francesco
+_2qb,Eusebio Di Francesco
 4mj,Christian Amoroso
 4j0,Matteo Brighi
-_26g,Fernando Couto
+_25g,Fernando Couto
 4gm,Emre Belözoğlu
 4k0,Vincenzo Iaquinta
 h4b,Sasa Bjelanovic
@@ -142,58 +142,58 @@ gio,Cristiano Lucarelli
 4jq,Mirko Pieri
 4mh,Cristian Zaccardo
 f0b,Damiano Zenoni
-_6dv,Gaetano Grieco
-_wv,Nicola Boselli
+_68b,Gaetano Grieco
+_wi,Nicola Boselli
 4os,David Di Michele
 4g2,Mauro Camoranesi
 d0m,Cesare Natali
-_2ru,Luca Mezzano
+_2qo,Luca Mezzano
 4n5,Cribari
 4fz,Antonio Conte
 376,David Trezeguet
-_3fg,Francesco Cozza
+_3dh,Francesco Cozza
 bu1,Paolo Foglio
-_5p4,Vittorio Tosto
-_6dw,Sergei Gurenko
+_5kt,Vittorio Tosto
+_68c,Sergei Gurenko
 4xy,Paolo Tramezzani
 4pb,Zisis Vryzas
-_361,Vedin Musić
-_5oz,Alex Pinardi
+_34b,Vedin Musić
+f08,Alex Pinardi
 gqt,Simone Vergassola
-_5p2,José María Franco
+_5kr,José María Franco
 4io,Daniele Bonera
-_5kf,Marco Di Loreto
+_5gd,Marco Di Loreto
 4m4,Luca Toni
-_6dx,Massimo Scoponi
-_6dy,Simone Barone
+_68d,Massimo Scoponi
+_68e,Simone Barone
 2q4,Marek Jankulovski
 d0o,Fausto Rossini
 37a,Nicola Amoruso
-_5i2,Traianos Dellas
+_5e3,Traianos Dellas
 4fo,Alessio Tacchinardi
 mub,Marco Carparelli
-_3zd,Aimo Diana
-_5k5,Mozart
+_3x0,Aimo Diana
+_5g3,Mozart
 35wh,Ciro De Cesare
 lm4,Juarez
-_3g4,Fabio Petruzzi
+_3e5,Fabio Petruzzi
 4p7,Fabio Grosso
 4gr,Andrés Guglielminpietro
-_4u1,Vincenzo Sommese
-_xm,Paolo Negro
-_6dz,Vince Grella
+_4qr,Vincenzo Sommese
+_x9,Paolo Negro
+_68f,Vince Grella
 4ht,Marco Borriello
-_5k3,Massimo Oddo
+_5g1,Massimo Oddo
 4if,Lucas Castromán
-_1b4,Pep Guardiola
-_6e0,Jacopo Balestri
+_1aa,Pep Guardiola
+_68g,Jacopo Balestri
 4gc,Iván Córdoba
 4mr,Mourad Meghni
-_5k2,Gianluca Comotto
+cvh,Gianluca Comotto
 d8h,Fabio Vignaroli
-_6e1,Gianni Guigou
+_68h,Gianni Guigou
 4fx,Gianluca Zambrotta
-_6e2,Claudio Ferrarese
+_68i,Claudio Ferrarese
 4n0,Stefano Lucchini
 gz2,Luigi Pagliuca
 gt2,Hugo Campagnaro
@@ -202,15 +202,15 @@ gt2,Hugo Campagnaro
 4kk,Ivone De Franceschi
 4me,Michele Paramatti
 4l7,Daniele De Rossi
-_6e3,Gianmarco Frezza
-_vv,Giuseppe Favalli
+_68j,Gianmarco Frezza
+_vj,Giuseppe Favalli
 4t5,Luciano
-_26f,Siniša Mihajlović
+_25f,Siniša Mihajlović
 d8d,Simone Pavan
 58q,Cristian Zenoni
-_6e4,Chris Obodo
+_68k,Chris Obodo
 nmj,Mirko Benin
-_3yy,Antonio Filippini
+_3wl,Antonio Filippini
 4hg,Cristian Brocchi
 4j5,Marco Marchionni
 

@@ -8,7 +8,7 @@ qzv,Burak Yılmaz
 4qi1,Radoslaw Murawski
 q2p,Gökhan Gönül
 cf9,Atiba Hutchinson
-4mf3,Georges Kevin Nkoudou
+4mf3,Georges Kevin Nkoudou Mbida
 1hj2,Adem Ljajic
 36i4,Abdoulay Diaby
 3fsm,Mohamed Elneny
@@ -51,7 +51,7 @@ dh5,Hakan Özmert
 5thj,Abdülkadir Ömür
 53yf,Alexander Sørloth
 q74,Papiss Demba Cissé
-1v2q,Mayele Fabrice Nsakala
+1v2q,Fabrice Nsakala
 2b2p,Filip Novak
 3hfv,Anastasios Bakasetas
 x4u,Georgios Tzavellas
@@ -117,7 +117,7 @@ ucl,Caner Erkin
 1cjs,Víctor Ruiz
 2dev,Ömer Ali Şahiner
 4qqt,Furkan Soyalp
-_b7j,Junior Maranhão
+_ai8,Junior Maranhão
 3akj,Bartlomiej Pawlowski
 2gae,Günay Güvenç
 b5jp,Braian Samudio

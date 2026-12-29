@@ -1,15 +1,15 @@
-_4ef,Ríkharður Daðason
+_4bk,Ríkharður Daðason
 _18,Christophe Dugarry
 2hm,Nicolas Anelka
 2gh,Robert Pirès
-_4eg,Igor Yanovsky
-_2wr,Aleksandr Mostovoi
+_4bl,Igor Yanovsky
+_2ve,Aleksandr Mostovoi
 _46,Alain Boghossian
 4kz,Vincent Candela
 4,Youri Djorkaeff
-_1dr,Sylvain Wiltord
-_4eh,Aleksandr Panov
-_1er,Emmanuel Petit
+2gk,Sylvain Wiltord
+_4bm,Aleksandr Panov
+_1dw,Emmanuel Petit
 5rk,Valeriy Karpin
 43m,Frank Leboeuf
 

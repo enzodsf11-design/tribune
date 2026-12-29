@@ -121,7 +121,7 @@ dc96,Denys Ustymenko
 j4ba,Emil Mustafayev
 5ivg,Carlos de Pena
 b7sj,Ilya Shkurin
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 b5jk,Vladyslav Sharay
 bmo5,Marlyson
 c66g,Yevgen Protasov

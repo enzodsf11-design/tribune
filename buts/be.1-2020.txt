@@ -161,7 +161,7 @@ f4qv,Matisse Samoise
 757v,Milad Mohammadi
 ai9c,Ismaila Coulibaly
 7wmz,Arthur Theate
-7f76,Maxime Darpino
+7f76,Maxime Vincent Darpino
 55sa,Marko Kvasina
 a8za,Franck Kanouté
 7y0r,Andreas Hanche-Olsen
@@ -264,7 +264,7 @@ dtib,Odilon Kossounou
 7cfi,Michel Vlap
 40ue,Clinton Mata
 a54h,Frank Boya
-_bfy,O. Eppiah
+_aq4,O. Eppiah
 79bs,Alessandro Ciranni
 cbf3,Strahinja Pavlović
 18dm,Teddy Chevalier

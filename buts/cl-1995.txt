@@ -1,87 +1,87 @@
-_1z8,Sergey Yuran
-_to,Andreas Möller
-_tq,Michele Padovano
+_1y9,Sergey Yuran
+_tc,Andreas Möller
+_te,Michele Padovano
 3b5,Alessandro Del Piero
 4fz,Antonio Conte
-_oj,Marc Overmars
-_2s5,Mini Jakobsen
-_1f0,Leszek Pisz
-_2hn,Ryszard Staniek
+_o8,Marc Overmars
+_2qz,Mini Jakobsen
+_1e5,Leszek Pisz
+_2gh,Ryszard Staniek
 gs,Krisztián Lisztes
 mt,Ottó Vincze
-_2s6,Daniel Prodan
+_2r0,Daniel Prodan
 _2q,Rui Barros
-_2s7,Giorgos Charalampos Georgiadis
-_2s8,Krzysztof Warzycha
+_2r1,Giorgos Charalampos Georgiadis
+_2r2,Krzysztof Warzycha
 _4,Japhet N'Doram
-_26k,Angelo Di Livio
-_uq,Fabrizio Ravanelli
-_fg,Heiko Herrlich
-_2s9,Richard Gough
-_1vv,Martin Kree
-_2sa,Ian Ferguson
-_ox,Jari Litmanen
-_2sb,Elek Nyilas
-_222,Patrick Kluivert
-_rz,Frank de Boer
-_2sc,Yuriy Nikiforov
-_2j4,Marek Jóźwiak
-_145,Kalle Løken
-_ii,Mike Newell
-_2sd,Ståle Stensaas
-_109,Iván Zamorano
+_25k,Angelo Di Livio
+_ue,Fabrizio Ravanelli
+_fc,Heiko Herrlich
+_2r3,Richard Gough
+_1ux,Martin Kree
+_2r4,Ian Ferguson
+_om,Jari Litmanen
+_2r5,Elek Nyilas
+_214,Patrick Kluivert
+_rn,Frank de Boer
+_2r6,Yuriy Nikiforov
+_2hy,Marek Jóźwiak
+_13m,Kalle Løken
+_ie,Mike Newell
+_2r7,Ståle Stensaas
+_zs,Iván Zamorano
 _p,Nicolas Ouédec
-_2se,Erik Andersen
+bn7b,Erik Andersen
 _4u,Reynald Pedros
-_10h,Roman Kosecki
+_100,Roman Kosecki
 5o5,Raúl
-_10r,Hierro
-_2sf,Goran Kopunović
-_hm,Lars Ricken
-_2sg,Dimitrios Markos
-_p6,Finidi George
-_148,Jerzy Podbrożny
-_2sh,Harald Brattbakk
-_28b,Dmitriy Alenichev
-_2si,Valeriy Kechinov
-_2sj,Jens Madsen
-_2r2,Moreno Torricelli
-_wo,Giancarlo Marocchi
-_2sk,Flórián Albert
-_i2,Valeriy Shmarov
-_153,Ilia Tsymbalar
+_10a,Hierro
+_2r8,Goran Kopunović
+_hi,Lars Ricken
+_2r9,Dimitrios Markos
+_ov,Finidi George
+_13p,Jerzy Podbrożny
+_2ra,Harald Brattbakk
+_27b,Dmitriy Alenichev
+_2rb,Valeriy Kechinov
+_2rc,Jens Madsen
+_2pw,Moreno Torricelli
+_wb,Giancarlo Marocchi
+_2rd,Flórián Albert
+_hy,Valeriy Shmarov
+_14h,Ilia Tsymbalar
 jbo,Andrey Tikhonov
-_2sl,Laurent Guyot
-_f0,Michael Zorc
-_15p,Ljubinko Drulović
-_2sm,Zé Carlos
-_wg,Paul Gascoigne
-_28g,Adrian Ilie
+_2re,Laurent Guyot
+_ew,Michael Zorc
+_153,Ljubinko Drulović
+_2rf,Zé Carlos
+_w3,Paul Gascoigne
+_27g,Adrian Ilie
 _5c,Nestor Subiat
-_7y,Alexandre Comisetti
-_2mk,Ali Ibrahim
-_2sn,Ramiz Mamedov
-_2so,Roar Strand
-_2sp,Vegard Heggem
-_2sq,Alexandros Alexoudis
-_2sr,Giorgos Georgiadis
-_k6,Alan Shearer
-_2ss,Steffen Iversen
-_vq,Brian Laudrup
-_ez,Karl-Heinz Riedle
-_kt,Gordon Durie
+_7w,Alexandre Comisetti
+_2le,Ali Ibrahim
+_2rg,Ramiz Mamedov
+_2rh,Roar Strand
+_2ri,Vegard Heggem
+_2rj,Alexandros Alexoudis
+_2rk,Giorgos Georgiadis
+_k2,Alan Shearer
+_2rl,Steffen Iversen
+_ve,Brian Laudrup
+_ev,Karl-Heinz Riedle
+_kn,Gordon Durie
 2pr,Ronald de Boer
 13pg,Míchel
-_1yf,Emerson
+_1xg,Emerson
 4fy,Edgar Davids
 60b,Kiki Musampa
-_2st,Juan José Borrelli
-_xz,Gianluca Vialli
-_u6,Vladimir Jugović
+_2rm,Juan José Borrelli
+_xm,Gianluca Vialli
+_tu,Vladimir Jugović
 _3e,Eric Decroix
 b2n,Paulo Sousa
-_1ej,Franck Renou
-_223,Nordin Wooter
+_1do,Franck Renou
+_215,Nordin Wooter
 
 19950913,75,366,1,42,,0
 19950913,218,166,0,1,,1;1,11,,2;1,36,,3;1,68,,4

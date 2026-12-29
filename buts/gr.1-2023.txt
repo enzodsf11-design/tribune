@@ -213,7 +213,7 @@ fio3,Andreas Ntoi
 hgxs,Giannis Apostolakis
 7659,Chiquinho
 1czj,Nikolaos Karelis
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 7kv6,Robert Ljubicic
 67g3,Aaron Leya Iseka
 780e,Makana Baku

@@ -2,13 +2,13 @@ t47,Siphiwe Tshabalala
 1ctx,Kagisho Dikgacoi
 28o,Rafa Márquez
 ftm,Andrés Guardado
-_8wh,Lee Jung-soo
+12od,Jeong-soo Lee
 1r44,Sung-yueng Ki
-_61g,Park Ji-sung
+3jk,Ji-sung Park
 4ab,Gabriel Heinze
 2fb,Juan Sebastián Verón
 2ed,Steven Gerrard
-_378,Emile Heskey
+2fa,Emile Heskey
 la1,Clint Dempsey
 bpt,Lukas Podolski
 1912,Thomas Müller
@@ -20,21 +20,22 @@ koi,Asamoah Gyan
 ksi,Robert Koren
 y71,Bojan Jokic
 b03,Antolín Alcaraz
-_8wi,Aureliano Torres
+161r,Aureliano Torres
 4l7,Daniele De Rossi
 db5,Simone Pepe
 1fbt,Keisuke Honda
 jzl,Daisuke Matsui
 hm8,Daniel Agger
 33e,Dirk Kuyt
+lgd,Eljero Elia
 
 20100611,2858,2840,0,55,,0,1;1,79,,2,3
 20100612,2830,2845,0,7,,4,5;0,52,,6
-20100612,2844,2846,0,6,,7,8
+20100612,2844,2846,0,5,,7,8
 20100612,2852,2834,0,4,,9,a;1,40,,b
-20100613,2827,2825,0,8,,c,d;0,26,,e,f;0,68,,d,c;0,70,,g,h
-20100613,2861,2886,1,85,p,i
+20100613,2827,2825,0,8,,c,d;0,27,,e,f;0,68,,d,c;0,70,,g,h
+20100613,2861,2886,1,84,p,i
 20100613,2869,2868,1,79,,j,k
 20100614,2823,2859,1,39,,l,m;0,63,,n,o
 20100614,2826,2838,0,39,,p,q
-20100614,2842,2853,0,46,c,r;0,85,,s
+20100614,2842,2853,0,46,c,r;0,85,,s,t

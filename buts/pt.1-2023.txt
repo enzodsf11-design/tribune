@@ -79,7 +79,7 @@ frri,Hugo Oliveira
 ewcx,Hevertton
 abmk,Tiago Araújo
 bq7n,Léo Cordeiro
-_bzw,A. Santos Junior
+_b82,A. Santos Junior
 4scn,Fredrik Aursnes
 8ap2,Petar Musa
 edi1,João Neves
@@ -216,7 +216,7 @@ kyy,Rúben Fernandes
 cez8,Joe Mendes
 d068,Rodrigo Zalazar
 8pdz,Zé Pedro
-_bzx,I. Mendes
+_b83,I. Mendes
 52ih,Fernando Andrade
 brm6,Gonçalo Inácio
 9pow,Théo Fonseca

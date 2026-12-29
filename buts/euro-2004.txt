@@ -5,13 +5,13 @@ bvw,Maris Verpakovskis
 8i,Marek Heinz
 5t7,Fernando Morientes
 167,Angelos Charisteas
-_4bq,Maniche
-2so,Rui Costa
+7ku,Maniche
+_25x,Rui Costa
 2kk,Wayne Rooney
 2ed,Steven Gerrard
 4fs,Igor Tudor
 9p3,Milan Rapaic
-_4m8,Dado Pršo
+_4j6,Dado Pršo
 376,David Trezeguet
 37t,Jon Dahl Tomasson
 2f5,Jesper Grønkjær
@@ -27,7 +27,7 @@ bv7,Dmitriy Bulykin
 2ef,Zinédine Zidane
 3mc,Johan Vonlanthen
 2h3,Thierry Henry
-_36p,Niko Kovač
+8r,Niko Kovač
 2md,Paul Scholes
 2fv,Frank Lampard
 im,Martin Petrov
@@ -40,7 +40,7 @@ blw,Mattias Jonson
 3zl,Hélder Postiga
 6bq,Cristiano Ronaldo
 avy,João Paulo
-_5i2,Traianos Dellas
+_5e3,Traianos Dellas
 
 20040615,2827,2842,0,30,,0;1,81,,1
 20040615,2847,2879,1,45,,2;0,73,,3;0,85,,4

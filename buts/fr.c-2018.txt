@@ -12,13 +12,13 @@ dm88,Imrân Louza
 93ph,Cheick Timite
 5x5r,Yacine Bammou
 5udg,Jordan Tell
-_b2z,Grégory Banal
+_adz,Grégory Banal
 7kos,Gaëtan Perrin
-_b30,Thomas Renault
+_ae0,Thomas Renault
 cn09,Fahd El Khoumisti
-_b31,Oumar Pouye
+_ae1,Oumar Pouye
 95xx,Aaron Boupendza
-_b32,Abdoulaye Diaby
+_ae2,Abdoulaye Diaby
 emj,Renaud Cohade
 dtch,Jessy Cambrone
 1ttb,Iván Balliu
@@ -26,20 +26,20 @@ dtch,Jessy Cambrone
 68ux,Ferland Mendy
 3ycr,Naïm Sliti
 5k46,Chang-hoon Kwon
-_76l,Benjamin Genghini
+_6yu,Benjamin Genghini
 4mzu,Julio Tavarès
 2dnz,Jackson Mendes
 2pr9,Franck Julienne
-_b33,Matthieu Ezikian
-_b34,Mahamadou Sacko
+_ae3,Matthieu Ezikian
+_ae4,Mahamadou Sacko
 6yk7,Rayan Souici
-_b35,Christian Toko Edimo
+_ae5,Christian Toko Edimo
 a1x4,Arnold Lemb
 9x3z,Youssouf Ndiaye
-_b36,Sofiane Mihoubi
+_ae6,Sofiane Mihoubi
 7jvs,Fares Hassani
 9b55,Zakaria Grich
-_b37,Benoît Bisson
+_ae7,Benoît Bisson
 dswu,Mehdi Belbachir
 1f8e,Wilfried Moimbé
 4wpa,Franck Honorat
@@ -60,7 +60,7 @@ lpo,Max Gradel
 5xtq,Manu García
 8kaf,Rémi Oudin
 8k5z,Mathieu Cafaro
-_b38,Sylvain Jule
+_ae8,Sylvain Jule
 1goy,Neymar
 8h6k,Moussa Diaby
 7c2d,Kylian Mbappé
@@ -69,7 +69,7 @@ yte,Fabrice Seidou
 18b6,Pierre Jamin
 hn7j,Dango Ouattara
 8hb5,Bryan Ngwabije
-_b39,Florian Milla
+6877,Florian Milla
 9vfz,Moussa Sylla
 2fqj,Rémy Cabella
 h9y,Loïc Perrin
@@ -78,7 +78,7 @@ h9y,Loïc Perrin
 a7ov,Kenny Rocha Santos
 4dk3,Mayoro Ndoye
 mlc,Jérémy Blayac
-_b3a,Salim Issaad
+_ae9,Salim Issaad
 9c0t,Luiz Araújo
 7cp8,Nicolas Pépé
 b91d,Kévin Zohi
@@ -109,12 +109,12 @@ xzh,Kévin Monnet-Paquet
 7ydk,Jad Mouaddib
 7m7d,Jordan
 4dux,Joseph Lopy
-_b3b,Terence Pinto
+_aea,Terence Pinto
 ysa,Diego Gómez
-7f76,Maxime Darpino
-_b3c,Pierre Petit
+7f76,Maxime Vincent Darpino
+_aeb,Pierre Petit
 azn3,Naoufal Mesbah
-_b3d,Yves Yao
+_aec,Yves Yao
 4wp8,Moussa Dembélé
 4d0o,Nabil Fekir
 52eo,Léo Dubois

@@ -1,89 +1,89 @@
 2gh,Robert Pirès
-_uq,Fabrizio Ravanelli
-_6p,Oliver Neuville
-_26f,Siniša Mihajlović
-_4fj,Jan Derek Sørensen
-_94,Ørjan Berg
-_2so,Roar Strand
-_232,Kees van Wonderen
-_1pd,Fredi Bobic
-_4u9,Ante Šimundža
-_4ua,Nebojša Novaković
-_zf,Abelardo
-_2dj,Dani
+_ue,Fabrizio Ravanelli
+29,Oliver Neuville
+_25f,Siniša Mihajlović
+_4cm,Jan Derek Sørensen
+_91,Ørjan Berg
+_2rh,Roar Strand
+_223,Kees van Wonderen
+_1og,Fredi Bobic
+_4qz,Ante Šimundža
+_4r0,Nebojša Novaković
+_z1,Abelardo
+_2ce,Dani
 8rr,Craig Moore
-6aj,Cristian Hidalgo
+7i7z,Cristian González
 ddc,Paulo Sérgio
-_3yk,Dmitriy Khokhlov
+cjel,Dmitriy Khokhlov
 jbo,Andrey Tikhonov
-_qc,Arno Arts
-_dw,Michael Preetz
-_1vt,Dariusz Wosz
+_q1,Arno Arts
+_ds,Michael Preetz
+_1uv,Dariusz Wosz
 2lf,Hakan Şükür
-_1ab,Gheorghe Hagi
-_4ub,Giovanni
+_19i,Gheorghe Hagi
+_4r1,Giovanni
 65k,Sávio
-_3dm,Roberto Carlos
+_1yy,Roberto Carlos
 a7m,Zlatko Zahovic
 5o5,Raúl
 6lw,Deco
-_2p5,Raymond Victoria
+_2nz,Raymond Victoria
 _2s,Lilian Laslandes
 9ch,Yassine Abdellaoui
 a7n,Ousmane Sanou
 30q,Pascal Feindouno
-_24v,Morientes
-_4uc,André Lindbæk
+_23v,Morientes
+_4r2,André Lindbæk
 5t6,Guti
-_3z4,Leonardo
+_3wr,Leonardo
 2pu,Andriy Shevchenko
-_2nx,Ümit Davala
-_3qt,Ali Daei
+_2mr,Ümit Davala
+_3oo,Ali Daei
 43m,Frank Leboeuf
-_4ci,Esquerdinha
-_3bo,Jardel
+_49p,Esquerdinha
+_39s,Jardel
 2my,Claudio López
 2mn,Ruud van Nistelrooy
 v9,Jörg Albertz
 66,Michael Tarnat
 e,Vratislav Lokvenc
-_4ud,Artyom Bezrodny
+_4r3,Artyom Bezrodny
 2f2,Freddie Ljungberg
-_4ue,Krister Nordin
+_4r4,Krister Nordin
 2h3,Thierry Henry
 133,Davor Suker
 2nq,Luís Figo
-_12n,Luis Enrique
+_124,Luis Enrique
 4mj,Christian Amoroso
 2lo,Rivaldo
-_27a,Enrico Chiesa
-_14u,Serhiy Rebrov
-_xm,Paolo Negro
+_26b,Enrico Chiesa
+_14a,Serhiy Rebrov
+_x9,Paolo Negro
 2mv,Marcelo Salas
-_to,Andreas Möller
-_2cc,Rui Bento
+_tc,Andreas Möller
+_2b8,Rui Bento
 2mc,Roy Keane
 2hj,Dwight Yorke
 2hy,Andy Cole
-_33x,Ibrahima Bakayoko
-_4uf,Tomo Šokota
-_1d6,Sébastien Pérez
+_329,Ibrahima Bakayoko
+_4r5,Tomo Šokota
+_1cc,Sébastien Pérez
 37t,Jon Dahl Tomasson
 2r6,John Carew
-_3yp,Bonaventure Kalou
+37o,Bonaventure Kalou
 2m,Boris Zivkovic
-_bv,Ulf Kirsten
-_1dr,Sylvain Wiltord
+_bq,Ulf Kirsten
+2gk,Sylvain Wiltord
 _1b,Johan Micoud
-_un,Dan Petrescu
+_ub,Dan Petrescu
 5sq,Iván Helguera
-_10r,Hierro
-_2r0,Oliver Bierhoff
+_10a,Hierro
+_2pu,Oliver Bierhoff
 _6a,Giovane Élber
-_4dx,Gerard
-_4pg,Andreas Lund
-_4ug,Luciano
-_402,Jiří Novotný
+_4b3,Gerard
+_4mb,Andreas Lund
+_4r6,Luciano
+_3xo,Jiří Novotný
 1dcr,Martin Prohaszka
 3o,Tomas Rosicky
 c0t,Jiri Jarosik
@@ -91,33 +91,33 @@ c0t,Jiri Jarosik
 2f1,Nwankwo Kanu
 4ih,Simone Inzaghi
 63s,Sérgio Conceição
-_405,Andriy Gusin
-_pe,Paul Bosvelt
-_3d8,Mário Silva
+952a,Andriy Gusin
+_p3,Paul Bosvelt
+vk0n,Mario Silva
 jvw,Tomislav Rukavina
-_309,Sergej Barbarez
-_v7,Jürgen Kohler
+_2yv,Sergej Barbarez
+_uv,Jürgen Kohler
 2fo,William Gallas
-_ud,Dennis Bergkamp
-_pc,Phillip Cocu
-_oj,Marc Overmars
-_1an,Gabriel Batistuta
-_u4,Abel Balbo
-_4uh,Fredrik Winsnes
-_15t,Ion Timofte
-_1l3,Tomica Kocijan
-_4fo,Vitaliy Kosovskiy
+_u1,Dennis Bergkamp
+_p1,Phillip Cocu
+_o8,Marc Overmars
+_19u,Gabriel Batistuta
+_ts,Abel Balbo
+_4r7,Fredrik Winsnes
+_157,Ion Timofte
+_1k8,Tomica Kocijan
+_4cr,Vitaliy Kosovskiy
 7k6,Maksim Shatskikh
-_3zu,Oleksandr Holovko
-_4fl,Vladislav Vashchuk
+_3xg,Oleksandr Holovko
+_4co,Vladislav Vashchuk
 2n8,Dejan Stanković
-_28g,Adrian Ilie
-_1p7,Stefan Effenberg
-_20v,Emílio Peixe
-_22b,Mariano Bombarda
+_27g,Adrian Ilie
+_1oa,Stefan Effenberg
+_1zx,Emílio Peixe
+_21c,Mariano Bombarda
 3j8,Dmitriy Shukov
-_sh,Mark Schenning
-_4ui,Vladimír Labant
+_s5,Mark Schenning
+_4r8,Vladimír Labant
 w,Miroslav Baranek
 3b4,Lorenzo Amoruso
 2pk,Michael Mols
@@ -126,88 +126,88 @@ w,Miroslav Baranek
 2g9,Gianfranco Zola
 33a,Dennis Wise
 2fz,Gabriele Ambrosetti
-_403,Dimitrios Mavrogenidis
-c2j,Daniel Hestad
-_1ah,Kjetil Rekdal
+_3xp,Dimitrios Mavrogenidis
+c2j,Daniel Berg Hestad
+_19o,Kjetil Rekdal
 2uv,Tugay Kerimoğlu
 4gv,Okan Buruk
 5z,Roque Santa Cruz
-_14w,Luc Nilis
-_12g,Mendieta
-_222,Patrick Kluivert
-_23a,Boudewijn Zenden
+_14c,Luc Nilis
+_11x,Mendieta
+_214,Patrick Kluivert
+_22b,Boudewijn Zenden
 5v2,Gabri
 4a8,Frédéric Déhu
 2s3,Pavel Nedved
-_3x1,Otto Addo
-_st,Peter van Vossen
-_2fw,Roman Mählich
+_3ur,Otto Addo
+_sh,Peter van Vossen
+_2eq,Roman Mählich
 _18,Christophe Dugarry
 2f7,David Beckham
-_11d,Robert Prosinečki
-_157,Tore André Dahlum
-_4uj,Stipe Balajić
+_10w,Robert Prosinečki
+_14l,Tore André Dahlum
+_4r9,Stipe Balajić
 izu,Edin Mujcin
-_4fg,Mihael Mikić
+btn,Mihael Mikic
 4ar,Kaba Diawara
 2ma,Ole Gunnar Solskjær
-_1lw,Ivica Vastić
+2ub,Ivica Vastić
 ppq,Mauro Bressan
-_3bn,Pedro Emanuel
-_4rg,Somália
-_2sn,Ramiz Mamedov
-_3gb,Andreas Andersson
-_27t,Didier Deschamps
+_39r,Pedro Emanuel
+_4o7,Somália
+_2rg,Ramiz Mamedov
+_3eb,Andreas Andersson
+_26u,Didier Deschamps
 2fk,Albert Ferrer
-_f4,Thomas Strunz
+_f0,Thomas Strunz
 _10,George Weah
 251q,Capone
-_3fh,Federico Giunti
-_3zt,Stylianos Giannakopoulos
+_3di,Federico Giunti
+_3xf,Stylianos Giannakopoulos
 im2,Viktor Bulatov
-_4uk,Milan Fukal
+_4ra,Milan Fukal
 73t,Christian Karembeu
-_3f8,Farinós
+_3d9,Farinós
 9m,Kai Michalke
-_15p,Ljubinko Drulović
+_153,Ljubinko Drulović
 2fl,Celestine Babayaro
 4mu,Julio Cruz
 5m,Carsten Jancker
-_3gf,Bent Skammelsrud
-_1b4,Pep Guardiola
+_3ef,Bent Skammelsrud
+_1aa,Pep Guardiola
 61,Mehmet Scholl
 5j,Thorsten Fink
 2fb,Juan Sebastián Verón
-_4ul,Aleksandr Khatskevich
-_2s5,Mini Jakobsen
+_4rb,Aleksandr Khatskevich
+_2qz,Mini Jakobsen
 2mm,Ryan Giggs
 2m8,Teddy Sheringham
-_rz,Frank de Boer
-_yf,Predrag Mijatović
+_rn,Frank de Boer
+_y2,Predrag Mijatović
 9z,Sixten Veit
-_14y,Horst Siegl
+_14e,Horst Siegl
 _1g,Michel Pavon
 6b,Alexander Zickler
 4aj,Jérôme Leroy
 2r7,Alen Bokšić
-_118,Miroslav Đukić
-_3dx,Juan Sánchez
+_10r,Miroslav Đukić
+_3bz,Juan Sánchez
 sz7,Alex Alves
 5vb,Xavi
-_3cc,Jorge Costa
-_211,Capucho
-2so,Rui Costa
+_3ag,Jorge Costa
+_203,Capucho
+_25x,Rui Costa
 38rd,Marc Zanotti
-_3hj,Laurent Batlles
+_3fi,Laurent Batlles
 ap1,Clayton
-_4um,Zdeněk Svoboda
+_4rc,Zdeněk Svoboda
 2ld,Gustavo Poyet
-_4fk,Kakha Kaladze
-_4un,Georgi Demetradze
+_4cn,Kakha Kaladze
+_4rd,Georgi Demetradze
 mgr,Igor Angulo
 5t,Thomas Linke
 5ud,Mauricio Pellegrino
-_jk,Steve McManaman
+_jg,Steve McManaman
 
 19990914,1,343,0,9,,0;0,33,,1
 19990914,220,171,0,14,,2;1,18,,3

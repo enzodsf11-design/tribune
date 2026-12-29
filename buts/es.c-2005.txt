@@ -1,81 +1,81 @@
-_2cb,Arriaga
+_2b7,Arriaga
 bxh,Jaime Gavilán
-_2df,Gică Craioveanu
+_2ca,Gică Craioveanu
 1iy4,Geni
-_5ad,Mateja Kežman
+_56k,Mateja Kežman
 mft,Iván Ania
 bt6,Antonio Pacheco
-_25h,Oli
-_7dc,Nenad Mirosavljević
-_7f2,Guille
+_24h,Oli
+k4f,Nenad Mirosavljevic
+_76g,Guille
 hf5,Ochoa
-_7f3,Guzmán
-_7f4,Del Pino
-_24x,Pineda
-_7f5,Sergio Rodríguez
+_76h,Guzmán
+_76i,Del Pino
+_23x,Pineda
+_76j,Sergio Rodríguez
 1miy,Raúl Aguilar
-_7f6,Álvaro García
+_76k,Álvaro García
 19fe,Ignacio Camacho
 1mib,Javi González
-_7f7,Parrado
-_7f8,Mesa
-_7f9,Antoñana
+_76l,Parrado
+_76m,Mesa
+_76n,Antoñana
 l67,Yoshito Okubo
-_7fa,Pagès
+_76o,Pagès
 mgm,Bolo
-_7fb,Rubén Soler
-_2cz,Roger
-_720,Irurzun
-_7fc,Paco Valera
+_76p,Rubén Soler
+_2bu,Roger
+_6uh,Irurzun
+_76q,Paco Valera
 1izr,Adrián
-_2d7,De Paula
-_7fd,Higinio
+_2c2,De Paula
+_76r,Higinio
 css,Richard Morales
-_6gd,Perera
-_7fe,N.
+_6as,Perera
+_76s,N.
 8m6r,Benjamín
 mh5,José Julian De La Cuesta
 2s1y,Luíz Carlos
-_3ek,Veljko Paunović
-_5fw,Güiza
-_7ff,Cárcel
+_3cm,Veljko Paunović
+_5bx,Güiza
+_76t,Cárcel
 5w4,Fran Yeste
 rfw,Fernando Llorente
 17du,Iñigo Vélez
-_7fg,Chus Herrera
-_6kz,Fernando Baiano
+_76u,Chus Herrera
+_6f1,Fernando Baiano
 12s,Ewerthon
-_7fh,Colorado
-_7fi,Francis
-ey4e,Maximiliano Rodríguez
+_76v,Colorado
+_76w,Francis
+_6ac,Maximiliano Rodríguez
 2f7,David Beckham
-_7fj,Xaco
+_76x,Xaco
 2gn,Giovanni van Bronckhorst
 28o,Rafa Márquez
 437,Ludovic Giuly
 62n,Mario Regueiro
 65o,David Villa
 5os,Matías Lequi
-_4dn,Munitis
+_4at,Munitis
 5sd,Juan Carlos Valerón
 5sb,Lionel Scaloni
-_7fk,Jarque
-_7dd,Alexander Medina
-_6g8,Martí
+_76y,Jarque
+_74x,Alexander Medina
+_6an,Martí
 2us,Frédéric Kanouté
-_3jj,Ezquerro
+_3hj,Ezquerro
 2pm,Henrik Larsson
 5v6,Thiago Motta
 2pn,Mark van Bommel
 k9j,Maxi López
-_3jw,Miguel
+_3hv,Miguel
 htq,Riki
-_5sj,Eduardo Costa
+_5o3,Eduardo Costa
 639,Jonathan Soriano
-_6bm,Mariano Pernía
-_253,Víctor
-_6bc,Muñoz
-_5sv,Bernardo Romeo
+_667,Mariano Pernía
+_243,Víctor
+_65x,Muñoz
+_5oe,Bernardo Romeo
 byv,Robinho
 jpx,Sergio Ramos
 qwm,Roberto Soldado
@@ -85,19 +85,19 @@ qwm,Roberto Soldado
 65m,Luciano Galletti
 5xn,Walter Pandiani
 634,Frédson
-_3ju,Sergio González
-_3jy,Jofre
+jbyw,Sergio González
+_3hx,Jofre
 h4q,Diego Milito
 2lp,Ronaldinho
 llv,Lionel Messi
 cb4,Júlio Baptista
 jj8,Rubén Castro
 66e,Luis García
-_7de,Cicinho
-_3dy,Ronaldo
-_3dm,Roberto Carlos
+_74y,Cicinho
+_3c0,Ronaldo
+_1yy,Roberto Carlos
 63f,Raúl Tamudo
-_6hm,Coro
+_6by,Coro
 
 20051019,152,139,0,1,,0
 20051020,138,134,1,29,,1;1,45,,2;0,90,,3

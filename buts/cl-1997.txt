@@ -1,31 +1,31 @@
 324,Bruno Ngotty
-_3zr,Teddy Lučić
+_3xe,Teddy Lučić
 _23,Raí
-_uu,Faustino Asprilla
-_12n,Luis Enrique
+_ui,Faustino Asprilla
+_124,Luis Enrique
 2nq,Luís Figo
 4l0,Christian Panucci
-_2s5,Mini Jakobsen
-_3zs,Zé Roberto
+_2qz,Mini Jakobsen
+2h,Zé Roberto
 5o5,Raúl
-_24v,Morientes
+_23v,Morientes
 3b5,Alessandro Del Piero
 4hp,Filippo Inzaghi
 38ku,Jean-Paul van Gastel
 2ef,Zinédine Zidane
 4ft,Alessandro Birindelli
-_g8,Thomas Helmer
+_g4,Thomas Helmer
 2,Mario Basler
-_o3,Stefan Beinlich
-_ze,Oceano
+_ns,Stefan Beinlich
+_z0,Oceano
 2yo,Mustapha Hadji
 1geb,Leandro Machado
-_3ra,Yuriy Maksimov
-_tp,Wim Jonk
-_14u,Serhiy Rebrov
+_3p4,Yuriy Maksimov
+_td,Wim Jonk
+_14a,Serhiy Rebrov
 2pu,Andriy Shevchenko
-_em,Stéphane Chapuisat
-_3zt,Stylianos Giannakopoulos
+_ei,Stéphane Chapuisat
+_3xf,Stylianos Giannakopoulos
 3aw,Denis Irwin
 2y7,Henning Berg
 2hy,Andy Cole
@@ -34,91 +34,91 @@ _n,Victor Ikpeba
 2m8,Teddy Sheringham
 2md,Paul Scholes
 2mm,Ryan Giggs
-_pc,Phillip Cocu
-_14z,Peter Møller
+_p1,Phillip Cocu
+36h7,Peter Möller
 4je,Roberto Sensini
 2mq,Hernán Crespo
-_fg,Heiko Herrlich
-_1uu,Jörg Heinrich
-_14y,Horst Siegl
-_10r,Hierro
+_fc,Heiko Herrlich
+_1tx,Jörg Heinrich
+_14e,Horst Siegl
+_10a,Hierro
 4mu,Julio Cruz
 3o0,Oktay Derelioğlu
-_v5,Marco Simone
-_1q5,Ertuğrul Sağlam
-_2ap,John Beresford
-_3zu,Oleksandr Holovko
-_2sh,Harald Brattbakk
-_2so,Roar Strand
-_2ty,Sigurd Rushfeldt
+_ut,Marco Simone
+_1p8,Ertuğrul Sağlam
+_29l,John Beresford
+_3xg,Oleksandr Holovko
+_2ra,Harald Brattbakk
+_2rh,Roar Strand
+_2sp,Sigurd Rushfeldt
 sne,Peter Ofori-Quaye
 5m,Carsten Jancker
 pj,Dietmar Hamann
 _6a,Giovane Élber
-_3bc,Pieter Huistra
-_34b,John Collins
-_3zv,Eric Van Meir
+_39g,Pieter Huistra
+_32n,John Collins
+_3xh,Eric Van Meir
 376,David Trezeguet
 _f,Henk Vos
-_3u1,Nikolaos Dabizas
+_3ru,Nikolaos Dabizas
 133,Davor Suker
-_253,Víctor
-_3dm,Roberto Carlos
-_30h,Emerson
+_243,Víctor
+_1yy,Roberto Carlos
+_2z3,Emerson
 5,Petr Gabriel
-_3zw,Josef Obajdin
-_3zx,Yuriy Kalitvintsev
+_3xi,Josef Obajdin
+_3xj,Yuriy Kalitvintsev
 _1s,Franck Gava
 5c,Markus Babbel
 66,Michael Tarnat
 4aj,Jérôme Leroy
-_14w,Luc Nilis
-_3be,Gilles De Bilde
+_14c,Luc Nilis
+_39i,Gilles De Bilde
 37a,Nicola Amoruso
-_vc,Daniel Fonseca
-_3zy,Ruslan Lyubarskiy
+_v0,Daniel Fonseca
+_3xk,Ruslan Lyubarskiy
 4fp,Ciro Ferrara
-_to,Andreas Möller
+_tc,Andreas Möller
 2g,Paulo Rink
-_3zz,Martin Frýdek
-_3bo,Jardel
-_28i,Igor Korneev
+_3xl,Martin Frýdek
+_39s,Jardel
+b8xf,Igor Korneev
 2uv,Tugay Kerimoğlu
-_rg,Stefan Pettersson
-_400,Robert Andersson
-_1yu,Luís Miguel
-_3du,Giovanni
-_2v6,Éric Rabésandratana
-_bv,Ulf Kirsten
-_401,Ľubomír Faktor
-_27a,Enrico Chiesa
-_402,Jiří Novotný
-_376,Vladimir But
-_f0,Michael Zorc
-_35r,Ergün Penbe
+_r4,Stefan Pettersson
+_3xm,Robert Andersson
+_1xv,Luís Miguel
+_3bw,Giovanni
+_2tw,Éric Rabésandratana
+_bq,Ulf Kirsten
+_3xn,Ľubomír Faktor
+_26b,Enrico Chiesa
+_3xo,Jiří Novotný
+_35f,Vladimir But
+_ew,Michael Zorc
+_341,Ergün Penbe
 7m9,Grigoris Georgatos
-_1sz,Mehmet Özdilek
-_m8,John Barnes
+_1s2,Mehmet Özdilek
+_ly,John Barnes
 266d,Stuart Pearce
-_pp,Erik Meijer
-_1di,Christophe Pignol
+_pe,Erik Meijer
+_1co,Christophe Pignol
 a2s,Philip Haagdoren
-_3dd,César Ramírez
+_3bg,César Ramírez
 mqh,Bruno Marioni
-_zf,Abelardo
-_28g,Adrian Ilie
-_403,Dimitrios Mavrogenidis
-_404,Predrag Đorđević
-_36n,Jovan Kirovski
+_z1,Abelardo
+_27g,Adrian Ilie
+_3xp,Dimitrios Mavrogenidis
+_3xq,Predrag Đorđević
+_34x,Jovan Kirovski
 2qu,Scott Booth
 2gn,Giovanni van Bronckhorst
-_405,Andriy Gusin
+952a,Andriy Gusin
 73t,Christian Karembeu
 2ma,Ole Gunnar Solskjær
-_406,Costinha
+_3xr,Costinha
 42x,Philippe Léonard
-_3pz,Robert Špehar
-_yf,Predrag Mijatović
+_3nu,Robert Špehar
+_y2,Predrag Mijatović
 
 19970917,2,375,0,28,,0;0,51,c,1;0,81,,2
 19970917,101,123,0,22,,3;0,31,,3;0,49,,3;1,73,,4;1,89,,5

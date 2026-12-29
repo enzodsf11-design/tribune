@@ -1,54 +1,54 @@
 3qt,Gürkan Sermeter
-_751,Ansi Agolli
-_43c,Neri
+p9p,Ansi Agolli
+_40v,Neri
 28d,Ivan Ergic
-_6ud,Cesar
-_5qs,David Marazzi
+_6nd,Cesar
+_5mf,David Marazzi
 27n,Mihai Tararache
 3tk,Alhassane Keita
-_752,Vero Salatic
+_6xc,Vero Salatic
 fs6,Vagner Gomes
-_4k2,Dusan Pavlovic
-_5qd,Eduardo
-_753,Francisco Aguirre
-_2ml,Andres Gerber
+_4h2,Dusan Pavlovic
+_5m2,Eduardo
+_6xd,Francisco Aguirre
+_2lf,Andres Gerber
 3rd,Armand Deumi
 ta,Hakan Yakin
 3qx,Joël Magnin
 gop,Marco Schneuwly
-_4kb,Mauro Lustrinelli
+304,Mauro Lustrinelli
 p91,Leandro Vieira
 9a7,Eric Hassli
-_52k,Alex Tachie-Mensah
-_62v,Franz Burgmeier
-_754,Thomas Weller
+_4yz,Alex Tachie-Mensah
+fbc,Franz Burgmeier
+_6xe,Thomas Weller
 faj,Raffael
 3td,Alain Nef
-_6i0,António dos Santos
-_4j2,Ricardo Cabanas
+_6cd,António dos Santos
+_4g3,Ricardo Cabanas
 3sf,David Degen
 6uu,Matías Delgado
-_2mg,Marc Zellweger
-_755,Adriano Pimenta
-_756,Leonardo
-_4k7,Milaim Rama
-_62u,Michel Renggli
+_2la,Marc Zellweger
+_6xf,Adriano Pimenta
+_6xg,Leonardo
+_4h7,Milaim Rama
+_5xt,Michel Renggli
 7dc,Joel Griffiths
-_757,Matar Coly
+_6xh,Matar Coly
 3p8,Kader Mangane
 gu7,Christophe Maraninchi
-_6i2,Rogerio
-_8f,Francesco di Jorio
-r2x,Nélson Santos
-_7g,Gaetano Giallanza
+_6cf,Rogerio
+_8c,Francesco di Jorio
+3rg,Nelson Ferreira
+_7f,Gaetano Giallanza
 3sc,Rainer Bieli
 4d4,Mile Sterjovski
 40d,Jürgen Gjasula
 3qu,Johan Berisha
-_6uc,Enzo Todisco
+_6nc,Enzo Todisco
 b7p,Pirmin Schwegler
 dtr,Carlos Da Silva
-_758,Daniel Xhafaj
+q0w,Daniel Xhafaj
 _6j,Alexandre Rey
 27u,Mladen Petric
 28i,Christian Giménez
@@ -56,76 +56,76 @@ ks7,Jiri Koubsky
 p13,Tiago Bernardini
 p4c,Gélson
 3om,Davide Callà
-_3of,Carlos Varela
+_3mb,Carlos Varela
 3tg,Mario Raimondi
-_759,Lado Akhalaia
+_6xi,Lado Akhalaia
 pnz,Biscotte Mbala
 28k,Julio Hernán Rossi
 eoy,Kwabena Agouda
-_534,Tariq Chihab
-_6i4,Marc Schneider
+_4zj,Tariq Chihab
+_6ch,Marc Schneider
 251,Eren Şen
-_68d,João Paulo
-_5q1,Jean-Pierre Tcheutchoua
+_634,João Paulo
+_5lq,Jean-Pierre Tcheutchoua
 et6,Albert Bunjaku
-_75a,Papa Malick Ba
-_6hz,Xavier Margairaz
+_6xj,Papa Malick Ba
+_6cc,Xavier Margairaz
 etq,Mounir El Haimour
 28e,Scott Chipperfield
 hlq,Alexandre Alphonse
 27f,Reto Zanni
 fbl,Steve Gohouri
 gk6,Florian Stahel
-_5qp,Nicolas Marazzi
-_75b,Alexandre
+_5me,Nicolas Marazzi
+_6xk,Alexandre
 ha1,Stéphane Besle
 7ov,Blerim Dzemaili
 eth,Raphaël Darbellay
 3th,Daniel Tarone
 fi4,Badile Lubamba
-_75c,Jean-François Bédénik
-_2mn,Moreno Merenda
+_6xl,Jean-François Bédénik
+_2lh,Moreno Merenda
 27h,Boris Smiljanic
 evm,Daniel Sereinig
-_75d,Everson
+_6xm,Everson
 pq7,Danijel Milicevic
-_75e,Goran Ljubojević
+_6xn,Goran Ljubojević
 eht,Daniel Majstorović
-_6ia,Rosemir
-_6ih,Roland Bättig
+_6cn,Rosemir
+_6cu,Roland Bättig
 p4u,Raphaël Nuzzolo
 3t2,André Muff
-_2n5,Gerardo Seoane
-_75f,Pape Omar Faye
-_6id,Kresimir Stanic
+_2lz,Gerardo Seoane
+_6xo,Pape Omar Faye
+_6cq,Kresimir Stanic
 l8f,Koji Nakata
-_6ul,Julien Cordonnier
-_75g,Albert Baning
-_2qw,Mikhail Kavelashvili
-_6hy,Ljubo Miličević
+_6nl,Julien Cordonnier
+_6xp,Albert Baning
+_2pq,Mikhail Kavelashvili
+_6cb,Ljubo Miličević
 gq8,Önder Çengel
-_75h,Marcão
-_6ub,Fernando Carreño
+_6xq,Marcão
+_6nb,Fernando Carreño
 l9o,Asim Sehic
-_6uj,Remo Pesenti
+_6nj,Remo Pesenti
 3pu,Paulo Diogo
-_6ui,Allmir Ademi
+_6ni,Allmir Ademi
 p27,Tiago Calvano
 eox,Gökhan Inler
-_6ig,Slavisa Dugic
+_6ct,Slavisa Dugic
 fgs,Demba Touré
 3sv,Oliver Maric
 3qf,Thomas Häberli
-_52o,Roman Friedli
-_3ou,Dorjee Tsawa
+_4z3,Roman Friedli
+_3mq,Dorjee Tsawa
 27s,Aleksandar Mitreski
 3px,Massimo Lombardo
 a41,Gilles Yapi
-_75i,Rogerio Cerino
+_6xr,Rogerio Cerino
 3rh,Adrian Moser
 jmp,Zdravko Kuzmanovic
-_3sc,Iulian Filipescu
-_4ji,Nenad Savić
+_3q5,Iulian Filipescu
+_4gj,Nenad Savić
 tfy,Ibrahima Ba
 
 20050713,362,339,1,35,,0;0,54,,1;1,65,,2;1,73,,2

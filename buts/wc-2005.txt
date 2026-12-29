@@ -1,33 +1,33 @@
 1pn,Philipp Lahm
-_37w,Paulo Wanchope
-_3e8,Rónald Gómez
+2hq,Paulo Wanchope
+rak,Rónald Gómez
 a,Miroslav Klose
 1xu,Bastian Schweinsteiger
-_6aa,Wálter Centeno
+raj,Walter Centeno
 eo,Torsten Frings
-_7hh,Carlos Tenorio
-2ndl,Ángel Mena
-_4ez,Iván Kaviedes
+ure,Carlos Tenorio
+2yx,Agustín Delgado
+5u1,Iván Kaviedes
 2mq,Hernán Crespo
 2z2,Juan Román Riquelme
 5vf,Javier Saviola
 310,Didier Drogba
-_76e,Bakari Koné
+ih1,Bakari Koné
 4gj,Carlos Gamarra
 o8x,Omar Bravo
-_7dj,Guillermo Franco
-_7hi,Yahya Golmohammadi
+sza,Guillermo Franco
+j0i,Yahya Golmohammadi
 o6v,Sinha
 o6y,Mario Méndez
 3d4,Arjen Robben
 3do,Robin van Persie
-_3iw,Pauleta
+2sn,Pauleta
 2nq,Luís Figo
 4hl,Andrea Pirlo
 4li,Francesco Totti
 4k0,Vincenzo Iaquinta
 4ol,Shunsuke Nakamura
-_7hj,Yūichi Komano
+_78r,Yūichi Komano
 agk,Tim Cahill
 5z1,John Aloisi
 w5,Jan Koller
@@ -36,23 +36,23 @@ w5,Jan Koller
 2s3,Pavel Nedved
 3pz,Mohamed Kader
 uvi,Alaixys Romao
-_7hk,Lee Chun-soo
-_617,Ahn Jung-hwan
-_61j,Song Chong-gug
-_7hl,Kaká
+9js,Chun-soo Lee
+2ox,Jung-hwan Ahn
+3f9,Chong-gug Song
+2li,Kaká
 4kx,Cafu
-_6p,Oliver Neuville
+29,Oliver Neuville
 1bo,David Odonkor
 5ro,Xabi Alonso
 5vb,Xavi
 65o,David Villa
 5zr,Fernando Torres
 5uy,Carles Puyol
-_6ld,Ziad Jaziri
-_7hm,Yasser Al-Qahtani
-_7hn,Mohammed Noor
-_1av,Sami Al-Jaber
-_7ho,Malek Mouath
+ar4,Ziad Jaziri
+ofw,Yasser Al-Qahtani
+jtk,Mohammed Noor
+o7s,Sami Al-Jaber
+og7,Malek Mouath
 ewe,Radhi Jaïdi
 
 20060609,2827,2874,0,6,,0;1,12,,1,2;0,17,,3,4;0,61,,3;1,73,,1,5;0,87,,6,4
@@ -62,7 +62,7 @@ ewe,Radhi Jaïdi
 20060611,2840,2862,0,28,,g,h;1,36,,i;0,76,,g,j;0,79,,j,k
 20060611,2861,2842,1,18,,l,m
 20060611,2885,2854,1,4,,n,o
-20060612,2823,2886,0,40,,p,q;0,83,,r
+20060612,2823,2886,0,41,,p,q;0,83,,r
 20060612,2825,2826,1,26,,s,t;0,84,,u;0,89,,u,v;0,90,,v,u
 20060612,2834,2847,1,5,,w,x;1,36,,y;1,76,,y,z
 20060613,2830,2887,1,31,,10,11;0,54,,12;0,72,,13,14

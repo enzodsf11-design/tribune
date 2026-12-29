@@ -105,7 +105,7 @@ zcy,Josip Pivaric
 11st,Dmytro Gryshko
 2dpe,Artur Zapadnya
 4l0p,Mykyta Burda
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 3kj8,Ivan Trubochkin
 1vth,Vasyl Pryima
 732m,Oleg Boroday

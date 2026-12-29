@@ -1,6 +1,6 @@
 1rm2,Olivier Giroud
 7c2d,Kylian Mbappé
-_bxo,Aymen Mouelhi
+5f9b,Aymen Mouelhi
 8urc,Aurélien Tchouaméni
 6ts0,Marcus Thuram
 1912,Thomas Müller
@@ -12,20 +12,20 @@ _bxo,Aymen Mouelhi
 3x4x,Adrien Rabiot
 b0tp,Quilindschy Hartman
 639h,Steven Bergwijn
-_bxp,Ethan Santos
+9qsf,Ethan Santos
 hd2k,Warren Zaïre-Emery
 581u,Kingsley Coman
 c7i6,Youssouf Fofana
 66ee,Ousmane Dembélé
 agip,Randal Kolo Muani
-_bxq,Tasos Bakasetas
+_b69,Tasos Bakasetas
 beu4,Fotis Ioannidis
 ctv5,Florian Wirtz
 omd,Toni Kroos
 cfoj,Jamal Musiala
 fc4m,Marcelino Núñez
 xqi,Mauricio Isla
-_bxr,Y. Fofana
+_b6a,Y. Fofana
 7a74,Theo Hernández
 ivvg,Darío Osorio
 f6i1,Bradley Barcola

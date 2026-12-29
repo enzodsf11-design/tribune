@@ -32,7 +32,7 @@ ul6,Bryan Ruiz
 wye,Toby Alderweireld
 z58,Gregory van der Wiel
 xdb,Rydell Poepon
-_9j8,Soufian el Hassnaoui
+1rzk,Soufian El Hassnaoui
 jdq,Jacob Mulenga
 12tb,Tim Matavz
 17hv,Lex Immers
@@ -77,7 +77,7 @@ nnv,Robbert Schilder
 l7n,Otman Bakkal
 joz,Karim El Ahmadi
 242s,John Guidetti
-_67d,Jason Oost
+3ha,Jason Oost
 eh3,Nana Asare
 z51,Ismo Vorstermans
 3ku,Joost Broerse
@@ -123,7 +123,7 @@ wz3,Sven Kums
 2sau,Hyun-jun Suk
 n5f,Wout Brama
 1cti,Ricky van Haaren
-_9j9,Jussi Kujala
+_914,Jussi Kujala
 1k67,Samuel Scheimann
 38np,Yanic Wildschut
 1rl6,Bryan Linssen
@@ -170,12 +170,12 @@ n3k,Marc Höcher
 1nex,Rajiv van La Parra
 z4y,Jan-Arie van der Heijden
 3cgj,Valeri Qazaishvili
-_9ja,Stanley Aborah
+j2p,Stanley Aborah
 1a0f,Nacer Chadli
 17i8,Guy Ramos
 17l7,Barry Maguire
 epi,Frank van Mosselveld
-_9jb,Jochem Jansen
+2rye,Jochem Jansen
 rev,John Goossens
 9yo,Davy De Beule
 wtn,Arnaud Djoum
@@ -191,7 +191,7 @@ ryh,Stanislav Manolev
 3ew,Nicky Hofs
 2odb,Bart Schenkeveld
 dvy,Darl Douglas
-_7yi,Gil Vermouth
+yn2,Gil Vermouth
 3li,Edwin de Graaf
 z3i,Danny Holla
 1bpy,Rens van Eijden
@@ -211,7 +211,7 @@ xrn,Erik Pieters
 1270,Roberto Rosales
 2oci,Lorenzo Burnet
 s2v,Viktor Elm
-_5ax,Ebi Smolarek
+_573,Ebi Smolarek
 3c7,Nourdin Boukhari
 1oz7,Davy Pröpper
 np2,Ismail Aissati

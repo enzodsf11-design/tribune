@@ -186,7 +186,7 @@ cnya,Bandiougou Fadiga
 dcrk,Nikolaos Athanasiou
 7lqs,Michaell Chirinos
 9mdz,Alexandros Malis
-1aql,Yann Mvila
+1aql,Yann Gerard Mvila
 57ba,Giannis Kargas
 2rp8,Georgios Valerianos
 4q9c,László Kleinheisler
@@ -209,7 +209,7 @@ e80q,Ramon
 9s97,Eder González
 xzv,Ervin Zukanovic
 uvi,Alaixys Romao
-3vr2,Tomasz Kedziora
+3vr2,Tomasz Kędziora
 kd3f,Stefanos Tzimas
 4301,Vykintas Slivka
 2ja6,Nikolaos Vergos
@@ -228,7 +228,7 @@ c87s,Jeison Medina
 9fmr,Miguel Mellado
 4erk,Alexander Jeremejeff
 2m0q,Alfredo Mejía
-_bm6,Dmitro Chigrinskiy
+_avr,Dmitro Chigrinskiy
 aikd,Santiago Mosquera
 5i20,Juanpi
 2xfp,Praxitelis Vouros

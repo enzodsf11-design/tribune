@@ -1,133 +1,133 @@
 mgr,Igor Angulo
-_5fa,Diego Cagna
+_5bb,Diego Cagna
 1gd7,Victor
-_yu,Pablo
-_4dx,Gerard
-_12n,Luis Enrique
-_1b4,Pep Guardiola
-_105,Salva
-_5kh,Peragón
-_5ki,Roa
-_5f2,Guayre
-_5kj,Adauto
-_263,Tabuenca
-_yn,Aragón
-_5kk,Mauricio López
-_5kl,Mena
+_yg,Pablo
+_4b3,Gerard
+_124,Luis Enrique
+_1aa,Pep Guardiola
+_zo,Salva
+_5gf,Peragón
+_5gg,Roa
+_5b3,Guayre
+_5gh,Adauto
+_253,Tabuenca
+_ya,Aragón
+_5gi,Mauricio López
+_5gj,Mena
 1juq,Juan Jesús
 lcp,Antonio Hidalgo
 61r,Rubén Reyes
-_2d3,Velamazán
-_5km,Nano
-_5kn,Luis Tonelotto
-_122,Juanma
-_5ko,Artigas
+_2by,Velamazán
+_5gk,Nano
+_5gl,Luis Tonelotto
+_11k,Juanma
+_5gm,Artigas
 mi8,Katxorro
-_24x,Pineda
-_5kp,Antoñito
-_5kq,Jubera
+_23x,Pineda
+_5gn,Antoñito
+_5go,Jubera
 4rpl,Romano Sion
-_149,Mirosław Trzeciak
-_2d9,Ángel Luis
+_13q,Mirosław Trzeciak
+_2c4,Ángel Luis
 5iiw,Israel
-_5kr,Cidoncha
+_5gp,Cidoncha
 65k,Sávio
-_5ks,Sierra
-_246,Cuéllar
+_5gq,Sierra
+_236,Cuéllar
 c3c,Alberto
-_24g,Luis Márquez
+_23g,Luis Márquez
 65z,Julio Álvarez
-_5ex,Morán
-_3jc,Ismael
-_5kt,David Karanka
-_5ku,Macanás
+_5ay,Morán
+_3hc,Ismael
+_5gr,David Karanka
+_5gs,Macanás
 2sl,Edgar
-_5kv,Melo
-_4ho,Rufete
+_5gt,Melo
+_4er,Rufete
 2z9k,Silas
-_4hr,Pedro Ojeda
-_5kw,Aitor Bouzo
-_13e,Urzáiz
+_4eu,Pedro Ojeda
+_5gu,Aitor Bouzo
+_12v,Urzáiz
 5sg,Diego Tristán
-_5kx,Sukia
-_3yk,Dmitriy Khokhlov
-_5f6,Edu
-_5ky,Javi
-_3al,Magno
-_5kz,Epitié
-_5l0,Uribarri
-_1zw,Sérgio Cruz
+_5gv,Sukia
+cjel,Dmitriy Khokhlov
+_5b7,Edu
+_5gw,Javi
+_38p,Magno
+_5gx,Epitié
+_5gy,Uribarri
+_1yz,Sérgio Cruz
 18mo,Pedro
-_yq,Carreras
-_11i,Luque
-_5l1,Soldevilla
-_4dr,Serrano
-_5l2,Nacho Sierra
-_5l3,Ángel Castro
+_yd,Carreras
+_111,Luque
+_5gz,Soldevilla
+_4ax,Serrano
+3jbp,Nacho Sierra
+_5h0,Ángel Castro
 5w4,Fran Yeste
 ts0,Juanito Gómez
-_3dz,Fernando Correa
+_3c1,Fernando Correa
 3l8z,Mariano Armentano
-_zn,Merino
+_z9,Merino
 5fxs,Trigueros
 5sb,Lionel Scaloni
-_5l4,Hugo Morales
+_5h1,Hugo Morales
 kpv,Igor Simutenkov
 5xn,Walter Pandiani
 3a9,Samuel Etoo
-_2cx,Carlitos
-_p6,Finidi George
+_2bs,Carlitos
+_ov,Finidi George
 2dv,Benni McCarthy
-_5l5,Matías Biscay
+_5h2,Matías Biscay
 5rk,Valeriy Karpin
-_5ey,Pachón
+_5az,Pachón
 gpoh,Jorge Pérez
-_429,Leider Preciado
-_5l6,Javi Pineda
-_2dz,Pepelu
-_5l7,Ciani
-_yb,Alfonso
-_222,Patrick Kluivert
+_3zs,Leider Preciado
+_5h3,Javi Pineda
+_2cv,Pepelu
+_5h4,Ciani
+_xy,Alfonso
+_214,Patrick Kluivert
 65n,Yordi
 64n,Juanele
 65p,Alen Peternac
-_12f,Chili
+_11w,Chili
 3y8i,Eloy Jiménez
 1mo9,Pollo
-_5l8,Pichi
-_5l9,Samuel
+_5h5,Pichi
+_5h6,Samuel
 1ly2,Vicente
-_z8,Rubén Baraja
+_yu,Rubén Baraja
 a7m,Zlatko Zahovic
 5y8,Tomás Hervás
-_12c,Morales
+_11t,Morales
 5tf,Eduardo Berizzo
 5vl,Asier del Horno
-_5la,Federico Basavilbaso
-_12j,José Ignacio
-_5lb,Luis Gil
-_5lc,Raymond Kalla
+_5h7,Federico Basavilbaso
+_120,José Ignacio
+_5h8,Luis Gil
+_5h9,Raymond Kalla
 2lo,Rivaldo
-_100,Quevedo
-_3e9,De Quintana
+_zl,Quevedo
+_3ca,De Quintana
 49a,Ariza Makukula
 61n,Constantin Gâlcă
-_z2,Kiko
-_3jt,Jamelli
-_4hg,Ferrón
+_yo,Kiko
+_3ht,Jamelli
+_4ej,Ferrón
 63f,Raúl Tamudo
 5ts,Gustavo López
 5tg,Fernando Cáceres
-_4dm,Claudio Arzeno
-_2dj,Dani
-_5ld,Puntas
-_rz,Frank de Boer
-_2cz,Roger
-_26a,Nadal
+_4as,Claudio Arzeno
+_2ce,Dani
+_5ha,Puntas
+_rn,Frank de Boer
+_2bu,Roger
+_25a,Nadal
 5tz,Catanha
-_3eq,Engonga
-_3j1,Roberto Acuña
-_135,Xavier Aguado
+_3cs,Engonga
+_3h1,Roberto Acuña
+_12m,Xavier Aguado
 
 20001212,2492,128,1,8,,0
 20001212,2493,129,1,98,,1;1,111,,2;0,119,,3

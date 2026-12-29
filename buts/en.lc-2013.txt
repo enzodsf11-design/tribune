@@ -3,12 +3,12 @@
 15cx,Lewis Alessandra
 1g0t,Kyle Bartley
 1bin,Eunan Charles Okane
-_9ys,Ben Nugent
+543v,Ben Nugent
 44q6,Farid El Alagui
-_6k0,Martin Fillo
-_8ms,Josh Scott
+rl5,Martin Fillo
+18ew,Josh Scott
 1crk,Ashley Barnes
-_7t2,Danny Crow
+jx6,Danny Crow
 5crb,Conor Washington
 1fnz,Simon Church
 1225,Danny Green
@@ -37,14 +37,14 @@ mp7,Andy Keogh
 seg,Chris Robertson
 43jq,James Baxendale
 2mo6,Chuks Aneke
-_9yt,Shaun Beeley
+295y,Shaun Beeley
 c9l,Shaun Harrad
 1280,Richard Hinds
 2nff,Harry Davis
 1fuz,Sam Baldock
-_9yu,Jordan Wynter
+2mow,Jordan Wynter
 mtx,Ben Pringle
-_9yv,Rhys McCabe
+38kw,Rhys McCabe
 ydt,Lee Frecklington
 wee,Gabriel Zakuani
 118g,Jabo Ibehre
@@ -52,8 +52,8 @@ wee,Gabriel Zakuani
 1fyb,Tommy Rowe
 28p6,Lee Tomlin
 q7f,David Nugent
-_6z0,Jo Kuffour
-_9iv,Sean St Ledger
+11bd,Jo Kuffour
+wke,Sean St. Ledger
 2s0r,Charlie Austin
 sw2,Danny Simpson
 36wb,Sean Murray
@@ -61,21 +61,21 @@ sw2,Danny Simpson
 2p20,Eliot Richards
 2ljo,Rob Hall
 2m07,Aaron Wildig
-_9yw,Sanmi Odelusi
+3510,Sanmi Odelusi
 j0a,David Jones
 1vnc,Junior Stanislas
 2vme,Danny Ings
 16nv,Scott Arfield
 3o4i,Ben Reeves
 2lnm,Jason Banton
-qpx,Roy Simon Odonovan
+qpx,Roy Odonovan
 1185,Gary Alexander
 ab1,Matt Richards
 1cs6,Nicky Adams
 1fbr,Terry Gornell
 3poo,Byron Harrison
 15p5,Carl Baker
-_5e3,Kevin Lisbie
+35t,Kevin Lisbie
 sx8,Dean Cox
 usg,Franck Moussa
 44bz,Ryan Williams
@@ -84,7 +84,7 @@ tdx,Filipe Morais
 1gq7,Eoin Doyle
 af9,Michael Brown
 52vn,Dominic Poleon
-1np5,G. Evans
+1np5,Gareth Evans
 pun,Enoch Showunmi
 qo3,Danny Haynes
 2lch,Callum McGregor
@@ -120,7 +120,7 @@ tdl,Martin Olsson
 1nmv,William Edjenguélé
 1cvi,Leroy Fer
 9sw,Steven Whittaker
-_9yx,Jessy Reindorf
+5rht,Jessy Reindorf
 1wha,Nile Ranger
 4ax5,Alex Pritchard
 3xgm,Patrick Bamford
@@ -145,11 +145,11 @@ mdq,Ross McCormack
 tzu,Jermaine Beckford
 15ym,Ed Upson
 13x1,Andrew Shinnie
-_7zl,Byron Webster
+1bxc,Byron Webster
 1g0s,Luke Ayling
 29kr,Lee Novak
 yxz,Adel Taarabt
-sk3,Nathan Dyer
+3elm,Jack Dyer
 gbq,Michael Symes
 t9q,Hugo Rodallega
 2bw5,Chris Wood
@@ -190,7 +190,7 @@ cb8,Jesús Navas
 1vge,Valentin Roberge
 5zr,Fernando Torres
 15sq,Ramires
-_9yy,Acuña
+_9dm,Acuña
 1l1i,Davide Faraoni
 49yg,Josh Murphy
 wsx,Gary Hooper

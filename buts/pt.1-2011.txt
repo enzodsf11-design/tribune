@@ -6,10 +6,10 @@
 7fx,Marat Izmailov
 1q5u,Hulk
 yju,Vítor Silva
-_831,Anderson do Ó
+_7qr,Anderson do Ó
 2nz4,João Silva
 7km,Bruno Moraes
-_9jq,Danilo Cintra
+_91h,Danilo Cintra
 1t6p,Éder
 ta6,João Vilela
 k0m,Cristian Săpunaru
@@ -21,9 +21,9 @@ ze1,Óscar Cardozo
 2qmm,Lorenzo Melgarejo
 2moe,Michel
 1rhl,Ivo Pinto
-_5cp,Neca
+_58v,Neca
 qvb,Dady
-_9jr,Cauê
+_91i,Cauê
 j63,André Cunha
 qsq,Cláudio
 14y7,Rafael Miranda
@@ -69,14 +69,14 @@ yqp,Paulo Vinícius
 1m7m,Nico Gaitán
 2y9a,Danilo Dias
 2elp,Freire
-_9js,Luis Figueroa
+_91j,Luis Figueroa
 2afp,Abdoulaye Ba
 17u2,Adrien Silva
 4ai,Hugo Leal
 a7i,Luisão
 l73,Diego Capel
 2flj,Elizeu
-_94h,Wálter
+_8nd,Wálter
 u5u,Fredy Guarín
 3e8j,Luís Leal
 2miq,Siaka Bamba
@@ -84,7 +84,7 @@ u5u,Fredy Guarín
 17ta,Mateus Borges
 q4q,Steven Defour
 awf,Alan
-_9jt,Ewerton
+_91k,Ewerton
 tx8,Vítor Gomes
 t3k,Daniel Carriço
 45y2,Roberto
@@ -92,7 +92,7 @@ t3k,Daniel Carriço
 2tgx,Rodrigo
 a4g,Nuno Assis
 2k14,Mario Rondón
-_9ju,Douglas
+_91l,Douglas
 484y,Djaniny
 18xg,Marinho
 t9a,Matías Fernández
@@ -110,7 +110,7 @@ s1q,Javi García
 b2l,Paulo César
 1hle,Wíres
 ut8,Bédi Buval
-_7px,Léo
+_7fq,Léo
 rqb,Ezequiel Garay
 pt4,Cristian Rodríguez
 awp,Briguel
@@ -129,7 +129,7 @@ i0c,Rui Duarte
 1lmj,Nemanja Matic
 2w7l,André Carrillo
 1tcs,John Ogu
-_8b0,Elvis
+_7x5,Elvis
 1ubw,Anderson Mineiro
 1lym,Rodrigo Galo
 l2c,Rolando
@@ -145,7 +145,7 @@ ap2,Custódio
 689,Marc Janko
 18yj,Castro
 1tcn,Maicon
-_9jv,Michel Lugo
+_91m,Michel Lugo
 4kmf,Christian Irobiso
 l49,João Guilherme
 j66,Ricardo Batista
@@ -153,7 +153,7 @@ nx7,Ladji Keita
 mnq,Edinho
 13hi,Fernando
 11kr,Diogo Cunha
-_8aq,Roberto De Sousa
+_7wx,Roberto De Sousa
 q94,Tiago Targino
 hej,Bruno Amaro
 2jg5,Ney
@@ -161,7 +161,7 @@ hej,Bruno Amaro
 z6k,Márcio Mossoró
 2vuy,Zé Luís
 hzf,Bruno China
-_5v5,Toy
+_5ql,Toy
 17xj,Robson
 2f6n,Fidelis
 15jl,Cássio
@@ -182,11 +182,11 @@ k90,Lucho González
 3ucs,Diego Rubio
 2f6m,Renato Neto
 viy,Nuno André Coelho
-_9jw,Richard Almeida
+33pp,Richard Almeyda
 16mt,Diego Barcellos
 jfb,Miguel Pedro
 21ib,Pedro Queirós
-_7c2,Ânderson Polga
+_73v,Ânderson Polga
 ufw,Arturo Álvarez
 13hz,Djalma
 3rhp,Rúben Ferreira

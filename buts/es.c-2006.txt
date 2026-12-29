@@ -1,102 +1,102 @@
 mf9,Javi Baraja
-_2di,Turiel
+_2cd,Turiel
 18t8,Piti
-_7fe,N.
-_4dr,Serrano
-_7sn,Goiria
-_7so,Mauricio Romero
-_7d8,Wesley
+_76s,N.
+_4ax,Serrano
+_7i0,Goiria
+_7i1,Mauricio Romero
+_74t,Wesley
 13pu,Mikel Rico
-_7sp,Lezaun
-_7sq,Ángel Sánchez
-_7sr,Alberto Merino
+_7i2,Lezaun
+_7i3,Ángel Sánchez
+1itg,Alberto Merino
 mii,Nino
-_5fx,Gabilondo
+_5by,Gabilondo
 k9j,Maxi López
 ref,Fabián Estoyanoff
-_7ss,Diego Torres
+_7i4,Diego Torres
 66e,Luis García
 mfy,Álvaro Antón
 tgx,Iñigo Díaz de Cerio
-_105,Salva
-_7st,Ernesto
-_4hk,Valcarce
-_7su,Perico Pinazo
+_zo,Salva
+_7i5,Ernesto
+_4en,Valcarce
+_7i6,Perico Pinazo
 cto,Pablo Redondo
-_5ey,Pachón
+_5az,Pachón
 1b3g,Juanlu Hens
-2np,Andres Nicolas Dalessandro
+2np,Andres Dalessandro
 52h,Nihat Kahveci
 2mo,Diego Forlán
-_7d5,Kepa
+_74q,Kepa
 2g8,Eidur Gudjohnsen
-_7sv,Tarradellas
-_7sw,Ocaña
+_7i7,Tarradellas
+_7i8,Ocaña
 mgr,Igor Angulo
 4lm,Antonio Cassano
 1iqe,Nolito
 2gn,Giovanni van Bronckhorst
-_3jj,Ezquerro
+_3hj,Ezquerro
 5vf,Javier Saviola
 cuj,Enzo Maresca
 5vj,Aitor Ocio
 606,Duda
-_2d5,Fernando
+_2c0,Fernando
 l4g,Rafael Sóbis
 rem,David Silva
 2oo,Hugo Viana
 css,Richard Morales
-_4hj,Míchel
+_4em,Míchel
 65n,Yordi
-_137,Castaño
+_12o,Castaño
 605,Alexis Ruano
 f7g,Boško Janković
 5w4,Fran Yeste
 rf8,Víctor Casadesús
 cst,Pierre Webó
-_5sv,Bernardo Romeo
+_5oe,Bernardo Romeo
 qwm,Roberto Soldado
 5ym,Josetxo
 12s,Ewerthon
-_6g9,Cristian Álvarez
+_6ao,Cristian Álvarez
 2z3n,Francisco Portillo
-_7sx,Óscar Sánchez
+_7i9,Óscar Sánchez
 st5,Mario Suárez
 2f7,David Beckham
-_3dy,Ronaldo
+_3c0,Ronaldo
 2mn,Ruud van Nistelrooy
 1iqr,Mario Carrizosa
 req,Rubén de la Red
 kdb,Sergio Agüero
 5zr,Fernando Torres
-_3ek,Veljko Paunović
+_3cm,Veljko Paunović
 z0n,Adrián López
 qg7,Sebastián Taborda
-_z4,Losada
+_yq,Losada
 4tyu,José Mari
-_4hx,Llorente
+_4f0,Llorente
 642,Sergio García
 1ttu,Oscar
 13wk,Wellington Paulista
 j9mk,Arthur
 up3,Alejandro Alfaro
-_6bb,Cubillo
+_65w,Cubillo
 2us,Frédéric Kanouté
 bx8,Raúl Albiol
 hyv,Nacho
-_5fw,Güiza
-_5mx,Casquero
-_3ju,Sergio González
+_5bx,Güiza
+_5is,Casquero
+jbyw,Sergio González
 5yz,Patxi Puñal
 ik0,Bratislav Ristic
 byv,Robinho
-_2dj,Dani
+_2ce,Dani
 ovd,Carlos Diogo
 6lq,Vladimir Manchev
 xy8,Pablo Álvarez
-_26e,Rivera
+_25e,Rivera
 llx,Joan Verdú
-_122,Juanma
+_11k,Juanma
 bvw,Maris Verpakovskis
 grh,Filipe Luís
 5vb,Xavi

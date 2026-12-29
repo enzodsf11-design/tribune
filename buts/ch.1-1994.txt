@@ -1,138 +1,138 @@
 _5w,Giuseppe Manfreda
 _5c,Nestor Subiat
-_7d,Thomas Hartmann
-_1bs,Pierre-Alain Prinz
-_1bt,Trifon Ivanov
+_7c,Thomas Hartmann
+_1ay,Pierre-Alain Prinz
+_1az,Trifon Ivanov
 _5j,Petar Aleksandrov
 _6l,Thomas Käslin
-_8q,Jürg Studer
-_8b,Oliver Camenzind
-_8h,Agent Sawu
+_8n,Jürg Studer
+_88,Oliver Camenzind
+_8e,Agent Sawu
 _5h,Urs Güntensperger
 sk41,Roberto de Jesus
-_8a,Alain Geiger
-_7o,Sinval
+_87,Alain Geiger
+_7n,Sinval
 9zv,Jean-Pierre La Placa
-_8s,Dario Zuffi
-_76,Christian Colombo
-_7r,Pascal Thüler
+_8p,Dario Zuffi
+_75,Christian Colombo
+_7q,Pascal Thüler
 _5v,Thomas Bickel
-_wh,Lajos Détári
+_w4,Lajos Détári
 40gq,Mirko Pavlicevic
-_8c,Cezary Kucharski
+_89,Cezary Kucharski
 _6m,Martin Fink
 _67,Heinz Moser
 _5g,Martín Rueda
-_6p,Oliver Neuville
-_80,Dominique Herr
-_93,Giuseppe Gambino
-_1bu,Urs Fischer
-_8r,Tamás Tiefenbach
-_8e,Radosław Gilewicz
+29,Oliver Neuville
+_7y,Dominique Herr
+_90,Giuseppe Gambino
+_1b0,Urs Fischer
+_8o,Tamás Tiefenbach
+_8b,Radosław Gilewicz
 fkt,Yane Bugnard
 _5e,Paulinho Andreolli
 _6g,Marcel Koller
 _6i,Mario Kägi
-_1bv,Philippe Perret
+_1b1,Philippe Perret
 _5s,Christophe Bonvin
 _5r,Blaise Piffaretti
-_75,Pavel Badea
+_74,Pavel Badea
 2pj,Giuseppe Mazzarelli
 3sb,Dariusz Skrzypczak
-_83,Bent Christensen
+_81,Bent Christensen
 3se,Patrick De Napoli
-_7n,Jonathan Sogbie
-_7g,Gaetano Giallanza
-_9f,Ratinho
+_7m,Jonathan Sogbie
+_7f,Gaetano Giallanza
+_9c,Ratinho
 _68,Renato Carioca
 3th,Daniel Tarone
-_6x,Mauro Galvão
-_7b,Adriano
-_ad,Marcus Marin
+_6w,Mauro Galvão
+_7a,Adriano
+_a9,Marcus Marin
 r,Murat Yakin
-_14z,Peter Møller
-_1bw,Rachid Neqrouz
+36h7,Peter Möller
+_1b2,Rachid Neqrouz
 _5d,Patrick Sylvestre
 _69,Semir Tuce
 _5m,Adrian Kunz
 3qx,Joël Magnin
 _5f,Guerino Gottardi
-_9i,Philippe Hertig
-_1bx,Marco Walker
-_1by,Asif Šarić
-_7c,Ron Willems
-_6t,Daniel Wyss
+_9f,Philippe Hertig
+_1b3,Marco Walker
+_1b4,Asif Šarić
+_7b,Ron Willems
+_6s,Daniel Wyss
 sf,Godfried Aduobe
-_1bz,Roland Widmer
-_8l,Gerard Favre
+_1b5,Roland Widmer
+_8i,Gerard Favre
 3sj,Olivier Biaggi
-_1c0,Ivan Gentizon
+_1b6,Ivan Gentizon
 28b,Sébastien Barberis
-_84,Stefan Renggli
+_82,Stefan Renggli
 gsb,Mario Frick
-_6y,Beat Studer
+_6x,Beat Studer
 _6j,Alexandre Rey
-_7z,Boško Đurovski
+_7x,Boško Đurovski
 2vrw,Teslim Fatusi
-_81,Brian Bertelsen
-_1c1,Ralph Heydecker
+_7z,Brian Bertelsen
+_1b7,Ralph Heydecker
 _66,Frédéric Chassot
-_73,Charles Wittl
+_72,Charles Wittl
 3px,Massimo Lombardo
-_7j,Renato Brugnoli
-_82,Patrick Bühlmann
-_th,Mart van Duren
+_7i,Renato Brugnoli
+_80,Patrick Bühlmann
+_t5,Mart van Duren
 lm4,Juarez
 _6b,Herbert Waas
-_1c2,René van Eck
-_1c3,Patrick Winkler
-_g5,Steffen Karl
-_1c4,Patrick Englund
+_1b8,René van Eck
+_1b9,Patrick Winkler
+_g1,Steffen Karl
+_1ba,Patrick Englund
 3pe,André Wiederkehr
-_1c5,Sven Christ
+_1bb,Sven Christ
 _6c,Luca Ippoliti
 _5l,René Sutter
-_70,Ercüment Şahin
+_6z,Ercüment Şahin
 25z,Mario Cantaluppi
-_1c6,Ralph Steingruber
+_1bc,Ralph Steingruber
 _6o,Marcel Heldmann
-_7e,Hugo Streun
-_1c7,David Sesa
+_7d,Hugo Streun
+_1bd,David Sesa
 _65,Daniele Moro
-_8y,Haris Škoro
-_1c8,Daniele Penzavalli
-_1c9,Hans Eklund
-_1ca,Manfred Oggier
-_1cb,Lars Olsen
-_91,Abdelaziz Bouderbala
+_8v,Haris Škoro
+_1be,Daniele Penzavalli
+_1bf,Hans Eklund
+_1bg,Manfred Oggier
+_1bh,Lars Olsen
+_8y,Abdelaziz Bouderbala
 5hr6,René Morf
 2h6,Stéphane Henchoz
-_1cc,Yann Poulard
-_8f,Francesco di Jorio
-_1cd,Patrick Isabella
+_1bi,Yann Poulard
+_8c,Francesco di Jorio
+_1bj,Patrick Isabella
 _5t,Peter Gmür
-_1ce,René Soller
-_87,Ramon Vega
-_7v,Stefan Wolf
-_1cf,Dominic Moser
-_1cg,Ahmed Ouattara
-_90,Walter Fernandez
-_1ch,Zoltán Aczél
-_1ci,Stéphane Savovic
-_1cj,Dwi Yulianto Kurniawan
-_71,Sébastien Fournier
+_1bk,René Soller
+fh7l,Ramón Vega
+7ew5,Stefan Wolf
+_1bl,Dominic Moser
+_1bm,Ahmed Ouattara
+_8x,Walter Fernandez
+_1bn,Zoltán Aczél
+_1bo,Stéphane Savovic
+_1bp,Dwi Yulianto Kurniawan
+_70,Sébastien Fournier
 ta,Hakan Yakin
 _5i,Thomas Wyss
-_85,Eduardo Carrasco
-_1ck,Tomasz Rząsa
-_8t,Alain Vernier
+_83,Eduardo Carrasco
+_1bq,Tomasz Rząsa
+_8q,Alain Vernier
 28g,Antonio Esposito
-_7u,Mats Gren
-_1cl,Michael Mazenauer
-_1cm,Didier Gigon
+_7t,Mats Gren
+_1br,Michael Mazenauer
+_1bs,Didier Gigon
 hbj,Milton
 3twz,Salvatore Romano
-_1cn,Heiko Plaschy
+_1bt,Heiko Plaschy
 
 19940727,338,359,1,74,,0
 19940727,339,360,1,52,,1;0,85,,2

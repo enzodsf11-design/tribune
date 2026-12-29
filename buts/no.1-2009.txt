@@ -1,232 +1,232 @@
-_749,Geir Fevang
+_6wp,Geir Fevang
 w52,Pape Paté Diouf
-_4xn,Bernt Hulsker
+_4ub,Bernt Hulsker
 u8u,Didier Ya Konan
-_5o0,Trond Olsen
+_5jt,Trond Olsen
 18q,Rade Prica
-_4wo,Bengt Sæternes
+_4td,Bengt Sæternes
 1brh,Mohammed Abdellaoue
 ael,Bjørn Helge Riise
-_8f4,Daniel Stensland
-_7vx,José Mota
-_4xz,Magne Hoseth
-_746,Kristján Sigurðsson
-_74c,Trond Bertelsen
+_80o,Daniel Stensland
+_7kn,José Mota
+d3n,Magne Hoseth
+_6wm,Kristján Sigurðsson
+_6ws,Trond Bertelsen
 3kc,Fredrik Berglund
-_85f,Daigo Kobayashi
-_73z,Daniel Nannskog
+_7si,Daigo Kobayashi
+_6wf,Daniel Nannskog
 lbw,Morten Moldskred
 1bw3,Ola Kamara
-_4ys,Øyvind Storflor
+9jy,Øyvind Storflor
 ppw,Diego Guastavino
-_7i8,Magne Simonsen
+w5e,Magne Simonsen
 eli,Per Ciljan Skjelbred
 1ufu,Davy Claude Angan
 1qws,Celso Borges
 14dc,Éverton Costa
-_7ru,Bojan Zajić
+_7hg,Bojan Zajić
 g4qb,Thiaguinho
-_4xa,Simen Brenne
+srh,Simen Brenne
 boc,Jacob Sørensen
 ql1,Birkir Bjarnason
-_8f5,Kenneth Høie
-_50o,Bård Borgersen
-_74b,Erik Mjelde
-_85r,Mads Stokkelien
-_73r,Erik Huseklepp
+_80p,Kenneth Høie
+_4x5,Bård Borgersen
+_6wr,Erik Mjelde
+_7sr,Mads Stokkelien
+qp3,Erik Huseklepp
 2j8,Eirik Bakke
-_624,Tor Hogne Aarøy
-_84w,Rune Ertsås
+_5x3,Tor Hogne Aarøy
+w54,Rune Ertsas
 1bvl,Mame Diouf
-_85a,Makhtar Thioune
-_6t0,Mounir Hamoud
-_61o,Kasey Wehrman
+_7se,Makhtar Thioune
+vw4,Mounir Hamoud
+_5wq,Kasey Wehrman
 1bul,Anders Konradsen
-_4zj,André Muri
-_85p,Admir Raščić
-_7hz,Peter Ijeh
-_622,Péter Kovács
-qm7,Adriano
+_4w0,André Muri
+lym,Admir Rascic
+_78s,Peter Ijeh
+ka3,Péter Kovács
+_794,Adriano
 kpw,Khari Stephenson
 txl,Enar Jääger
 h40,Christian Keller
-_548,Pontus Farnerud
-_4z7,Arild Sundgot
-_6tl,Magnus Myklebust
-_8f6,Ørjan Røyrane
-_4xl,Morten Fevang
+2nj,Pontus Farnerud
+_4vp,Arild Sundgot
+_6mo,Magnus Myklebust
+_80q,Ørjan Røyrane
+_4u9,Morten Fevang
 290b,Hakon Skogseid
 iyp,Tomasz Sokolowski
 1kkr,Jo Inge Berget
-_7ig,Mattias Andersson
-_7ii,Espen Børufsen
-_73q,Alexander Mathisen
-_5oj,Johan Arneng
+_798,Mattias Andersson
+_79a,Espen Børufsen
+_6w7,Alexander Mathisen
+_5kb,Johan Arneng
 126o,Mohammed Fellah
-_853,Birkir Sævarsson
+_7s8,Birkir Sævarsson
 9jp,Azar Karadas
-_61w,Ármann Björnsson
-_62d,Raio Piiroja
-_8f7,Eirik Lamøy
-_5oc,Peter Kopteff
-_85e,Edwin Eziyodawe
-_8f8,Hunter Freeman
-_77u,Indriði Sigurðsson
-_51l,Tommy Knarvik
-_2ty,Sigurd Rushfeldt
+_5ww,Ármann Björnsson
+_5xc,Raio Piiroja
+_80r,Eirik Lamøy
+_5k5,Peter Kopteff
+_7sh,Edwin Eziyodawe
+_80s,Hunter Freeman
+ab5,Indridi Sigurdsson
+_4y1,Tommy Knarvik
+_2sp,Sigurd Rushfeldt
 1bwm,Thomas Rogne
-_855,Pálmi Pálmason
+_7sa,Pálmi Pálmason
 tg3,Christian Bolaños
 rsp,Mikael Lustig
-_2ss,Steffen Iversen
-_6sp,Ólafur Bjarnason
+_2rl,Steffen Iversen
+_6ly,Ólafur Bjarnason
 1o2n,Rodolph Austin
-_6sq,Petter Vaagan Moen
-_50r,Stig Johansen
-_7vq,Vidar Nisja
-_50y,Alexander Ødegaard
-_84v,André Danielsen
+kdy,Petter Vaagan Moen
+_4x8,Stig Johansen
+_7kh,Vidar Nisja
+_4xf,Alexander Ødegaard
+_7s2,André Danielsen
 w3t,Marcus Pedersen
 vw0,Tore Reginiussen
-_85o,Fenan Salčinović
+_7sp,Fenan Salčinović
 w5d,Jonathan Parr
 1bvq,Vegard Forren
-_8f9,Knut Lillebakk
-_84u,Alo Bärengrub
-_62e,Lars Strand
+_80t,Knut Lillebakk
+xix,Alo Bärengrub
+_5xd,Lars Strand
 imz,Olivier Occéan
-_4xg,Espen Hoff
-_7w1,Fredrik Nordkvelle
-_8fa,Komlan Améwou
+_4u4,Espen Hoff
+xni,Fredrik Nordkvelle
+_80u,Komlan Améwou
 1bva,Chukwuma Akabueze
-_2so,Roar Strand
-_85s,Paul Obiefule
-_61v,Frode Kippe
-_8fb,Didrik Fløtre
+_2rh,Roar Strand
+_7ss,Paul Obiefule
+6kf,Frode Kippe
+_80v,Didrik Fløtre
 mog,Kjartan Finnbogason
-_851,Aksel Skjølsvik
-_6k0,Martin Fillo
+_7s6,Aksel Skjølsvik
+rl5,Martin Fillo
 sqn,Vadim Demidov
-_84z,Mattias Moström
-_6to,Steinar Pedersen
-_5nf,Christian Berg
-_84s,Per Rønning
-_7vs,Jon Inge Høiland
-_7il,Kim Holmen
+dyr,Mattias Moström
+_6mr,Steinar Pedersen
+_5j8,Christian Berg
+_7s1,Per Rønning
+ehl,Jon Inge Höiland
+_79d,Kim Holmen
 tww,Luton Shelton
 sb7,Jarl André Storbaek
-_859,Malick Mané
-_8fc,Joel Riddez
-_6t8,Kevin Larsen
+1kqi,Malick Mané
+_80w,Joel Riddez
+_6md,Kevin Larsen
 kn3,Johan Bjørdal
-_6tg,Marius Johnsen
-_4xd,Morten Berre
-_7vy,Wallace
+_6mk,Marius Johnsen
+_4u1,Morten Berre
+_7ko,Wallace
 27ul,Rolf Daniel Vikstøl
-_506,Christian Steen
+_4wn,Christian Steen
 uwr,Marek Sapara
-_8fd,Torstein Andersen
-_5ng,Torjus Hansén
-_7ie,Glenn Roberts
-_6sm,Børre Steenslid
-_7vv,Johan Andersson
-_8fe,Pablo Herrera
-_8ff,Alexander Gabrielsen
+_80x,Torstein Andersen
+_5j9,Torjus Hansén
+_796,Glenn Roberts
+_6lv,Børre Steenslid
+_7kl,Johan Andersson
+_80y,Pablo Herrera
+_80z,Alexander Gabrielsen
 2bto,Nosa Igiebor
-_84q,Thomas Rønning
+_7s0,Thomas Rønning
 1vww,Björn Sigurdarson
-_85k,Fredrik Dahm
-_85i,Muhamed Keita
+_7sm,Fredrik Dahm
+1kng,Muhamed Keita
 1bxp,Harmeet Singh
-_7vl,Martin Jensen
+_7kd,Martin Jensen
 2rpw,Torgeir Børven
-_7ik,Fredrik Gulsvik
-_4uh,Fredrik Winsnes
-_8fg,Knut Olav Rindarøy
-_8fh,Gøran van den Burgt
-_8fi,Oliver Risser
+_79c,Fredrik Gulsvik
+_4r7,Fredrik Winsnes
+sp2,Knut Olav Rindarøy
+_810,Gøran van den Burgt
+_811,Oliver Risser
 tf3,Amin Soleiman Askar
-_85q,Vidar Martinsen
-_6gn,Jan Gunnar Solli
-_7i2,Birger Madsen
+_7sq,Vidar Martinsen
+_6b2,Jan Gunnar Solli
+_78v,Birger Madsen
 baij,Diego Silva
 x4t,Abdou Traoré
-_6gw,Ardian Gashi
-_50z,Espen Søgård
+kdk,Ardian Gashi
+_4xg,Espen Søgård
 2nt,Alexander Aas
 vs3,Steffen Hagen
-_8fj,Remi Johansen
+27wk,Remi Johansen
 krq,Alex Valencia
-_7vi,Garðar Jóhannsson
+11rd,Gardar Jóhannsson
 1cyv,Daniel Wass
-_8fk,Pål André Czwartek
-_8fl,Troy Perkins
+_812,Pål André Czwartek
+_813,Troy Perkins
 ugb,Clarence Goodson
 2ny,Björn Runström
-_85j,Rune Hansen
-_8fm,Christer Kleiven
-_8fn,Daniel Arnefjord
-_61r,Kristofer Hæstad
+_7sl,Rune Hansen
+_814,Christer Kleiven
+_815,Daniel Arnefjord
+_5ws,Kristofer Hæstad
 pdn,Patrik Ingelsten
 31s9,Anthony Ujah
-_8fo,Edier Frejd
-xo4,Thomas Sørum
+_816,Edier Frejd
+xo4,Thomas Sörum
 1kqv,Joakim Våge Nilsen
-_85c,Samir Saric
-_8fp,Demar Phillips
-_6gp,Ole Martin Årst
-_629,Thomas Holm
+_7sf,Samir Saric
+_817,Demar Phillips
+_6b4,Ole Martin Årst
+_5x8,Thomas Holm
 srr,Tarik Elyounoussi
 27wn,Mix Diskerud
-_8fq,Magnus Olsen
-_8fr,Victor Bindia
-c2j,Daniel Hestad
-_50n,Miika Koppinen
+_818,Magnus Olsen
+_819,Victor Bindia
+c2j,Daniel Berg Hestad
+k8d,Miika Koppinen
 123t,Adem Güven
 1321,Stefan Strandberg
-_85d,Mos Abdellaoue
-_8fs,Tor Andreassen
-_8ft,Kamal Saaliti
-_4xf,Trygve Nygaard
+_7sg,Mos Abdellaoue
+_81a,Tor Andreassen
+_81b,Kamal Saaliti
+_4u3,Trygve Nygaard
 zma,Nikola Djurdjic
-_8fu,Jarle Steinsland
+_81c,Jarle Steinsland
 2qsp,Lars Saetra
-_85h,Espen Nystuen
+_7sk,Espen Nystuen
 2m57,Markus Henriksen
 tk0,Umaru Bangura
-_8fv,Olav Johannesen
+_81d,Olav Johannesen
 x6s,Djiby Fall
-_8fw,Kjell Sellin
-_82o,George Mourad
+_81e,Kjell Sellin
+_7qd,George Mourad
 v5e,Stefán Gíslason
-_854,John Pelu
-_8fx,Chris Poźniak
+_7s9,John Pelu
+_81f,Chris Poźniak
 146,Tamandani Nsaliwa
-_7vr,Glenn Andersen
-_858,Fredrik Carlsen
+_7ki,Glenn Andersen
+_7sd,Fredrik Carlsen
 21l0,Panajotis Dimitriadis
-_8fy,Mohammed Ahamed
+_81g,Mohammed Ahamed
 2xbn,Thomas Drage
 dyi,Fredrik Björck
-_85b,Håvard Storbæk
-_84y,Mame Niang
-_8fz,Jesper Mathisen
-_8g0,Carl-Erik Torp
-6w6k,Kristian Eriksen
-_8g1,Bjarni Eiríksson
-_6sx,Hans Yndestad
-_8g2,Frode Lafton
+1ye4,Håvard Storbæk
+_7s4,Mame Niang
+_81h,Jesper Mathisen
+_81i,Carl-Erik Torp
+kk7,Lars-Kristian Eriksen
+_81j,Bjarni Eiríksson
+_6m4,Hans Yndestad
+_81k,Frode Lafton
 4qv,Mikael Dorsin
-_8g3,Vegard Skjerve
-_61s,Freddy Dos Santos
-_6gm,Helge Haugen
-_85g,Alfred Sankoh
-_8g4,Eirik Mæland
+1krd,Vegard Skjerve
+_5wt,Freddy Dos Santos
+_6b1,Helge Haugen
+_7sj,Alfred Sankoh
+1bup,Eirik Maeland
 bxs,Hakon Opdal
-_74d,Bjørnar Holmvik
-_7vm,Khaled Mouelhi
-_6gv,Jone Samuelsen
-_7id,Olav Zanetti
+_6wt,Bjørnar Holmvik
+_7ke,Khaled Mouelhi
+kn9,Jone Samuelsen
+_795,Olav Zanetti
 
 20090615,1285,370,0,18,,0;1,19,,1;1,65,,1;0,78,,2
 20090620,1352,369,1,9,,3;1,20,,4;1,76,,5

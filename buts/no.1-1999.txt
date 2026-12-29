@@ -1,109 +1,109 @@
-_3gf,Bent Skammelsrud
-_4wc,Erik Hoftun
-_4wd,Raymond Kvisvik
+_3ef,Bent Skammelsrud
+_4t1,Erik Hoftun
+_4t2,Raymond Kvisvik
 7ew,Hannu Tihinen
-_1kw,Mons Ivar Mjelde
-_4we,Thorstein Helstad
-_4wf,Torgeir Bjarmann
-_4wg,Odd Inge Olsen
-_4wh,Dag Riisnæs
-_4wi,Espen Musæus
-_4wj,Rune Lange
-_4wk,Bjørn Viljugrein
-_1ah,Kjetil Rekdal
-_4wl,Tommy Bergersen
-_4wm,Bala Garba
-_4wn,Hans Berggren
-_4wo,Bengt Sæternes
-_4wp,Bent Apneseth
-_4wq,Jørgen Rangnes
-_4wr,Stian Ohr
-_4ws,Raymond Hofstædter
-_4wt,Rune Medalen
-_4ef,Ríkharður Daðason
-_4wu,Hassan El-Fakiri
+_1k1,Mons Ivar Mjelde
+_4t3,Thorstein Helstad
+_4t4,Torgeir Bjarmann
+_4t5,Odd Inge Olsen
+_4t6,Dag Riisnæs
+_4t7,Espen Musæus
+_4t8,Rune Lange
+_4t9,Bjørn Viljugrein
+_19o,Kjetil Rekdal
+_4ta,Tommy Bergersen
+_4tb,Bala Garba
+_4tc,Hans Berggren
+_4td,Bengt Sæternes
+_4te,Bent Apneseth
+_4tf,Jørgen Rangnes
+_4tg,Stian Ohr
+_4th,Raymond Hofstædter
+_4ti,Rune Medalen
+_4bk,Ríkharður Daðason
+_4tj,Hassan El-Fakiri
 2r6,John Carew
-_4wv,Bjørn Otto Bragstad
-_4ww,Morten Knutsen
-_4fj,Jan Derek Sørensen
-_4wx,Anders Hasselgård
-_4wy,Roger Nilsen
-_4wz,Tor Gunnar Johnsen
-_1om,Christian Flindt-Bjerg
-_4x0,Jonny Hanssen
-_4x1,Thomas Hafstad
-_4x2,Olav Råstad
-_4x3,Andreas Ottosson
+_4tk,Bjørn Otto Bragstad
+_4tl,Morten Knutsen
+_4cm,Jan Derek Sørensen
+_4tm,Anders Hasselgård
+_4tn,Roger Nilsen
+_4to,Tor Gunnar Johnsen
+_1np,Christian Flindt-Bjerg
+_4tp,Jonny Hanssen
+_4tq,Thomas Hafstad
+_4tr,Olav Råstad
+_4ts,Andreas Ottosson
 9sx,Jarkko Wiss
-_4x4,André Flem
-_4x5,Anders Blomquist
-_4x6,Bjørn Arild Levernes
-_4x7,Svein Johansen
-_4x8,Christian Petersen
-_4x9,Hans Ramberg
-_4xa,Simen Brenne
-_4xb,Trond Ludvigsen
+_4tt,André Flem
+_4tu,Anders Blomquist
+_4tv,Bjørn Arild Levernes
+_4tw,Svein Johansen
+_4tx,Christian Petersen
+_4ty,Hans Ramberg
+srh,Simen Brenne
+_4tz,Trond Ludvigsen
 2nr,Ragnvald Soma
 9jp,Azar Karadas
-_4xc,André Hanssen
-_4xd,Morten Berre
-_4xe,Bjarte Aarsheim
-_491,Erik Nevland
-_4xf,Trygve Nygaard
-_4xg,Espen Hoff
-_4xh,Ronny Deila
-_4xi,Espen Haug
-_4xj,Tryggvi Guðmundsson
-_4xk,Petter Belsvik
-_4xl,Morten Fevang
-c2j,Daniel Hestad
-_4xm,Thomas Mork
-_4xn,Bernt Hulsker
-_4xo,Stian Berget
-_4xp,Rúnar Kristinsson
-_4xq,Tommy Berntsen
-_4xr,Pål Strand
-_4xs,Tobias Linderoth
-_4xt,Thomas Finstad
-_4xu,Andreas Evjen
-_4xv,Richard Ackon
-_4xw,Trond Bjørnsen
-_4xx,Martin Knudsen
-_4xy,Frode Johnsen
-_94,Ørjan Berg
-_4xz,Magne Hoseth
-_4y0,Helge Bjønsaas
-_4y1,Geir Atle Undheim
-_4y2,Karl Oskar Fjørtoft
-_4y3,Robin Berntsen
-_4uc,André Lindbæk
-_4y4,Pascal Simpson
-_4y5,Frode Hansen
-_32o,Kjell Olofsson
-_4y6,Jerry Månsson
-_4y7,Aasmund Bjørkan
-_4y8,Eivind Eriksen
-_4y9,Magnus Powell
-_4ya,Tom Morten Hammerborg
-_4yb,Kristian Bye-Andersen
-_4yc,Thomas Røed
-_4yd,Erik Fuglestad
-_4ye,Odd Espevoll
-_4yf,Lasse Strand
-_4yg,Christian Holter
-_4yh,Sergei Terehhov
+_4u0,André Hanssen
+_4u1,Morten Berre
+_4u2,Bjarte Aarsheim
+_46c,Erik Nevland
+_4u3,Trygve Nygaard
+_4u4,Espen Hoff
+_4u5,Ronny Deila
+_4u6,Espen Haug
+_4u7,Tryggvi Guðmundsson
+_4u8,Petter Belsvik
+_4u9,Morten Fevang
+c2j,Daniel Berg Hestad
+_4ua,Thomas Mork
+_4ub,Bernt Hulsker
+_4uc,Stian Berget
+_4ud,Rúnar Kristinsson
+_4ue,Tommy Berntsen
+_4uf,Pål Strand
+2rm,Tobias Linderoth
+_4ug,Thomas Finstad
+_4uh,Andreas Evjen
+_4ui,Richard Ackon
+_4uj,Trond Bjørnsen
+_4uk,Martin Knudsen
+9jn,Frode Johnsen
+_91,Ørjan Berg
+d3n,Magne Hoseth
+_4ul,Helge Bjønsaas
+_4um,Geir Atle Undheim
+_4un,Karl Oskar Fjørtoft
+_4uo,Robin Berntsen
+_4r2,André Lindbæk
+_4up,Pascal Simpson
+_4uq,Frode Hansen
+_315,Kjell Olofsson
+_4ur,Jerry Månsson
+_4us,Aasmund Bjørkan
+_4ut,Eivind Eriksen
+_4uu,Magnus Powell
+_4uv,Tom Morten Hammerborg
+_4uw,Kristian Bye-Andersen
+_4ux,Thomas Røed
+_4uy,Erik Fuglestad
+_4uz,Odd Espevoll
+_4v0,Lasse Strand
+_4v1,Christian Holter
+jea,Sergei Terehhov
 7ez,Christian Wilhelmsson
-_4yi,Christian Michelsen
-_4yj,Tom Henning Hovi
-_4yk,Jon Eirik Ødegaard
-_4yl,Mike Kjølø
-_4ym,Pétur Marteinsson
-_4yn,Jan Frode Nornes
-_4yo,Trond Nordseth
-_4yp,Asle Andersen
-_4yq,Roger Eskeland
-_4yr,Christer Basma
-_4ys,Øyvind Storflor
+_4v2,Christian Michelsen
+_4v3,Tom Henning Hovi
+_4v4,Jon Eirik Ødegaard
+_4v5,Mike Kjølø
+_4v6,Pétur Marteinsson
+_4v7,Jan Frode Nornes
+_4v8,Trond Nordseth
+_4v9,Asle Andersen
+_4va,Roger Eskeland
+_4vb,Christer Basma
+9jy,Øyvind Storflor
 
 20000408,1073,369,1,58,,0;1,61,,1
 20000409,371,940,0,8,,2;1,32,,3;0,47,,4;0,57,,4;0,78,,5

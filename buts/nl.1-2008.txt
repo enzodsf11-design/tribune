@@ -1,13 +1,13 @@
 npx,Sepp De Roover
-_6xs,Koen van de Laak
+_6qp,Koen van de Laak
 ngy,Marcus Berg
-_4b0,Evgeniy Levchenko
+_489,Evgeniy Levchenko
 c5s,Ibrahim Afellay
 16wz,Nordin Amrabat
 ewn,Danny Koevermans
-_8by,Rafael Uiterloo
-_7at,Rutger Worm
-_8bz,Mark Otten
+1tvy,Rafael Uiterloo
+j5j,Rutger Worm
+_7y2,Mark Otten
 ru8,Miralem Sulejmani
 3hv,Frank Demouge
 83s,Mehmet Akgün
@@ -16,15 +16,15 @@ bik,Andres Oper
 3f1,Matthew Amoah
 gky,Mounir El Hamdaoui
 1ajc,Joshua John
-_8c0,Csaba Horváth
-_4qz,Yuri Cornelisse
-_4qt,Richard Knopper
+g84,Csaba Horvath
+_4nr,Yuri Cornelisse
+_4nl,Richard Knopper
 dwe,Yuri Rose
-_8c1,Fabio Caracciolo
-_6y0,André Bahia
+_7y3,Fabio Caracciolo
+_6qw,André Bahia
 dvy,Darl Douglas
 kkt,Ragnar Klavan
-_6nq,Karim Bridji
+64x,Karim Bridji
 qf1,Christian Grindheim
 64r,Jack Tuyp
 srr,Tarik Elyounoussi
@@ -39,7 +39,7 @@ ros,Diego Biseswar
 c9s,Thomas Vermaelen
 mjh,Andreas Granqvist
 3mk,Ibad Muhamadu
-_67d,Jason Oost
+3ha,Jason Oost
 3lc,Sander Keller
 7eq,Maarten Martens
 vwr,Ricky van Wolfswinkel
@@ -49,7 +49,7 @@ rex,Jeffrey Sarpong
 3d1,Klaas-Jan Huntelaar
 3f2,Jhonny van Beukering
 3ex,Theo Janssen
-_6o4,Rowin van Zaanen
+655,Rowin van Zaanen
 64t,Kees Kwakman
 17me,Donny Gorter
 4qz,Joep van den Ouweland
@@ -59,7 +59,7 @@ tw,Blaise Nkufo
 bkv,Stein Huysegems
 eq7,Demy de Zeeuw
 ey0,Mousa Dembélé
-_2oz,Martijn Reuser
+_2nt,Martijn Reuser
 37i,Anthony Lurling
 3eo,Michael Dingsdag
 y80,Luis Suárez
@@ -78,24 +78,24 @@ c5x,Tim Janssen
 zdi,Saidi Ntibazonkiza
 bh1,Loïc Loval
 hmt,Francis Dickoh
-_8c2,Nick de Jong
-_7aq,Bruno Silva
+sjie,Nick de Jong
+_72n,Bruno Silva
 jmb,Roy Beerens
 3in,Gerald Sibon
-_8c3,Mathieu Boots
+_7y4,Mathieu Boots
 17hv,Lex Immers
 63w,Oleguer
 vxk,Marko Arnautovic
 2nl,Timmy Simons
 170v,Arnór Smárason
-_4r9,Arek Radomski
+_4o1,Arek Radomski
 17c,Youssef El Akchaoui
-_7am,Ricky van den Bergh
+_72k,Ricky van den Bergh
 3hx,Anouar Hadouir
 r0c,Balázs Dzsudzsák
 14vn,Paulo Henrique
 32y,Roy Makaay
-_7b0,Eric Addo
+_72u,Eric Addo
 l7n,Otman Bakkal
 1a1d,Melvin Platje
 ydc,Sergio Zijler
@@ -108,7 +108,7 @@ gie,Berry Powel
 1cvi,Leroy Fer
 3fs,Arne Slot
 cwr,Edson Braafheid
-_4ry,Tom Caluwé
+_4oo,Tom Caluwé
 bob,Michael Silberbauer
 qnw,Arjan Swinkels
 z45,Siem de Jong
@@ -117,24 +117,24 @@ mq8,Rasmus Lindgren
 gl4,Brett Holman
 dqk,Sébastien Pocognoli
 3fh,Rob Penders
-_5wf,Ali Boussaboun
+_5rt,Ali Boussaboun
 3lw,Cedric van der Gun
 ddo,Niklas Tarvajärvi
-_82b,Cerezo Fung a Wing
+_7q4,Cerezo Fung a Wing
 gmz,Dominique van Dijk
 126z,Georginio Wijnaldum
-_67e,Saïd Boutahar
-_77g,Jeanvion Yulu-Matondo
+_627,Saïd Boutahar
+_6zn,Jeanvion Yulu-Matondo
 qj2,Evander Sno
 dad,Kennedy
-_5ao,Leonardo
+_56v,Leonardo
 2gn,Giovanni van Bronckhorst
 3g4,Alje Schut
-_8c4,Mihai Neşu
+_7y5,Mihai Neşu
 joz,Karim El Ahmadi
 tqj,Ari
-_7o1,Goran Lovre
-_3yp,Bonaventure Kalou
+_7e9,Goran Lovre
+37o,Bonaventure Kalou
 3jr,Ellery Cairo
 3li,Edwin de Graaf
 2t0,Patrick Zwaanswijk
@@ -146,44 +146,44 @@ xrn,Erik Pieters
 z3i,Danny Holla
 17gc,Yannick de Wit
 eya,Bernard Hofstede
-_8c5,Francisco Rodríguez
-_3y3,Kenneth Pérez
+_7y6,Francisco Rodríguez
+_3vt,Kenneth Pérez
 qu8,Lasse Schöne
-_4jf,Stephan Keller
+_4gg,Stephan Keller
 o07,Jordy Buijs
 xrj,Luigi Bruins
-_6xw,David Mendes da Silva
+_6qs,David Mendes da Silva
 181r,Stef Nijland
-_8c6,Leroy Resodihardjo
+1rze,Leroy Resodihardjo
 dwl,Paul Verhaegh
 awc,Ramon Zomer
-_8c7,Gerson Sheotahul
+1abp,Gerson Sheotahul
 1h4w,Kevin Strootman
 z4r,Donovan Slijngard
 37e,Youssouf Hersi
-_67i,Geert den Ouden
-_4ah,Kevin Hofland
+_62b,Geert den Ouden
+_47r,Kevin Hofland
 2g2,Simon Cziommer
-_67p,Mika Väyrynen
-_4aq,Rick Hoogendorp
+3ed,Mika Väyrynen
+_47z,Rick Hoogendorp
 pqq,Karim Soltani
 nqe,Darío Cvitanich
-_7av,Rachid Bouaouzan
+_72p,Rachid Bouaouzan
 1bpy,Rens van Eijden
 3j1,Marcel Meeuwis
 j71,Ronnie Stam
 1fv8,Erik Falkenburg
-_3ai,Joonas Kolkka
-_8c8,Oluwafemi Ajilore
+_38m,Joonas Kolkka
+_7y7,Oluwafemi Ajilore
 1du6,Douglas
 fvu,Urby Emanuelson
 tbn,Alexander Büttner
 hnh,Mads Junker
 mu2,Graziano Pellè
 hcz,Kristian Bach Bak
-_6rz,Sébastien Sansoni
+_6lb,Sébastien Sansoni
 o0r,Timothy Derijck
-_8c9,Emmanuel Boakye
+_7y8,Emmanuel Boakye
 v78,Ben Sahar
 7uv,Dani Fernández
 5v2,Gabri
@@ -195,30 +195,30 @@ ep6,Danny Buijs
 nmh,Milano Koenders
 s5w,Ola Toivonen
 ny0,Henny Schilder
-_82j,Fouad Idabdelhay
+_7q9,Fouad Idabdelhay
 f7t,Goran Popov
 s2v,Viktor Elm
 3k7,Gregoor van Dijk
 itj,Lasse Nilsson
 qqb,Dalibor Stevanovic
 44b,Jérémie Bréchet
-_61c,Edison Méndez
+268,Édison Méndez
 1jyi,Luuk de Jong
 3c7,Nourdin Boukhari
 a35,Mohamed Messoudi
 3kw,Sander van Gessel
-_5ae,Csaba Fehér
+_56l,Csaba Fehér
 a2k,Kris De Wree
 d3c,Marcel de Jong
 z58,Gregory van der Wiel
-_82o,George Mourad
+_7qd,George Mourad
 3io,Kew Jaliens
 3hj,Rob Wielaert
 qc1,Wesley Verhoek
 12tb,Tim Matavz
 pdn,Patrik Ingelsten
 1869,Édouard Duplan
-_7m3,Michal Švec
+gas,Michal Svec
 t7e,Christian Kum
 qu6,Peter Jungschläger
 rev,John Goossens
@@ -231,17 +231,17 @@ rq6,Slobodan Rajković
 10j4,Eyong Enoh
 3iy,Denny Landzaat
 1zpk,Kelvin Leerdam
-_82d,Civard Sprockel
+3di,Civard Sprockel
 1zny,Juha Hakola
 4xv,Bas Sibum
 ep7,Jason Culina
 tpd,Jeremain Lens
-_82n,Claudemir
+_7qc,Claudemir
 5bk,Hans Somers
 eph,Frank van der Struijk
 186z,Oussama Assaidi
-_8ca,Niels Vorthoren
-_6nx,Gerry Koning
+176k,Niels Vorthoren
+656,Gerry Koning
 
 20080829,296,294,1,10,,0;1,68,,1;1,73,,2;1,78,,3
 20080830,292,289,1,42,,4;1,45,,5;1,45,,6;1,49,,4;1,77,,6;0,90,,7

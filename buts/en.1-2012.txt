@@ -202,7 +202,7 @@ av5,Ben Watson
 rg3,José Enrique
 nfv,Kaspars Gorkss
 1pij,Sean Morrison
-_9jx,José Bosingwa
+_91n,José Bosingwa
 12cd,Andreas Weimann
 nop,Ron Vlaar
 od7,Adam Johnson
@@ -210,7 +210,7 @@ mda,Charlie Adam
 2xb,Gary Caldwell
 2fs,John Terry
 2rx,Jamie Carragher
-qr4,Joey Obrien
+qr4,Seosamh O Briain
 6ur,Emmanuel Adebayor
 56e,Per Mertesacker
 1ljy,Sandro
@@ -221,7 +221,7 @@ acy,Nicky Shorey
 18d8,César Azpilicueta
 csg,Carlos Cuéllar
 so5,Stéphane Sessègnon
-32z,Gary Oneil
+32z,Gary Paul Oneil
 2ofr,Bryan Oviedo
 q73,Sébastien Bassong
 cah,Jamie Mackie
@@ -274,7 +274,7 @@ hld,Guly
 1z2l,Ryan Shotton
 ai8,Andy Wilkinson
 2ix,Matthew Upson
-2qc,John Francis Oshea
+2qc,John Oshea
 1bkj,Jordan Henderson
 2sy,Ian Harte
 7pg,Michael Dawson

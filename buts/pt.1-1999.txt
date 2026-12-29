@@ -1,234 +1,234 @@
-_4sm,Sérgio João
-_1yy,Edmilson
-_3bo,Jardel
-_3o3,Augustine Ahinful
-_3kk,Gamboa
-_4cb,Alberto Acosta
+_4pc,Sérgio João
+_1xz,Edmilson
+_39s,Jardel
+_3lz,Augustine Ahinful
+_3ij,Gamboa
+_49i,Alberto Acosta
 a4v,Guga
-_4sn,Ricardo Nascimento
-_4so,Jaiminho
-_4cf,Sérgio Nunes
+_4pd,Ricardo Nascimento
+_4pe,Jaiminho
+_49m,Sérgio Nunes
 ddd,Hugo Henrique
 7kh,Derlei
-_1bd,Hassan Nader
-_4sp,Nuno Dieb
-_4bh,Lázaro Oliveira
-_20e,Cabral
+_1aj,Hassan Nader
+_4pf,Nuno Dieb
+_48p,Lázaro Oliveira
+_1zg,Cabral
 4ep,Rui Pataca
-_4ck,Edu Brasil
-_4c6,Cajú
-_zl,Nikola Milinković
-_2cn,Toni
-_4bz,Odair
-_4sq,José Rego
+_49r,Edu Brasil
+_49c,Cajú
+_z7,Nikola Milinković
+_2bj,Toni
+_496,Odair
+_4pg,José Rego
 2sq,Nuno Gomes
-_4sr,Armando Sá
-_2b5,Fernando Mendes
-_3c0,Eric Gaúcho
-_3de,Emanuel
+_4ph,Armando Sá
+_2a1,Fernando Mendes
+_3a4,Eric Gaúcho
+_3bh,Emanuel
 jnc,João Pedro
-_ww,Kwame Ayew
-_1zf,Beto
-_4ss,Gilmar
+_wj,Kwame Ayew
+_1yh,Beto
+_4pi,Gilmar
 b14,Augusto Gama
-_4st,Paquito
-_4bx,Paulo Filipe
-_1y7,Chiquinho Conde
-_3lj,Zeca
+_4pj,Paquito
+_494,Paulo Filipe
+_1x8,Chiquinho Conde
+_3jg,Zeca
 5ye,Mariano Toedtli
-_4su,Carlos Semedo
-_4bq,Maniche
-_3l4,Serhiy Kandaurov
-_4c4,Rui Jorge
-_3kt,Delfim
-_4sv,Serginho
-_2ci,Riva
-_2ca,Raúl Oliveira
-_3lm,Pedro Lavoura
-_3l0,Welington
-_4b9,Elpidio Silva
-_1y8,Barroso
-_3ky,Castanheira
+_4pk,Carlos Semedo
+_48y,Maniche
+_3j2,Serhiy Kandaurov
+_49b,Rui Jorge
+_3is,Delfim
+_4pl,Serginho
+_2be,Riva
+_2b6,Raúl Oliveira
+_3jj,Pedro Lavoura
+_3iy,Welington
+_48h,Elpidio Silva
+_1x9,Barroso
+_3ix,Castanheira
 a50,Rogério Matias
 ebs,Artur Jorge Vicente
 _2q,Rui Barros
 13s,Fernando Meira
-_4sw,Marius Şumudică
-_1z0,Predrag Jokanović
-_21n,José Carlos
-_4bb,Seba
+_4pm,Marius Şumudică
+_1y1,Predrag Jokanović
+1je4,José Carlos
+_48j,Seba
 bx1,Renato
-_3bs,Ramos
-_4sx,Miklós Fehér
+_39w,Ramos
+_4pn,Miklós Fehér
 a4x,Carlos Fangueiro
 hy9,Luís Manuel
-_4ba,Rudolphe Douala
-_4sy,George
+_48i,Rudolphe Douala
+_4po,George
 ap1,Clayton
 j2g,Basílio Almeida
 arp,Quim
 26nb,Rui Gomes
-_4bi,Gilberto
+_48q,Gilberto
 bj8,Brandão
-_200,Abílio
+_1z3,Abílio
 b0u,Emmanuel Duah
-_3c4,Luís Vouzela
-_4sz,Samuel Okunowo
+_3a8,Luís Vouzela
+_4pp,Samuel Okunowo
 5bb,Ronaldo
 deb,Hélio Sousa
 a4z,Rubens Júnior
 a79,Argel Fuchs
-_211,Capucho
+_203,Capucho
 6lw,Deco
-_3k2,Calado
-_3l9,René Rivas
+_3i1,Calado
+_3j7,René Rivas
 b1t,Laelson
-7kj,Pedro Mendes
+_4pq,Pedro Mendes
 2ha8,Chicabala
-_4t0,Patacas
+_4pr,Patacas
 js,Everson
-_4t1,Lucian Marinescu
+_4ps,Lucian Marinescu
 ayk,Rui Borges
-_4t2,Anderson Luíz
-_20o,Ivailo Iordanov
+_4pt,Anderson Luíz
+_1zq,Ivailo Iordanov
 4kk,Ivone De Franceschi
-_3k5,Ricardo Silva
+_3i4,Ricardo Silva
 17yn,Geraldo
-_1zk,João Vieira Pinto
-_4t3,Whelliton
-_4t4,Portela
-_4bn,Gouveia
-_4ch,Bilro
-_4t5,Pedro Santos
+_1yl,João Vieira Pinto
+_4pu,Whelliton
+_4pv,Portela
+_48v,Gouveia
+_49o,Bilro
+_4pw,Pedro Santos
 b0m,Casquilha
-_3kp,Frederik Söderström
-_1z6,Chaínho
+_3io,Frederik Söderström
+_1y7,Chaínho
 601,Litos
 a6l,Rogério
 aql,Petit
 b3b,Sérgio Lomba
-_4t6,Diocliciano Pereira Tavares
-_3cy,Peu
-_2c1,Vidigal
-_3lg,Miguel Serôdio
+_4px,Diocliciano Pereira Tavares
+_3b2,Peu
+_2ax,Vidigal
+_3jd,Miguel Serôdio
 awv,Albertino
-_3lt,Rui Óscar
-_2au,Carlitos
-_3dc,Ovidiu Cuc
-_4t7,Beke
-_4t8,Jairson
-_3bv,Carlos Manuel
-_15p,Ljubinko Drulović
-_282,Paulo Madeira
+_3jq,Rui Óscar
+_29q,Carlitos
+_3bf,Ovidiu Cuc
+_4py,Beke
+_4pz,Jairson
+_39z,Carlos Manuel
+_153,Ljubinko Drulović
+_272,Paulo Madeira
 31u,Aldo Duscher
 jde,Evaldo
-_1rh,Evariste Dibo
-_4bw,Alércio
+_1qk,Evariste Dibo
+_493,Alércio
 848u,Rubén Piaggio
-_4t9,Sérgio Carvalho
+_4q0,Sérgio Carvalho
 b2d,Niquinha
-_2be,Cao
-_3le,Dimitriy Prokopenko
-_4bm,Frechaut
+_2aa,Cao
+_3jc,Dimitriy Prokopenko
+_48u,Frechaut
 1j61,Mariano
 b1y,Luís Coentrão
-_4ta,Leão
-_4tb,Nélson
+_4q1,Leão
+_4q2,Nélson
 7l0,Ricardo Carvalho
-_4tc,Rui Capucho
-_4ci,Esquerdinha
-_3kf,João Paulo Brito
-_4cj,João Manuel
-_4td,Faysal El-Idrissi
-_3k7,Mickey
-_1zo,Carlos Costa
-_1b6,Erwin Sánchez
-_4c3,José Soares
-_4bp,Ramires
+_4q3,Rui Capucho
+_49p,Esquerdinha
+_3ie,João Paulo Brito
+_49q,João Manuel
+_4q4,Faysal El-Idrissi
+_3i6,Mickey
+_1yp,Carlos Costa
+_1ac,Erwin Sánchez
+_49a,José Soares
+_48x,Ramires
 1msc,Preto Costa
-_20c,Tuck
-_1y1,Figueiredo
-_4te,Mbo Mpenza
-_1xz,Pedro Barbosa
-_4tf,Alessandro Cambalhota
+_1zf,Tuck
+_1x2,Figueiredo
+_4q5,Mbo Mpenza
+_1x0,Pedro Barbosa
+_4q6,Alessandro Cambalhota
 by8,Tailson
-_4tg,João Pedro
+_20c,João Pedro
 adl,Almami Moreira
-_3ku,Jorginho
+_3it,Jorginho
 ddc,Paulo Sérgio
 j6z,Jorge Humberto
-_3jm,Marcelino
-_2wt,Karel Poborský
-_3cc,Jorge Costa
+_3hm,Marcelino
+_2vg,Karel Poborský
+_3ag,Jorge Costa
 ebo,Henry Makinwa
-_3d8,Mário Silva
-_3lk,Demétrios
-_2c7,Quinzinho
+vk0n,Mario Silva
+_3jh,Demétrios
+_2b3,Quinzinho
 b77,Luís Filipe
-_15h,Domingos Paciência
-_1ys,Filguera
+_14v,Domingos Paciência
+_1xt,Filguera
 7l4,Paulo Ferreira
-_4th,Preto Casagrande
-_21h,Jorge Soares
+_4q7,Preto Casagrande
+_20k,Jorge Soares
 awi,Dinda
-_4c5,Carlos Ferreira
-_4bt,Petar Krpan
-_3kv,Lito Vidigal
+tprw,Carlos Ferreira
+_490,Petar Krpan
+_3iu,Lito Vidigal
 b28,Miguelito
-_3lf,Pedro Reis
-_4ti,Ricardo Lunari
-_1zm,Kenedy
-_2c0,Gaspar
-_2cc,Rui Bento
+3b23,Pedro Reis
+_4q8,Ricardo Lunari
+_1yn,Kenedy
+_2aw,Gaspar
+_2b8,Rui Bento
 joq,Carlos
 695,Hugo Costa
-_14b,Nica Panduru
-_2ax,Constantino
-_4tj,Franklim
-_4tk,César Prates
-_4tl,Fabio Ramos
-_3cb,Ilian Iliev
+_13s,Nica Panduru
+_29t,Constantino
+_4q9,Franklim
+_4qa,César Prates
+_4qb,Fabio Ramos
+_3af,Ilian Iliev
 1u7m,Rúben Trigo
-_44m,Abdel Sattar Sabry
-_4tm,Cristián Uribe
+_425,Abdel Sattar Sabry
+_4qc,Cristián Uribe
 606,Duda
 a5a,João Tomás
 dei,Albert Meyong
 ldb,Zé Tó
-_20a,Zé Nuno
-_4tn,Verona
-_21g,Redouane Hajry
-_4bd,Diogo
+_1zd,Zé Nuno
+_4qd,Verona
+_20j,Redouane Hajry
+_48l,Diogo
 4oo,Mamede
 a63,Ricardo Sousa
-_205,Paulo Duarte
-_4to,Auri
-_3bq,Márcio Theodoro
+_1z8,Paulo Duarte
+_4qe,Auri
+_39u,Márcio Theodoro
 b2k,Paulo Alves
 a54,Hugo Cunha
-_4tp,Sandro
-_4tq,Haruna Doda
-_3c1,João Oliveira Pinto
-_216,Rui Gregório
+_4qf,Sandro
+_4qg,Haruna Doda
+_3a5,João Oliveira Pinto
+_208,Rui Gregório
 6l6,Tiago Mendes
-_2bp,Jorge Couto
+_2al,Jorge Couto
 14eh,André Nunes
 k4z,Lino
-_21i,Carlos Jorge
-_3c9,Leal
-_3d2,Jamir
-_4tr,Nélson Veríssimo
-_1ye,Poejo
-_4ts,Jéfferson Feijão
-_218,Rebelo
-_qx,Jorg Smeets
-_3ld,Joel
-_4tt,Musa Shannon
-_21v,Lemos
-_3cz,Sérgio China
-_1zl,Amaral
-_2c5,Marco Nuno
-_21m,Rui Neves
+_20l,Carlos Jorge
+_3ad,Leal
+_3b6,Jamir
+_4qh,Nélson Veríssimo
+_1xf,Poejo
+_4qi,Jéfferson Feijão
+_20a,Rebelo
+_qm,Jorg Smeets
+_3jb,Joel
+_4qj,Musa Shannon
+_20x,Lemos
+_3b3,Sérgio China
+_1ym,Amaral
+_2b1,Marco Nuno
+_20p,Rui Neves
 
 19990820,275,265,0,16,,0;1,50,,1
 19990821,266,262,1,2,,2;0,89,,3

@@ -38,7 +38,7 @@ ezu8,Abraham Marcus
 48s6,Rafa Soares
 bin3,Simo Bouzaidi
 h9ln,Maurice Boakye
-_cow,Jóbson Maracás
+_bng,Jóbson Maracás
 d26p,José Fontán
 f772,Hyun-ju Lee
 ihe8,Dylan Nandín
@@ -80,9 +80,9 @@ ajlk,Benito
 f5sm,Max Scholze
 ewm6,Chiquinho
 l49,João Guilherme
-_cox,Cihan Kahraman
+_bnh,Cihan Kahraman
 erjl,Vinícius Lopes
-_coy,Tiago Ribeiro
+_bni,Tiago Ribeiro
 neag,Fernando
 ed1z,Andreas Schjelderup
 4scn,Fredrik Aursnes
@@ -90,7 +90,7 @@ jft0,Gabri Martínez
 j9gh,Chissumba
 j47n,Dawda Camara
 ie8c,Diogo Spencer
-_coz,Matchoi Djoló
+_bnj,Matchoi Djoló
 d8ab,Henrique Araújo
 7y3r,Pablo Rosario
 bunv,Santiago Gimenez
@@ -108,7 +108,7 @@ lnew,Manuel Mendonça
 kizw,Tiago Andrade
 fyjb,Leonardo Vonić
 cnha,Kiko Bondoso
-_cp0,Roland Galcik
+_bnk,Roland Galcik
 kb0s,Diogo Bezerra
 kuyp,Jalen Blesa
 kamb,Iván Fresneda
@@ -119,7 +119,7 @@ jv9t,Victor Froholdt
 8hti,Toni Borevković
 8bsx,Ricard Sánchez
 9799,Jordan Holsgrove
-_cp1,Silvi Clua
+_bnl,Silvi Clua
 nnyn,Benjamin Pauwels
 3wik,Seba Pérez
 c3ve,André Clóvis
@@ -129,7 +129,7 @@ hsh5,Gábor Szalai
 4g5l,Maxime Dominguez
 owm4,Oskar Pietuszewski
 94n2,Jakub Kiwior
-_cp2,João Gonçalves
+_bnm,João Gonçalves
 entp,Lucas Soares
 a93p,Anthony Correia
 8g9k,Rafik Guitane
@@ -138,7 +138,7 @@ nyt5,Alejandro Mestanza
 cz4k,Samuel Dahl
 dcyl,Georgiy Sudakov
 h9ae,Sebastian Clemmensen
-_cp3,Njoya Kader
+_bnn,Njoya Kader
 956o,André Vidigal
 a92l,Diogo Travassos
 mknq,Oumar Camara
@@ -153,7 +153,7 @@ brn2,Rodrigo Pinheiro
 hp7v,Pedro Santos
 dzcc,Óscar Aranda
 ch21,Min-kyu Song
-_cp4,Pedro Lima
+hhqf,Pedro Lima
 q549,Landerson
 j50t,Lovro Zvonarek
 5m3r,Ricardo Horta
@@ -175,7 +175,7 @@ eo0u,Samuel Bamba
 l3bx,Thiago Balieiro
 5nhr,Joan Jordán
 hi2k,Gilberto Batista
-_3la,Paulinho
+_3j8,Paulinho
 l8v8,Samu Aghehowa
 me73,David Moreira
 g4l6,André Lacximicant
@@ -184,7 +184,7 @@ l9a0,Luis Guilherme
 kjx5,João Simões
 ezt4,Manu Silva
 lx1e,Léo Jacó
-_cp5,Tamás Szücs
+_bno,Tamás Szücs
 oayq,Umar Abubakar
 6yme,Jérémy Livolant
 i239,Tamble
@@ -196,7 +196,7 @@ ep21,Silas Andersen
 n7bq,Gustavo Mancha
 dfom,Kevin Höög Jansson
 r8el,Alisson Souza
-_cp6,Songa Chipyoka
+_bnp,Songa Chipyoka
 ay1q,William Kokolo
 5inj,João Palhinha
 fegh,Álvaro Martínez

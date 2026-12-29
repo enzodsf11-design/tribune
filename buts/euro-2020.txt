@@ -2,31 +2,46 @@
 29f5,Ciro Immobile
 2vd8,Lorenzo Insigne
 22c5,Romelu Lukaku
+17j4,Dries Mertens
 25x6,Thomas Meunier
 3pv7,Joel Pohjanpalo
+2tpv,Jere Uronen
 53dq,Breel Embolo
+1uyw,Xherdan Shaqiri
 5wna,Kieffer Moore
+6agz,Joe Morrell
 1u73,Stefan Lainer
+2ajv,Marcel Sabitzer
 9oz,Goran Pandev
+32a0,Aleksandar Trajkovski
 2kr1,Michael Gregoritsch
+19jc,David Alaba
 vxk,Marko Arnautovic
+4stb,Konrad Laimer
 126z,Georginio Wijnaldum
 4wf9,Wout Weghorst
 1h93,Andriy Yarmolenko
 4r9i,Roman Yaremchuk
+4ged,Ruslan Malinovskyi
 6w3c,Denzel Dumfries
+3sxw,Nathan Aké
 2vq1,Raheem Sterling
+7jet,Kalvin Phillips
 xzu,Wojciech Szczesny
 4ua9,Karol Linetty
+19zh,Maciej Rybus
 4dgl,Milan Škriniar
+ts1,Marek Hamsik
 56sm,Patrik Schick
+3dns,Vladimír Coufal
+62uk,Tomáš Souček
 
-20210611,2823,2856,0,53,c,0;0,66,,1;0,79,,2
-20210612,2820,2836,1,10,,3;1,34,,4;1,88,,3
-20210612,2853,2821,1,60,,5
-20210612,2896,2835,1,49,,6;0,74,,7
-20210613,2818,2901,0,18,,8;1,28,,9;0,78,,a;0,89,,b
-20210613,2842,2866,0,52,,c;0,58,,d;1,75,,e;1,79,,f;0,85,,g
-20210613,2852,2857,0,57,,h
-20210614,2849,2848,1,18,c,i;0,46,,j;1,69,,k
-20210614,2855,2847,1,42,,l;1,52,,l
+20210611,2823,2856,0,53,c,0;0,66,,1;0,79,,2,1
+20210612,2820,2836,1,10,,3,4;1,34,,5;1,88,,3,5
+20210612,2853,2821,1,59,,6,7
+20210612,2896,2835,1,49,,8,9;0,74,,a,b
+20210613,2818,2901,0,18,,c,d;1,28,,e,f;0,78,,g,h;0,89,,i,j
+20210613,2842,2866,0,52,,k;0,58,,l;1,75,,m,n;1,79,,n,o;0,85,,p,q
+20210613,2852,2857,0,57,,r,s
+20210614,2849,2848,1,18,c,t;0,46,,u,v;1,69,,w,x
+20210614,2855,2847,1,42,,y,z;1,52,,y,10

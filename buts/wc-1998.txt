@@ -1,142 +1,142 @@
 1s8,André Möller
 _o,Jürgen Klinsmann
-_2r0,Oliver Bierhoff
-_28g,Adrian Ilie
-_k6,Alan Shearer
+_2pu,Oliver Bierhoff
+_27g,Adrian Ilie
+_k2,Alan Shearer
 2fp,Graeme Le Saux
 2md,Paul Scholes
-_425,Ronaldo
+2f8,Ronaldo
 2lo,Rivaldo
 4kx,Cafu
-_1aj,Bebeto
-_3r2,Håvard Flo
-_2ze,Vidar Riseth
-_mp,Craig Burley
+_19q,Bebeto
+_3ow,Håvard Flo
+_2y0,Vidar Riseth
+_me,Craig Burley
 2k0,David Weir
 647,Luigi Di Biagio
-_uc,Roberto Baggio
+_u0,Roberto Baggio
 4h1,Christian Vieri
-_26n,Francesco Moriero
+_25n,Francesco Moriero
 2mv,Marcelo Salas
-_1lw,Ivica Vastić
-_2fw,Roman Mählich
+2ub,Ivica Vastić
+_2eq,Roman Mählich
 2h3,Thierry Henry
 5u,Bixente Lizarazu
 376,David Trezeguet
 4,Youri Djorkaeff
-_2ws,Allan Nielsen
-_vq,Brian Laudrup
+_2vf,Allan Nielsen
+_ve,Brian Laudrup
 2dv,Benni McCarthy
-_426,Shaun Bartlett
+_3zp,Shaun Bartlett
 _n,Victor Ikpeba
-_1aq,Daniel Amokachi
+_19x,Daniel Amokachi
 133,Davor Suker
 _12,Aljoša Asanović
-_31c,Marc Wilmots
+_2zy,Marc Wilmots
 h1j,Luis Oliveira
-_1au,Alberto García Aspe
+_1a1,Alberto García Aspe
 lnm,Cuauhtémoc Blanco
 ugx,Ramón Ramírez
-_pc,Phillip Cocu
-_ud,Dennis Bergkamp
-_oj,Marc Overmars
-_tp,Wim Jonk
-_vp,Aron Winter
+_p1,Phillip Cocu
+_u1,Dennis Bergkamp
+_o8,Marc Overmars
+_td,Wim Jonk
+_vd,Aron Winter
 2ps,Pierre van Hooijdonk
 2pr,Ronald de Boer
-_yf,Predrag Mijatović
+_y2,Predrag Mijatović
 _3d,Dragan Stojković
-_26f,Siniša Mihajlović
-_eu,Olaf Thon
-_427,Hamid Estili
-_428,Javad Zarincheh
+_25f,Siniša Mihajlović
+_eq,Olaf Thon
+_3zq,Hamid Estili
+_3zr,Javad Zarincheh
 8t,Mehdi Mahdavikia
-_3qt,Ali Daei
-_1ph,Brian McBride
+_3oo,Ali Daei
+_1ok,Brian McBride
 kpr,Preki
-_3ez,Ariel Ortega
+_3d0,Ariel Ortega
 2fb,Juan Sebastián Verón
 2my,Claudio López
-_1an,Gabriel Batistuta
-_429,Leider Preciado
-_1b0,Carlos Valderrama
+_19u,Gabriel Batistuta
+_3zs,Leider Preciado
+_1a6,Carlos Valderrama
 49b,Viorel Moldovan
-_1ab,Gheorghe Hagi
+_19i,Gheorghe Hagi
 12t,Michael Owen
-_un,Dan Petrescu
-_1ac,Dorinel Munteanu
+_ub,Dan Petrescu
+_19j,Dorinel Munteanu
 3b5,Alessandro Del Piero
 4hp,Filippo Inzaghi
-_e0,Andreas Herzog
-_42a,José Luis Sierra
-_1dy,Patrick M'Boma
+_dw,Andreas Herzog
+_3zt,José Luis Sierra
+_1d3,Patrick M'Boma
 _2n,François Omam-Biyik
 19s4,Denílson
 2dl,Tore André Flo
-_1ah,Kjetil Rekdal
-_3jr,Salaheddine Bassir
-_41v,Tahar El Khalej
-_41w,Abdeljalil Hadda
+_19o,Kjetil Rekdal
+_3hr,Salaheddine Bassir
+_3zf,Tahar El Khalej
+_3zg,Abdeljalil Hadda
 2yo,Mustapha Hadji
-_11p,Michael Laudrup
-_1er,Emmanuel Petit
-_1bh,Fernando Hierro
-_12n,Luis Enrique
+_118,Michael Laudrup
+_1dw,Emmanuel Petit
+_1an,Fernando Hierro
+_124,Luis Enrique
 5w8,Joseba Etxeberria
 5t7,Fernando Morientes
-_tn,Emil Kostadinov
-_13v,Daniel Borimirov
+_tb,Emil Kostadinov
+_13c,Daniel Borimirov
 5o5,Raúl
-_42b,Georgi Bachev
-_z2,Kiko
-_42c,Celso Ayala
-_42d,Francisco Arce
-_1cw,Wilson Oruma
-_42e,Miguel Ángel Benítez
-_42f,Carlos Paredes
+_3zu,Georgi Bachev
+_yo,Kiko
+_3zv,Celso Ayala
+_3zw,Francisco Arce
+_1c2,Wilson Oruma
+_3zx,Miguel Ángel Benítez
+_3zy,Carlos Paredes
 txg,José Cardozo
-_42g,Arístides Rojas
+_3zz,Arístides Rojas
 mc6,Pierre Issa
-_1av,Sami Al-Jaber
-_42h,Yousuf Al-Thunayan
-_v0,Thomas Häßler
+o7s,Sami Al-Jaber
+_400,Yousuf Al-Thunayan
+_uo,Thomas Häßler
 d,Slobodan Komljenovic
-_14w,Luc Nilis
-_42i,Yoo Sang-chul
-_422,Ha Seok-ju
-_423,Ricardo Peláez
+_14c,Luc Nilis
+_401,Yoo Sang-chul
+_3zm,Ha Seok-ju
+_3zn,Ricardo Peláez
 xqh,Germán Villa
 15hj,Luis Rolando Ramírez
-_42j,Theodore Whitmore
+_402,Theodore Whitmore
 2f3,Marcus Gayle
-_42k,Masashi Nakayama
-_42l,Wagner Lopes
+_403,Masashi Nakayama
+_404,Wagner Lopes
 2j1,Darren Anderton
 2f7,David Beckham
-_42m,Skander Souayah
-_42n,Mauricio Pineda
-_41x,César Sampaio
-_fo,Dunga
+_405,Skander Souayah
+_406,Mauricio Pineda
+_3zh,César Sampaio
+_fk,Dunga
 2eh,Laurent Blanc
-_14z,Peter Møller
-_42o,Ebbe Sand
+36h7,Peter Möller
+_407,Ebbe Sand
 4h6,Thomas Helveg
 4jo,Martin Jørgensen
 3q7,Tijani Babangida
-_p6,Finidi George
-_bv,Ulf Kirsten
-_rz,Frank de Boer
+_ov,Finidi George
+_bq,Ulf Kirsten
+_rn,Frank de Boer
 4fy,Edgar Davids
 w9,Javier Zanetti
 mt0,Robert Jarni
 2fw,Mario Stanic
-_14q,Goran Vlaović
-_u1,Zvonimir Boban
+_146,Goran Vlaović
+_tp,Zvonimir Boban
 283o,Igor Stimac
-_222,Patrick Kluivert
+_214,Patrick Kluivert
 2pt,Lilian Thuram
-_11d,Robert Prosinečki
-_23a,Boudewijn Zenden
+_10w,Robert Prosinečki
+_22b,Boudewijn Zenden
 2ef,Zinédine Zidane
 2gf,Patrick Vieira
 

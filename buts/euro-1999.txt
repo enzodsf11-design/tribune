@@ -1,27 +1,27 @@
-_4yt,Bart Goor
+_4vc,Bart Goor
 7k,Emile Mpenza
 2e1,Johan Mjällby
 2eh,Laurent Blanc
 2h3,Thierry Henry
-_1dr,Sylvain Wiltord
-_rz,Frank de Boer
+2gk,Sylvain Wiltord
+_rn,Frank de Boer
 4fz,Antonio Conte
 4gv,Okan Buruk
 4hp,Filippo Inzaghi
 49b,Viorel Moldovan
 61,Mehmet Scholl
 2md,Paul Scholes
-_jk,Steve McManaman
+_jg,Steve McManaman
 2nq,Luís Figo
-_1zk,João Vieira Pinto
+_1yl,João Vieira Pinto
 2sq,Nuno Gomes
-_2ss,Steffen Iversen
+_2rl,Steffen Iversen
 a7m,Zlatko Zahovic
-_4a1,Miran Pavlin
-_2q5,Savo Milošević
-_15p,Ljubinko Drulović
+_47b,Miran Pavlin
+_2oz,Savo Milošević
+_153,Ljubinko Drulović
 4li,Francesco Totti
-_27s,Stefano Fiore
+_26t,Stefano Fiore
 
 20000610,2836,2819,0,43,,0;0,46,,1;1,53,,2
 20000611,2817,2853,0,16,,3;0,64,,4;0,90,,5
