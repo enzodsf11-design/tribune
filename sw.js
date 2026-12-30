@@ -1,5 +1,5 @@
 /* Garde l'appli sur le téléphone pour qu'elle s'ouvre vite, même avec peu de réseau. Rien de privé n'est gardé ici. */
-const V='tribune-8',SOCLE=['./','config.js','lib/supabase.js','lib/archivo.woff2','manifest.webmanifest','icones/180.png','matchs/teams.csv','matchs/venues.csv','matchs/leagues.csv','matchs/photos.csv'];
+const V='tribune-9',SOCLE=['./','config.js','lib/supabase.js','lib/archivo.woff2','manifest.webmanifest','icones/180.png','matchs/teams.csv','matchs/venues.csv','matchs/leagues.csv','matchs/photos.csv'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SOCLE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const garder=(q,r)=>{if(r.ok&&r.status===200){const k=r.clone();caches.open(V).then(c=>c.put(q,k)).catch(()=>{})}return r};
